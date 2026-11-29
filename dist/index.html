@@ -1,0 +1,103 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#213930">
+  <meta name="description" content="在中国地图上寻找下一站。按省探索 102 个目的地，收藏心仪城市，查看景点、季节与在地吃住攻略。">
+  <title>山野中国 · 旅行地图</title>
+  <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" type="module"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a class="brand" href="#" aria-label="山野中国首页">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="m3 23 8-12 5 8 5-12 8 16M3 26h26"/><path d="m8 16 3 2 3-2m5-4 2 3 2-3"/></svg></span>
+        <span>山野中国<small>SHANYE ATLAS</small></span>
+      </a>
+      <nav class="site-nav" aria-label="主导航">
+        <a class="nav-current" href="#explore">探索地图</a>
+        <a href="#featured">城市灵感</a>
+        <a href="./beijing/">北京深度地图</a>
+      </nav>
+      <div class="header-actions">
+        <button class="icon-button" id="open-search" title="搜索目的地" aria-label="搜索目的地" data-icon="search"></button>
+        <button class="saved-button" id="open-saved"><span data-icon="bookmark"></span><span>我的收藏</span><span id="saved-count" hidden></span></button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" aria-labelledby="hero-title">
+      <img class="hero-image" src="./assets/atlas-hero.webp" alt="" fetchpriority="high" width="1600" height="1218">
+      <div class="wrap hero-inner">
+        <p class="hero-kicker"><span data-icon="compass"></span> 中国旅行地图</p>
+        <h1 id="hero-title">下一站，去哪里？</h1>
+        <p class="hero-copy">从一张地图出发，找到值得慢慢走的地方。</p>
+        <a class="hero-action" href="#explore"><span data-icon="map"></span> 打开旅行地图</a>
+      </div>
+      <a class="hero-caption" href="#city=guilin" title="查看桂林攻略"><span data-icon="pin"></span> 广西 · 桂林阳朔</a>
+    </section>
+
+    <section class="wrap explorer" id="explore" aria-labelledby="explore-title">
+      <div class="section-header">
+        <div>
+          <h2 id="explore-title">按省探索</h2>
+          <p>点选地图上的省份，发现当地值得一去的 3 个目的地。</p>
+        </div>
+        <span class="section-stat"><span data-icon="map"></span> 34 个省级地区 <i></i> 102 个目的地</span>
+      </div>
+      <div class="explorer-grid">
+        <div class="map-shell">
+          <div class="map-top">
+            <label class="region-select"><span data-icon="pin"></span><span class="sr-only">选择省级地区</span><select id="province-select"></select><span data-icon="chevron-down"></span></label>
+            <span class="map-legend"><span></span> 当前地区</span>
+          </div>
+          <div id="map-view" class="map-view" aria-label="中国旅行地图">
+            <svg id="province-map" viewBox="0 0 760 525" role="group" aria-label="点选省级地区"></svg>
+          </div>
+          <div class="map-controls" aria-label="地图缩放">
+            <button aria-label="放大地图" title="放大地图" data-zoom="in" data-icon="plus"></button>
+            <button aria-label="缩小地图" title="缩小地图" data-zoom="out" data-icon="minus"></button>
+            <button aria-label="重置地图" title="重置地图" data-zoom="reset" data-icon="reset"></button>
+          </div>
+          <p class="map-source"><a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener">底图 · DataV GeoAtlas</a></p>
+        </div>
+        <aside class="province-panel" id="province-panel" aria-labelledby="province-title">
+          <div class="province-header">
+            <div class="panel-pin" data-icon="pin"></div>
+            <div><p id="province-region">西南</p><h3 id="province-title">云南</h3></div>
+            <button id="panel-method" type="button" class="status-tag">编辑精选</button>
+          </div>
+          <a href="./beijing/" id="beijing-map-entry" class="city-map-entry" hidden><span data-icon="map"></span> 打开北京深度景点地图</a>
+          <div id="province-cards" class="province-cards" aria-live="polite"></div>
+        </aside>
+      </div>
+      <noscript>请启用 JavaScript 以使用地图和旅行攻略。</noscript>
+      <p id="loading-error" class="notice" hidden></p>
+    </section>
+
+    <section class="wrap featured" id="featured" aria-labelledby="featured-title">
+      <div class="section-header">
+        <div><h2 id="featured-title">城市灵感</h2><p>想逛老街、看山水，或在湖边留上一下午？</p></div>
+        <a class="text-link" href="#explore">探索全部地区 <span data-icon="chevron-right"></span></a>
+      </div>
+      <div class="featured-grid" id="featured-grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <a class="brand" href="#" aria-label="返回首页"><span class="brand-mark" data-icon="mountain"></span><span>山野中国<small>SHANYE ATLAS</small></span></a>
+      <div class="footer-actions"><button id="open-method">选城与来源</button><button id="open-credits">摄影署名</button><a href="#explore">回到地图</a></div>
+    </div>
+  </footer>
+
+  <dialog id="overlay" aria-labelledby="dialog-title">
+    <div class="dialog-top"><span id="dialog-label"></span><button id="close-dialog" class="icon-button" aria-label="关闭窗口" data-icon="close"></button></div>
+    <div id="dialog-content"></div>
+  </dialog>
+</body>
+</html>

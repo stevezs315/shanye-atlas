@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#4b201b">
+  <meta name="description" content="在交互地图上探索北京 14 个景点，阅读由维基百科译写的历史名片、建筑导览与北京饮食介绍。">
+  <title>北京旅行地图 · 山野中国</title>
+  <link rel="icon" href="./media/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./beijing.css">
+  <script type="module" src="./beijing.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <a href="../" class="brand"><span class="mark" data-icon="palace"></span><span>山野中国<small>SHANYE ATLAS</small></span></a>
+      <nav aria-label="主导航"><a href="../#explore">全国地图</a><a href="#places" aria-current="page">北京地图</a></nav>
+      <button class="button header-tool" id="map-tools" type="button"><span data-icon="layers"></span> 地图工具</button>
+    </div>
+  </header>
+
+  <main>
+    <section class="wrap hero" aria-labelledby="title">
+      <div class="hero-inner">
+        <h1 id="title" aria-label="北京旅行地图"><span class="hero-city">北京</span><span class="hero-title-part">旅行地图</span></h1>
+        <p class="hero-subtitle">从明清宫城、老城水系到现代建筑。沿地图阅读北京的 14 处地点。</p>
+        <a href="#places" class="hero-button"><span data-icon="map"></span> 探索地图</a>
+      </div>
+      <figure class="hero-image">
+        <img src="./media/hero.webp" alt="北京故宫午门" class="hero-photo" fetchpriority="high">
+        <figcaption><a class="hero-credit" id="hero-credit" href="https://commons.wikimedia.org/wiki/File:Forbidden_City_IMG_4305_Meridian_Gate.jpg" target="_blank" rel="noopener noreferrer"><span data-icon="pin"></span> 故宫 · 午门</a></figcaption>
+      </figure>
+    </section>
+
+    <section class="wrap atlas" id="places" aria-labelledby="places-title">
+      <div class="section-head">
+        <div><h2 id="places-title">景点分布</h2><p>点地图或景点列表，打开攻略。</p></div>
+      </div>
+
+      <div class="atlas-controls">
+        <div class="filter-bar" id="category-filter" role="group" aria-label="按景点类型筛选">
+          <button type="button" class="filter" data-category="all" aria-pressed="true"><span data-icon="grid"></span> 全部景点</button>
+          <button type="button" class="filter" data-category="heritage" aria-pressed="false"><span data-icon="palace"></span> 宫苑古建</button>
+          <button type="button" class="filter" data-category="alleys" aria-pressed="false"><span data-icon="lantern"></span> 胡同街巷</button>
+          <button type="button" class="filter" data-category="culture" aria-pressed="false"><span data-icon="museum"></span> 城市人文</button>
+          <button type="button" class="filter" data-category="wall" aria-pressed="false"><span data-icon="mountain"></span> 长城山野</button>
+        </div>
+      </div>
+
+      <div class="atlas-grid" id="atlas-grid">
+        <div class="map-card">
+          <div class="map-top">
+            <div class="map-title"><span data-icon="map"></span> 地图</div>
+            <div class="map-toolbar">
+              <div class="scope-switch" id="scope-switch" role="group" aria-label="地图范围">
+                <button type="button" data-scope="old" aria-pressed="false">老城</button>
+                <button type="button" data-scope="city" aria-pressed="true">城区</button>
+                <button type="button" data-scope="regional" aria-pressed="false">含长城</button>
+              </div>
+              <div class="view-switch" role="group" aria-label="地图视角">
+                <button type="button" data-view="flat" aria-label="2D 平面地图" aria-pressed="false">2D</button>
+                <button type="button" data-view="tilted" aria-label="3D 倾斜地图" aria-pressed="true"><span data-icon="cube"></span> 3D</button>
+              </div>
+            </div>
+          </div>
+          <div class="map-viewport is-tilted" id="map-viewport" tabindex="0" role="region" aria-label="北京景点交互地图" aria-describedby="map-gestures">
+            <svg class="basemap" id="basemap" aria-hidden="true"></svg>
+            <svg class="building-layer" id="building-layer" aria-hidden="true"><path class="building-shadow"/><path class="building-wall"/><path class="building-roof"/></svg>
+            <div class="map-shade" aria-hidden="true"></div>
+            <svg class="leader-lines" id="leader-lines" aria-hidden="true"></svg>
+            <div class="markers" id="markers"></div>
+            <button type="button" class="map-north" id="north-compass" aria-label="回到正北" title="点击回到正北"><span class="compass-needle" aria-hidden="true"><span>北</span><span data-icon="north"></span></span></button>
+            <div class="map-zoom" aria-label="地图缩放">
+              <button class="square-button" data-zoom="in" type="button" aria-label="放大地图" title="放大地图" data-icon="plus"></button>
+              <button class="square-button" data-zoom="out" type="button" aria-label="缩小地图" title="缩小地图" data-icon="minus"></button>
+              <button class="square-button" data-zoom="reset" type="button" aria-label="复位地图" title="复位地图" data-icon="reset"></button>
+            </div>
+            <div class="scale" aria-hidden="true"><span id="scale-length"></span><span id="scale-text"></span></div>
+          </div>
+          <div class="map-foot">
+            <span><i class="axis-swatch"></i> 北京中轴线（示意）</span>
+            <button class="ratings-button" id="score-help" type="button" aria-label="评分说明"><i class="point-swatch"></i> 编辑评分 / 5</button>
+            <span id="map-gestures" title="双指捏合缩放，横滑旋转。按住 Shift 拖动可调整朝向与倾角。"><span data-icon="touch"></span><span class="pointer-gestures">双指捏合缩放 · 横滑旋转</span><span class="touch-gestures">双指捏合缩放 · 转动调整朝向</span></span>
+            <span id="map-elevation">建筑高度示意</span>
+            <span class="map-credits"><a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">© OpenStreetMap</a></span>
+          </div>
+        </div>
+
+        <aside class="list-card" aria-labelledby="list-title">
+          <div class="list-head">
+            <div class="list-title-line"><h3 id="list-title">景点列表</h3><output id="count">14 个景点</output></div>
+            <label class="search-box"><span data-icon="search"></span><span class="sr-only">搜索北京景点</span><input type="search" id="find-place" placeholder="搜索故宫、胡同、长城…" autocomplete="off"></label>
+          </div>
+          <div class="place-list" id="place-list" aria-live="polite"></div>
+        </aside>
+      </div>
+      <p id="load-error" hidden></p>
+      <noscript>请启用 JavaScript 查看北京旅行地图。</noscript>
+    </section>
+
+    <section class="wrap photo-spots" id="photo-spots" aria-labelledby="photo-spots-title" hidden>
+      <div class="section-head"><h2 id="photo-spots-title">看图选景点</h2></div>
+      <div class="photo-spots-grid" id="photo-spots-grid"></div>
+    </section>
+
+    <section class="wrap references-section" id="beijing-reading" aria-labelledby="reading-title">
+      <div class="section-head">
+        <div><h2 id="reading-title">维基百科延伸阅读</h2><p>景点名片与游览正文译写自对应词条。</p></div>
+      </div>
+      <div class="wiki-reading">
+        <a class="wiki-topic" href="https://en.wikipedia.org/wiki/Beijing" target="_blank" rel="noopener noreferrer"><strong>北京</strong><span>城市地理、历史与气候</span></a>
+        <a class="wiki-topic" href="https://en.wikipedia.org/wiki/Beijing_Central_Axis" target="_blank" rel="noopener noreferrer"><strong>北京中轴线</strong><span>宫城、祭坛与南北城市格局</span></a>
+        <a class="wiki-topic" href="https://en.wikipedia.org/wiki/Beijing_cuisine" target="_blank" rel="noopener noreferrer"><strong>北京菜</strong><span>面食、烤鸭与城市小吃</span></a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="wrap footer-inner">
+      <a href="../" class="brand"><span class="mark" data-icon="palace"></span><span>山野中国<small>SHANYE ATLAS</small></span></a>
+      <div><button class="link-button" type="button" id="credits">地图与照片来源</button><a href="../#explore">返回全国地图</a></div>
+    </div>
+  </footer>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <div class="dialog-top">
+      <div class="dialog-toolbar">
+        <span id="dialog-label"></span>
+        <div class="dialog-actions">
+          <button type="button" class="button" id="guide-expand" aria-pressed="false" hidden></button>
+          <button type="button" class="square-button" id="dialog-close" aria-label="关闭" data-icon="close"></button>
+        </div>
+      </div>
+      <nav class="guide-jumps" id="guide-jumps" aria-label="攻略目录" hidden></nav>
+    </div>
+    <div id="dialog-body"></div>
+  </dialog>
+  <dialog id="photo-viewer" aria-labelledby="photo-viewer-caption">
+    <header class="photo-viewer-bar">
+      <span id="photo-position" aria-live="polite"></span>
+      <button type="button" class="square-button" id="photo-close" aria-label="关闭大图" data-icon="close" autofocus></button>
+    </header>
+    <figure class="photo-viewer-figure">
+      <div class="photo-viewer-stage">
+        <img id="photo-viewer-image" alt="">
+      </div>
+      <figcaption>
+        <p id="photo-viewer-caption"></p>
+        <p id="photo-viewer-credit"></p>
+      </figcaption>
+    </figure>
+    <div class="photo-viewer-nav" aria-label="切换照片">
+      <button type="button" class="square-button" id="photo-prev" aria-label="上一张照片" data-icon="prev"></button>
+      <button type="button" class="square-button" id="photo-next" aria-label="下一张照片" data-icon="next"></button>
+    </div>
+  </dialog>
+</body>
+</html>

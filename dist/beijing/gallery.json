@@ -1,0 +1,1420 @@
+{
+  "forbidden-city": [
+    {
+      "src": "media/gallery/hall-of-harmony.webp",
+      "title": "20200110 Hall of Supreme Harmony courtyard-1",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:20200110_Hall_of_Supreme_Harmony_courtyard-1.jpg",
+      "caption": "太和殿与外朝广场",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/palace-snow.webp",
+      "title": "Forbidden City after snow (20200106114559)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Forbidden_City_after_snow_%2820200106114559%29.jpg",
+      "caption": "雪后紫禁城，从景山俯瞰",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/meridian-gate.webp",
+      "title": "Meridian Gate of the Forbidden City",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Meridian_Gate_of_the_Forbidden_City.jpg",
+      "caption": "午门，故宫南侧入口",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/harmony-roof.webp",
+      "title": "20200110 Hall of Supreme Harmony roof art-1",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:20200110_Hall_of_Supreme_Harmony_roof_art-1.jpg",
+      "caption": "太和殿的屋脊细节",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/heavenly-purity.webp",
+      "title": "Palace of Heavenly Purity (20220218132818)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Palace_of_Heavenly_Purity_%2820220218132818%29.jpg",
+      "caption": "内廷的乾清宫",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/palace-north-gate.webp",
+      "title": "Gate-of-Divine-Might-Forbidden-City-2018-Luka-Peternel",
+      "author": "Luka Peternel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gate-of-Divine-Might-Forbidden-City-2018-Luka-Peternel.jpg",
+      "caption": "故宫北门神武门",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/palace-moat.webp",
+      "title": "Gate of Divine Might and North Tongzihe River of the Forbidden City",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gate_of_Divine_Might_and_North_Tongzihe_River_of_the_Forbidden_City.jpg",
+      "caption": "神武门与北护城河",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/peking-duck.webp",
+      "title": "四季民福的北京烤鸭 01",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD_01.jpg",
+      "caption": "北京烤鸭",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/baozi.webp",
+      "title": "Baozi",
+      "author": "own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Baozi.JPG",
+      "caption": "中式蒸包子",
+      "section": "food-1"
+    }
+  ],
+  "temple-of-heaven": [
+    {
+      "src": "media/gallery/prayer-hall.webp",
+      "title": "Beijing - Hall of Prayer for Good Harvests at the Temple of Heaven",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_-_Hall_of_Prayer_for_Good_Harvests_at_the_Temple_of_Heaven.jpg",
+      "caption": "祈年殿与三重蓝瓦圆顶",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/circular-mound.webp",
+      "title": "Circular Mound Altar",
+      "author": "Zcm11",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Circular_Mound_Altar.JPG",
+      "caption": "圜丘坛的石栏与圆形台基",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/prayer-hall-south.webp",
+      "title": "2 Temple of Heaven",
+      "author": "star5112",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:2_Temple_of_Heaven.jpg",
+      "caption": "祈年殿的台阶与院落",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/heaven-vault.webp",
+      "title": "Imperial Vault of Heaven",
+      "author": "钉钉",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Imperial_Vault_of_Heaven.jpg",
+      "caption": "皇穹宇与回音壁院落",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/tiantan-cypress.webp",
+      "title": "Beijing - Wall of the Hall of Abstinence at the Temple of Heaven",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_-_Wall_of_the_Hall_of_Abstinence_at_the_Temple_of_Heaven.jpg",
+      "caption": "天坛斋宫的外墙",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/douzhi.webp",
+      "title": "Douzhi",
+      "author": "Snowyowls",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Douzhi.JPG",
+      "caption": "老北京豆汁儿配焦圈",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/sesame-shaobing.webp",
+      "title": "Sesame Shaobing",
+      "author": "ZhengZhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sesame_Shaobing.jpg",
+      "caption": "芝麻烧饼",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/luzhu-huoshao.webp",
+      "title": "Luzhu Huoshao at Puhuangyu (20211114180041)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_at_Puhuangyu_%2820211114180041%29.jpg",
+      "caption": "卤煮火烧",
+      "section": "food-1"
+    }
+  ],
+  "summer-palace": [
+    {
+      "src": "media/gallery/kunming-lake.webp",
+      "title": "Summer Palace Kunming Lake",
+      "author": "Hector Garcia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Summer_Palace_Kunming_Lake.jpg",
+      "caption": "昆明湖与十七孔桥",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/buddhist-incense.webp",
+      "title": "Peking Sommerpalast Longivity Hill-20071020-RM-091840",
+      "author": "Reinhold Möller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Peking_Sommerpalast_Longivity_Hill-20071020-RM-091840.jpg",
+      "caption": "万寿山上的佛香阁",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/long-corridor.webp",
+      "title": "2014.08.27.140603 Changlang (Long Gallery) Summer Palace Beijing",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:2014.08.27.140603_Changlang_%28Long_Gallery%29_Summer_Palace_Beijing.jpg",
+      "caption": "贴着昆明湖北岸的长廊",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/long-corridor-painting.webp",
+      "title": "Detail of decorative panel on covered walkway, Summer Palace, Beijing (41563413)",
+      "author": "Marc Smith",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Detail_of_decorative_panel_on_covered_walkway%2C_Summer_Palace%2C_Beijing_%2841563413%29.jpg",
+      "caption": "颐和园长廊梁枋间的彩画",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/kunming-view.webp",
+      "title": "2014.08.27.131641 Kunming Hu 17-Arch Bridge Foxiang Ge Summer Palace Beijing",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:2014.08.27.131641_Kunming_Hu_17-Arch_Bridge_Foxiang_Ge_Summer_Palace_Beijing.jpg",
+      "caption": "登佛香阁俯瞰十七孔桥",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/seventeen-arch.webp",
+      "title": "Seventeen Arch Bridge (20201221160537)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Seventeen_Arch_Bridge_%2820201221160537%29.jpg",
+      "caption": "十七孔桥的桥拱",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/suzhou-street.webp",
+      "title": "2014.08.27.123502 Boats canal Suzhou Jie Summer Palace Beijing",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:2014.08.27.123502_Boats_canal_Suzhou_Jie_Summer_Palace_Beijing.jpg",
+      "caption": "北宫门附近的苏州街",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/beijing-meatballs.webp",
+      "title": "Nanjian Wanzi and two bowls of rice (20240814180150)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nanjian_Wanzi_and_two_bowls_of_rice_%2820240814180150%29.jpg",
+      "caption": "南煎丸子配米饭",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/beijing-pastry.webp",
+      "title": "一盒枣泥、绿茶、绿豆、桂花，状元味糕点和驴打滚的稻花村礼盒",
+      "author": "Zicheng zic",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E7%9B%92%E6%9E%A3%E6%B3%A5%E3%80%81%E7%BB%BF%E8%8C%B6%E3%80%81%E7%BB%BF%E8%B1%86%E3%80%81%E6%A1%82%E8%8A%B1%EF%BC%8C%E7%8A%B6%E5%85%83%E5%91%B3%E7%B3%95%E7%82%B9%E5%92%8C%E9%A9%B4%E6%89%93%E6%BB%9A%E7%9A%84%E7%A8%BB%E8%8A%B1%E6%9D%91%E7%A4%BC%E7%9B%92.jpg",
+      "caption": "京式糕点拼盒",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/sesame-shaobing.webp",
+      "title": "Sesame Shaobing",
+      "author": "ZhengZhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sesame_Shaobing.jpg",
+      "caption": "芝麻烧饼",
+      "section": "food-1"
+    }
+  ],
+  "jingshan": [
+    {
+      "src": "media/gallery/jingshan-south-view.webp",
+      "title": "Beijing Forbidden City Viewed from Jingshan Park (10553754905)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_Forbidden_City_Viewed_from_Jingshan_Park_%2810553754905%29.jpg",
+      "caption": "从景山向南俯瞰故宫",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/jingshan-north-view.webp",
+      "title": "Beijing View North of Jingshan Park; Drum Tower in Back (10553789184)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_View_North_of_Jingshan_Park%3B_Drum_Tower_in_Back_%2810553789184%29.jpg",
+      "caption": "从景山向北望鼓楼",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/jingshan-from-gate.webp",
+      "title": "Jingshan Park from north gate of Forbidden City",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Jingshan_Park_from_north_gate_of_Forbidden_City.jpg",
+      "caption": "在故宫北门看景山山坡及亭阁",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/wanchun-pavilion.webp",
+      "title": "20170507 Wanchun Pavilion at Jingshan",
+      "author": "Windmemories",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:20170507_Wanchun_Pavilion_at_Jingshan.jpg",
+      "caption": "景山制高点万春亭",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/jingshan-beihai.webp",
+      "title": "Bai Ta (White Pagoda) View of Jingshan (Coal Hill) (9869223496)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Bai_Ta_%28White_Pagoda%29_View_of_Jingshan_%28Coal_Hill%29_%289869223496%29.jpg",
+      "caption": "在北海一侧回望景山",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/douzhi.webp",
+      "title": "Douzhi",
+      "author": "Snowyowls",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Douzhi.JPG",
+      "caption": "老北京豆汁儿配焦圈",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/pear-cake.webp",
+      "title": "Pea flour cakes (20210215172834)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Pea_flour_cakes_%2820210215172834%29.jpg",
+      "caption": "豌豆黄",
+      "section": "food-1"
+    }
+  ],
+  "beihai": [
+    {
+      "src": "media/gallery/beihai-lake.webp",
+      "title": "Beihai Park 2",
+      "author": "EditQ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Park_2.jpg",
+      "caption": "北海湖面与琼华岛",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/beihai-white-tower.webp",
+      "title": "Beihai Park White Pagoda-20110104-RM-105607",
+      "author": "Reinhold Möller",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Park_White_Pagoda-20110104-RM-105607.jpg",
+      "caption": "琼华岛的白塔",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/yongan-bridge.webp",
+      "title": "Jicui Paifang on south side of Yonganqiao Bridge",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Jicui_Paifang_on_south_side_of_Yonganqiao_Bridge.jpg",
+      "caption": "永安桥南侧的积翠牌坊",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/white-pagoda-entry.webp",
+      "title": "Beihai Park Entrance to White Pagoda (10554987046)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Park_Entrance_to_White_Pagoda_%2810554987046%29.jpg",
+      "caption": "从琼华岛步道走近白塔",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/beihai-boats.webp",
+      "title": "Beihai Lake from boat 4",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Lake_from_boat_4.jpg",
+      "caption": "从游船上看北海湖面",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/beihai-yongan-view.webp",
+      "title": "Beihai Lake from Yonganqiao Bridge",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Lake_from_Yonganqiao_Bridge.jpg",
+      "caption": "从永安桥看湖面",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/beihai-dragon-wall.webp",
+      "title": "20210921 Nine-dragon wall in the Beihai Park",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:20210921_Nine-dragon_wall_in_the_Beihai_Park.jpg",
+      "caption": "北海北岸的九龙壁",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/beihai-dragon-detail.webp",
+      "title": "Nine Dragon Wall in Beihai Park 20160822-2",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nine_Dragon_Wall_in_Beihai_Park_20160822-2.jpg",
+      "caption": "九龙壁的琉璃龙纹",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/beef-shaobing.webp",
+      "title": "护国寺小吃出品的芝麻牛肉烧饼",
+      "author": "蓝芷怡",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E6%8A%A4%E5%9B%BD%E5%AF%BA%E5%B0%8F%E5%90%83%E5%87%BA%E5%93%81%E7%9A%84%E8%8A%9D%E9%BA%BB%E7%89%9B%E8%82%89%E7%83%A7%E9%A5%BC.jpg",
+      "caption": "芝麻牛肉烧饼",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/pear-cake.webp",
+      "title": "Pea flour cakes (20210215172834)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Pea_flour_cakes_%2820210215172834%29.jpg",
+      "caption": "豌豆黄",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/almondtofu-cake.webp",
+      "title": "杏仁豆腐 奶油炸糕",
+      "author": "三猎",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E6%9D%8F%E4%BB%81%E8%B1%86%E8%85%90_%E5%A5%B6%E6%B2%B9%E7%82%B8%E7%B3%95.JPG",
+      "caption": "杏仁豆腐与奶油炸糕",
+      "section": "food-1"
+    }
+  ],
+  "shichahai": [
+    {
+      "src": "media/gallery/shichahai-bridge.webp",
+      "title": "Beijing Shichahai bridge",
+      "author": "FANG Chen",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_Shichahai_bridge.jpg",
+      "caption": "什刹海水面与桥",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/shichahai-boats.webp",
+      "title": "Shichahai 014 boat west of Yinding Bridge (20211008152036)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Shichahai_014_boat_west_of_Yinding_Bridge_%2820211008152036%29.jpg",
+      "caption": "银锭桥西侧的摇橹船",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/houhai-lakeside.webp",
+      "title": "2014.09.04.153712 Houhai Lake Beijing",
+      "author": "Hermann Luyken",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:2014.09.04.153712_Houhai_Lake_Beijing.jpg",
+      "caption": "什刹海后海湖畔",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/qianhai-lakeside.webp",
+      "title": "Stele of Shichahai Lakes and Qianhai Lake",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Stele_of_Shichahai_Lakes_and_Qianhai_Lake.jpg",
+      "caption": "前海湖岸的石栏与步道",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/wanning-bridge.webp",
+      "title": "Wanning Bridge from the northwest (20211008150357)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Wanning_Bridge_from_the_northwest_%2820211008150357%29.jpg",
+      "caption": "中轴线上的万宁桥",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/yinding-bridge.webp",
+      "title": "YindingBridge20181209142049",
+      "author": "MarcBogonovich",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:YindingBridge20181209142049.jpg",
+      "caption": "前海与后海交界的银锭桥",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/yandai-street.webp",
+      "title": "East entrance of Yandai Xiejie Street",
+      "author": "そらみみ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:East_entrance_of_Yandai_Xiejie_Street.jpg",
+      "caption": "银锭桥旁的烟袋斜街",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/grilled-mutton.webp",
+      "title": "Zhizi Kaorou, mutton after roasting (20220219182001)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Zhizi_Kaorou%2C_mutton_after_roasting_%2820220219182001%29.jpg",
+      "caption": "炙子烤羊肉",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/grilled-beef.webp",
+      "title": "Zhizi Kaorou, beef before roasting (20220219175439)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Zhizi_Kaorou%2C_beef_before_roasting_%2820220219175439%29.jpg",
+      "caption": "炙子上的牛肉与配菜",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/chaogan.webp",
+      "title": "一碗炒肝",
+      "author": "蓝芷怡",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E7%A2%97%E7%82%92%E8%82%9D.jpg",
+      "caption": "炒肝",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/douzhi.webp",
+      "title": "Douzhi",
+      "author": "Snowyowls",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Douzhi.JPG",
+      "caption": "老北京豆汁儿配焦圈",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-1"
+    }
+  ],
+  "nanluoguxiang": [
+    {
+      "src": "media/gallery/nanluo-main.webp",
+      "title": "View down Nanluoguxiang 2011",
+      "author": "Dimitris Argyris from Athens, Greece. Edited slightly prior to upload by Daniel Case",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:View_down_Nanluoguxiang_2011.jpg",
+      "caption": "南锣鼓巷街景",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/maoer-gate.webp",
+      "title": "Beijingdoorpic1",
+      "author": "einalem",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijingdoorpic1.jpg",
+      "caption": "帽儿胡同里的宅门",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/nanluo-night.webp",
+      "title": "Glowing Flowers, Nanluoguxiang Night Scene (11772219303)",
+      "author": "Matt Ming from Beijing, China",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Glowing_Flowers%2C_Nanluoguxiang_Night_Scene_%2811772219303%29.jpg",
+      "caption": "南锣鼓巷夜间的街头灯饰",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/nanluo-south.webp",
+      "title": "South entrance of Nanluoguxiang (29631617682)",
+      "author": "Kuruman from Tokyo, Japan",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:South_entrance_of_Nanluoguxiang_%2829631617682%29.jpg",
+      "caption": "南锣鼓巷南入口",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/maoer-door.webp",
+      "title": "Beijingdoorpic2",
+      "author": "einalem",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijingdoorpic2.jpg",
+      "caption": "帽儿胡同的门楼细节",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/beiluo-alley.webp",
+      "title": "Beiluoguxiang Alley (20210928171014)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beiluoguxiang_Alley_%2820210928171014%29.jpg",
+      "caption": "北锣鼓巷的街巷",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/yoghurt-jar.webp",
+      "title": "酸奶 Yoghurt Йогурт @Wangfujing Food Market (9466868922)",
+      "author": "Nikolaj Potanin from Russia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E9%85%B8%E5%A5%B6_Yoghurt_%D0%99%D0%BE%D0%B3%D1%83%D1%80%D1%82_%40Wangfujing_Food_Market_%289466868922%29.jpg",
+      "caption": "北京街头的瓶装酸奶",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/paifang-bakery.webp",
+      "title": "Rose Cake, Sunni Efen white cake, and Sachima",
+      "author": "Zheng Zhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Rose_Cake%2C_Sunni_Efen_white_cake%2C_and_Sachima.jpg",
+      "caption": "传统玫瑰饼与萨其马",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/copper-pot.webp",
+      "title": "Instant-boiled mutton",
+      "author": "Deadkid dk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton.JPG",
+      "caption": "铜锅涮羊肉与蘸料",
+      "section": "food-1"
+    }
+  ],
+  "lama-temple": [
+    {
+      "src": "media/gallery/yonghe-temple.webp",
+      "title": "Yonghegong Hall, Yonghe Temple, Dongcheng District, Beijing (202208111049)",
+      "author": "MiiCii",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Yonghegong_Hall%2C_Yonghe_Temple%2C_Dongcheng_District%2C_Beijing_%28202208111049%29.jpg",
+      "caption": "雍和宫正殿的匾额和檐下彩绘",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/guozijian-hall.webp",
+      "title": "Guozijian building 1",
+      "author": "Peiyu Liu",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Guozijian_building_1.jpg",
+      "caption": "国子监院内建筑",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/yonghe-hall.webp",
+      "title": "Great Lama Temple Beijing IMG 5817 Hall of the Ten Thousand Happinesses",
+      "author": "Bjoertvedt",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Great_Lama_Temple_Beijing_IMG_5817_Hall_of_the_Ten_Thousand_Happinesses.jpg",
+      "caption": "万福阁内的弥勒像",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/lama-drum-tower.webp",
+      "title": "2015-01-14 Drum Tower (Yonghe Temple)",
+      "author": "Jan Bockaert",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:2015-01-14_Drum_Tower_%28Yonghe_Temple%29.jpg",
+      "caption": "雍和宫的鼓楼",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/confucius-temple.webp",
+      "title": "北京孔庙孔子雕像",
+      "author": "刘灼盛",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E4%BA%AC%E5%AD%94%E5%BA%99%E5%AD%94%E5%AD%90%E9%9B%95%E5%83%8F.jpg",
+      "caption": "北京孔庙里的孔子像",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/biyong-hall.webp",
+      "title": "Biyong of Guozijian in Beijing",
+      "author": "高晶 at Chinese Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Biyong_of_Guozijian_in_Beijing.jpg",
+      "caption": "国子监辟雍与水池",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/wudaoying-street.webp",
+      "title": "Beijing hutong Wudaoying 1",
+      "author": "Andrzej Otrębski",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_hutong_Wudaoying_1.jpg",
+      "caption": "五道营胡同街景",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/latte-cake.webp",
+      "title": "Coffee and dessert served on a table with small cakes, cream, and jam alongside a cup of strong drink",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Coffee_and_dessert_served_on_a_table_with_small_cakes%2C_cream%2C_and_jam_alongside_a_cup_of_strong_drink.jpg",
+      "caption": "咖啡与小份甜点",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/luzhu-huoshao.webp",
+      "title": "Luzhu Huoshao at Puhuangyu (20211114180041)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_at_Puhuangyu_%2820211114180041%29.jpg",
+      "caption": "卤煮火烧",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/crayfish.webp",
+      "title": "Spicy crayfish",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Spicy_crayfish.jpg",
+      "caption": "小龙虾",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-1"
+    }
+  ],
+  "qianmen": [
+    {
+      "src": "media/gallery/qianmen-street.webp",
+      "title": "Qianmen Dajie Walking Street and Qianmen Gate (9870535414)",
+      "author": "Gary Todd from Xinzheng, China",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Qianmen_Dajie_Walking_Street_and_Qianmen_Gate_%289870535414%29.jpg",
+      "caption": "前门大街步行街",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/zhengyang-gate.webp",
+      "title": "Gate of Qianmen Street and watchtower of Zhengyangmen Gate",
+      "author": "そらみみ (Soramimi)",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gate_of_Qianmen_Street_and_watchtower_of_Zhengyangmen_Gate.JPG",
+      "caption": "前门大街入口与正阳门箭楼",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/dashilan-street.webp",
+      "title": "Beijing Qianmen Tongrentang",
+      "author": "Gisling",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_Qianmen_Tongrentang.JPG",
+      "caption": "大栅栏的同仁堂老店",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/yangmeizhu-street.webp",
+      "title": "Yangmeizhu Xiejie (20240210151543)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Yangmeizhu_Xiejie_%2820240210151543%29.jpg",
+      "caption": "杨梅竹斜街的街巷",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/peking-duck.webp",
+      "title": "四季民福的北京烤鸭 01",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD_01.jpg",
+      "caption": "北京烤鸭",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/shaomai.webp",
+      "title": "烧麦",
+      "author": "Lqbz220",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E7%83%A7%E9%BA%A6.jpg",
+      "caption": "烧麦",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/chaogan.webp",
+      "title": "一碗炒肝",
+      "author": "蓝芷怡",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%80%E7%A2%97%E7%82%92%E8%82%9D.jpg",
+      "caption": "炒肝",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/baodu.webp",
+      "title": "沾了麻酱的爆肚",
+      "author": "蓝芷怡",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E6%B2%BE%E4%BA%86%E9%BA%BB%E9%85%B1%E7%9A%84%E7%88%86%E8%82%9A.jpg",
+      "caption": "蘸麻酱吃的爆肚",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/luzhu-huoshao.webp",
+      "title": "Luzhu Huoshao at Puhuangyu (20211114180041)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Luzhu_Huoshao_at_Puhuangyu_%2820211114180041%29.jpg",
+      "caption": "卤煮火烧",
+      "section": "food-1"
+    }
+  ],
+  "national-museum": [
+    {
+      "src": "media/gallery/museum-facade.webp",
+      "title": "National Museum of China front facade 2014",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:National_Museum_of_China_front_facade_2014.jpg",
+      "caption": "国博面向天安门广场的立面",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/museum-entrance.webp",
+      "title": "20200110 National Museum of China-1",
+      "author": "Balon Greyjoy",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:20200110_National_Museum_of_China-1.jpg",
+      "caption": "国家博物馆正门",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/museum-lobby.webp",
+      "title": "Inside chinese national museum 01",
+      "author": "Leeluv",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Inside_chinese_national_museum_01.jpg",
+      "caption": "国家博物馆门厅",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/bronze-pass.webp",
+      "title": "20211008 Bronze pass in the National Museum of China",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:20211008_Bronze_pass_in_the_National_Museum_of_China.jpg",
+      "caption": "馆藏青铜器，展出以现场为准",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/fangzun.webp",
+      "title": "Largest Square Zun with Four Sheep Heads from Shang Dynasty",
+      "author": "Refrain at Chinese Wikipedia",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Largest_Square_Zun_with_Four_Sheep_Heads_from_Shang_Dynasty.jpg",
+      "caption": "四羊方尊的卷角羊与器身纹饰",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/museum-exhibition-hall.webp",
+      "title": "Central exhibition hall at National Museum of China with Mao banner",
+      "author": "Daniel Case",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Central_exhibition_hall_at_National_Museum_of_China_with_Mao_banner.jpg",
+      "caption": "国家博物馆内的展厅，展陈以现场为准",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/copper-pot.webp",
+      "title": "Instant-boiled mutton",
+      "author": "Deadkid dk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton.JPG",
+      "caption": "铜锅涮羊肉与蘸料",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/peking-duck.webp",
+      "title": "四季民福的北京烤鸭 01",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E5%8C%97%E4%BA%AC%E7%83%A4%E9%B8%AD_01.jpg",
+      "caption": "北京烤鸭",
+      "section": "food-1"
+    }
+  ],
+  "olympic-park": [
+    {
+      "src": "media/gallery/birdnest-exterior.webp",
+      "title": "Olympic stadium of Beijing",
+      "author": "Usuallysmile",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Olympic_stadium_of_Beijing.JPG",
+      "caption": "奥林匹克公园的国家体育场",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/watercube-night.webp",
+      "title": "Beijing water cube",
+      "author": "Flickr user guidofoc",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_water_cube.jpg",
+      "caption": "白天的水立方外立面",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/watercube-facade.webp",
+      "title": "Water Cube (red dots version) & Bird's Nest",
+      "author": "Alberto Alerigi",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Water_Cube_%28red_dots_version%29_%26_Bird%27s_Nest.jpg",
+      "caption": "夜色里的水立方和鸟巢",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/birdnest-interior.webp",
+      "title": "Beijing National Stadium Interior",
+      "author": "WiNG",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_National_Stadium_Interior.jpg",
+      "caption": "从鸟巢看台看场地和屋顶钢结构",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/watercube-interior.webp",
+      "title": "Interior of Beijing National Aquatics Centre",
+      "author": "Christophe95",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Interior_of_Beijing_National_Aquatics_Centre.jpg",
+      "caption": "水立方内的泳池与看台",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/olympic-forest-lake.webp",
+      "title": "Olmypic Forest Park in Summer, riverbank, Beijing, Jun 2016",
+      "author": "颜邯",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Olmypic_Forest_Park_in_Summer%2C_riverbank%2C_Beijing%2C_Jun_2016.jpg",
+      "caption": "夏季的奥森水岸",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/olympic-wetland.webp",
+      "title": "Constructed wetland in Olympic Forest Park (5536874221)",
+      "author": "SuSanA Secretariat",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Constructed_wetland_in_Olympic_Forest_Park_%285536874221%29.jpg",
+      "caption": "奥林匹克森林公园的湿地",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/baozi.webp",
+      "title": "Baozi",
+      "author": "own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Baozi.JPG",
+      "caption": "中式蒸包子",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/copper-pot.webp",
+      "title": "Instant-boiled mutton",
+      "author": "Deadkid dk",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Instant-boiled_mutton.JPG",
+      "caption": "铜锅涮羊肉与蘸料",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/zhajiangmian.webp",
+      "title": "四季民福的炸酱面",
+      "author": "Liuxingy",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%9B%E5%AD%A3%E6%B0%91%E7%A6%8F%E7%9A%84%E7%82%B8%E9%85%B1%E9%9D%A2.jpg",
+      "caption": "老北京炸酱面",
+      "section": "food-1"
+    }
+  ],
+  "art-798": [
+    {
+      "src": "media/gallery/art-zone-street.webp",
+      "title": "798 Art District door",
+      "author": "Immanuel Giel",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:798_Art_District_door.JPG",
+      "caption": "798 园区的厂房入口",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/art-zone-workshop.webp",
+      "title": "Beijing 798 Art Zone - panoramio",
+      "author": "wuqiang_beijing",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_Zone_-_panoramio.jpg",
+      "caption": "园区老火车的车轮细节",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/steam-locomotive.webp",
+      "title": "201606 SY-0751 at 798",
+      "author": "MNXANL",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:201606_SY-0751_at_798.jpg",
+      "caption": "园区保留的 0751 蒸汽机车",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/art-zone-gallery.webp",
+      "title": "798 Art District beijing inside of a gallery",
+      "author": "Khalid Albaih",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:798_Art_District_beijing_inside_of_a_gallery.jpg",
+      "caption": "厂房改造的展厅，展陈随展期变化",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/art-zone-building.webp",
+      "title": "Beijing 798 Art Zone - panoramio (3)",
+      "author": "The Erica Chang",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Beijing_798_Art_Zone_-_panoramio_%283%29.jpg",
+      "caption": "798 园区内的建筑与街道",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/art-railway.webp",
+      "title": "Ex railway station 798 Art District 01",
+      "author": "Codas",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ex_railway_station_798_Art_District_01.jpg",
+      "caption": "798 老车站一带的公共艺术",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/latte-cake.webp",
+      "title": "Coffee and dessert served on a table with small cakes, cream, and jam alongside a cup of strong drink",
+      "author": "Shixart1985",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Coffee_and_dessert_served_on_a_table_with_small_cakes%2C_cream%2C_and_jam_alongside_a_cup_of_strong_drink.jpg",
+      "caption": "咖啡与小份甜点",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/beijing-meatballs.webp",
+      "title": "Nanjian Wanzi and two bowls of rice (20240814180150)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Nanjian_Wanzi_and_two_bowls_of_rice_%2820240814180150%29.jpg",
+      "caption": "南煎丸子配米饭",
+      "section": "food-1"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-1"
+    }
+  ],
+  "badaling": [
+    {
+      "src": "media/gallery/badaling-ridges.webp",
+      "title": "Badaling - Great Wall of China",
+      "author": "Marek Śliwecki",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Badaling_-_Great_Wall_of_China.jpg",
+      "caption": "从敌楼门洞看八达岭城墙",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/badaling-view.webp",
+      "title": "Badaling Great Wall (South) in snow 20261108 01",
+      "author": "Steven Sun",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Badaling_Great_Wall_%28South%29_in_snow_20261108_01.jpg",
+      "caption": "雪后的八达岭南段城墙",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/badaling-cable.webp",
+      "title": "Cable car at Badaling (22568602065)",
+      "author": "Nikolaj Potanin from Russia",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Cable_car_at_Badaling_%2822568602065%29.jpg",
+      "caption": "八达岭缆车",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/badaling-rail.webp",
+      "title": "Boarding gate of Badaling Great Wall Railway Station (20220109161810)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Boarding_gate_of_Badaling_Great_Wall_Railway_Station_%2820220109161810%29.jpg",
+      "caption": "八达岭长城高铁站的检票口",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/badaling-wall.webp",
+      "title": "A part for Great Wall - BADALING (towards Jiayuguan)",
+      "author": "PQ77wd",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:A_part_for_Great_Wall_-_BADALING_%28towards_Jiayuguan%29.jpg",
+      "caption": "八达岭城墙步道",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/badaling-cable-view.webp",
+      "title": "Great Wall (View from cable car terminal) - panoramio",
+      "author": "Alastair0392",
+      "license": "CC BY 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Great_Wall_%28View_from_cable_car_terminal%29_-_panoramio.jpg",
+      "caption": "八达岭缆车站附近俯瞰城墙",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/sesame-shaobing.webp",
+      "title": "Sesame Shaobing",
+      "author": "ZhengZhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sesame_Shaobing.jpg",
+      "caption": "芝麻烧饼",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/baozi.webp",
+      "title": "Baozi",
+      "author": "own work",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Baozi.JPG",
+      "caption": "中式蒸包子",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/dumplings-steamed.webp",
+      "title": "Steamed dumplings",
+      "author": "Fumikas Sagisavas",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Steamed_dumplings.jpg",
+      "caption": "蒸饺",
+      "section": "food-1"
+    }
+  ],
+  "mutianyu": [
+    {
+      "src": "media/gallery/mutianyu-ridge.webp",
+      "title": "20210502 Great Wall of China at Mutianyu",
+      "author": "Yumeto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:20210502_Great_Wall_of_China_at_Mutianyu.jpg",
+      "caption": "慕田峪的长城山脊和敌楼",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/mutianyu-green.webp",
+      "title": "Great Wall of China July 2006",
+      "author": "Velatrix",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Great_Wall_of_China_July_2006.JPG",
+      "caption": "绿意环绕的慕田峪城墙",
+      "section": "overview"
+    },
+    {
+      "src": "media/gallery/mutianyu-cable.webp",
+      "title": "Gondola lift 26 of Mutianyu Cable Car (20190915145621)",
+      "author": "N509FZ",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Gondola_lift_26_of_Mutianyu_Cable_Car_%2820190915145621%29.jpg",
+      "caption": "慕田峪登城缆车",
+      "section": "route-0"
+    },
+    {
+      "src": "media/gallery/mutianyu-towers.webp",
+      "title": "Ascending stone path and watchtower at Mutianyu Great Wall",
+      "author": "Allen Lubitz",
+      "license": "Public domain",
+      "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+      "credit": "https://commons.wikimedia.org/wiki/File:Ascending_stone_path_and_watchtower_at_Mutianyu_Great_Wall.jpg",
+      "caption": "慕田峪城墙沿途的敌楼",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/mutianyu-route.webp",
+      "title": "66938-The-Great-Wall (28714681845)",
+      "author": "xiquinhosilva",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:66938-The-Great-Wall_%2828714681845%29.jpg",
+      "caption": "慕田峪山谷和城墙",
+      "section": "route-1"
+    },
+    {
+      "src": "media/gallery/mutianyu-toboggan.webp",
+      "title": "Toboggan ride at Mutianyu section of Great Wall of China",
+      "author": "David Berkowitz",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Toboggan_ride_at_Mutianyu_section_of_Great_Wall_of_China.jpg",
+      "caption": "慕田峪滑道",
+      "section": "route-2"
+    },
+    {
+      "src": "media/gallery/chestnut-snack.webp",
+      "title": "Roastedchestnut",
+      "author": "mc559",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Roastedchestnut.jpg",
+      "caption": "烤栗子",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/sesame-shaobing.webp",
+      "title": "Sesame Shaobing",
+      "author": "ZhengZhou",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Sesame_Shaobing.jpg",
+      "caption": "芝麻烧饼",
+      "section": "food-0"
+    },
+    {
+      "src": "media/gallery/grilled-trout.webp",
+      "title": "Grilled Trout Fish with roast potatoes and vegetables",
+      "author": "Shyqo",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "credit": "https://commons.wikimedia.org/wiki/File:Grilled_Trout_Fish_with_roast_potatoes_and_vegetables.JPG",
+      "caption": "烤鳟鱼菜品参考",
+      "section": "food-1"
+    }
+  ]
+}

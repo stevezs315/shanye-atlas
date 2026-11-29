@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<kml xmlns="http://www.opengis.net/kml/2.2"><Document>
+<name>北京旅行景点 · 山野中国</name>
+<Placemark id="forbidden-city">
+  <name>故宫博物院</name>
+  <description>&lt;p&gt;东城区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.9 / 5&lt;/p&gt;&lt;p&gt;明清两代的皇宫位于北京旧城中轴上。外朝和内廷分别组织国家典礼与宫廷生活。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#forbidden-city&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.9 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#forbidden-city</value></Data></ExtendedData>
+  <Point><coordinates>116.3907,39.9164,0</coordinates></Point>
+</Placemark>
+<Placemark id="temple-of-heaven">
+  <name>天坛公园</name>
+  <description>&lt;p&gt;东城区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.9 / 5&lt;/p&gt;&lt;p&gt;天坛是明清两代举行祭天和祈谷典礼的坛庙建筑群。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#temple-of-heaven&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.9 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#temple-of-heaven</value></Data></ExtendedData>
+  <Point><coordinates>116.4066,39.8823,0</coordinates></Point>
+</Placemark>
+<Placemark id="summer-palace">
+  <name>颐和园</name>
+  <description>&lt;p&gt;海淀区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.7 / 5&lt;/p&gt;&lt;p&gt;颐和园以一湖一山为骨架，将清代园林、政务空间和宗教建筑组合在一起。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#summer-palace&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.7 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#summer-palace</value></Data></ExtendedData>
+  <Point><coordinates>116.2733,39.9984,0</coordinates></Point>
+</Placemark>
+<Placemark id="jingshan">
+  <name>景山公园</name>
+  <description>&lt;p&gt;西城区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.7 / 5&lt;/p&gt;&lt;p&gt;景山的人工山体居老城中轴之上，南望紫禁城，北接钟鼓楼一线。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#jingshan&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.7 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#jingshan</value></Data></ExtendedData>
+  <Point><coordinates>116.3907,39.9257,0</coordinates></Point>
+</Placemark>
+<Placemark id="beihai">
+  <name>北海公园</name>
+  <description>&lt;p&gt;西城区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.6 / 5&lt;/p&gt;&lt;p&gt;北海原为皇家苑囿，湖心的琼华岛和岛上白塔构成主要地标。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#beihai&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.6 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#beihai</value></Data></ExtendedData>
+  <Point><coordinates>116.3824,39.9259,0</coordinates></Point>
+</Placemark>
+<Placemark id="shichahai">
+  <name>什刹海</name>
+  <description>&lt;p&gt;西城区 · 胡同街巷&lt;/p&gt;&lt;p&gt;编辑评分 4.7 / 5&lt;/p&gt;&lt;p&gt;什刹海由三片相连水域组成。它曾是运河水运的终点区域，岸线保留桥梁、宅园和胡同。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#shichahai&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.7 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#shichahai</value></Data></ExtendedData>
+  <Point><coordinates>116.3807,39.9406,0</coordinates></Point>
+</Placemark>
+<Placemark id="nanluoguxiang">
+  <name>南锣鼓巷</name>
+  <description>&lt;p&gt;东城区 · 胡同街巷&lt;/p&gt;&lt;p&gt;编辑评分 4.4 / 5&lt;/p&gt;&lt;p&gt;南锣鼓巷在东城区，南北向的主巷两侧分布横向胡同。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#nanluoguxiang&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.4 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#nanluoguxiang</value></Data></ExtendedData>
+  <Point><coordinates>116.4007,39.9378,0</coordinates></Point>
+</Placemark>
+<Placemark id="lama-temple">
+  <name>雍和宫与国子监</name>
+  <description>&lt;p&gt;东城区 · 宫苑古建&lt;/p&gt;&lt;p&gt;编辑评分 4.7 / 5&lt;/p&gt;&lt;p&gt;雍和宫由清代王府改为藏传佛教寺院，近旁的孔庙与国子监属于礼仪和教育建筑。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#lama-temple&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.7 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#lama-temple</value></Data></ExtendedData>
+  <Point><coordinates>116.4163,39.947,0</coordinates></Point>
+</Placemark>
+<Placemark id="qianmen">
+  <name>前门与大栅栏</name>
+  <description>&lt;p&gt;东城区 / 西城区 · 胡同街巷&lt;/p&gt;&lt;p&gt;编辑评分 4.6 / 5&lt;/p&gt;&lt;p&gt;前门由正阳门得名。城门、箭楼与门外商业街保留了不同年代的城市格局。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#qianmen&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.6 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#qianmen</value></Data></ExtendedData>
+  <Point><coordinates>116.3913,39.8983,0</coordinates></Point>
+</Placemark>
+<Placemark id="national-museum">
+  <name>中国国家博物馆</name>
+  <description>&lt;p&gt;东城区 · 城市人文&lt;/p&gt;&lt;p&gt;编辑评分 4.8 / 5&lt;/p&gt;&lt;p&gt;两座使用同一馆舍的博物馆于 2003 年合并，形成今天的中国国家博物馆。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#national-museum&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.8 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#national-museum</value></Data></ExtendedData>
+  <Point><coordinates>116.3957,39.9031,0</coordinates></Point>
+</Placemark>
+<Placemark id="olympic-park">
+  <name>奥林匹克公园</name>
+  <description>&lt;p&gt;朝阳区 · 城市人文&lt;/p&gt;&lt;p&gt;编辑评分 4.4 / 5&lt;/p&gt;&lt;p&gt;奥林匹克公园位于朝阳区，两届北京奥运使用过鸟巢、水立方等设施。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#olympic-park&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.4 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#olympic-park</value></Data></ExtendedData>
+  <Point><coordinates>116.3904,39.9926,0</coordinates></Point>
+</Placemark>
+<Placemark id="art-798">
+  <name>798 艺术区</name>
+  <description>&lt;p&gt;朝阳区 · 城市人文&lt;/p&gt;&lt;p&gt;编辑评分 4.4 / 5&lt;/p&gt;&lt;p&gt;798 保留酒仙桥电子工业厂区的厂房，同时容纳展览、工作室和文化商业空间。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#art-798&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.4 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#art-798</value></Data></ExtendedData>
+  <Point><coordinates>116.4936,39.9841,0</coordinates></Point>
+</Placemark>
+<Placemark id="badaling">
+  <name>八达岭长城</name>
+  <description>&lt;p&gt;延庆区 · 长城山野&lt;/p&gt;&lt;p&gt;编辑评分 4.6 / 5&lt;/p&gt;&lt;p&gt;八达岭位于北京西北山地，是明长城防御体系的关隘之一。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#badaling&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.6 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#badaling</value></Data></ExtendedData>
+  <Point><coordinates>116.016,40.3563,0</coordinates></Point>
+</Placemark>
+<Placemark id="mutianyu">
+  <name>慕田峪长城</name>
+  <description>&lt;p&gt;怀柔区 · 长城山野&lt;/p&gt;&lt;p&gt;编辑评分 4.6 / 5&lt;/p&gt;&lt;p&gt;慕田峪位于怀柔山地，明代墙体双侧设垛口，部分敌楼依山相连。&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;http://127.0.0.1:8046/beijing/#mutianyu&quot;&gt;查看完整旅行攻略与维基百科出处&lt;/a&gt;&lt;/p&gt;</description>
+  <ExtendedData><Data name="编辑评分"><value>4.6 / 5</value></Data><Data name="攻略链接"><value>http://127.0.0.1:8046/beijing/#mutianyu</value></Data></ExtendedData>
+  <Point><coordinates>116.5619,40.4319,0</coordinates></Point>
+</Placemark>
+</Document></kml>

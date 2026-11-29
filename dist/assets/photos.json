@@ -1,0 +1,1363 @@
+{
+  "photos": {
+    "hero": [
+      {
+        "src": "assets/atlas-hero.webp",
+        "author": "Ericbolz",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:YangshuoFromTvTower.jpg",
+        "title": "YangshuoFromTvTower"
+      }
+    ],
+    "dali": [
+      {
+        "src": "assets/travel-dali.webp",
+        "author": "Fong Chen",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Erhai_north_Panorama.jpg",
+        "title": "Erhai north Panorama"
+      },
+      {
+        "src": "assets/atlas-dali.webp",
+        "author": "Ngguls",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:20260223_Erhai_Park_in_Dali%2C_Yunnan.jpg",
+        "title": "20260223 Erhai Park in Dali, Yunnan"
+      },
+      {
+        "src": "assets/atlas-dali-2.webp",
+        "author": "TIY",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dalisanta.jpg",
+        "title": "Dalisanta"
+      }
+    ],
+    "lijiang": [
+      {
+        "src": "assets/atlas-lijiang.webp",
+        "author": "Someone's Moving Castle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Lijiang_banner_Shuhe_old_town.png",
+        "title": "Lijiang banner Shuhe old town"
+      },
+      {
+        "src": "assets/travel-lijiang.webp",
+        "author": "CEphoto, Uwe Aranas",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Lijiang_Yunnan_China_Jade-Dragon-Snow-Mountain-01.jpg",
+        "title": "Lijiang Yunnan China Jade-Dragon-Snow-Mountain-01"
+      },
+      {
+        "src": "assets/lijiang-2.webp",
+        "author": "No machine-readable author provided. Lukacs~commonswiki assumed (based on copyright claims).",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "credit": "https://commons.wikimedia.org/wiki/File:LijiangTown.jpg",
+        "title": "LijiangTown"
+      }
+    ],
+    "shangrila": [
+      {
+        "src": "assets/travel-shangrila.webp",
+        "author": "Chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:1_songzanlin_monastery_yunnan_2018.jpg",
+        "title": "1 songzanlin monastery yunnan 2018"
+      },
+      {
+        "src": "assets/atlas-shangrila.webp",
+        "author": "Charlie fong",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shangrila_Page_Banner.png",
+        "title": "Shangrila Page Banner"
+      },
+      {
+        "src": "assets/shangrila.webp",
+        "author": "Antoine Taveneaux",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Songzanlin_Monastery.jpg",
+        "title": "Songzanlin Monastery"
+      }
+    ],
+    "chengdu": [
+      {
+        "src": "assets/travel-chengdu.webp",
+        "author": "Colegota",
+        "license": "CC BY-SA 2.5 es",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/es/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Chengdu-pandas-d10.jpg",
+        "title": "Chengdu-pandas-d10"
+      },
+      {
+        "src": "assets/atlas-chengdu.webp",
+        "author": "(WT-en) SONORAMA at English Wikivoyage You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provi",
+        "license": "CC BY-SA 1.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Pandas_Chengdu.JPG",
+        "title": "Pandas Chengdu"
+      },
+      {
+        "src": "assets/atlas-chengdu-2.webp",
+        "author": "Wwklion",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Terminal_2_of_Chengdu_Shuangliu_Int%27l_Airport.jpg",
+        "title": "Terminal 2 of Chengdu Shuangliu Int'l Airport"
+      }
+    ],
+    "leshan": [
+      {
+        "src": "assets/atlas-leshan.webp",
+        "author": "Original file: CEphoto, Uwe Aranas Cropping: User:Mr. Granger",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Leshan_banner_Arch_bridge.jpg",
+        "title": "Leshan banner Arch bridge"
+      },
+      {
+        "src": "assets/travel-leshan.webp",
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Leshan_Giant_Buddha_%281%29.jpg",
+        "title": "Leshan Giant Buddha (1)"
+      }
+    ],
+    "dujiangyan": [
+      {
+        "src": "assets/atlas-dujiangyan.webp",
+        "author": "Ar2332",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dujiangyan-city-banner.JPG",
+        "title": "Dujiangyan-city-banner"
+      },
+      {
+        "src": "assets/dujiangyan-2.webp",
+        "author": "Chensiyu2004",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Nanqiao_Riverside_Night_View_%28%E5%8D%97%E6%A1%A5%E5%A4%9C%E6%99%AF%29.jpg",
+        "title": "Nanqiao Riverside Night View (南桥夜景)"
+      }
+    ],
+    "guilin": [
+      {
+        "src": "assets/travel-guilin.webp",
+        "author": "Flora-Victoria",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Li_River_cruise_from_Guilin_to_Yangshuo.JPG",
+        "title": "Li River cruise from Guilin to Yangshuo"
+      },
+      {
+        "src": "assets/atlas-guilin.webp",
+        "author": "User: (WT-shared) Peirz at wts wikivoyage",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Diecaishan.jpg",
+        "title": "Diecaishan"
+      },
+      {
+        "src": "assets/guilin.webp",
+        "author": "Chlukoe",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Guilin_Muhonglu_Park.jpg",
+        "title": "WV banner Guilin Muhonglu Park"
+      }
+    ],
+    "beihai": [
+      {
+        "src": "assets/atlas-beihai.webp",
+        "author": "史氏 You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indica",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Beihai_Banner.jpg",
+        "title": "Beihai Banner"
+      },
+      {
+        "src": "assets/travel-beihai.webp",
+        "author": "史氏",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E5%8C%97%E6%B5%B7%E9%93%B6%E6%BB%A9%E8%83%9C%E6%99%AF_-_panoramio.jpg",
+        "title": "北海银滩胜景 - panoramio"
+      }
+    ],
+    "liuzhou": [
+      {
+        "src": "assets/atlas-liuzhou.webp",
+        "author": "涔水影人 You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indi",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Liuzhou_Wikivoyage_banner.jpg",
+        "title": "Liuzhou Wikivoyage banner"
+      }
+    ],
+    "hangzhou": [
+      {
+        "src": "assets/travel-hangzhou.webp",
+        "author": "Windmemories",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:20260424_West_Lake_and_Hangzhou_Skyline.jpg",
+        "title": "20260424 West Lake and Hangzhou Skyline"
+      },
+      {
+        "src": "assets/atlas-hangzhou.webp",
+        "author": "Nat Krause",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:West_Lake.JPG",
+        "title": "West Lake"
+      },
+      {
+        "src": "assets/atlas-hangzhou-2.webp",
+        "author": "Someone's Moving Castle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Hangzhou_Banner.png",
+        "title": "Hangzhou Banner"
+      }
+    ],
+    "shaoxing": [
+      {
+        "src": "assets/atlas-shaoxing.webp",
+        "author": "Someone's Moving Castle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shaoxing_Page_Banner.png",
+        "title": "Shaoxing Page Banner"
+      }
+    ],
+    "zhoushan": [
+      {
+        "src": "assets/atlas-zhoushan.webp",
+        "author": "Wa18 You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and indi",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhoushan_banner.jpg",
+        "title": "Zhoushan banner"
+      }
+    ],
+    "xian": [
+      {
+        "src": "assets/atlas-xian.webp",
+        "author": "Gary Todd",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Terracotta_Warriors_of_Qin_Shihuang%2C_Pit_3_%28%22Command_Post%22%29.jpg",
+        "title": "Terracotta Warriors of Qin Shihuang, Pit 3 (\"Command Post\")"
+      },
+      {
+        "src": "assets/xian-3.webp",
+        "author": "David Castor",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:Xian_banner_Teracotta_army_2.jpg",
+        "title": "Xian banner Teracotta army 2"
+      },
+      {
+        "src": "assets/atlas-xian-2.webp",
+        "author": "ismsOweak/ Guucancat",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Xi%27an_city_wall_%28cropped%29.jpg",
+        "title": "Xi'an city wall (cropped)"
+      }
+    ],
+    "xianyang": [
+      {
+        "src": "assets/atlas-xianyang.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Qianling%2C_Xianyang_banner.jpg",
+        "title": "Qianling, Xianyang banner"
+      }
+    ],
+    "yanan": [
+      {
+        "src": "assets/atlas-yanan.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zaoyuan%2C_Yan%27an_banner_2.jpg",
+        "title": "Zaoyuan, Yan'an banner 2"
+      }
+    ],
+    "beijing-dongcheng": [
+      {
+        "src": "assets/atlas-beijing-dongcheng.webp",
+        "author": "Morio",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Banner_for_dongcheng_1.jpg",
+        "title": "Banner for dongcheng 1"
+      }
+    ],
+    "beijing-xicheng": [
+      {
+        "src": "assets/atlas-beijing-xicheng.webp",
+        "author": "Flickr user Hui Lan from Beijing, China",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:National_Grand_Theatre.jpg",
+        "title": "National Grand Theatre"
+      },
+      {
+        "src": "assets/beijing-xicheng-2.webp",
+        "author": "Pixelflake",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:The_Forbidden_City_-_View_from_Coal_Hill.jpg",
+        "title": "The Forbidden City - View from Coal Hill"
+      }
+    ],
+    "beijing-yanqing": [
+      {
+        "src": "assets/final-beijing-yanqing.webp",
+        "author": "Marek Śliwecki",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Badaling_-_Great_Wall_of_China2.jpg",
+        "title": "Badaling - Great Wall of China2",
+        "alt": "八达岭长城"
+      }
+    ],
+    "tianjin-heping": [
+      {
+        "src": "assets/atlas-tianjin-heping.webp",
+        "author": "xiquinhosilva",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Five_Great_Avenues_21398-Tianjin_%2849063953692%29.jpg",
+        "title": "Five Great Avenues 21398-Tianjin (49063953692)"
+      }
+    ],
+    "tianjin-nankai": [
+      {
+        "src": "assets/final-tianjin-nankai.webp",
+        "author": "Rock com cn",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E8%A1%9B%E9%BC%93%E6%A8%93%E8%A5%BF%E5%8D%97%E8%A7%92.jpg",
+        "title": "天津衛鼓樓西南角",
+        "alt": "天津鼓楼"
+      }
+    ],
+    "tianjin-binhai": [
+      {
+        "src": "assets/final-tianjin-binhai.webp",
+        "author": "H2v5o68z",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Tianjin_Binhai_Library_1.jpg",
+        "title": "Tianjin Binhai Library 1",
+        "alt": "天津滨海新区图书馆"
+      }
+    ],
+    "chengde": [
+      {
+        "src": "assets/atlas-chengde.webp",
+        "author": "Vberger",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Chengde_inscriptions.jpg",
+        "title": "WV banner Chengde inscriptions"
+      }
+    ],
+    "qinhuangdao": [
+      {
+        "src": "assets/atlas-qinhuangdao.webp",
+        "author": "fuzheado",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:ShanhaiguanGreatWall-end.jpg",
+        "title": "ShanhaiguanGreatWall-end"
+      },
+      {
+        "src": "assets/qinhuangdao-2.webp",
+        "author": "Original: Bertrouf Cropping: User:Mr. Granger",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shanhaiguan_banner_Top_of_Old_Dragon_Head.jpg",
+        "title": "Shanhaiguan banner Top of Old Dragon Head"
+      }
+    ],
+    "shijiazhuang": [
+      {
+        "src": "assets/atlas-shijiazhuang.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhaozhou_Bridge%2C_Shijiazhuang_banner.jpg",
+        "title": "Zhaozhou Bridge, Shijiazhuang banner"
+      }
+    ],
+    "datong": [
+      {
+        "src": "assets/atlas-datong.webp",
+        "author": "Datong_Chunyanggong.jpg: JP Bennett from Yamato, Japan derivative work: Inkey",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Datong_banner_Chunyanggong.jpg",
+        "title": "Datong banner Chunyanggong"
+      }
+    ],
+    "taiyuan": [
+      {
+        "src": "assets/atlas-taiyuan.webp",
+        "author": "lienyuan lee You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, ",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Taiyuan_Banner.jpg",
+        "title": "Taiyuan Banner"
+      }
+    ],
+    "pingyao": [
+      {
+        "src": "assets/atlas-pingyao.webp",
+        "author": "Benzh",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Pingyao.jpg",
+        "title": "WV banner Pingyao"
+      }
+    ],
+    "hohhot": [
+      {
+        "src": "assets/atlas-hohhot.webp",
+        "author": "原图：Tomatofox 编辑:三猎",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9_banner_%E9%87%91%E5%88%9A%E5%BA%A7%E8%88%8D%E5%88%A9%E5%AE%9D%E5%A1%94%E4%B8%89%E7%A7%8D%E6%96%87%E5%AD%97%E9%A2%98%E5%90%8D.jpg",
+        "title": "呼和浩特 banner 金刚座舍利宝塔三种文字题名"
+      },
+      {
+        "src": "assets/hohhot-2.webp",
+        "author": "Leeinm",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E5%86%85%E8%92%99%E5%8F%A4%E5%86%B0%E7%85%AE%E7%BE%8A.jpg",
+        "title": "内蒙古冰煮羊"
+      }
+    ],
+    "hulunbuir": [
+      {
+        "src": "assets/final-hulunbuir.webp",
+        "author": "Sergio Tittarini",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Hulunbuir_Grasslands%2C_Inner_Mongolia_-_9758734754.jpg",
+        "title": "Hulunbuir Grasslands, Inner Mongolia - 9758734754",
+        "alt": "呼伦贝尔草原"
+      }
+    ],
+    "arxan": [
+      {
+        "src": "assets/final-arxan.webp",
+        "author": "S7w4j9",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Arxan_railway_station.jpg",
+        "title": "Arxan railway station",
+        "alt": "阿尔山站"
+      }
+    ],
+    "shenyang": [
+      {
+        "src": "assets/atlas-shenyang.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shenyang_banner_02.jpg",
+        "title": "Shenyang banner 02"
+      },
+      {
+        "src": "assets/shenyang-2.webp",
+        "author": "Wilson44691",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dazheng_Hall_070314.jpg",
+        "title": "Dazheng Hall 070314"
+      }
+    ],
+    "dalian": [
+      {
+        "src": "assets/atlas-dalian.webp",
+        "author": "Poco a poco",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dalian-China_banner.JPG",
+        "title": "Dalian-China banner"
+      }
+    ],
+    "dandong": [
+      {
+        "src": "assets/atlas-dandong.webp",
+        "author": "https://www.flickr.com/photos/kevinforgard/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dandong_banner.jpg",
+        "title": "Dandong banner"
+      }
+    ],
+    "changchun": [
+      {
+        "src": "assets/atlas-changchun.webp",
+        "author": "Rolfmueller",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Changchun_Banner.jpg",
+        "title": "Changchun Banner"
+      }
+    ],
+    "yanji": [
+      {
+        "src": "assets/atlas-yanji.webp",
+        "author": "ZcarstvnzOriginal author: Theodore Xu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Yanji_City_banner.jpg",
+        "title": "Yanji City banner"
+      }
+    ],
+    "baishan": [
+      {
+        "src": "assets/atlas-baishan.webp",
+        "author": "https://commons.wikimedia.org/w/index.php?title=User:Gertjerry&action=edit&redlink=1",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Changbaishan_Kratersee_banner.jpg",
+        "title": "Changbaishan Kratersee banner"
+      }
+    ],
+    "harbin": [
+      {
+        "src": "assets/atlas-harbin.webp",
+        "author": "Prince Roy",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Harbin_Railway_Station_01.jpg",
+        "title": "Harbin Railway Station 01"
+      }
+    ],
+    "mohe": [
+      {
+        "src": "assets/atlas-mohe.webp",
+        "author": "Zzzxxxrrr",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E6%BC%A0%E6%B2%B3%E6%99%AF%E8%89%B21_Northernmost_China--Mohe_%281798574024%29.jpg",
+        "title": "漠河景色1 Northernmost China--Mohe (1798574024)"
+      }
+    ],
+    "mudanjiang": [
+      {
+        "src": "assets/atlas-mudanjiang.webp",
+        "author": "Bosiota BOSIOTA",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:MDJ_monumento_ai_caduti_di_guerra.jpg",
+        "title": "MDJ monumento ai caduti di guerra"
+      }
+    ],
+    "shanghai-huangpu": [
+      {
+        "src": "assets/atlas-shanghai-huangpu.webp",
+        "author": "Unknown authorUnknown author",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shanghai_1928_Bund_Cenotaph.jpeg",
+        "title": "Shanghai 1928 Bund Cenotaph"
+      }
+    ],
+    "shanghai-xuhui": [
+      {
+        "src": "assets/atlas-shanghai-xuhui.webp",
+        "author": "Shypanda",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Wukang_109.JPG",
+        "title": "Wukang 109"
+      },
+      {
+        "src": "assets/travel-shanghai-xuhui.webp",
+        "author": "钉钉",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E5%BE%90%E6%B1%87%E6%BB%A8%E6%B1%9F.jpg",
+        "title": "徐汇滨江"
+      }
+    ],
+    "shanghai-pudong": [
+      {
+        "src": "assets/atlas-shanghai-pudong.webp",
+        "author": "Dmitry A. Mottl",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Oriental_Pearl_Tower_in_Shanghai.jpg",
+        "title": "Oriental Pearl Tower in Shanghai"
+      },
+      {
+        "src": "assets/travel-shanghai-pudong.webp",
+        "author": "MasaneMiyaPA",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:20180120%E4%B8%8A%E6%B5%B7%E8%BF%AA%E5%A3%AB%E5%B0%BC%E5%BA%A6%E5%81%87%E5%8C%BA%E8%BF%AA%E5%A3%AB%E5%B0%BC%E4%B8%96%E7%95%8C%E5%95%86%E5%BA%97.jpg",
+        "title": "20180120上海迪士尼度假区迪士尼世界商店"
+      }
+    ],
+    "nanjing": [
+      {
+        "src": "assets/atlas-nanjing.webp",
+        "author": "Someone's Moving Castle",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Nanjing_Banner.png",
+        "title": "Nanjing Banner"
+      }
+    ],
+    "suzhou": [
+      {
+        "src": "assets/atlas-suzhou.webp",
+        "author": "ChinaTraelSavvy.Com",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Cover_Suzhou_Humble_Garden.jpg",
+        "title": "Cover Suzhou Humble Garden"
+      },
+      {
+        "src": "assets/travel-suzhou.webp",
+        "author": "King of Hearts",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Jinji_Lake_Suzhou_November_2017_002.jpg",
+        "title": "Jinji Lake Suzhou November 2017 002"
+      }
+    ],
+    "yangzhou": [
+      {
+        "src": "assets/atlas-yangzhou.webp",
+        "author": "A J Butler You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, an",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Yangzhou_Banner.jpg",
+        "title": "Yangzhou Banner"
+      }
+    ],
+    "huangshan": [
+      {
+        "src": "assets/atlas-huangshan.webp",
+        "author": "MissvainOriginal author: User:Stephane.janel",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Anhui_WV_Banner.jpg",
+        "title": "Anhui WV Banner"
+      },
+      {
+        "src": "assets/travel-huangshan.webp",
+        "author": "Miaulian",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Anhui_Huangshan.jpg",
+        "title": "Anhui Huangshan"
+      }
+    ],
+    "hefei": [
+      {
+        "src": "assets/atlas-hefei.webp",
+        "author": "江上清风1961 You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and ",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Hefei_Banner.jpg",
+        "title": "Hefei Banner"
+      },
+      {
+        "src": "assets/travel-hefei.webp",
+        "author": "Perimeter Chou",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Outside_of_Hefei_Xishan_Scenic_Spot.jpg",
+        "title": "Outside of Hefei Xishan Scenic Spot"
+      }
+    ],
+    "xuancheng": [
+      {
+        "src": "assets/atlas-xuancheng.webp",
+        "author": "HCCB3947",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E6%95%AC%E4%BA%AD%E5%B1%B1%E9%A1%B6%E5%85%A8%E6%99%AF%E5%9B%BE.jpg",
+        "title": "敬亭山顶全景图"
+      }
+    ],
+    "xiamen": [
+      {
+        "src": "assets/atlas-xiamen.webp",
+        "author": "周流劲火",
+        "license": "CC BY 2.5",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+        "credit": "https://commons.wikimedia.org/wiki/File:Xiamen_Wikivoyage_banner.jpg",
+        "title": "Xiamen Wikivoyage banner"
+      },
+      {
+        "src": "assets/travel-xiamen.webp",
+        "author": "Xmhaoyu",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Huandao_Rd.JPG",
+        "title": "Huandao Rd"
+      }
+    ],
+    "quanzhou": [
+      {
+        "src": "assets/atlas-quanzhou.webp",
+        "author": "drnan tu",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_banner.jpg",
+        "title": "Quanzhou banner"
+      }
+    ],
+    "fuzhou": [
+      {
+        "src": "assets/atlas-fuzhou.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Fuzhou_banner_01.jpg",
+        "title": "Fuzhou banner 01"
+      }
+    ],
+    "jingdezhen": [
+      {
+        "src": "assets/atlas-jingdezhen.webp",
+        "author": "沈澄心",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Jingdezhen_China_Ceramics_Museum_20231020_37.jpg",
+        "title": "Jingdezhen China Ceramics Museum 20231020 37"
+      },
+      {
+        "src": "assets/travel-jingdezhen.webp",
+        "author": "EditQ",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E9%99%B6%E6%BA%AA%E5%B7%9D.jpg",
+        "title": "陶溪川"
+      }
+    ],
+    "nanchang": [
+      {
+        "src": "assets/atlas-nanchang.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Tengwangge%2C_Nanchang_banner.jpg",
+        "title": "Tengwangge, Nanchang banner"
+      }
+    ],
+    "shangrao": [
+      {
+        "src": "assets/atlas-shangrao.webp",
+        "author": "Qa003qa003",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Xinzhou_District%2C_Shangrao_20241028_113159_%28cropped%29.jpg",
+        "title": "Xinzhou District, Shangrao 20241028 113159 (cropped)"
+      }
+    ],
+    "qingdao": [
+      {
+        "src": "assets/atlas-qingdao.webp",
+        "author": "andy Ouyang",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Qingdao_Wikivoyage_banner.jpg",
+        "title": "Qingdao Wikivoyage banner"
+      }
+    ],
+    "weihai": [
+      {
+        "src": "assets/atlas-weihai.webp",
+        "author": "Sunyiming",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Wikivoyage_banner_of_Weihai.jpeg",
+        "title": "Wikivoyage banner of Weihai"
+      }
+    ],
+    "jinan": [
+      {
+        "src": "assets/atlas-jinan.webp",
+        "author": "Reinhold Möller You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the licens",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:China_Jinan_Panorama-20150520-RM-105038_%28cropped%29.jpg",
+        "title": "China Jinan Panorama-20150520-RM-105038 (cropped)"
+      }
+    ],
+    "luoyang": [
+      {
+        "src": "assets/atlas-luoyang.webp",
+        "author": "Dcpeets",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Luoyang_Longmen_Grottoes_banner.jpg",
+        "title": "Luoyang Longmen Grottoes banner"
+      }
+    ],
+    "kaifeng": [
+      {
+        "src": "assets/atlas-kaifeng.webp",
+        "author": "Dcpeets",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Kaifeng_banner_Iron_Pagoda_1.jpg",
+        "title": "Kaifeng banner Iron Pagoda 1"
+      }
+    ],
+    "zhengzhou": [
+      {
+        "src": "assets/atlas-zhengzhou.webp",
+        "author": "云淡风轻",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhengzhou_banner.jpg",
+        "title": "Zhengzhou banner"
+      }
+    ],
+    "wuhan": [
+      {
+        "src": "assets/atlas-wuhan.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Huanghelou%2C_Wuhan_banner.jpg",
+        "title": "Huanghelou, Wuhan banner"
+      }
+    ],
+    "enshi": [
+      {
+        "src": "assets/atlas-enshi.webp",
+        "author": "Unknown authorUnknown author",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:Enshi_pagebanner.jpg",
+        "title": "Enshi pagebanner"
+      }
+    ],
+    "yichang": [
+      {
+        "src": "assets/atlas-yichang.webp",
+        "author": "User:Fxqf",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E4%BF%AF%E7%9E%B0%E5%B0%8F%E6%BA%AA%E5%A1%94%E5%85%A8%E6%99%AF-cropped.jpg",
+        "title": "俯瞰小溪塔全景-cropped"
+      }
+    ],
+    "changsha": [
+      {
+        "src": "assets/atlas-changsha.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Changsha_banner_02.jpg",
+        "title": "Changsha banner 02"
+      }
+    ],
+    "zhangjiajie": [
+      {
+        "src": "assets/atlas-zhangjiajie.webp",
+        "author": "Liehan Jiang",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_banner.jpg",
+        "title": "Zhangjiajie banner"
+      }
+    ],
+    "fenghuang": [
+      {
+        "src": "assets/atlas-fenghuang.webp",
+        "author": "User:Chensiyuan",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Fenghuang_banner_Ancient_Town_river_crossing.jpg",
+        "title": "Fenghuang banner Ancient Town river crossing"
+      }
+    ],
+    "guangzhou": [
+      {
+        "src": "assets/atlas-guangzhou.webp",
+        "author": "TraineeCupid",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Guangzhou_Banner.jpg",
+        "title": "Guangzhou Banner"
+      }
+    ],
+    "shenzhen": [
+      {
+        "src": "assets/atlas-shenzhen.webp",
+        "author": "Simbaxu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shenzhen_Banner_2016.jpg",
+        "title": "Shenzhen Banner 2016"
+      }
+    ],
+    "chaozhou": [
+      {
+        "src": "assets/atlas-chaozhou.webp",
+        "author": "Wife of Jason M. C., Han Cynthia Yang, Gao",
+        "license": "CC BY 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Mmexport1730939029039.jpg",
+        "title": "Mmexport1730939029039"
+      }
+    ],
+    "sanya": [
+      {
+        "src": "assets/atlas-sanya.webp",
+        "author": "https://commons.wikimedia.org/wiki/User:Fanghong",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Sanya_Banner.jpg",
+        "title": "Sanya Banner"
+      }
+    ],
+    "haikou": [
+      {
+        "src": "assets/atlas-haikou.webp",
+        "author": "Anna Frodesiak",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:Haikou_Banner.jpg",
+        "title": "Haikou Banner"
+      }
+    ],
+    "wanning": [
+      {
+        "src": "assets/atlas-wanning.webp",
+        "author": "STW932",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Wanning_banner.jpg",
+        "title": "Wanning banner"
+      }
+    ],
+    "chongqing-yuzhong": [
+      {
+        "src": "assets/atlas-chongqing-yuzhong.webp",
+        "author": "夏枫水月",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E7%9C%BA%E6%9C%9B%E9%87%8D%E5%BA%86%E5%B8%82%E6%B8%9D%E4%B8%AD%E5%8C%BA%E5%A4%9C%E6%99%AF_%28cropped%29.jpg",
+        "title": "眺望重庆市渝中区夜景 (cropped)"
+      }
+    ],
+    "chongqing-shapingba": [
+      {
+        "src": "assets/atlas-chongqing-shapingba.webp",
+        "author": "Willi Weasel",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Jailing_Jang_by_Night_%28cropped%29.jpg",
+        "title": "Jailing Jang by Night (cropped)"
+      }
+    ],
+    "chongqing-wulong": [
+      {
+        "src": "assets/atlas-chongqing-wulong.webp",
+        "author": "rheins You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and in",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E9%9A%86%E4%B9%8C%E6%B1%9F_-_Wu_River_-_2015.04_-_panoramio_%28cropped%29.jpg",
+        "title": "武隆乌江 - Wu River - 2015.04 - panoramio (cropped)"
+      }
+    ],
+    "guiyang": [
+      {
+        "src": "assets/atlas-guiyang.webp",
+        "author": "ToGa Wanderings",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Guiyang_Banner.jpg",
+        "title": "Guiyang Banner"
+      }
+    ],
+    "anshun": [
+      {
+        "src": "assets/atlas-anshun.webp",
+        "author": "MissvainOriginal author: User:Zhangzhugang",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Anshun_WV_Banner.jpg",
+        "title": "Anshun WV Banner"
+      }
+    ],
+    "xingyi": [
+      {
+        "src": "assets/atlas-xingyi.webp",
+        "author": "Anders Johnson You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Xingyi_banner.jpg",
+        "title": "Xingyi banner"
+      }
+    ],
+    "lhasa": [
+      {
+        "src": "assets/atlas-lhasa.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Potala_Palace_Lhasa_Banner.jpg",
+        "title": "Potala Palace Lhasa Banner"
+      }
+    ],
+    "nyingchi": [
+      {
+        "src": "assets/atlas-nyingchi.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shergyla_Mountain%2C_Nyingchi%2C_Tibet_Banner.jpg",
+        "title": "Shergyla Mountain, Nyingchi, Tibet Banner"
+      }
+    ],
+    "shigatse": [
+      {
+        "src": "assets/atlas-shigatse.webp",
+        "author": "Dcpeets",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Shigatse_Tashilhunpo_banner.jpg",
+        "title": "Shigatse Tashilhunpo banner"
+      }
+    ],
+    "dunhuang": [
+      {
+        "src": "assets/atlas-dunhuang.webp",
+        "author": "Mondsichelsee-08.JPG: Sigismund von Dobschütz derivative work: Inkey",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Dunhuang_banner.JPG",
+        "title": "Dunhuang banner"
+      }
+    ],
+    "lanzhou": [
+      {
+        "src": "assets/atlas-lanzhou.webp",
+        "author": "ElectricLemon",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_city_from_Five_Springs_Park.jpg",
+        "title": "Lanzhou city from Five Springs Park"
+      }
+    ],
+    "zhangye": [
+      {
+        "src": "assets/atlas-zhangye.webp",
+        "author": "Dcpeets",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhangye_Qicai_Danxia_banner.jpg",
+        "title": "Zhangye Qicai Danxia banner"
+      }
+    ],
+    "xining": [
+      {
+        "src": "assets/atlas-xining.webp",
+        "author": "归零者",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Taersi%2C_Xining_banner.jpg",
+        "title": "Taersi, Xining banner"
+      }
+    ],
+    "haiyan": [
+      {
+        "src": "assets/atlas-haiyan.webp",
+        "author": "fish4fish You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Qinghaihu_National_Park_banner.jpg",
+        "title": "Qinghaihu National Park banner"
+      }
+    ],
+    "golmud": [
+      {
+        "src": "assets/final-golmud.webp",
+        "author": "lorenz.king@geogr.uni-giessen.de",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:1993_Golmud_salt_pans.jpg",
+        "title": "1993 Golmud salt pans",
+        "alt": "格尔木盐田"
+      }
+    ],
+    "yinchuan": [
+      {
+        "src": "assets/atlas-yinchuan.webp",
+        "author": "Fanghong",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:YinchuanMosque2_Wikivoyage_banner.jpg",
+        "title": "YinchuanMosque2 Wikivoyage banner"
+      }
+    ],
+    "zhongwei": [
+      {
+        "src": "assets/atlas-zhongwei.webp",
+        "author": "ZcarstvnzAuthor of original photo: w0zny",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Zhongwei_banner.jpg",
+        "title": "Zhongwei banner"
+      }
+    ],
+    "wuzhong": [
+      {
+        "src": "assets/final-wuzhong.webp",
+        "author": "HCCB3947",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E9%93%9C%E5%B3%A1%E9%BB%84%E6%B2%B3%E5%A4%A7%E5%B3%A1%E8%B0%B7.jpg",
+        "title": "青铜峡黄河大峡谷",
+        "alt": "青铜峡黄河大峡谷"
+      }
+    ],
+    "urumqi": [
+      {
+        "src": "assets/atlas-urumqi.webp",
+        "author": "Ccyber5",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Urumqi_Skyscrapers_and_mountains.jpg",
+        "title": "WV banner Urumqi Skyscrapers and mountains"
+      }
+    ],
+    "kashgar": [
+      {
+        "src": "assets/atlas-kashgar.webp",
+        "author": "User:See58",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Kashgar_Altstadt_banner.jpg",
+        "title": "Kashgar Altstadt banner"
+      }
+    ],
+    "yining": [
+      {
+        "src": "assets/final-yining.webp",
+        "author": "Charlie Qi",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Along_the_Ili_River%2C_Yining%2C_Xinjiang_2020-10-03.jpg",
+        "title": "Along the Ili River, Yining, Xinjiang 2020-10-03",
+        "alt": "伊宁市伊犁河畔"
+      }
+    ],
+    "taipei": [
+      {
+        "src": "assets/atlas-taipei.webp",
+        "author": "AngMoKio",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Taipei_banner_2.jpg",
+        "title": "Taipei banner 2"
+      }
+    ],
+    "tainan": [
+      {
+        "src": "assets/atlas-tainan.webp",
+        "author": "othree",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Tainan_Banner_Wikivoyage.jpg",
+        "title": "Tainan Banner Wikivoyage"
+      }
+    ],
+    "hualien": [
+      {
+        "src": "assets/atlas-hualien.webp",
+        "author": "rheins You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and in",
+        "license": "CC BY 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:%E8%8A%B1%E8%8E%B2%E5%BF%A0%E7%83%88%E7%A5%A0_-_Hualien_Martyrs%27_Shrine_-_2012.02_-_panoramio.jpg",
+        "title": "花莲忠烈祠 - Hualien Martyrs' Shrine - 2012.02 - panoramio"
+      }
+    ],
+    "hongkong-central": [
+      {
+        "src": "assets/atlas-hongkong-central.webp",
+        "author": "https://www.flickr.com/photos/seeminglee/",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Hong_Kong_Central_Banner.jpg",
+        "title": "Hong Kong Central Banner"
+      }
+    ],
+    "hongkong-yau-tsim-mong": [
+      {
+        "src": "assets/atlas-hongkong-yau-tsim-mong.webp",
+        "author": "Ryan Cheng",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Kowloon_Panorama_by_Ryan_Cheng_2010.jpg",
+        "title": "Kowloon Panorama by Ryan Cheng 2010"
+      }
+    ],
+    "hongkong-islands": [
+      {
+        "src": "assets/atlas-hongkong-islands.webp",
+        "author": "User: (WT-shared) Herngong at wts wikivoyage",
+        "license": "Public domain",
+        "licenseUrl": "",
+        "credit": "https://commons.wikimedia.org/wiki/File:Peng_Chau_Hong_Kong.JPG",
+        "title": "Peng Chau Hong Kong"
+      }
+    ],
+    "macau-peninsula": [
+      {
+        "src": "assets/atlas-macau-peninsula.webp",
+        "author": "yeowatzup You are free: to share – to copy, distribute and transmit the work to remix – to adapt the work Under the following conditions: attribution – You must give appropriate credit, provide a link to the license, and",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "credit": "https://commons.wikimedia.org/wiki/File:Macau_banner_Igreja_do_Sao_Lorenzo.jpg",
+        "title": "Macau banner Igreja do Sao Lorenzo"
+      }
+    ],
+    "macau-taipa": [
+      {
+        "src": "assets/atlas-macau-taipa.webp",
+        "author": "Abasaa",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Macao_Taipa_Rua_Correia_da_Silva.jpg",
+        "title": "WV banner Macao Taipa Rua Correia da Silva"
+      }
+    ],
+    "macau-coloane": [
+      {
+        "src": "assets/atlas-macau-coloane.webp",
+        "author": "Abasaa",
+        "license": "CC0",
+        "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "credit": "https://commons.wikimedia.org/wiki/File:WV_banner_Macao_Coloane_Hac_Sa_beach.jpg",
+        "title": "WV banner Macao Coloane Hac Sa beach"
+      }
+    ]
+  },
+  "coverage": [
+    "dali",
+    "lijiang",
+    "shangrila",
+    "chengdu",
+    "leshan",
+    "dujiangyan",
+    "guilin",
+    "beihai",
+    "liuzhou",
+    "hangzhou",
+    "shaoxing",
+    "zhoushan",
+    "xian",
+    "xianyang",
+    "yanan",
+    "beijing-dongcheng",
+    "beijing-xicheng",
+    "chengde",
+    "qinhuangdao",
+    "shijiazhuang",
+    "datong",
+    "taiyuan",
+    "pingyao",
+    "hohhot",
+    "shenyang",
+    "dalian",
+    "dandong",
+    "changchun",
+    "yanji",
+    "baishan",
+    "harbin",
+    "mohe",
+    "mudanjiang",
+    "shanghai-huangpu",
+    "shanghai-xuhui",
+    "shanghai-pudong",
+    "nanjing",
+    "suzhou",
+    "yangzhou",
+    "huangshan",
+    "hefei",
+    "xuancheng",
+    "xiamen",
+    "quanzhou",
+    "fuzhou",
+    "jingdezhen",
+    "nanchang",
+    "shangrao",
+    "qingdao",
+    "weihai",
+    "jinan",
+    "luoyang",
+    "kaifeng",
+    "zhengzhou",
+    "wuhan",
+    "enshi",
+    "yichang",
+    "changsha",
+    "zhangjiajie",
+    "fenghuang",
+    "guangzhou",
+    "shenzhen",
+    "chaozhou",
+    "sanya",
+    "haikou",
+    "wanning",
+    "chongqing-yuzhong",
+    "chongqing-shapingba",
+    "chongqing-wulong",
+    "guiyang",
+    "anshun",
+    "xingyi",
+    "lhasa",
+    "nyingchi",
+    "shigatse",
+    "dunhuang",
+    "lanzhou",
+    "zhangye",
+    "xining",
+    "haiyan",
+    "golmud",
+    "yinchuan",
+    "zhongwei",
+    "urumqi",
+    "kashgar",
+    "yining",
+    "taipei",
+    "tainan",
+    "hualien",
+    "hongkong-central",
+    "hongkong-yau-tsim-mong",
+    "hongkong-islands",
+    "macau-peninsula",
+    "macau-taipa",
+    "macau-coloane"
+  ]
+}

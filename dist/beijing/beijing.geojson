@@ -1,0 +1,286 @@
+{
+  "type": "FeatureCollection",
+  "name": "北京旅行景点 · 山野中国",
+  "features": [
+    {
+      "type": "Feature",
+      "id": "forbidden-city",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3907,
+          39.9164
+        ]
+      },
+      "properties": {
+        "name": "故宫博物院",
+        "district": "东城区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.9,
+        "max_rating": 5,
+        "summary": "明清两代的皇宫位于北京旧城中轴上。外朝和内廷分别组织国家典礼与宫廷生活。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#forbidden-city"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "temple-of-heaven",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4066,
+          39.8823
+        ]
+      },
+      "properties": {
+        "name": "天坛公园",
+        "district": "东城区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.9,
+        "max_rating": 5,
+        "summary": "天坛是明清两代举行祭天和祈谷典礼的坛庙建筑群。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#temple-of-heaven"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "summer-palace",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.2733,
+          39.9984
+        ]
+      },
+      "properties": {
+        "name": "颐和园",
+        "district": "海淀区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.7,
+        "max_rating": 5,
+        "summary": "颐和园以一湖一山为骨架，将清代园林、政务空间和宗教建筑组合在一起。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#summer-palace"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "jingshan",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3907,
+          39.9257
+        ]
+      },
+      "properties": {
+        "name": "景山公园",
+        "district": "西城区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.7,
+        "max_rating": 5,
+        "summary": "景山的人工山体居老城中轴之上，南望紫禁城，北接钟鼓楼一线。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#jingshan"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "beihai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3824,
+          39.9259
+        ]
+      },
+      "properties": {
+        "name": "北海公园",
+        "district": "西城区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.6,
+        "max_rating": 5,
+        "summary": "北海原为皇家苑囿，湖心的琼华岛和岛上白塔构成主要地标。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#beihai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "shichahai",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3807,
+          39.9406
+        ]
+      },
+      "properties": {
+        "name": "什刹海",
+        "district": "西城区",
+        "category": "胡同街巷",
+        "editorial_rating": 4.7,
+        "max_rating": 5,
+        "summary": "什刹海由三片相连水域组成。它曾是运河水运的终点区域，岸线保留桥梁、宅园和胡同。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#shichahai"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "nanluoguxiang",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4007,
+          39.9378
+        ]
+      },
+      "properties": {
+        "name": "南锣鼓巷",
+        "district": "东城区",
+        "category": "胡同街巷",
+        "editorial_rating": 4.4,
+        "max_rating": 5,
+        "summary": "南锣鼓巷在东城区，南北向的主巷两侧分布横向胡同。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#nanluoguxiang"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "lama-temple",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4163,
+          39.947
+        ]
+      },
+      "properties": {
+        "name": "雍和宫与国子监",
+        "district": "东城区",
+        "category": "宫苑古建",
+        "editorial_rating": 4.7,
+        "max_rating": 5,
+        "summary": "雍和宫由清代王府改为藏传佛教寺院，近旁的孔庙与国子监属于礼仪和教育建筑。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#lama-temple"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "qianmen",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3913,
+          39.8983
+        ]
+      },
+      "properties": {
+        "name": "前门与大栅栏",
+        "district": "东城区 / 西城区",
+        "category": "胡同街巷",
+        "editorial_rating": 4.6,
+        "max_rating": 5,
+        "summary": "前门由正阳门得名。城门、箭楼与门外商业街保留了不同年代的城市格局。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#qianmen"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "national-museum",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3957,
+          39.9031
+        ]
+      },
+      "properties": {
+        "name": "中国国家博物馆",
+        "district": "东城区",
+        "category": "城市人文",
+        "editorial_rating": 4.8,
+        "max_rating": 5,
+        "summary": "两座使用同一馆舍的博物馆于 2003 年合并，形成今天的中国国家博物馆。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#national-museum"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "olympic-park",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.3904,
+          39.9926
+        ]
+      },
+      "properties": {
+        "name": "奥林匹克公园",
+        "district": "朝阳区",
+        "category": "城市人文",
+        "editorial_rating": 4.4,
+        "max_rating": 5,
+        "summary": "奥林匹克公园位于朝阳区，两届北京奥运使用过鸟巢、水立方等设施。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#olympic-park"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "art-798",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.4936,
+          39.9841
+        ]
+      },
+      "properties": {
+        "name": "798 艺术区",
+        "district": "朝阳区",
+        "category": "城市人文",
+        "editorial_rating": 4.4,
+        "max_rating": 5,
+        "summary": "798 保留酒仙桥电子工业厂区的厂房，同时容纳展览、工作室和文化商业空间。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#art-798"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "badaling",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.016,
+          40.3563
+        ]
+      },
+      "properties": {
+        "name": "八达岭长城",
+        "district": "延庆区",
+        "category": "长城山野",
+        "editorial_rating": 4.6,
+        "max_rating": 5,
+        "summary": "八达岭位于北京西北山地，是明长城防御体系的关隘之一。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#badaling"
+      }
+    },
+    {
+      "type": "Feature",
+      "id": "mutianyu",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          116.5619,
+          40.4319
+        ]
+      },
+      "properties": {
+        "name": "慕田峪长城",
+        "district": "怀柔区",
+        "category": "长城山野",
+        "editorial_rating": 4.6,
+        "max_rating": 5,
+        "summary": "慕田峪位于怀柔山地，明代墙体双侧设垛口，部分敌楼依山相连。",
+        "guide_url": "http://127.0.0.1:8046/beijing/#mutianyu"
+      }
+    }
+  ]
+}
