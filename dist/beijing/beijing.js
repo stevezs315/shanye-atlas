@@ -65,7 +65,7 @@ const mapZones = {
 };
 const state = {
   category:'all', scope:'city', query:'', selected:'forbidden-city', kind:'',
-  geometry:{}, buildings:[], photos:{}, gallery:{}, histories:{}, details:{}, zoom:1, pan:[0,0], mapBase:'', tilted:true, bearing:0, pitch:defaultPitch,
+  geometry:{}, buildings:[], photos:{}, gallery:{}, histories:{}, details:{}, notes:{}, zoom:1, pan:[0,0], mapBase:'', tilted:true, bearing:0, pitch:defaultPitch,
   lastTrigger:null, returnHash:'', pending:false, preview:'',
 };
 let guidePhotos = [];
@@ -458,6 +458,24 @@ function mealCard([title,body],index,meal) {
   </article>`;
 }
 
+function travelNotes(notes = []) {
+  const cards = [...notes].sort((a,b)=>(b.likes ?? -1)-(a.likes ?? -1)).map((note)=>{
+    const likes = Number.isInteger(note.likes) ? `${note.likes.toLocaleString('zh-CN')} 赞` : '点赞数未核实';
+    const evidence = {body:'正文摘要',preview:'公开预览整理',repost:'公开引述整理'}[note.evidence];
+    return `<article class="travel-note">
+      <p class="travel-note-credit"><span>${clean(note.author)}</span><span>${likes}</span></p>
+      <h4>${clean(note.title)}</h4>
+      <p>${clean(note.takeaway)}</p>
+      <p class="travel-note-evidence">${evidence}</p>
+    </article>`;
+  }).join('');
+  return `<section class="guide-section" id="travel-notes" aria-labelledby="travel-notes-title">
+    <h3 id="travel-notes-title">${icon('book')} 小红书旅行笔记</h3>
+    ${notes.some((note)=>Number.isInteger(note.likes))?'<p class="source-small">点赞数为采集时的记录。</p>':''}
+    ${cards ? `<div class="travel-note-list">${cards}</div>` : '<p class="source-small">这个景点暂无可核实的公开笔记。</p>'}
+  </section>`;
+}
+
 function showPlace(place) {
   const photo=state.photos[place.id];
   const cover = photo ? [{...photo, caption:`${place.name} · 封面`}] : [];
@@ -469,7 +487,7 @@ function showPlace(place) {
   const history = placeHistory(state.histories[place.id],detail?.history);
   const navigation = place.navigation || place.name;
   const jumps = `${history?'<button type="button" data-jump="place-history">景点名片</button>':''}
-    <button type="button" data-jump="routes">怎么玩</button><button type="button" data-jump="food">附近吃什么</button>
+    <button type="button" data-jump="routes">怎么玩</button><button type="button" data-jump="travel-notes">小红书笔记</button><button type="button" data-jump="food">附近吃什么</button>
     ${overview?'<button type="button" data-jump="guide-gallery">实景相册</button>':''}
     <button type="button" data-jump="arrival">位置与参观</button><button type="button" data-jump="guide-sources">维基百科来源</button>`;
   showDialog('guide',place.name,`
@@ -483,7 +501,7 @@ function showPlace(place) {
         ${photo?`<button class="guide-photo" type="button" data-photo-index="0" aria-label="查看${clean(place.name)}封面大图">${icon('expand')}</button>`:''}
       </header>
       <div class="guide-inner">
-        <div class="guide-facts"><span>${icon('star')} 编辑评分 <strong>${rating(place)} / 5</strong></span><span>${icon('book')} 维基百科译写</span></div>
+        <div class="guide-facts"><span>${icon('star')} 编辑评分 <strong>${rating(place)} / 5</strong></span><span>${icon('book')} 历史资料 · 维基百科</span></div>
         <div class="guide-links">
           ${out(googleSearch(navigation),'在 Google Maps 打开','button')}
           ${out(amapSearch(navigation),'在高德地图打开','button')}
@@ -498,6 +516,7 @@ function showPlace(place) {
           <ol class="walk-steps">${place.route.map((route,index)=>walkStep(route,index,detail?.walk[index])).join('')}</ol>
           ${detail?`<div class="guide-source-list">${out(detail.walkSource[1],detail.walkSource[0])}</div>`:''}
         </section>
+        ${travelNotes(state.notes[place.id])}
         <section class="guide-section"><h3>${icon('clock')} 什么时候去</h3><div class="guide-hints"><p>${clean(place.season)}</p></div></section>
         <section class="guide-section" id="food"><h3>${icon('bowl')} 附近吃什么</h3>
           <p class="source-small">照片展示菜式，地图入口按菜名搜索周边。</p>
@@ -848,9 +867,9 @@ async function load(path) {
 
 async function start() {
   for(const node of $$('[data-icon]')) node.innerHTML=icon(node.dataset.icon);
-  const [geometry,photos,buildings,gallery,histories,details]=await Promise.allSettled([
+  const [geometry,photos,buildings,gallery,histories,details,notes]=await Promise.allSettled([
     load('./basemap.json'),load('./photos.json'),load('./buildings.json'),
-    load('./gallery.json'),load('./histories.json'),load('./guide-details.json'),
+    load('./gallery.json'),load('./histories.json'),load('./guide-details.json'),load('./travel-notes.json'),
   ]);
   if (geometry.status==='fulfilled') {state.geometry=geometry.value;state.mapBase='';}
   else {
@@ -869,6 +888,7 @@ async function start() {
   if (gallery.status==='fulfilled') state.gallery=gallery.value;
   if (histories.status==='fulfilled') state.histories=histories.value;
   if (details.status==='fulfilled') state.details=details.value;
+  if (notes.status==='fulfilled') state.notes=notes.value;
   if (buildings.status==='fulfilled') {
     state.buildings=buildings.value.map(([height,ring])=>({
       ring,
