@@ -899,6 +899,7 @@ async function start() {
   showPhotoSpots();
   updateViews();
   syncHash();
+  if (location.hash==='#city-atlases') $('#city-atlases').scrollIntoView({block:'start'});
 }
 
 start();
