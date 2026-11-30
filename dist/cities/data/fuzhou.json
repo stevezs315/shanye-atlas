@@ -1,0 +1,810 @@
+{
+  "id": "fuzhou",
+  "name": "福州",
+  "english": "Fuzhou",
+  "theme": "榕荫灰瓦与闽江青",
+  "subtitle": "从里坊灰瓦走到闽江南岸",
+  "intro": "城里的老巷、城北的高楼、闽江边的商埠和南岸烟台山可以分段走。再把西湖、鼓山和两座佛寺接入路线，能看到榕城如何在山水之间向外生长。",
+  "places": [
+    {
+      "id": "three-lanes-seven-alleys",
+      "name": "三坊七巷",
+      "district": "鼓楼区",
+      "kind": "district",
+      "coords": [
+        119.29198,
+        26.08509
+      ],
+      "score": "4.9",
+      "summary": "以南后街为轴，拐进文儒坊、郎官巷等支巷，读福州里坊和明清宅院的尺度。",
+      "history": [
+        {
+          "heading": "城里的生活按坊巷展开",
+          "text": "唐末修建福州罗城时，这一区域被纳进新城，宋代方志已记下多条坊巷。南后街把街区分成东西两侧，住宅集中在支巷，商铺则多沿着主街。坊门、马鞍墙和院内天井把街道、邻里与家庭划分成不同层次。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        },
+        {
+          "heading": "旧宅里的近代福州",
+          "text": "明清以来士绅家族在这里置宅，有些院落后来和严复、林觉民、冰心等人物联系起来。二十世纪道路建设改动了几个巷口，近年保护使主要格局得以保存。走进天井，仍能从门罩与木隔扇理解一座宅院怎样采光、纳风及接待来客。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐末",
+          "text": "王审知扩城，将此地纳入福州罗城。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        },
+        {
+          "date": "南宋",
+          "text": "《三山志》记载多条坊巷的名称与布局。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        },
+        {
+          "date": "清代中期",
+          "text": "地方记述里开始出现三坊七巷的合称。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        },
+        {
+          "date": "2006年",
+          "text": "三坊七巷和朱紫坊建筑群列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南后街拐进一条坊和一条巷",
+          "text": "先用南后街认南北，再在文儒坊看高墙转折、在郎官巷找旧宅入口。进宅院之前看门神、门罩和门槛，再比较院内采光。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        },
+        {
+          "heading": "查一处故居的入馆要求",
+          "text": "林觉民与冰心故居或严复故居可按兴趣选择。不同院落开放和票务独立核对，临近闭门时也可只走公共街巷。",
+          "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+        }
+      ],
+      "season": "春秋适合慢走支巷。梅雨时天井和石板路湿滑，假日前可先决定最想进的故居。",
+      "food": [
+        {
+          "heading": "南后街肉燕",
+          "text": "燕皮用肉捶制成薄皮，包馅后在清汤里煮。想比较口感，可另点口感较弹的包心鱼丸。",
+          "source": "https://zh.wikipedia.org/wiki/肉燕"
+        },
+        {
+          "heading": "街巷里的闽式糕点",
+          "text": "想尝甜口可选花生糕或芋泥，小份顺着巷子边走边看更从容。",
+          "source": "https://zh.wikipedia.org/wiki/閩菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "三坊七巷",
+          "url": "https://zh.wikipedia.org/wiki/三坊七巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "福州 你有点东西！3天2夜漫游全攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "source": "https://www.xiaohongshu.com/explore/68e662150000000005012199",
+          "noteId": "68e662150000000005012199",
+          "takeaway": "公开预览提到从南后街转入塔巷，避开主街较密集的人流。想歇脚可在支巷停下来喝杯咖啡。",
+          "evidence": "preview"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/fuzhou-three-lanes-seven-alleys-047e20110c75.webp",
+          "caption": "从东街口高处俯看三坊七巷",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E7%99%BE%E4%B8%AD%E5%BF%83A%E9%A6%8610%E6%A5%BC%E7%9E%AD%E6%9C%9B%E5%8F%B0%E8%A5%BF%E4%B8%89%E5%9D%8A%E4%B8%83%E5%B7%B7.jpg"
+        },
+        {
+          "src": "./media/fuzhou-three-lanes-seven-alleys-5df1a03f5533.webp",
+          "caption": "三坊七巷文儒坊的坊门",
+          "author": "中國之新民（THE NEW CITIZEN OF CHINA）",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wenlufang_in_Fuzhou_in_March_21%2C2015.JPG"
+        }
+      ]
+    },
+    {
+      "id": "shangxiahang",
+      "name": "上下杭",
+      "district": "台江区",
+      "kind": "district",
+      "coords": [
+        119.30306,
+        26.05611
+      ],
+      "score": "4.7",
+      "summary": "由旧航运码头长出的商埠街区，沿河看桥、茶号和清末民国商人留下的会馆。",
+      "history": [
+        {
+          "heading": "从上航下航到两条街",
+          "text": "宋代文献记述大庙山南侧靠水，浅滩成了便于装卸的天然码头。沙洲逐渐淤积成陆地，码头名上航、下航演变成上杭街、下杭街。后来随着闽江岸线变化，商业仍沿这两条平行街延伸。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        },
+        {
+          "heading": "会馆与茶行记下生意的网络",
+          "text": "福州开埠后，水运、货栈和会馆在上下杭继续发展。茶、木材、纸张和海味从各地集散。旧商号的门面与深进空间可用来观察经营、存货与居住怎样在同一条街共存。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "北宋",
+          "text": "闽江边上航、下航装卸点逐渐形成。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        },
+        {
+          "date": "19世纪中叶后",
+          "text": "通商口岸带动上下杭成为贸易集散区。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        },
+        {
+          "date": "2013年",
+          "text": "多处清至民国商号建筑被列为福建省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从三捷河读水陆关系",
+          "text": "在小桥上认水边民居、街道和巷口，再去下杭路看茶号或会馆。清晨光线适合拍河面，傍晚适合把街灯与旧楼放在一幅画里。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        },
+        {
+          "heading": "停一停看旧商号门面",
+          "text": "别只沿主路走，留意标出旧商号的门牌，站在街上对比开间和门洞。想与烟台山串游，可查台江一侧通往闽江南岸的步行路线。",
+          "source": "https://zh.wikipedia.org/wiki/上下杭"
+        }
+      ],
+      "season": "春秋适合沿河走，夏夜可以晚些出门。石桥附近有台阶，雨后留意湿滑。",
+      "food": [
+        {
+          "heading": "福州锅边糊",
+          "text": "米浆沿锅沿烫成薄片，和汤料一起下锅。点碗锅边配海蛎饼，能把软滑和酥脆都尝到。",
+          "source": "https://zh.wikipedia.org/wiki/鼎邊銼"
+        },
+        {
+          "heading": "台江肉燕和鱼丸",
+          "text": "想找一份热汤，可以从下杭路往老台江街巷走。燕皮和鱼丸各有弹性，适合分小份一起试。",
+          "source": "https://zh.wikipedia.org/wiki/肉燕"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "上下杭",
+          "url": "https://zh.wikipedia.org/wiki/上下杭"
+        }
+      ],
+      "notes": [
+        {
+          "title": "福建闽南｜3城打卡指南 ✨",
+          "author": "作者未核实",
+          "likes": null,
+          "source": "https://www.xiaohongshu.com/explore/690c51bb000000000302d46d",
+          "noteId": "690c51bb000000000302d46d",
+          "takeaway": "公开预览建议把上下杭的桥和河面放在夜间散步途中，沿水看街灯与旧建筑。",
+          "evidence": "preview"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/fuzhou-shangxiahang-bf186524d35b.webp",
+          "caption": "上下杭历史街区全景",
+          "author": "Orangee",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E4%B8%8B%E6%9D%AD_%E5%85%A8%E6%99%AF%E5%9B%BE-2025.jpg"
+        },
+        {
+          "src": "./media/fuzhou-shangxiahang-f7618cbc394f.webp",
+          "caption": "上下杭历史街区的拱形街门",
+          "author": "Cyclohexane233",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20181004_%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yantai-hill",
+      "name": "烟台山",
+      "district": "仓山区",
+      "kind": "district",
+      "coords": [
+        119.3109,
+        26.04814
+      ],
+      "score": "4.8",
+      "summary": "闽江南岸的坡地街区，沿着洋房、领事馆旧址和公园月宫门读近代通商史。",
+      "history": [
+        {
+          "heading": "烽火台所在的江南小丘",
+          "text": "烟台山古称藤山，名称与山顶曾设烟台有关。它位于闽江南岸的南台岛北端，隔江与中心城区相望。公园今日仍保留和古烟台相关的地名与构筑物，可借山顶视野理解它的地形。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        },
+        {
+          "heading": "开埠之后山坡变成近代建筑区",
+          "text": "五口通商后，福州的对外贸易在闽江两岸发展。领事馆、教堂、医院和学校先后在烟台山一带落脚，红砖、石墙、拱窗和坡顶在同一条起伏道路上出现。旧建筑经修缮后，有的成为公共展陈，有的仍从街道外观赏。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "元末",
+          "text": "据相关记述，在藤山高处设烽火台。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        },
+        {
+          "date": "19世纪中叶后",
+          "text": "福州开埠，多国领事馆及教会机构在山坡聚集。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        },
+        {
+          "date": "1964年",
+          "text": "烟台山公园建成开放。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        },
+        {
+          "date": "2010年代",
+          "text": "街区多处历史建筑陆续修缮。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看上坡再找旧建筑",
+          "text": "从仓前路沿可步行的小街入山，留意不同高度的挡墙、屋顶和窗框。驻足看门牌时给台阶留出通道，有围栏的建筑从外侧看。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        },
+        {
+          "heading": "到公园月宫门收束路线",
+          "text": "坡顶公园适合歇脚。若还想看江面，把海关建筑、石墙和闽江放在一条由高到低的步行线上。",
+          "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        }
+      ],
+      "season": "秋冬适合走坡巷。夏季把上坡安排在早晚，雷雨后可先走低处沿江步道。",
+      "food": [
+        {
+          "heading": "仓前路粉干",
+          "text": "下坡到临江街区找粉干或小汤，福州一带粉干可配肉片和咸香的糟菜。",
+          "source": "https://zh.wikipedia.org/wiki/閩菜"
+        },
+        {
+          "heading": "闽味芋泥",
+          "text": "把蒸熟的芋头压到细滑后加糖油调味，常见是暖食。逛完坡地可与同伴分着吃。",
+          "source": "https://zh.wikipedia.org/wiki/芋泥"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "烟台山",
+          "url": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "福建闽南｜3城打卡指南 ✨",
+          "author": "作者未核实",
+          "likes": null,
+          "source": "https://www.xiaohongshu.com/explore/690c51bb000000000302d46d",
+          "noteId": "690c51bb000000000302d46d",
+          "takeaway": "公开预览把老洋房与咖啡店作为同一段烟台山步行的看点。想少走坡路可先选一条上山支巷。",
+          "evidence": "preview"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/fuzhou-yantai-hill-08a1278e45f4.webp",
+          "caption": "烟台山公园月宫门",
+          "author": "Yejianfei",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E5%B8%82%E7%83%9F%E5%8F%B0%E5%B1%B1%E5%85%AC%E5%9B%AD%E6%9C%88%E5%AE%AB%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/fuzhou-yantai-hill-ff3e7faf5338.webp",
+          "caption": "烟台山公园的古烟台",
+          "author": "Yejianfei",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E7%85%99%E8%87%BA%E5%B1%B1%E5%85%AC%E5%9C%92%E5%8F%A4%E7%85%99%E8%87%BA.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gushan-yongquan",
+      "name": "鼓山涌泉寺",
+      "district": "晋安区",
+      "kind": "heritage",
+      "coords": [
+        119.3908389,
+        26.05775
+      ],
+      "score": "4.8",
+      "summary": "鼓山半山的古寺，山门前成对陶塔，殿堂依坡抬升，周围还有摩崖文字。",
+      "history": [
+        {
+          "heading": "从唐末佛寺到明清寺院",
+          "text": "鼓山涌泉寺源于唐代，五代时有神晏主持重修，后来取得现在的寺名。明代一度衰落，十七世纪后僧团逐步恢复，现存殿堂主要保留明清以来的布局。顺坡逐级登高，比平地寺院更易看到屋檐与山势的关系。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        },
+        {
+          "heading": "陶塔和经版留下工艺记录",
+          "text": "山门外两座千佛陶塔建于北宋，由陶制构件分层叠筑。寺中从事刻经和印经，留存明清至近代雕版，显示一座山寺如何承担佛教文本的制作与流通。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "783年",
+          "text": "唐代创建早期寺院。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        },
+        {
+          "date": "908年",
+          "text": "神晏主持重修。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        },
+        {
+          "date": "1082年",
+          "text": "两座千佛陶塔落成。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        },
+        {
+          "date": "1699年",
+          "text": "清康熙赐额。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "选好上山方式",
+          "text": "先确认鼓山登山道、景区接驳或缆车当日运营情况。体力充足再选绕行，主要看寺院则给山门前陶塔、大殿和放生池留时间。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        },
+        {
+          "heading": "读摩崖石刻时留意分岔",
+          "text": "寺院及山路的进出是两套动线，离开主院前认好返程路标。遇到湿滑陡阶就减少支路，不在落差边缘找机位。",
+          "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        }
+      ],
+      "season": "深秋到初春凉意适合登山。夏日午后易热，雷雨、强风或低能见度时以公告为准。",
+      "food": [
+        {
+          "heading": "山脚的锅边和小菜",
+          "text": "福州本地薄米片汤适合作登山前后的简餐，海味和咸菜配料可按口味。",
+          "source": "https://zh.wikipedia.org/wiki/鼎邊銼"
+        },
+        {
+          "heading": "回城试鱼丸",
+          "text": "寺中饮食以现场供应为准，想吃鱼丸可留到下山。福州的包心鱼丸常见鱼肉外层裹猪肉馅。",
+          "source": "https://zh.wikipedia.org/wiki/福州魚丸"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "涌泉寺",
+          "url": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/fuzhou-gushan-yongquan-5107c399a7e2.webp",
+          "caption": "鼓山上的涌泉寺建筑",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B6%8C%E6%B3%89%E5%AF%BA_-_Yongquan_Temple_-_2014.07_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/fuzhou-gushan-yongquan-aa8167024a07.webp",
+          "caption": "涌泉寺内的石刻与院落",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuzhou_Yongquan_Si_2019.03.12_14-13-38.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xichan-temple",
+      "name": "西禅寺",
+      "district": "鼓楼区",
+      "kind": "heritage",
+      "coords": [
+        119.2712111,
+        26.0748611
+      ],
+      "score": "4.6",
+      "summary": "怡山脚下的唐代古寺，沿殿堂中轴看寺院布局，再到荔枝树与水边找旧碑。",
+      "history": [
+        {
+          "heading": "从怡山修道处到佛寺",
+          "text": "西禅寺旧址相传是王霸修道的地方，唐咸通年间改作佛寺，历经清禅、延寿、长庆等寺名。天王殿、大雄宝殿、法堂等逐段排开，现存塔碑、古井和放生池碑记录多期建设。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        },
+        {
+          "heading": "寺院网络延伸到南洋",
+          "text": "古寺也和东南亚多处寺院保持联系，包括新加坡双林寺。在华人迁徙的背景下，僧侣到海外参管寺院，回看怡山时，可以把它放在福州与南洋往来的长线上。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "867年",
+          "text": "唐代兴建佛寺。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        },
+        {
+          "date": "五代长兴年间",
+          "text": "闽国奏请赐额长庆寺。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        },
+        {
+          "date": "近现代",
+          "text": "与新加坡、马来西亚及越南等地下院延续僧侣往来。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从天王殿向里找中轴",
+          "text": "走过山门后留意院落之间的高差与两侧配殿。看到寺内宝塔时可退至广场边观察塔的层级。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        },
+        {
+          "heading": "把湖边和古井放进一段环线",
+          "text": "沿开放步道绕放生池，观察荔枝树、旧碑和水景。礼佛活动时给香客留出路线。",
+          "source": "https://zh.wikipedia.org/wiki/西禅寺"
+        }
+      ],
+      "season": "秋春光线柔和，荔枝树在初夏可见果季景象。遇雨留意水边和门前石阶。",
+      "food": [
+        {
+          "heading": "大学城方向的荔枝肉",
+          "text": "福州荔枝肉因肉片改刀油炸后形似荔枝而得名，酸甜酱汁和米饭相宜。",
+          "source": "https://zh.wikipedia.org/wiki/荔枝肉"
+        },
+        {
+          "heading": "街边福州拌面",
+          "text": "从寺院到工业路周边可找花生酱香的福州拌面，搭一碗扁肉汤作简餐。",
+          "source": "https://zh.wikipedia.org/wiki/閩菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西禅寺",
+          "url": "https://zh.wikipedia.org/wiki/西禅寺"
+        }
+      ],
+      "notes": [
+        {
+          "title": "福州 你有点东西！3天2夜漫游全攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "source": "https://www.xiaohongshu.com/explore/68e662150000000005012199",
+          "noteId": "68e662150000000005012199",
+          "takeaway": "公开预览把西禅寺安排为闹市中安静的一站，建议留意寺院里的老荔枝树。",
+          "evidence": "preview"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/fuzhou-xichan-temple-97d5d68f3087.webp",
+          "caption": "怡山西禅寺建筑群",
+          "author": "JULIANISME",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuzhou_Xichan_Temple.jpg"
+        },
+        {
+          "src": "./media/fuzhou-xichan-temple-133d8909e6b9.webp",
+          "caption": "福州西禅寺的院落",
+          "author": "Jack Parkinson Pics",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sa-sieng-se.jpg"
+        }
+      ]
+    },
+    {
+      "id": "fuzhou-west-lake",
+      "name": "福州西湖公园",
+      "district": "鼓楼区",
+      "kind": "nature",
+      "coords": [
+        119.28351,
+        26.09731
+      ],
+      "score": "4.7",
+      "summary": "一座从灌溉水系演变来的城市湖园。沿柳堤看小岛、亭桥和榕荫在水面的层次。",
+      "history": [
+        {
+          "heading": "先有灌溉湖，再有园林",
+          "text": "西晋严高在福州任职时主持开凿，早期主要服务农田灌溉。五代闽国疏浚湖面，并在周边营建宫苑。南宋和清代继续整治扩建，逐渐形成可游览的湖心空间。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        },
+        {
+          "heading": "从堤桥串起一座城市公园",
+          "text": "民国时期辟为公园后，湖上的多个小岛由桥梁与堤岸联系。今天柳堤、开化屿和湖边亭廊各有视角，走过去能辨认有些空间在水面之外再借一段岛岸作前景。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "282年",
+          "text": "西晋晋安太守严高开湖，服务农田灌溉。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        },
+        {
+          "date": "五代十国",
+          "text": "闽王疏浚西湖，湖周陆续建置宫苑。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        },
+        {
+          "date": "1914年",
+          "text": "西湖辟为公园。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿柳堤先走一小段",
+          "text": "从湖边选步道通向开化屿，别急着走整圈。赏水可换多个角度，停在能同时看见近树、中桥、远山的位置。",
+          "source": "https://zh.wikipedia.org/wiki/福州西湖"
+        },
+        {
+          "heading": "想看文物另给博物院时间",
+          "text": "西湖和福建博物院邻近，日光好时先保留湖岸，坏天气也可查博物院当天展览和预约。两边入口可分开确认。",
+          "source": "https://zh.wikipedia.org/wiki/福建博物院"
+        }
+      ],
+      "season": "春天柳色和秋后晴日都适合散步。梅雨季注意堤边湿滑，水岸起风时可缩短湖边停留。",
+      "food": [
+        {
+          "heading": "湖边鱼丸汤",
+          "text": "晨逛后补一小碗热汤，加葱或胡椒可按店里选择。",
+          "source": "https://zh.wikipedia.org/wiki/福州魚丸"
+        },
+        {
+          "heading": "湖滨路福州线面",
+          "text": "想坐下来吃些清淡的，可找本地线面配清汤。长细面条较易吸收汤味。",
+          "source": "https://zh.wikipedia.org/wiki/閩菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "福州西湖",
+          "url": "https://zh.wikipedia.org/wiki/福州西湖"
+        },
+        {
+          "label": "福建博物院",
+          "url": "https://zh.wikipedia.org/wiki/福建博物院"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/fuzhou-fuzhou-west-lake-24b878433194.webp",
+          "caption": "晴日远望福州西湖",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:West_Lake_in_Fuzhou_(20160118102906).jpg"
+        },
+        {
+          "src": "./media/fuzhou-fuzhou-west-lake-0e2e4fab77ac.webp",
+          "caption": "福州西湖公园临水亭廊",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lin-zexu-memorial",
+      "name": "林则徐纪念馆",
+      "district": "鼓楼区",
+      "kind": "museum",
+      "coords": [
+        119.29242,
+        26.08148
+      ],
+      "score": "4.7",
+      "summary": "在澳门路走进清末林文忠公祠，从院落的纪念功能看到林则徐更长的仕宦生涯。",
+      "history": [
+        {
+          "heading": "一座祠堂如何成为纪念馆",
+          "text": "光绪末年建林文忠公祠纪念林则徐，原祠在澳门路一侧。屏门、庭院与祠堂形成内外有序的空间，今天作为纪念馆使用，新增文物和文献展陈，建筑本身也是可读的纪念物。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        },
+        {
+          "heading": "从译书、海防到禁烟",
+          "text": "禁烟和虎门销烟是他生涯中知名的一环。理解同时期的外国情报编译、海防调查及之后的谪戍经历，可以把人生放进十九世纪贸易、战争和清廷决策大背景。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1839年",
+          "text": "林则徐在广东主持虎门销烟。",
+          "source": "https://zh.wikipedia.org/wiki/虎门销烟"
+        },
+        {
+          "date": "1905年",
+          "text": "福州澳门路林文忠公祠始建。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        },
+        {
+          "date": "2013年",
+          "text": "林文忠公祠列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进馆前先读屏门和轴线",
+          "text": "在澳门路找到场馆入口，先观察院落怎样布置，再看展览如何利用空间叙述人物。入馆条件和展厅开放以场馆公告为准。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        },
+        {
+          "heading": "挑主线看文献",
+          "text": "想完整理解人物，可顺仕宦、禁烟、谪戍几个阶段对照展签。出门北上衔接三坊七巷，比较纪念建筑和日常居住的布局。",
+          "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        }
+      ],
+      "season": "不少展陈在室内，雨天也可安排。假日注意预约、安检和末次入馆时间。",
+      "food": [
+        {
+          "heading": "澳门路周边的肉燕汤",
+          "text": "从纪念馆出来往老街找一碗清汤肉燕，和鱼丸汤相比，可以细尝燕皮透薄的口感。",
+          "source": "https://zh.wikipedia.org/wiki/肉燕"
+        },
+        {
+          "heading": "南街茶歇试茉莉花茶",
+          "text": "福州茉莉花茶以鲜花窨茶，常见清香。若刚吃过甜点，用无糖茶更能尝出香气。",
+          "source": "https://zh.wikipedia.org/wiki/茉莉花茶"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "林则徐纪念馆",
+          "url": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+        },
+        {
+          "label": "林则徐",
+          "url": "https://zh.wikipedia.org/wiki/林则徐"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/fuzhou-lin-zexu-memorial-0b79662c1c90.webp",
+          "caption": "林文忠公祠屏门",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%9E%97%E6%96%87%E5%BF%A0%E5%85%AC%E7%A5%A0%E5%B1%8F%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/fuzhou-lin-zexu-memorial-b31b03564487.webp",
+          "caption": "林则徐纪念馆东门",
+          "author": "JULIANISME",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:East_Gate_of_Lin_Zexu_Memorial_Hall_20230825.jpg"
+        }
+      ]
+    },
+    {
+      "id": "zhenhai-tower",
+      "name": "屏山镇海楼",
+      "district": "鼓楼区",
+      "kind": "landmark",
+      "coords": [
+        119.29194,
+        26.10694
+      ],
+      "score": "4.6",
+      "summary": "登屏山望福州城，在楼前找七星缸，看用于比照城门的明代样楼如何恢复。",
+      "history": [
+        {
+          "heading": "北城制高点上的样楼",
+          "text": "明代修福州府城时，在屏山顶先建一座城楼作为各门楼样本，所以有样楼之称。山高可望城与江口，后来也常称镇海楼。拾级靠近高台可看出古城利用北侧坡地建立高点的思路。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "heading": "多次毁建留下的新旧断面",
+          "text": "楼历史上多次重修，二十世纪被拆，今日外观为二十一世纪重建。楼前七星缸按北斗布置，旧缸有两口保存于楼下，其余是重建时恢复的布局。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1371年",
+          "text": "明代修筑福州府城，屏山样楼开建。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "date": "1795年",
+          "text": "清乾隆末重修镇海楼。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "date": "2009年",
+          "text": "重建后的楼向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "date": "2019年",
+          "text": "整修后再次开放。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从屏山公园步行上楼",
+          "text": "沿开放路径上坡，比从城里远望更容易看清楼体和台基，抵达后可沿广场外围找旧城方向。景观能见度受天气影响。",
+          "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "heading": "绕到侧面辨认七星缸",
+          "text": "从不同角度看缸口和星形排布。若把步行路线延伸到华林寺，可对照当代复建的楼和保存较早的木构大殿。",
+          "source": "https://zh.wikipedia.org/wiki/华林寺大殿"
+        }
+      ],
+      "season": "秋冬晴朗日看城景较好，强风或雷雨来临前优先下山。山区步道入夜依开放时段。",
+      "food": [
+        {
+          "heading": "鼓屏路的热腾锅边",
+          "text": "下山后往鼓屏路找热食，锅边与酥香海蛎饼适合搭配。",
+          "source": "https://zh.wikipedia.org/wiki/鼎邊銼"
+        },
+        {
+          "heading": "福州茉莉花茶配糕点",
+          "text": "山下坐一会可找无糖茉莉花茶，配小块花生糕或绿豆糕。",
+          "source": "https://zh.wikipedia.org/wiki/茉莉花茶"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "镇海楼",
+          "url": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+        },
+        {
+          "label": "华林寺大殿",
+          "url": "https://zh.wikipedia.org/wiki/华林寺大殿"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/fuzhou-zhenhai-tower-7078882e5576.webp",
+          "caption": "屏山镇海楼正面与高台",
+          "author": "GnuDoyng",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhenhai_tower_front.JPG"
+        },
+        {
+          "src": "./media/fuzhou-zhenhai-tower-1ded965f7670.webp",
+          "caption": "星形排列的七星缸",
+          "author": "GnuDoyng",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhenhai_seven-star_jars.JPG"
+        }
+      ]
+    }
+  ]
+}

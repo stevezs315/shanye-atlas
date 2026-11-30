@@ -1,0 +1,1023 @@
+{
+  "id": "guiyang",
+  "name": "贵阳",
+  "english": "Guiyang",
+  "theme": "黔山翠色与南明河青",
+  "subtitle": "从南明河畔的旧楼走到花溪河谷",
+  "intro": "甲秀楼、文昌阁和阳明祠串起贵阳老城的桥、东门和讲学记忆，黔灵山可转入城市里的林间步道。观山湖区的贵州省博物馆适合留出安静时间看展，花溪方向则分为河畔公园、天河潭和青岩古镇三个不同停留点。",
+  "places": [
+    {
+      "id": "jiaxiu-tower",
+      "name": "甲秀楼",
+      "district": "南明区·南明河",
+      "kind": "landmark",
+      "score": "4.8",
+      "summary": "先隔河看鳌矶石、浮玉桥与楼阁，再走近看桥头和楼内题刻。",
+      "coords": [
+        106.716,
+        26.57491
+      ],
+      "history": [
+        {
+          "heading": "河中鳌矶撑起文人楼阁",
+          "text": "明代贵州巡抚江东之在南明河鳌矶石一带筑堤搭桥、建楼，取科甲挺秀之意。楼并非孤立摆在河上。站在岸边能看到石矶、浮玉桥、楼基和对岸之间的高低，明白题名如何和可见的地形结合。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "heading": "屡毁重建后的黔中文教记忆",
+          "text": "早期楼阁曾毁于火灾，重修一度称来凤阁。清代恢复甲秀楼旧名，今天可见的楼主要为清末重建。楼内题联和石木刻保存了当地士人如何用地名、山川和旧事描述贵阳。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1597年",
+          "text": "明万历年间始建甲秀楼。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "date": "1621年",
+          "text": "楼毁于火，重建后曾称来凤阁。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "date": "1909年",
+          "text": "清宣统元年重建现存建筑。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "date": "2006年",
+          "text": "与文昌阁一道列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿两岸各选一个角度",
+          "text": "先从南明河岸看整个楼、桥和水面，再走浮玉桥到楼前。桥正面最适合看屋檐层次，岸边更容易拍到完整倒影。",
+          "source": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "heading": "站在桥头辨认翠微园",
+          "text": "走到南岸留意桥头牌坊和翠微园的入口。想看题联或楼内细部，按当天开放规则进入，晚间即使仅看外观也能读出楼桥关系。",
+          "source": "https://www.cdeto.gov.hk/file/pdf/guidegysc2.pdf"
+        }
+      ],
+      "food": [
+        {
+          "heading": "老城吃肠旺面",
+          "text": "转去市中心的老街可找肠旺面。肥肠、血旺与脆哨口感不同，第一次吃可先问辣度，让红油少放一些。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "坐下来包一盘丝娃娃",
+          "text": "用薄面皮卷蔬菜丝，再加一点酸汤或蘸水。离甲秀楼步行范围内想吃得轻些时，和同伴分着点更合适。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "甲秀楼",
+          "url": "https://zh.wikipedia.org/wiki/甲秀楼"
+        },
+        {
+          "label": "贵阳市",
+          "url": "https://zh.wikipedia.org/wiki/贵阳市"
+        }
+      ],
+      "notes": [
+        {
+          "title": "贵阳夜景暴走｜白宫 双子塔 甲秀楼一次打卡",
+          "author": "今天也没睡醒（不吃香菜版）",
+          "likes": 205,
+          "source": "https://www.rednote.com/zh/discovery/item/69db5fa9000000001f007433",
+          "noteId": "69db5fa9000000001f007433",
+          "evidence": "body",
+          "takeaway": "作者从对岸拍甲秀楼和浮玉桥，认为隔河视角更容易保留楼与江水的完整画面。拍完还安排了烙锅和冰浆。"
+        },
+        {
+          "title": "贵州碎片总结（4天3晚游玩攻略）",
+          "author": "犯困猫猫",
+          "likes": 3063,
+          "source": "https://www.rednote.com/zh/discovery/item/69e715fa000000001a024ede",
+          "noteId": "69e715fa000000001a024ede",
+          "evidence": "body",
+          "takeaway": "作者把甲秀楼安排在老城区用餐之后，当次游览只看了外观。看楼阁与南明河可留一个短停，有意入内时先核对现场开放。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Jiaxiu Lou",
+          "file": "Jiaxiu Pavilion, Guiyang.jpg",
+          "caption": "南明河畔的甲秀楼"
+        },
+        {
+          "article": "Jiaxiu Lou",
+          "file": "城南胜迹.jpg",
+          "caption": "甲秀楼桥头的城南胜迹牌坊"
+        },
+        {
+          "article": "Jiaxiu Lou",
+          "file": "Jiaxiu pavilion.jpg",
+          "caption": "甲秀楼近景"
+        },
+        {
+          "article": "Jiaxiu Lou",
+          "file": "Jiaxiu Pavilion 85335-Guiyang (42953844340).jpg",
+          "caption": "隔南明河望甲秀楼"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-jiaxiu-tower-1abc03389d4b.webp",
+          "caption": "南明河畔的甲秀楼",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jiaxiu_Pavilion,_Guiyang.jpg"
+        },
+        {
+          "src": "./media/guiyang-jiaxiu-tower-a94b18702d95.webp",
+          "caption": "甲秀楼桥头的城南胜迹牌坊",
+          "author": "維基小霸王",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%9F%8E%E5%8D%97%E8%83%9C%E8%BF%B9.jpg"
+        }
+      ],
+      "season": "春秋傍晚适合看天光由亮转暗。阴雨天仍能沿平岸看楼，湿滑石面和临水处慢行。"
+    },
+    {
+      "id": "qianling-mountain",
+      "name": "黔灵山公园·弘福寺",
+      "district": "云岩区·黔灵山",
+      "kind": "nature",
+      "score": "4.8",
+      "summary": "从城市街道转入森林，沿九曲径上弘福寺，也可以只走黔灵湖边的低位步道。",
+      "coords": [
+        106.69868,
+        26.59998
+      ],
+      "history": [
+        {
+          "heading": "清初寺院早于城市公园",
+          "text": "弘福寺在黔灵山山中，由僧人赤松在清康熙年间创建，后来获赐佛典，并在近代长期开展佛教教育。沿石径登山后，由树影进入寺门，容易看出建筑是顺山势布置的。",
+          "source": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        },
+        {
+          "heading": "林、湖和古寺如何变成公共空间",
+          "text": "黔灵山公园把山林、寺院与湖面纳入同一处城市公园。近城这一侧从人流密集的入口很快进入高差明显的坡地，沿路也能看到猕猴。野生动物生活的空间和游客步道重叠，观赏时保持距离。",
+          "source": "https://zh.wikipedia.org/wiki/黔灵山公园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1672年",
+          "text": "赤松创建弘福寺。",
+          "source": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        },
+        {
+          "date": "1739年",
+          "text": "清廷向弘福寺赐佛典。",
+          "source": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        },
+        {
+          "date": "1929年",
+          "text": "弘福寺开办贵州佛学院。",
+          "source": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        },
+        {
+          "date": "1983年",
+          "text": "弘福寺列为汉族地区全国重点佛教寺院。",
+          "source": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南门按体力选路线",
+          "text": "九曲径这一支向上通弘福寺，适合想看石阶和旧寺的人。若需要少爬坡，按开放指引去黔灵湖周边走一段，出园前核对最近大门。",
+          "source": "https://zh.wikipedia.org/wiki/黔灵山公园"
+        },
+        {
+          "heading": "观察猴群留出距离",
+          "text": "不要喂食、递东西或凑近。饮食与塑料袋提前收好，远处看动物在树冠、岩面与空地之间移动。",
+          "source": "https://zh.wikipedia.org/wiki/黔灵山公园"
+        }
+      ],
+      "food": [
+        {
+          "heading": "上山前吃一份脆哨粉或肠旺面",
+          "text": "在枣山路周边用小份早餐，把食物包装收进背包后再进园。脆哨是油炸得酥亮的肉丁，可点少量尝口感。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "下山再找豆腐圆子",
+          "text": "趁热尝油炸豆腐外壳与内里的差别，蘸水可另外放。计划继续去老城时，把餐饮留给市区路段。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "黔灵山公园",
+          "url": "https://zh.wikipedia.org/wiki/黔灵山公园"
+        },
+        {
+          "label": "Hongfu Temple (Guiyang)",
+          "url": "https://en.wikipedia.org/wiki/Hongfu_Temple_(Guiyang)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "贵阳3天2晚｜吃吃喝喝美食流水账💡",
+          "author": "Olive🍪",
+          "likes": 372,
+          "source": "https://www.rednote.com/zh/discovery/item/69de491b000000002102e8b9",
+          "noteId": "69de491b000000002102e8b9",
+          "evidence": "body",
+          "takeaway": "作者把黔灵山公园安排在离开贵阳前的早间，从市区乘地铁前往，游览前先吃早餐。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Qianling Mountain Park",
+          "file": "Hongfushi.jpg",
+          "caption": "黔灵山半腰的弘福寺"
+        },
+        {
+          "article": "Qianling Mountain Park",
+          "file": "黔灵山 南门.jpg",
+          "caption": "黔灵山公园南门"
+        },
+        {
+          "article": "Qianling Mountain Park",
+          "file": "Macaca mulatta in Qianling Mountain, Guiyang (2005-04-26).jpg",
+          "caption": "黔灵山林间的猕猴"
+        },
+        {
+          "article": "Qianling Mountain Park",
+          "file": "黔灵山.jpg",
+          "caption": "黔灵山林木与山势"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-qianling-mountain-0559dc7b6fa8.webp",
+          "caption": "黔灵山半腰的弘福寺",
+          "author": "Yhuo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hongfushi.jpg"
+        },
+        {
+          "src": "./media/guiyang-qianling-mountain-7ee73bac0ec1.webp",
+          "caption": "黔灵山公园南门",
+          "author": "維基小霸王",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%BB%94%E7%81%B5%E5%B1%B1_%E5%8D%97%E9%97%A8.jpg"
+        }
+      ],
+      "season": "春秋适合爬坡，盛夏可挑清晨看林影。潮湿天九曲径石阶滑，体力紧时留在低处。"
+    },
+    {
+      "id": "qingyan-ancient-town",
+      "name": "青岩古镇",
+      "district": "花溪区·青岩镇",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "从定广门与背街看石城，再通过古镇里的寺、宫和牌坊追读贵州南部商镇。",
+      "coords": [
+        106.68443,
+        26.33419
+      ],
+      "history": [
+        {
+          "heading": "由山口防御发展成商镇",
+          "text": "青岩位在贵阳南缘，明代初期已有军事设施，后演变为行政与贸易节点。依山砌筑的墙身、城门和狭窄石巷保留了防御式布局，围墙之内又聚集不同年代的生活和宗教建筑。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        },
+        {
+          "heading": "同一条街上为何有多种宗教建筑",
+          "text": "镇中有文昌阁、慈云寺、万寿宫和教堂等遗存，配合牌坊、古民居，能看到居民、商旅与信仰长期共处的空间。赵以炯故居等人文遗迹为建筑之间的行走补充个人生平线索。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1378年",
+          "text": "中文维基记载明洪武年间始建青岩军事要塞。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        },
+        {
+          "date": "1572年",
+          "text": "设青岩司。",
+          "source": "https://en.wikipedia.org/wiki/Qingyan"
+        },
+        {
+          "date": "2005年",
+          "text": "青岩古镇公布为第二批中国历史文化名镇。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        },
+        {
+          "date": "2017年",
+          "text": "青岩古镇获评国家5A级旅游景区。",
+          "source": "https://en.wikipedia.org/wiki/Qingyan"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从定广门进，先看石墙与背街",
+          "text": "从南门进后找能看到石城门和两侧城墙的位置；背街更适合慢走看石块纹路和窄巷弯折。雨天避免赶石阶。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        },
+        {
+          "heading": "在主街选择两处入内点",
+          "text": "想读当地文教选赵以炯相关旧址，偏爱宗教建筑则从慈云寺、万寿宫和教堂里择几处。各建筑开放和票务可能不同，到门口按当日说明。",
+          "source": "https://zh.wikipedia.org/wiki/青岩镇"
+        }
+      ],
+      "food": [
+        {
+          "heading": "尝青岩卤猪脚",
+          "text": "卤猪脚在当地也称状元蹄，适合几个人分一份，先问是否带辣椒蘸水。配一碗米饭或青菜可平衡咸香。",
+          "source": "https://www.gzsilian.com/"
+        },
+        {
+          "heading": "路边小食找豆腐圆子",
+          "text": "青岩一带的豆腐圆子外皮香脆。想一次尝两种小食时，只买小份再找软糯的糕粑稀饭。",
+          "source": "https://k.sina.cn/article_1732185293_673f0ccd00101cg16.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青岩镇",
+          "url": "https://zh.wikipedia.org/wiki/青岩镇"
+        },
+        {
+          "label": "Qingyan",
+          "url": "https://en.wikipedia.org/wiki/Qingyan"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Qingyan",
+          "file": "Qingyan Town.jpg",
+          "caption": "青岩古镇石砌城门"
+        },
+        {
+          "article": "Qingyan",
+          "file": "20231003 Ciyun Si, Qingyan.jpg",
+          "caption": "青岩古镇慈云寺"
+        },
+        {
+          "article": "Qingyan",
+          "file": "20231003 Wanshou Gong, Qingyan.jpg",
+          "caption": "青岩古镇万寿宫"
+        },
+        {
+          "article": "Qingyan",
+          "file": "Qingyan Ancient Town 86111-Guiyang (49046519018).jpg",
+          "caption": "青岩古镇街景"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-qingyan-ancient-town-535515102590.webp",
+          "caption": "青岩古镇慈云寺",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20231003_Ciyun_Si,_Qingyan.jpg"
+        },
+        {
+          "src": "./media/guiyang-qingyan-ancient-town-9d13f72f9c77.webp",
+          "caption": "青岩古镇的一处露天集市",
+          "author": "Harry Alverson",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Qingyan_Town.jpg"
+        }
+      ],
+      "season": "春秋在镇中走路舒适，清晨比午后容易看清狭窄背街。秋冬山区起风时带外套。"
+    },
+    {
+      "id": "huaxi-park",
+      "name": "花溪公园·百步桥",
+      "district": "花溪区·花溪河",
+      "kind": "nature",
+      "score": "4.6",
+      "summary": "在花溪河两岸走石蹬与树荫步道，再按体力延伸到下游十里河滩。",
+      "coords": [
+        106.66836,
+        26.43637
+      ],
+      "history": [
+        {
+          "heading": "贵阳南面的何处开始有了公园",
+          "text": "花溪区位于黔中分水地带，河流从公园里的山丘与石滩之间通过。清代已有地方士人在河边造园，民国时期又扩建亭、楼和桥，形成沿流水组织的公共园地。它和后来连在一起的大片下游湿地可以分开走。",
+          "source": "https://www.yuncunzhai.com/book/212461.jhtml"
+        },
+        {
+          "heading": "看石蹬、缓水与下游河滩",
+          "text": "百步桥一带的石蹬贴近水面，能观察河水如何越过低坝。沿岸走到较缓的一段后再看十里河滩，就能辨认园林段的桥、亭与下游平缓湿地之间的区别。现在花溪公园属于花溪国家城市湿地公园的一部分。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2023-08/07/c_910597.htm"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1787年",
+          "text": "清乾隆时，周家在花溪一带开始营造园地。",
+          "source": "https://www.yuncunzhai.com/book/212461.jhtml"
+        },
+        {
+          "date": "1939年",
+          "text": "贵州省政府批准扩建花溪风景区。",
+          "source": "https://www.yuncunzhai.com/book/212461.jhtml"
+        },
+        {
+          "date": "2014年",
+          "text": "包含花溪公园和十里河滩的花溪湿地公园成为国家4A级景区。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2023-08/07/c_910597.htm"
+        },
+        {
+          "date": "2023年",
+          "text": "贵阳轨道交通3号线花溪公园站开通。",
+          "source": "https://zh.wikipedia.org/wiki/花溪公园站_(贵阳市)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先绕百步桥看两岸的水",
+          "text": "花溪大道一侧进园，可沿开放步道找百步桥和坝上桥。水过石蹬或雨后太滑时，直接走常规跨河桥和岸路。",
+          "source": "https://www.yuncunzhai.com/book/212461.jhtml"
+        },
+        {
+          "heading": "有时间再延伸到十里河滩",
+          "text": "想走平缓的水岸就往下游看十里河滩。公园较紧凑，湿地线拉得长，若还计划去青岩应先确认回地铁或接驳点的距离。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2023-08/07/c_910597.htm"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在花溪镇上吃牛肉粉",
+          "text": "花溪牛肉粉的汤、米粉和牛肉可分开试味。酸莲花白、辣椒和花椒按自己口味加，逛公园之前吃一小碗即可。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "沿花溪大道找一份软糯小食",
+          "text": "想补充主食，可在镇里吃小碗糯米饭，脆哨、酸萝卜和辣椒按口味取用。吃完再走湿地段，沿途少停等餐。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "花溪区",
+          "url": "https://zh.wikipedia.org/wiki/花溪区"
+        },
+        {
+          "label": "花溪公园站（贵阳市）",
+          "url": "https://zh.wikipedia.org/wiki/花溪公园站_(贵阳市)"
+        },
+        {
+          "label": "花溪国家城市湿地公园",
+          "url": "https://english.guiyang.gov.cn/huaxi/2023-08/07/c_910597.htm"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Huaxi Park",
+          "file": "Huaxi-Far View of Banbianshan.jpg",
+          "caption": "花溪河边遥看半边山"
+        },
+        {
+          "article": "Huaxi Park",
+          "file": "花溪 - panoramio.jpg",
+          "caption": "花溪山水实景"
+        },
+        {
+          "article": "Huaxi Park",
+          "file": "Guiyang-huaxi-4.jpg",
+          "caption": "花溪地区的河岸风景"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-huaxi-park-5cb4229696ec.webp",
+          "caption": "在花溪河对岸远眺半边山",
+          "author": "Olemissius at English Wikipedia",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huaxi-Far_View_of_Banbianshan.jpg"
+        },
+        {
+          "src": "./media/guiyang-huaxi-park-df45c3f1f970.webp",
+          "caption": "花溪湿地公园下游十里河滩",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%81%E9%87%8C%E6%B2%B3%E6%BB%A9_-_Huaxi_Wetland_Park_-_2015.07_-_panoramio.jpg"
+        }
+      ],
+      "season": "春天和初夏适合慢走，秋季沿岸树色有变化。连日雨后亲水石蹬可能被漫过，留在高步道也能看到流水。"
+    },
+    {
+      "id": "guizhou-museum",
+      "name": "贵州省博物馆",
+      "district": "观山湖区·林城东路",
+      "kind": "museum",
+      "score": "4.8",
+      "summary": "用省博的民族历史、地方文物与古生物展陈，把山地和贵州人的生活方式放在一起读。",
+      "coords": [
+        106.63917,
+        26.65069
+      ],
+      "history": [
+        {
+          "heading": "从北京路旧馆走到观山湖新区",
+          "text": "贵州省博物馆在二十世纪五十年代建馆，旧馆位于云岩区北京路。随着藏品和公共展陈空间的需求变化，观山湖区林城东路建设新馆并于2017年开放。看地图前务必区分两个地址，图上指向现开放新馆。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        },
+        {
+          "heading": "从一件器物读一个山地社会",
+          "text": "综合馆陈列把贵州古生物、历史和民族文化放在不同单元中。可以先看化石对应的环境，再用不同地区的织物、服饰或器用展品对比工具和材料，避免把整个贵州的生活方法归为一种。展品如有轮换，仍可按当日陈列挑选对照。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1953年",
+          "text": "贵州省博物馆筹建。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        },
+        {
+          "date": "1958年",
+          "text": "北京路旧馆正式开馆。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        },
+        {
+          "date": "2010年",
+          "text": "观山湖区新馆开工。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        },
+        {
+          "date": "2017年",
+          "text": "林城东路的新馆开馆。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从馆方查当期展厅",
+          "text": "出发前看馆方开放和预约信息，按林城东路地址到馆。时间短可用一条主线挑展，想理解贵州近现代与民族文化时，给织物和器物留更多观察时间。",
+          "source": "https://ww.gzmuseum.com/"
+        },
+        {
+          "heading": "看展品的地名、用途和做法",
+          "text": "从服饰、器用或化石中选几个愿意停下来的例子，看清标签写的年代与产地，再联系展厅图示。不必把每一层走完。",
+          "source": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在观山湖吃一碗羊肉粉",
+          "text": "观山湖片区的米粉店可尝羊肉粉，喜欢清汤先少放辣。主食简单，便于把时间留给博物馆。",
+          "source": "https://k.sina.cn/article_1732185293_673f0ccd00101cg16.html"
+        },
+        {
+          "heading": "多个人一起吃酸汤火锅",
+          "text": "出馆后有时间坐下来，可选择贵州酸汤牛肉或酸汤鱼，先问锅底酸辣程度、餐份和配菜。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "贵州省博物馆",
+          "url": "https://zh.wikipedia.org/wiki/贵州省博物馆"
+        },
+        {
+          "label": "贵州省博物馆官网",
+          "url": "https://ww.gzmuseum.com/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "贵阳夜景暴走｜白宫 双子塔 甲秀楼一次打卡",
+          "author": "今天也没睡醒（不吃香菜版）",
+          "likes": 205,
+          "source": "https://www.rednote.com/zh/discovery/item/69db5fa9000000001f007433",
+          "noteId": "69db5fa9000000001f007433",
+          "evidence": "body",
+          "takeaway": "作者把贵州省博物馆放在白天，把花果园与甲秀楼留作晚间步行。跨区访问时可把看展和老城散步分在两个时段。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Guizhou Provincial Museum",
+          "file": "贵州省博物馆 远.jpg",
+          "caption": "观山湖区贵州省博物馆新馆远景"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-guizhou-museum-5ad0c9508c79.webp",
+          "caption": "观山湖区贵州省博物馆新馆远景",
+          "author": "維基小霸王",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86_%E8%BF%9C.jpg"
+        },
+        {
+          "src": "./media/guiyang-guizhou-museum-1bb4b53934b9.webp",
+          "caption": "贵州省博物馆馆藏铜车马",
+          "author": "Ycxr2007",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E5%B7%9E%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E9%93%9C%E8%BD%A6%E9%A9%AC-1.jpg"
+        }
+      ],
+      "season": "全年可规划室内参观。节假日可提前确认开放信息，周边室外步行时注意雨和日晒。"
+    },
+    {
+      "id": "yangming-shrine",
+      "name": "阳明祠·扶风山",
+      "district": "云岩区·扶风山",
+      "kind": "heritage",
+      "score": "4.5",
+      "summary": "到城东扶风山看纪念王阳明的祠堂、碑廊与线刻像，分清贵阳城内与修文龙场的旧址。",
+      "coords": [
+        106.72188,
+        26.58719
+      ],
+      "history": [
+        {
+          "heading": "从龙场讲学到贵阳立祠",
+          "text": "王守仁在正德初年被贬贵州龙场，留黔期间又到贵阳讲学。去世后，门生在贵阳请建纪念祠，最早地点在白云庵旧址，随后又有迁移。现址在扶风山南麓，与修文的阳明洞是不同地点。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        },
+        {
+          "heading": "为什么祠中留了许多碑刻",
+          "text": "清代扶风山祠宇经过倡修和重建。晚清修祠时，主持者选择王阳明墨本，请人按笔画轮廓上石再刻，因此一处祠堂也能当作碑刻档案看。碑文、线刻像和讲学展陈见证后人如何记忆阳明。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1506年",
+          "text": "王守仁被贬为龙场驿驿丞。",
+          "source": "https://en.wikipedia.org/wiki/Wang_Yangming"
+        },
+        {
+          "date": "1534年",
+          "text": "王守仁门生推动在旧白云庵建祠。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        },
+        {
+          "date": "1814年",
+          "text": "扶风山现址开始建祠，随后继续修建。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        },
+        {
+          "date": "2006年",
+          "text": "阳明祠与阳明洞同列全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿扶风山南麓看三个院落",
+          "text": "到城东后核对入口。山麓一带的阳明祠、扶风寺和尹道真祠各有朝向，先在开阔处辨明建筑关系，再进开放的祠堂和展室。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        },
+        {
+          "heading": "碑廊先看题和落款",
+          "text": "挑一两块能读清题名的碑看刻工、落款和年代。对王阳明行迹感兴趣，再读讲学相关内容，之后可顺路往老城文昌阁方向走。",
+          "source": "https://zh.wikipedia.org/wiki/阳明祠"
+        }
+      ],
+      "food": [
+        {
+          "heading": "往老城吃豆腐圆子",
+          "text": "从扶风山下来后可往文昌阁一带找豆腐圆子。趁热尝一口，再加少量酸辣蘸水看味道如何改变。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "和同伴分吃一份丝娃娃",
+          "text": "进老城找丝娃娃，挑几种蔬菜丝卷进薄皮，酸汤和辣椒分开按口味加。吃轻一点还能继续沿旧城东门步行。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "阳明祠",
+          "url": "https://zh.wikipedia.org/wiki/阳明祠"
+        },
+        {
+          "label": "Wang Yangming",
+          "url": "https://en.wikipedia.org/wiki/Wang_Yangming"
+        }
+      ],
+      "notes": [
+        {
+          "title": "贵阳48h吃喝记录！吃到嘴抽筋。。。",
+          "author": "一只榴莲",
+          "likes": 1401,
+          "source": "https://www.rednote.com/discovery/item/69ef177f00000000370362b2",
+          "noteId": "69ef177f00000000370362b2",
+          "evidence": "body",
+          "takeaway": "贵阳美食笔记列有豆腐圆子、素粉和酸笋火锅。逛完扶风山回老城，可选豆腐圆子或素粉作简餐。"
+        }
+      ],
+      "images": [
+        {
+          "article": "阳明洞和阳明祠",
+          "file": "阳明祠06121.jpg",
+          "caption": "贵阳扶风山上的阳明祠"
+        },
+        {
+          "article": "阳明洞和阳明祠",
+          "file": "王阳明像06128.jpg",
+          "caption": "阳明祠内王阳明像"
+        },
+        {
+          "article": "阳明洞和阳明祠",
+          "file": "忆昔阳明讲学堂06124.jpg",
+          "caption": "阳明祠展陈中的讲学主题"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-yangming-shrine-a42eb762dc62.webp",
+          "caption": "扶风山阳明祠的纪念堂",
+          "author": "Augustohai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%98%B3%E6%98%8E%E7%A5%A006121.jpg"
+        },
+        {
+          "src": "./media/guiyang-yangming-shrine-afb037be07e7.webp",
+          "caption": "阳明祠内的王阳明线刻像",
+          "author": "Augustohai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%8E%8B%E9%98%B3%E6%98%8E%E5%83%8F06128.jpg"
+        }
+      ],
+      "season": "春秋适合老城散步。雨天扶风山石阶易滑，遇展室闭馆也可保留外围步行选项。"
+    },
+    {
+      "id": "tianhetan",
+      "name": "天河潭",
+      "district": "花溪区·石板镇",
+      "kind": "nature",
+      "score": "4.6",
+      "summary": "同一片河谷中依次看瀑布、旱洞和地下河，体力有限时优先选地表线路。",
+      "coords": [
+        106.57377,
+        26.44073
+      ],
+      "history": [
+        {
+          "heading": "花溪西侧的地表水和地下水",
+          "text": "天河潭位于花溪区石板镇，属于分布有喀斯特岩体的贵阳近郊。水在地表顺着落差形成浅滩与瀑布，也可以进入岩层裂隙，形成暗河和溶洞。地面和地下景点都能看到水活动的结果。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        },
+        {
+          "heading": "看瀑布与过水洞是两种路线",
+          "text": "园区在1992年建立，游览包括河谷地表和洞穴内的不同方式。从卧龙滩一带看跌水时可观察水越过岩唇的形状，进水洞则主要看地下水如何贴住两侧岩壁。旱洞里适合对照碳酸钙沉积物。",
+          "source": "https://jw.english.guiyang.gov.cn/2025-02/28/c_1073843.htm"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地貌演化期",
+          "text": "水长期沿岩石裂隙溶蚀，形成地表河段和地下通道。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        },
+        {
+          "date": "1992年",
+          "text": "天河潭旅游区建立。",
+          "source": "https://jw.english.guiyang.gov.cn/2025-02/28/c_1073843.htm"
+        },
+        {
+          "date": "今日",
+          "text": "园区提供瀑布、旱洞和水洞的不同游览路线。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走地表水线",
+          "text": "从游客入口查开放区域，走卧龙滩等地表水线，观察不同高度的瀑布。体力有限可以绕水面短走一段再回。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        },
+        {
+          "heading": "加水洞前先问返程与洞内条件",
+          "text": "准备参观水洞或旱洞时，先确认开放和船段等候时间。洞内较凉，台阶湿滑，行走和乘船按园方提示。可由市区轨道交通S1线天河潭站再步行往景区。",
+          "source": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        }
+      ],
+      "food": [
+        {
+          "heading": "花溪方向吃牛肉粉",
+          "text": "入园前或出园后可往花溪镇区吃牛肉粉，先尝一口清汤，再选择是否加辣椒或酸菜。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "回城用酸汤配一份主食",
+          "text": "若同行多人，可回贵阳市区分吃贵州酸汤鱼。走洞或参加水上较久时，园内先安排水和简餐。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天河潭",
+          "url": "https://zh.wikipedia.org/wiki/天河潭"
+        },
+        {
+          "label": "台地和水洞导览",
+          "url": "https://english.guiyang.gov.cn/huaxi/2026-07/23/c_1199864.htm"
+        },
+        {
+          "label": "贵阳天河潭旅游度假区介绍",
+          "url": "https://jw.english.guiyang.gov.cn/2025-02/28/c_1073843.htm"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "天河潭",
+          "file": "美人凼瀑布 - Beauty Waterfall - 2015.07 - panoramio.jpg",
+          "caption": "天河潭的美人凼瀑布"
+        },
+        {
+          "article": "天河潭",
+          "file": "水洞入口 - Entrance to the Water Cave - 2015.07 - panoramio.jpg",
+          "caption": "天河潭水洞入口"
+        },
+        {
+          "article": "天河潭",
+          "file": "石蚌滩 - Shibang Cascade - 2015.07 - panoramio.jpg",
+          "caption": "天河潭石蚌滩水面"
+        },
+        {
+          "article": "天河潭",
+          "file": "旱洞入口 - Entrance to the Dry Cave - 2015.07 - panoramio.jpg",
+          "caption": "天河潭旱洞入口"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-tianhetan-5ca846aae79c.webp",
+          "caption": "天河潭的美人凼瀑布",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E4%BA%BA%E5%87%BC%E7%80%91%E5%B8%83_-_Beauty_Waterfall_-_2015.07_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/guiyang-tianhetan-e178c8b91c95.webp",
+          "caption": "天河潭水洞入口",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B0%B4%E6%B4%9E%E5%85%A5%E5%8F%A3_-_Entrance_to_the_Water_Cave_-_2015.07_-_panoramio.jpg"
+        }
+      ],
+      "season": "春夏更容易看到较充足的瀑布水量。强降雨可能改变洞穴或水上线路的开放。"
+    },
+    {
+      "id": "wenchang-pavilion",
+      "name": "文昌阁·老东门",
+      "district": "云岩区·文昌北路",
+      "kind": "heritage",
+      "score": "4.6",
+      "summary": "沿贵阳老东门残存城垣看三层九角阁，看看立面为何从不同角度各有形状。",
+      "coords": [
+        106.71528,
+        26.58222
+      ],
+      "history": [
+        {
+          "heading": "一座生在城门月城里的阁",
+          "text": "文昌阁建在武胜门，也就是老东门的月城内，属于明清贵阳城的门与阁体系。三层楼阁为不等边九角，位置与城垣和道路关系独特，顺墙走动比正对楼阁拍一张更能看到异形平面。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "heading": "多次改变用途后再开放",
+          "text": "清代文昌阁屡次重修，后来曾被当作驻军地、学校和民居的一部分。二十世纪八十年代维修时恢复楼阁、修碑廊，并集中呈现记录历次重修的石碑。它与甲秀楼共同列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1596年",
+          "text": "明万历年间在武胜门月城内兴建文昌阁。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "date": "1669年",
+          "text": "清初火毁后重修。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "date": "1988年",
+          "text": "二十世纪八十年代维修后，对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "date": "2006年",
+          "text": "与甲秀楼合列全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "绕老东门看阁的角度",
+          "text": "从文昌北路一侧走到广场，看阁楼檐角层层伸出。再到城墙侧辨认楼与墙的连接，若庭院开放可走到碑廊看修复碑记。",
+          "source": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "heading": "把老东门和南明河各留一个时段",
+          "text": "看完城墙再沿老街找民生路，可把甲秀楼河岸放到后半程。体力少时在文昌阁外看看城垣与楼即可，入内开放按现场。",
+          "source": "https://www.cdeto.gov.hk/file/pdf/guidegysc2.pdf"
+        }
+      ],
+      "food": [
+        {
+          "heading": "老东门下吃一小碗肠旺面",
+          "text": "附近老城街巷可尝肠旺面或素粉，前者可在下单时明确辣度，后者可以用酸菜和酥料调味。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        },
+        {
+          "heading": "逛到民生路再尝小食",
+          "text": "豆腐圆子、糯米饭都适合少量分食。豆腐圆子刚炸好时比较烫，稍放再蘸酸辣味。",
+          "source": "https://rst.guizhou.gov.cn/xwzx/gggs/202311/P020231124578879357053.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "贵阳文昌阁",
+          "url": "https://zh.wikipedia.org/wiki/贵阳文昌阁"
+        },
+        {
+          "label": "甲秀楼",
+          "url": "https://zh.wikipedia.org/wiki/甲秀楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "贵阳48h吃喝记录！吃到嘴抽筋。。。",
+          "author": "一只榴莲",
+          "likes": 1401,
+          "source": "https://www.rednote.com/discovery/item/69ef177f00000000370362b2",
+          "noteId": "69ef177f00000000370362b2",
+          "evidence": "body",
+          "takeaway": "作者在贵阳吃了豆腐圆子、老素粉和酸汤牛肉。沿文昌阁一带的老城街巷走完，可以按口味选小份粉面或坐下来吃酸汤。"
+        }
+      ],
+      "images": [
+        {
+          "article": "贵阳文昌阁",
+          "file": "贵阳文昌阁.jpg",
+          "caption": "贵阳文昌阁的三层楼阁"
+        },
+        {
+          "article": "贵阳文昌阁",
+          "file": "贵阳文昌阁北碑廊.jpg",
+          "caption": "文昌阁北碑廊"
+        },
+        {
+          "article": "贵阳文昌阁",
+          "file": "贵阳文昌阁南碑廊.jpg",
+          "caption": "文昌阁南碑廊"
+        },
+        {
+          "article": "贵阳文昌阁",
+          "file": "贵阳文昌阁模型.jpg",
+          "caption": "文昌阁九角攒尖建筑模型"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guiyang-wenchang-pavilion-0271f93dea7d.webp",
+          "caption": "贵阳文昌阁的三层楼阁",
+          "author": "Buernia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E9%98%B3%E6%96%87%E6%98%8C%E9%98%81.jpg"
+        },
+        {
+          "src": "./media/guiyang-wenchang-pavilion-ed11f3ec10f5.webp",
+          "caption": "文昌阁北碑廊",
+          "author": "Buernia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%B4%B5%E9%98%B3%E6%96%87%E6%98%8C%E9%98%81%E5%8C%97%E7%A2%91%E5%BB%8A.jpg"
+        }
+      ],
+      "season": "春秋早晚适合徒步。建筑外观受雨影响较小，城墙和石阶湿时走平路看阁。"
+    }
+  ]
+}

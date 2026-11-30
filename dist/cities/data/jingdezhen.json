@@ -1,0 +1,812 @@
+{
+  "id": "jingdezhen",
+  "name": "景德镇",
+  "english": "Jingdezhen",
+  "theme": "青花钴蓝与窑火砖红",
+  "subtitle": "沿着瓷土、窑炉和器物认识瓷都",
+  "intro": "在珠山看御窑和陶溪川，去昌江区看陶瓷馆与古窑，再把路线伸向浮梁的县衙、河谷和高岭矿区。八个点从瓷土产地到工业街区，能串出一条完整的制瓷线索。",
+  "places": [
+    {
+      "id": "imperial-kiln-museum",
+      "name": "御窑博物馆",
+      "district": "珠山区",
+      "kind": "museum",
+      "coords": [
+        117.20184,
+        29.29923
+      ],
+      "score": "4.9",
+      "summary": "在御窑厂遗址边看历代御用瓷和成组出土瓷片，再观察砖拱如何呼应旧窑。",
+      "history": [
+        {
+          "heading": "从浮梁瓷局到朝廷御窑",
+          "text": "元代设浮梁瓷局管理当地瓷业。明代在珠山兴办由朝廷管理的烧造机构，以固定的用器要求生产宫廷瓷器。清代有督陶官负责监造。出土瓷片除器色和纹样，还能告诉人们哪些器物未通过挑选、造型怎样被反复调整。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "明清御窑遗址旁的当代展馆",
+          "text": "如今御窑博物馆建在遗址相邻位置，低矮砖拱借窑体轮廓组织空间。看过窑址的地面遗迹再进展馆，可对照残片如何拼成一件器物，和完整藏品分别能提供什么证据。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1278年",
+          "text": "元朝设浮梁瓷局。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "明代",
+          "text": "御窑厂建立，面向宫廷烧造瓷器。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "清代",
+          "text": "由督陶官监造宫廷用瓷。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "21世纪",
+          "text": "御窑遗址考古和新博物馆展陈让出土器物、窑业空间得以一同参观。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看遗址，再用展签补全器物",
+          "text": "留时间给珠山脚下的窑址和博物馆。进展厅前可挑一种釉色，沿展柜对比不同时期器形、底足和纹样。预约入口与开放时间以博物馆当日公告为准。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        },
+        {
+          "heading": "建筑在明暗交界处也有看点",
+          "text": "从允许参观的步道观察连续砖拱及露天庭院。同行者若分开拍照，可约在展厅出口会合，避免在窄拱洞内停太久。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "season": "春秋适合先室外后进馆。夏季在露天砖面容易晒，先按预约时段安排行走。",
+      "food": [
+        {
+          "heading": "老城拌冷粉",
+          "text": "景德镇粗米粉常拌萝卜丁和辣椒等调料，口味做法随店家调整，可先询问辣度。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "老街饺子粑",
+          "text": "用米粉制的薄皮包菜馅，和北方小麦面饺子口感不同，清晨可留意珠山老街的小铺。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "景德镇市",
+          "url": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "label": "景德镇陶瓷",
+          "url": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        }
+      ],
+      "notes": [
+        {
+          "title": "三刷了…给没做景德镇攻略的姐妹真心提个醒",
+          "author": "一颗摇粒荣",
+          "likes": 1260,
+          "source": "https://www.rednote.com/zh/discovery/item/6a4ce19c000000000803f22a",
+          "noteId": "6a4ce19c000000000803f22a",
+          "takeaway": "作者建议下午进入陶阳里，先逛遗址，再等日落及暮色中的砖拱。热门时段建议另看御窑博物馆预约。",
+          "evidence": "body"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-imperial-kiln-museum-9b7a23f09be5.webp",
+          "caption": "御窑博物馆的砖拱展馆",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%99%AF%E5%BE%B7%E9%95%87%E5%BE%A1%E7%AA%91%E5%8D%9A%E7%89%A9%E9%A6%86_2.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-imperial-kiln-museum-44a204d3bce9.webp",
+          "caption": "御窑厂遗址一带的龙珠阁",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Longzhu_Pavilion.jpg"
+        }
+      ]
+    },
+    {
+      "id": "china-ceramics-museum",
+      "name": "景德镇中国陶瓷博物馆",
+      "district": "昌江区",
+      "kind": "museum",
+      "coords": [
+        117.17059,
+        29.29585
+      ],
+      "score": "4.8",
+      "summary": "把宋代青白瓷、元青花和明清彩瓷放进一条材料、造型与市场的长时间线。",
+      "history": [
+        {
+          "heading": "青白瓷带出一座瓷业城市",
+          "text": "宋代景德镇的青白瓷以薄胎和淡青釉见长，湖田窑等遗址让人能够将实物和烧造地对应起来。元代青花在釉下以钴料作画，常见大盘、大罐等器类，在国内和远销市场流通。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        },
+        {
+          "heading": "一条展线能看到宫廷与民用的分叉",
+          "text": "明清景德镇既有宫廷订制，也有数量众多的民间窑场和外销品。青花、斗彩、五彩、粉彩等工艺对应不同的装饰和烧成过程。陶瓷博物馆是对比地方制瓷历史和器用途的集中入口。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代",
+          "text": "青白瓷大量烧造，随水路进入远距离市场。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        },
+        {
+          "date": "元代",
+          "text": "釉下青花发展，景德镇出现重要的大型青花器物。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        },
+        {
+          "date": "明清",
+          "text": "御窑、民窑和外销相互并行，发展出多类彩瓷。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按年代走，再选一种釉色回看",
+          "text": "先用展陈梳理宋元明清，再选青白釉或釉下青花细看。可以隔着展柜观察口沿、底足和转折处的颜色，读器名之后再看断代证据。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        },
+        {
+          "heading": "用标牌区分常展与专题",
+          "text": "提前确认馆方入馆要求，从总览标牌判断当日能看的展厅。想专注器物，可优先看标有窑口、年代和出土信息的展品。",
+          "source": "https://en.wikipedia.org/wiki/Jingdezhen"
+        }
+      ],
+      "season": "室内馆适合高温或阵雨日。热门假期出发前核对预约和闭馆时间。",
+      "food": [
+        {
+          "heading": "迎宾大道方向的碱水粑",
+          "text": "米浆制成的粑切片后可加鸡蛋、蔬菜炒制，嚼起来比普通米粉紧实。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "粉店小碗热汤",
+          "text": "看展前可点一碗热粉或瓦罐汤，辣酱与浇头另问。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "景德镇市",
+          "url": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "label": "景德镇陶瓷",
+          "url": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+        }
+      ],
+      "notes": [
+        {
+          "title": "三刷了…给没做景德镇攻略的姐妹真心提个醒",
+          "author": "一颗摇粒荣",
+          "likes": 1260,
+          "source": "https://www.rednote.com/zh/discovery/item/6a4ce19c000000000803f22a",
+          "noteId": "6a4ce19c000000000803f22a",
+          "takeaway": "作者提示节假日中国陶瓷博物馆预约可能紧张，想先看网红无语佛可以到馆后按当天导览找展层。",
+          "evidence": "body"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-china-ceramics-museum-277a045e41b8.webp",
+          "caption": "景德镇中国陶瓷博物馆外观",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E9%99%B6%E7%93%B7%E5%8D%9A%E7%89%A9%E9%A6%86_1.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-china-ceramics-museum-5d70c92e76cd.webp",
+          "caption": "景德镇中国陶瓷博物馆内部",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Inside_Jingdezhen_China_Ceramics_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ancient-kilns-museum",
+      "name": "古窑民俗博览区",
+      "district": "昌江区",
+      "kind": "museum",
+      "coords": [
+        117.17889,
+        29.28611
+      ],
+      "score": "4.8",
+      "summary": "在昌江区看清代镇窑、传统制瓷工序和迁建民居，把一件成品倒推到工匠手上。",
+      "history": [
+        {
+          "heading": "清代镇窑与窑工的工作环境",
+          "text": "园区围绕较完整的清代镇窑建成，窑体的长度和高度帮助观者理解装窑、保温和火焰通行空间。附近的风火仙师庙纪念制瓷传说中的童宾，反映高温烧成在行业记忆中的重要性。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        },
+        {
+          "heading": "迁建民居把地方木石工艺放在一起",
+          "text": "园内明园、清园由多栋迁建建筑组成，从祠堂、旧宅到商铺都有。不同建筑的功能可从开间和院落深度辨认。明园后来列为全国重点文物保护单位，与镇窑共同体现地方技艺的延续。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明万历年间",
+          "text": "烧窑把桩师傅童宾进入地方行业传说。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        },
+        {
+          "date": "清代",
+          "text": "园区现存的镇窑及其相邻庙宇形成。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        },
+        {
+          "date": "2013年",
+          "text": "明园列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        },
+        {
+          "date": "2014年",
+          "text": "镇窑复烧仪式在园区举行。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从制坯顺着工序走到窑房",
+          "text": "如果当天有工艺演示，可看陶工如何在拉坯、修坯或施釉中分工，再到镇窑看装烧空间。演示项目和烧窑时间依当日安排。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        },
+        {
+          "heading": "留半小时给明园、清园",
+          "text": "看过作坊后转到民居区，识别祠堂和普通住宅的不同门面。木石建筑内部注意门槛，不越过工序演示的隔离线。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        }
+      ],
+      "season": "春秋适宜走动。雨天石阶光滑，室内窑屋和工艺点以园方当天开放为准。",
+      "food": [
+        {
+          "heading": "古窑路周边炒碱水粑",
+          "text": "离园后从沿街找本地点心，切片粑配青菜同炒时可请店家少放辣椒。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "米粉和汤并点",
+          "text": "天气凉时点热粉，想尝景德镇冷粉可搭一碗热汤，不必一次点太多。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "景德镇古窑民俗博览区",
+          "url": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-ancient-kilns-museum-6f2c72ec28f5.webp",
+          "caption": "古窑民俗博览区留存的镇窑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jingdezhen_Zhen_Yao_2014.06.14_16-16-48.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-ancient-kilns-museum-9841c750550d.webp",
+          "caption": "古窑民俗博览区明园",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jingdezhen_Ming_Yuan_2014.06.14_15-54-28.jpg"
+        }
+      ]
+    },
+    {
+      "id": "taoxichuan",
+      "name": "陶溪川文创街区",
+      "district": "珠山区",
+      "kind": "district",
+      "coords": [
+        117.23119,
+        29.29774
+      ],
+      "score": "4.8",
+      "summary": "走进原宇宙瓷厂的工业空间，看厂房和烟囱如何容纳今天的展演、工作室与市集。",
+      "history": [
+        {
+          "heading": "国营瓷厂的规模进入城市街景",
+          "text": "新中国成立后，景德镇制瓷从分散的手工工场逐步加入机械生产。后来的十大国营瓷厂分担多类产品，宇宙瓷厂是其一。园区的烟囱、厂房和较宽的工业动线，还能让人区别工厂生产与传统窑场。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "厂房被新的陶瓷从业者接着用",
+          "text": "原有工业遗存被改为文创街区后，一批陶艺工作室、展览和市集在厂房之间聚集。逛市集可以在看成品之外，向创作者了解器型、釉料和烧成选择，仍能把当代手艺和原来的厂址联系起来。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20世纪中叶以后",
+          "text": "景德镇国营瓷厂发展，宇宙瓷厂开始形成较大规模。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "20世纪下半叶",
+          "text": "机械生产和窑炉技术扩大了日用瓷生产能力。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "21世纪",
+          "text": "原宇宙瓷厂转为陶溪川文创街区。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿老厂房和烟囱辨认动线",
+          "text": "白天适合辨砖墙、屋架和不同厂房开间。去工作室时给店主留工作空间，询问后再拍摄作品。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        },
+        {
+          "heading": "按当天市集档期安排夜访",
+          "text": "喜欢淘手作可核对市集档期，先比几种相同用途的杯碗，再问是否可进洗碗机、能否邮寄与怎么买替换件。",
+          "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+        }
+      ],
+      "season": "白天适合看厂房表面，傍晚适合看灯与市集。想逛摊位，先核对当日运营安排。",
+      "food": [
+        {
+          "heading": "厂牌街区附近的炒粉",
+          "text": "晚上离开园区后可在新厂街区找赣味小餐，点单时明确辣度。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "heading": "小份米粑配茶",
+          "text": "市集停留时间长时，可先买一两只蒸粑配杯茶，留胃给正餐。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "景德镇市",
+          "url": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "notes": [
+        {
+          "title": "三刷了…给没做景德镇攻略的姐妹真心提个醒",
+          "author": "一颗摇粒荣",
+          "likes": 1260,
+          "source": "https://www.rednote.com/zh/discovery/item/6a4ce19c000000000803f22a",
+          "noteId": "6a4ce19c000000000803f22a",
+          "takeaway": "作者历次选在陶溪川一带住宿，将它用作往返市区车站、博物馆和其他景点的落脚点。",
+          "evidence": "body"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-taoxichuan-00e60284ca98.webp",
+          "caption": "陶溪川文化街区一景",
+          "author": "Simon Wade",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Taoxichuan_20241019.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-taoxichuan-d30d816e6490.webp",
+          "caption": "保留陶瓷工厂厂房的陶溪川园区",
+          "author": "Simon Wade",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Taoxichuan_factory_20241019.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yaoli-old-town",
+      "name": "瑶里古镇",
+      "district": "浮梁县",
+      "kind": "district",
+      "coords": [
+        117.57752,
+        29.5477
+      ],
+      "score": "4.8",
+      "summary": "沿瑶河看临水徽派民居，读懂山谷里早先为什么同时做瓷、运货与种茶。",
+      "history": [
+        {
+          "heading": "瑶河两岸的窑业与村镇",
+          "text": "瑶里也见旧名窑里，坐落在景德镇东北的山地河谷。旧时附近存在开矿、制瓷与运输，多类遗存分散在河谷与山间。产业逐渐外移后，临河街巷和民居保存了原来山地集镇的生活尺度。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "祠宅、茶园和水路共同塑造风景",
+          "text": "与皖南相接的地理位置，使这里的高墙黛瓦和宗祠样式带有徽州风貌。看一座古宅时，也可以看看门临水还是临街，附近是否有桥、台阶与入口，以理解房屋同运输及交易的关系。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明清",
+          "text": "瑶里窑业、商业与水运仍有联系，部分产业逐步迁向景德镇城区。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "date": "1937年后",
+          "text": "沿河旧村落留下瑶里整编等近现代事件的遗迹。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "date": "2005年",
+          "text": "瑶里列入中国历史文化名镇。",
+          "source": "https://zh.wikipedia.org/wiki/中国历史文化名镇"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走河两岸的一小段",
+          "text": "沿公共街面走向桥头，比较对岸临水老屋和街内住宅的门面。进收费展点前看现场项目，未经允许勿入仍有人住的院子。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "山区单点安排比跨点赶路轻松",
+          "text": "古镇与周边矿山、森林景区需另算交通，返程车时间先查。若只看建筑和水岸，慢走主要河段即可。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "season": "初春茶季和秋日较宜停留。山谷阵雨后注意河边湿滑与水位，夜间回程尽量提前确认。",
+      "food": [
+        {
+          "heading": "瑶里茶",
+          "text": "到古镇可先从当地绿茶入手，想买散茶先问产季和烘焙，再小量品尝。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "本地苦竹豆腐",
+          "text": "镇上有以苦竹加工制成的地方菜，口味和供应随季节和店家变化。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "瑶里镇",
+          "url": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "notes": [
+        {
+          "title": "三刷了…给没做景德镇攻略的姐妹真心提个醒",
+          "author": "一颗摇粒荣",
+          "likes": 1260,
+          "source": "https://www.rednote.com/zh/discovery/item/6a4ce19c000000000803f22a",
+          "noteId": "6a4ce19c000000000803f22a",
+          "takeaway": "作者把瑶里古村作为市区游览外的延伸选项，建议行程有余量再安排山区路线。",
+          "evidence": "body"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-yaoli-old-town-fe9b041feeb6.webp",
+          "caption": "瑶里村镇的民居和山地景观",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Yaoli_2018.01.01_08-27-56.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-yaoli-old-town-bed26be94ec4.webp",
+          "caption": "瑶里古镇的街巷建筑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Yaoli_2017.12.31_11-01-48.jpg"
+        }
+      ]
+    },
+    {
+      "id": "fuliang-yamen",
+      "name": "浮梁古县衙",
+      "district": "浮梁县",
+      "kind": "heritage",
+      "coords": [
+        117.24556,
+        29.37806
+      ],
+      "score": "4.6",
+      "summary": "用县衙门、正堂、二堂和内宅看清代县级政务如何安排，再走到附近的浮梁红塔。",
+      "history": [
+        {
+          "heading": "把县衙看成一条由公入私的轴",
+          "text": "现存浮梁古县衙建于清道光年间。进中门以后，衙院连接正堂，再向后的二堂和内宅逐渐转入日常办公及居住。门槛和庭院把公众等候、官员办公与家眷生活的界面分开。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        },
+        {
+          "heading": "老县城之外还有更早的标志物",
+          "text": "县衙附近的浮梁红塔又称大圣宝塔，是浮梁旧城内的另一时段遗存。两处步行可达，一边是清代地方治理建筑，一边是佛教砖塔，能给同一旧城读出两条时间线。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁红塔"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清道光年间",
+          "text": "建成现存格局的浮梁县衙。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        },
+        {
+          "date": "1987年",
+          "text": "古县衙列为江西省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        },
+        {
+          "date": "当代",
+          "text": "古县衙作为清代地方官署实例向访客介绍县级行政空间。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿中轴逐进看房间用途",
+          "text": "从中门进衙院，站在堂外先找衙署的正面结构，再到二堂和内宅。展陈中有时会复原案桌和用具，可对照建筑本身看。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        },
+        {
+          "heading": "到邻近红塔走一小圈",
+          "text": "出衙院再向大圣宝塔，比较红砖塔和院落建筑不同的尺度。登塔和出入限于现场开放部分。",
+          "source": "https://zh.wikipedia.org/wiki/浮梁红塔"
+        }
+      ],
+      "season": "秋季适合和红塔一起边走边看。梅雨天穿抓地的鞋，假期查票务及交通方式。",
+      "food": [
+        {
+          "heading": "古县城试浮梁茶",
+          "text": "在县城休息时可点本地茶，绿茶清香，红茶偏甜润，了解产地再买小包装。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "米粑配汤",
+          "text": "逛完可找街镇米粑或炒粉，酱辣按需加。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "浮梁古县衙",
+          "url": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+        },
+        {
+          "label": "浮梁红塔",
+          "url": "https://zh.wikipedia.org/wiki/浮梁红塔"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-fuliang-yamen-8471a026f6a6.webp",
+          "caption": "浮梁古县衙的正面门廊",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240212_Fuliang_Xian_Yamen_(100149).jpg"
+        },
+        {
+          "src": "./media/jingdezhen-fuliang-yamen-0d0d9c6960c0.webp",
+          "caption": "远望浮梁古城的广场与门楼",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Yamen_2014.06.14_17-59-48.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gaoling-kaolin-mine",
+      "name": "高岭古矿遗址",
+      "district": "浮梁县",
+      "kind": "heritage",
+      "coords": [
+        117.51647,
+        29.48639
+      ],
+      "score": "4.7",
+      "summary": "走进高岭乡山地矿业遗存，看瓷土开采如何与选料、淘洗和水运相连。",
+      "history": [
+        {
+          "heading": "白色瓷土从山里来",
+          "text": "高岭地名和矿物学里的高岭石、陶瓷原料高岭土相关。景德镇传统瓷胎会按产品需求配用瓷石与高岭土，高岭土的加入使胎体在高温烧成时较能保持器形。单看完成的杯盘，很难看出原料环节对烧造的影响。",
+          "source": "https://en.wikipedia.org/wiki/Kaolinite"
+        },
+        {
+          "heading": "旧矿区连接溪流和下游码头",
+          "text": "高岭山区保留了矿业及原料处理的线索，浮梁的窑业遗址、旧作坊和河运码头共同构成产业路径。把可见的矿区石迹和下游东埠码头对读，可以想象瓷土怎样由小批采挖进入有分工的运输。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋元以来",
+          "text": "景德镇逐渐成长为重要的制瓷基地，原料需求扩大。",
+          "source": "https://zh.wikipedia.org/wiki/景德镇市"
+        },
+        {
+          "date": "明清",
+          "text": "高岭原料与山地采淘、周边运输节段联系在一起。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+        },
+        {
+          "date": "近代",
+          "text": "高岭地名随矿物学术语 Kaolin 广为使用。",
+          "source": "https://en.wikipedia.org/wiki/Kaolinite"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在开放步道辨认矿地与下游方向",
+          "text": "选标明遗址的开放入口看岩地、矿业遗存与河谷高差，跟着解说牌理解各处工序。不进入封闭矿洞，远离陡坡边缘。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+        },
+        {
+          "heading": "到东埠接上运输线",
+          "text": "东埠在矿区西侧，可将两站连起来，先看原料地，再观察矿料怎样装成可搬运的货物。山区网约车供给不固定，返程预先约好。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+        }
+      ],
+      "season": "秋季干爽利于走碎石路，连续降雨后先查景区公告，避免进湿滑的山谷支路。",
+      "food": [
+        {
+          "heading": "浮梁山里绿茶",
+          "text": "爬坡前后可找村镇喝杯浮梁绿茶。买茶可问是否是当季产品。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "瑶里方向的家常菜",
+          "text": "若继续往瑶里方向前行，可以在镇上准备米饭、时蔬与本地豆制品。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "瑶里镇",
+          "url": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "label": "高岭石",
+          "url": "https://en.wikipedia.org/wiki/Kaolinite"
+        },
+        {
+          "label": "高岭矿遗址影像档案",
+          "url": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-gaoling-kaolin-mine-8e4b06b633cf.webp",
+          "caption": "浮梁高岭古矿遗址景观",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Gaoling_2018.01.01_10-18-49.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-gaoling-kaolin-mine-5b520049aa8b.webp",
+          "caption": "高岭古矿区的遗存",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Gaoling_2018.01.01_10-36-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dongbu-wharf",
+      "name": "东埠古码头",
+      "district": "浮梁县",
+      "kind": "heritage",
+      "coords": [
+        117.50763,
+        29.48709
+      ],
+      "score": "4.5",
+      "summary": "在河边找东埠古桥、石埠头和沿河老屋，理解瓷土由短程山路接上水运的关节。",
+      "history": [
+        {
+          "heading": "古埠头承接高岭的原料",
+          "text": "东埠在高岭矿区附近，旧时沿河交通为原料及商品出山提供了条件。村里的埠头、过河桥和贴河街面是三个不同的界面，由水到岸再到巷子，运货比把货物直接送进丘陵村路更有分工。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+        },
+        {
+          "heading": "同一河谷留下多种窑业遗迹",
+          "text": "瑶里所在河谷有矿山、作坊、古窑和商业码头等多类遗存。东埠适合专看运输端。与城区内精美的器物相比，桥、石阶、岸边街道让人注意到支撑器物生产的基础设施。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明清",
+          "text": "浮梁河谷的窑业与运输发展，形成矿地、作坊、码头联系。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "date": "近现代",
+          "text": "瓷业生产逐步向景德镇城区集中，河谷运输角色变化。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "date": "当代",
+          "text": "东埠的桥、老屋和水岸成为辨认乡村运输历史的实物线索。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿可通行河岸认埠头",
+          "text": "先站在村中安全位置看古桥和水岸高差，再循公共路面找旧石阶。涨水时避开埠头下层，不从私人门前抄近路。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+        },
+        {
+          "heading": "把东埠作为山路与水路的中间站",
+          "text": "可和附近高岭古矿连看，但与城区相隔较远。建议出发前确认去回交通，逛桥和临水街巷时留意住户通行。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+        }
+      ],
+      "season": "秋春水岸较适合驻足。雨中或强降雨后不要下石阶，视水位和开放情况走村内道路。",
+      "food": [
+        {
+          "heading": "山村清茶配米粑",
+          "text": "经过村镇时可问小店供应，米制茶点和浮梁绿茶适合补充途中需要。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "heading": "去瑶里吃苦竹豆腐",
+          "text": "如果东埠当天餐饮选择少，可到瑶里镇找当地豆制品和家常菜。",
+          "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "瑶里镇",
+          "url": "https://zh.wikipedia.org/wiki/瑶里镇"
+        },
+        {
+          "label": "东埠影像档案",
+          "url": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jingdezhen-dongbu-wharf-df3bb2e60b90.webp",
+          "caption": "东埠古码头与临水的村落",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Dongbu_2018.01.01_09-15-36.jpg"
+        },
+        {
+          "src": "./media/jingdezhen-dongbu-wharf-2586fe8e5ca7.webp",
+          "caption": "东埠古村临河石碑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Dongbu_2018.01.01_09-10-30.jpg"
+        }
+      ]
+    }
+  ]
+}

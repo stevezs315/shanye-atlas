@@ -1,0 +1,903 @@
+{
+  "id": "jinan",
+  "name": "济南",
+  "english": "Jinan",
+  "theme": "泉水青与湖岸柳影",
+  "subtitle": "从三股泉眼走到明湖岸边",
+  "intro": "在趵突泉看水从地下冒出，沿护城河一路听到黑虎泉的水声。大明湖把几处泉群的来水接到一起。老城之外，千佛山和灵岩寺留下山岩上的佛龛与古塔，经十路与洪家楼则各有一处适合慢看的建筑。",
+  "places": [
+    {
+      "name": "趵突泉",
+      "district": "历下区",
+      "kind": "nature",
+      "coords": [
+        117.0103,
+        36.66088
+      ],
+      "summary": "三股泉水从方池中涌起，观澜亭、李清照纪念堂和万竹园之间分布着一组泉眼。",
+      "season": "连日降水后泉势有时会更明显，喷涌受地下水位影响。想从容看池，优先选平日开园后的早段。",
+      "score": "4.9",
+      "id": "baotu-spring",
+      "history": [
+        {
+          "heading": "三股水来自南部石灰岩",
+          "text": "济南南部山地的雨水沿石灰岩裂隙下渗，再往低处汇集。地下水遇到不易透水的岩层折返，水压足够时，就从老城附近的孔隙涌出。趵突泉位于旧城西南角，是古泺水的源头。站在池边观察水柱高低，也是在看城市地下水的变化。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "heading": "从古泺水到观澜亭",
+          "text": "先秦文献已经记载泺水，宋代曾巩的《齐州二堂记》使用“趵突泉”一名。主泉四周逐渐形成看水的亭廊，后来的公园还把漱玉泉与万竹园等纳入游线。泉水在20世纪末一度长时间停喷，2003年恢复喷涌。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "先秦",
+          "text": "文献记载泺水，趵突泉所在泉群是它的源头。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "date": "北宋",
+          "text": "曾巩任齐州知州，留下使用“趵突泉”名称的文字。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "date": "1976年",
+          "text": "有水位记录以来，主泉第一次断流。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "date": "2003年9月",
+          "text": "趵突泉复涌。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先站在泉池东岸",
+          "text": "从东侧找到观澜亭、三股水和石碑同框的角度，再转到北岸看水柱与池底。游人密集时，北岸近水一侧停短一点，给通道留出空间。"
+        },
+        {
+          "heading": "到漱玉泉对比泉相",
+          "text": "李清照纪念堂旁的漱玉泉水面近而静。往西到万竹园看砖雕与院落，回来时沿池水的出水方向走，就能理解泉眼和护城河如何相连。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "共青团路把子肉",
+          "text": "沿北门出园去共青团路一带，可找把子肉配米饭。想吃得轻一点，可加一份卤豆腐或青菜，把卤汁只浇在半碗饭上。"
+        },
+        {
+          "heading": "泉城广场一带的油旋",
+          "text": "油旋是外圈起酥、内里有葱香的济南面点。附近若有现烙的摊档，配一碗热粥或甜沫适合做第二顿早点。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "趵突泉",
+          "url": "https://zh.wikipedia.org/wiki/%E8%B6%B5%E7%AA%81%E6%B3%89"
+        },
+        {
+          "label": "Baotu Spring",
+          "url": "https://en.wikipedia.org/wiki/Baotu_Spring"
+        }
+      ],
+      "images": [
+        {
+          "article": "趵突泉",
+          "file": "Baotu Spring, Jinan in Oct 2013.jpg",
+          "caption": "趵突泉的三股泉涌与池边建筑"
+        },
+        {
+          "article": "趵突泉",
+          "file": "Rinse Jade Spring.JPG",
+          "caption": "公园内的漱玉泉，池水与石岸"
+        }
+      ],
+      "notes": [
+        {
+          "title": "Chiikawa来了！济南保姆级旅游攻略🔥",
+          "author": "环游世界日记",
+          "likes": 2070,
+          "takeaway": "作者以济南泉水和冬景串起旅行体验，吃饭部分推荐把子肉、糖醋鲤鱼和咸口甜沫。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/697b69dc0000000022023d16"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jinan-baotu-spring-14b2ffe4c497.webp",
+          "caption": "趵突泉的三股泉涌与池边建筑",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Baotu_Spring,_Jinan_in_Oct_2013.jpg"
+        },
+        {
+          "src": "./media/jinan-baotu-spring-3453910deb80.webp",
+          "caption": "趵突泉 · 20230611 Dukang Quan",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230611_Dukang_Quan.jpg"
+        }
+      ]
+    },
+    {
+      "name": "大明湖",
+      "district": "历下区",
+      "kind": "nature",
+      "coords": [
+        117.0186,
+        36.6752
+      ],
+      "summary": "老城北面由泉水汇成的湖，南岸跨进街巷，北岸可以隔着水面看亭阁与城景。",
+      "season": "七八月适合看荷叶和荷花，春秋更适合沿岸散步。低角度夕光适合拍阔水面，进园先看天气和暮色时间。",
+      "score": "4.8",
+      "id": "daming-lake",
+      "history": [
+        {
+          "heading": "大明湖为什么靠泉养着",
+          "text": "趵突泉、五龙潭和黑虎泉等泉群与地表径流共同补给湖水，排出的水经北水门进入下游河道。水面稳定有多方面原因，湖底不易渗漏也是一项条件。沿湖读地图，会看到济南许多独立泉池其实在同一片水系中。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "heading": "历史上的岸线与亭阁",
+          "text": "《水经注》提到泺水流入大明湖。唐代时，这片水域也有莲子湖的称呼，元好问又在文字中使用“大明湖”。北宋曾巩曾在湖边修堤建亭，后来增建的祠堂与亭阁分布在不同岸段，历下亭还单独坐在湖中岛上。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "北魏",
+          "text": "郦道元《水经注》记载泺水与大明湖。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "date": "北宋",
+          "text": "曾巩在济南任职期间，主持湖岸修堤和亭桥建设。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "date": "1955年",
+          "text": "大明湖改建为公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "date": "2007–2009年",
+          "text": "公园扩建，湖岸游线连到东侧水面与护城河。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南门看城市怎么退到湖后",
+          "text": "南门进去先沿南岸停一停，看看垂柳遮住岸边建筑的层次。时间够可以往东去找超然楼和东岸开阔水面。若只想走一小段，从任一岸边出口折返也方便。"
+        },
+        {
+          "heading": "想看古建就改走北岸",
+          "text": "北极阁、铁公祠和汇波楼集中在北侧。遇雨可改成短距离看建筑，晴天则可沿湖岸找视野开阔的位置远看历下亭。登岛或乘船前看当天安排。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "南岸出来找鲁菜",
+          "text": "南门外接曲水亭街和芙蓉街一带。想坐下吃，可以找做糖醋鲤鱼、九转大肠的鲁菜馆，二人桌点一道主菜再配清淡小菜。"
+        },
+        {
+          "heading": "早点选甜沫和烧饼",
+          "text": "甜沫是咸味的小米面粥，常见花生、粉条等配料。想避开午间客流，可以把早点安排在老城街巷再去湖边。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大明湖",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E6%98%8E%E6%B9%96"
+        },
+        {
+          "label": "Daming Lake",
+          "url": "https://en.wikipedia.org/wiki/Daming_Lake"
+        }
+      ],
+      "images": [
+        {
+          "article": "大明湖",
+          "file": "Daming Lake.jpg",
+          "caption": "大明湖的湖面与绿树"
+        },
+        {
+          "article": "大明湖",
+          "file": "Lixia Pavillion, Daming Lake, Jinan in October 2019.jpg",
+          "caption": "湖中历下亭近景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "国内适合女生第一次solotrip的城市❷",
+          "author": "是谁在逃🛴",
+          "likes": 771,
+          "takeaway": "作者从曲水亭街沿小巷边的泉水慢走，再去大明湖岸边看柳影，适合一个人走走停停。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a5640080000000007021777"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/jinan-daming-lake-9465dc6cf265.webp",
+          "caption": "大明湖的湖面与绿树",
+          "author": "happy lydia",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Daming_Lake.jpg"
+        },
+        {
+          "src": "./media/jinan-daming-lake-65cba8d407f8.webp",
+          "caption": "大明湖 · Daminglake from west 2007",
+          "author": "Song Hongxiao",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Daminglake_from_west_2007.jpg"
+        }
+      ]
+    },
+    {
+      "name": "千佛山",
+      "district": "历下区",
+      "kind": "nature",
+      "coords": [
+        117.02972,
+        36.63639
+      ],
+      "summary": "登坡可以进入兴国禅寺与古佛龛，山脊朝北落向济南城区。",
+      "season": "春秋凉爽利于上山。看城景最好选能见度高的日子，夏天清晨爬坡更舒适。",
+      "score": "4.6",
+      "id": "thousand-buddha-mountain",
+      "history": [
+        {
+          "heading": "舜耕传说与佛教山场",
+          "text": "千佛山是泰山向北延伸的余脉，旧称历山、舜耕山，舜在山下耕作属于地方传说。隋代开皇年间修寺造像，佛像沿岩壁开龛。唐代寺院再修，改名兴国禅寺，古寺与岩壁造像成为识别山中历史的两条线索。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "heading": "从山门到齐烟九点",
+          "text": "山腰牌坊上的“齐烟九点”指向济南城北的远山。它借用了古诗中的远望意象，后来也指晴日能看到的几座孤山。今日沿路还能看到不同时期建设的亭阁和佛像，判断年代可从兴国禅寺一侧有说明牌的古崖龛开始。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "581–600年",
+          "text": "隋开皇年间依山开凿佛像，建立千佛寺。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "date": "627–649年",
+          "text": "唐贞观年间修葺寺院，改称兴国禅寺。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "date": "1959年",
+          "text": "千佛山作为公园向公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain"
+        },
+        {
+          "date": "2017年",
+          "text": "列入国家级风景名胜区。",
+          "source": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "把兴国禅寺当作第一个折返点",
+          "text": "从北侧入园后沿主步道上行，先到牌坊和兴国禅寺。看古龛时贴着步道走，别进入围护区。只想看造像的话，在这里折返，仍能完整看到山中最重要的一段。"
+        },
+        {
+          "heading": "晴空下去山脊读地形",
+          "text": "愿意继续爬的话，再往高处看城市平原和北面的丘陵。石阶有短而陡的路段，雨后走慢一些。返程可按体力选较缓一侧步道。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "山脚吃一碗面",
+          "text": "可到经十一路沿街找小店，锅面或面汤配一份青菜，适合下山以后当简餐。"
+        },
+        {
+          "heading": "舜耕路找济南家常菜",
+          "text": "想吃正餐，可往舜耕路一侧找鲁菜馆，试醋烹菜或爆炒腰花，下单前看份量和烹调口味。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "千佛山",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%83%E4%BD%9B%E5%B1%B1"
+        },
+        {
+          "label": "Thousand Buddha Mountain",
+          "url": "https://en.wikipedia.org/wiki/Thousand_Buddha_Mountain"
+        }
+      ],
+      "images": [
+        {
+          "article": "千佛山",
+          "file": "Qianfoshan buddha statues1.jpg",
+          "caption": "千佛山岩壁上的佛龛群"
+        },
+        {
+          "article": "千佛山",
+          "file": "Qianfoshan xingguochantemple.jpg",
+          "caption": "千佛山上的兴国禅寺"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-thousand-buddha-mountain-c707b5a5edfd.webp",
+          "caption": "千佛山岩壁上的佛龛群",
+          "author": "Rolf Müller (User:Rolfmueller)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Qianfoshan_buddha_statues1.jpg"
+        },
+        {
+          "src": "./media/jinan-thousand-buddha-mountain-153704554c0f.webp",
+          "caption": "千佛山 · Mountain of One Thousand Buddhas-20150520-RM-110702",
+          "author": "Ermell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mountain_of_One_Thousand_Buddhas-20150520-RM-110702.jpg"
+        }
+      ]
+    },
+    {
+      "name": "灵岩寺",
+      "district": "长清区",
+      "kind": "heritage",
+      "coords": [
+        116.97806,
+        36.36278
+      ],
+      "summary": "泰山西侧谷地里的古寺，千佛殿、辟支塔和塔林能连成一条看建筑与雕塑的徒步线。",
+      "season": "春秋走山谷合适，清晨有机会看到山雾。冬季石阶可能结冰，遇降雨先确认山路状况。",
+      "score": "4.8",
+      "id": "lingyan-temple",
+      "history": [
+        {
+          "heading": "谷地里的唐宋大寺",
+          "text": "灵岩寺有可追到前秦时期的建寺传统，北魏以后声名渐著，唐宋达到兴盛期。寺院选在泰山山脉西缘的一处山谷，地势起伏使各殿沿台阶展开。寺区仍有唐代石塔等遗存，后代也不断补建。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        },
+        {
+          "heading": "罗汉的手势与表情",
+          "text": "千佛殿保存一组接近真人尺度的泥塑罗汉，多被认为出自宋代。人物各自坐姿与衣褶不同，脸上的神情有的平静、有的专注。辟支塔属于宋代多层砖塔，塔下雕刻和山坡上形态各异的墓塔提供了另一组可对照的材料。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "4世纪",
+          "text": "灵岩寺的早期建寺传统追溯到前秦。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        },
+        {
+          "date": "唐代",
+          "text": "寺院兴盛，现存早期遗迹包括唐代石塔。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        },
+        {
+          "date": "11世纪",
+          "text": "辟支塔于北宋时期营建。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        },
+        {
+          "date": "宋代",
+          "text": "千佛殿内的泥塑艺术形成代表性的一组作品。",
+          "source": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在殿前看清中轴层次",
+          "text": "进寺先走到千佛殿附近，从台阶和院落看山势怎样把建筑抬高。若殿内开放，可缓慢观察几尊罗汉的坐姿和神情，摄影条件以现场规定为准。"
+        },
+        {
+          "heading": "用塔林对照辟支塔",
+          "text": "随后去看辟支塔的层叠塔檐，再沿步道到塔林辨认不同基座和塔顶。灵岩寺离济南老城较远，返程交通单独安排，避免把远郊段硬接在湖岸午后行程里。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "万德镇吃家常菜",
+          "text": "回到山下万德镇一带找家常馆，酸辣土豆丝、豆腐菜和时蔬点起来方便，和当地炖鸡一同分享即可。"
+        },
+        {
+          "heading": "回城再吃正餐",
+          "text": "公共交通返城时，若没有合适吃饭点，可以带充足饮水和便携点心，回到市区找鲁菜或烧饼。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Lingyan Temple (Jinan)",
+          "url": "https://en.wikipedia.org/wiki/Lingyan_Temple_(Jinan)"
+        }
+      ],
+      "images": [
+        {
+          "article": "灵岩寺 (济南市)",
+          "file": "Lingyan Si - Qian Fo Dian.jpg",
+          "caption": "灵岩寺千佛殿"
+        },
+        {
+          "article": "灵岩寺 (济南市)",
+          "file": "Stupas at Lingyan Si.jpg",
+          "caption": "灵岩寺历代石塔组成的塔林"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-lingyan-temple-e0259b0c55fb.webp",
+          "caption": "灵岩寺千佛殿",
+          "author": "M. Weitzel",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lingyan_Si_-_Qian_Fo_Dian.jpg"
+        },
+        {
+          "src": "./media/jinan-lingyan-temple-7d0a40e14f96.webp",
+          "caption": "灵岩寺 (济南市) · Jinan 2009 1491",
+          "author": "G41rn8",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jinan_2009_1491.jpg"
+        }
+      ]
+    },
+    {
+      "name": "山东博物馆",
+      "district": "历下区",
+      "kind": "museum",
+      "coords": [
+        117.09613,
+        36.65885
+      ],
+      "summary": "经十路上的省级综合博物馆，考古文物、碑刻与自然标本可分成不同主题看。",
+      "season": "雨天与冷天可以安排馆内参观。想细读说明，优先预约人少的平日上午场次。",
+      "score": "4.8",
+      "id": "shandong-museum",
+      "history": [
+        {
+          "heading": "广智院与两条藏品线",
+          "text": "馆史可追溯到20世纪初的广智院与地方金石保管机构。一条线收藏自然标本，另一条线保存考古和历史资料。1954年成立的山东省博物馆最初在不同馆址分别做自然与历史陈列，后来才逐步集中。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "从齐鲁考古看山东地区史",
+          "text": "从大汶口、龙山时期的陶器到商周青铜器，再到汉代画像石，可以循器物的用途和纹样读地方史。化石与自然陈列是另一系列。2010年开放的经十路新馆提供了更大的连贯陈列空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1904年",
+          "text": "广智院在济南扩建，逐渐成为自然藏品的一处来源。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1954年",
+          "text": "山东省博物馆正式成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1956年",
+          "text": "地志性基本陈列对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2010年",
+          "text": "经十路新馆开放，机构更名为山东博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先挑一条线进展厅",
+          "text": "想了解山东早期历史，可优先找基本陈列里的陶器、青铜器与画像石，挑同题材的两件比纹样。带小朋友也可以只做自然主题，先找化石展的位置。"
+        },
+        {
+          "heading": "预约时顺手确认展厅状态",
+          "text": "准备入馆前查看正式预约及展讯。书画受陈列和保护条件限制，想看具体一件时，先确认近期展品名单，别把馆藏目录当作在展清单。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "转到奥体片区吃饭",
+          "text": "看完可以在经十路东段或奥体片区解决简餐，面、饺子或轻量的套餐不必等太久。"
+        },
+        {
+          "heading": "正餐选胶东海鲜",
+          "text": "想尝山东海鲜，可找胶东菜馆点清蒸鱼或蛤蜊，确认海鲜时价和份量。安排行程时先把出馆时间和用餐地点标在地图上。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "山东博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E4%B8%9C%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "Shandong Museum",
+          "url": "https://en.wikipedia.org/wiki/Shandong_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "山东博物馆",
+          "file": "Shandong Museum Building.jpg",
+          "caption": "经十路山东博物馆现馆的外观"
+        },
+        {
+          "article": "山东博物馆",
+          "file": "Shandong Museum hall 20190707.jpg",
+          "caption": "山东博物馆公共大厅"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-shandong-museum-8a6013e64e49.webp",
+          "caption": "经十路山东博物馆现馆的外观",
+          "author": "Baomi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shandong_Museum_Building.jpg"
+        },
+        {
+          "src": "./media/jinan-shandong-museum-e09d7ca5e402.webp",
+          "caption": "山东博物馆 · 山東博物館展示恐龍之一",
+          "author": "Vitsuha",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E6%9D%B1%E5%8D%9A%E7%89%A9%E9%A4%A8%E5%B1%95%E7%A4%BA%E6%81%90%E9%BE%8D%E4%B9%8B%E4%B8%80.jpg"
+        }
+      ]
+    },
+    {
+      "name": "黑虎泉",
+      "district": "历下区",
+      "kind": "nature",
+      "coords": [
+        117.02722,
+        36.66217
+      ],
+      "summary": "护城河南岸的三个石虎头向方池吐水，隔河可看解放阁。",
+      "season": "丰水期水声通常更足，但以现场涌水为准。想拍石虎头，可选不贴近正午的时段，避免强反光。",
+      "score": "4.6",
+      "id": "black-tiger-spring",
+      "history": [
+        {
+          "heading": "古城下的虎声",
+          "text": "黑虎泉列在金代的《名泉碑》中，明清的泉水著录也有它。水由崖下洞穴涌出，历史解释常把它的名字与洞里暗色岩石、潮水撞击的声响相连。泉群沿南护城河展开，主泉是其中最容易辨认的一处。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        },
+        {
+          "heading": "石虎头把地下水引进城河",
+          "text": "明代崖上曾有黑虎庙，后来改造泉池时，用石雕虎头引水。1931年调整池面并形成三个吐水口，泉水汇入池子后流进护城河。1980年代整修环城公园，观泉的栏杆与亭台让游人可以沿河接近。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "金代",
+          "text": "《名泉碑》已著录黑虎泉。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        },
+        {
+          "date": "明嘉靖年间",
+          "text": "崖洞上方曾建黑虎庙。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        },
+        {
+          "date": "1931年",
+          "text": "泉池扩建，虎头喷水口增为三个。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        },
+        {
+          "date": "1985年",
+          "text": "环城公园整修时增设观泉空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "河两岸各留一个停点",
+          "text": "先在南岸看虎头和泉池，能听见水落的声音。再借附近桥梁到北岸，看泉池、石壁和河道的关系。解放阁在北侧，也是顺路判断方向的参照物。"
+        },
+        {
+          "heading": "顺护城河找其他小泉",
+          "text": "由泉池沿河慢走，留意石壁下以及不同高度的小泉。取水活动根据现场告示进行。湿滑河阶或局部围护地段直接绕开。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "宽厚里找酥脆面点",
+          "text": "过河往宽厚里一带，可找小份油旋、酥皮烧饼或现做馅饼，适合边走边补充体力。"
+        },
+        {
+          "heading": "泉城路附近吃主食",
+          "text": "如果从护城河向西散步，泉城路周边家常菜馆较多，把子肉、面或水饺都容易组合成一餐。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "黑虎泉",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%91%E8%99%8E%E6%B3%89"
+        },
+        {
+          "label": "Black Tiger Spring",
+          "url": "https://en.wikipedia.org/wiki/Black_Tiger_Spring"
+        }
+      ],
+      "images": [
+        {
+          "article": "黑虎泉",
+          "file": "Black Tiger Spring 20250301.jpg",
+          "caption": "黑虎泉的三个石虎头与泉池"
+        },
+        {
+          "article": "黑虎泉",
+          "file": "Back tiger spring 2008 09 15.jpg",
+          "caption": "早期影像中的黑虎泉和护城河"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-black-tiger-spring-b57f5b6dac6b.webp",
+          "caption": "黑虎泉的三个石虎头与泉池",
+          "author": "Steven Sun",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Black_Tiger_Spring_20250301.jpg"
+        },
+        {
+          "src": "./media/jinan-black-tiger-spring-d43cee2228bf.webp",
+          "caption": "早期影像中的黑虎泉和护城河",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Back_tiger_spring_2008_09_15.jpg"
+        }
+      ]
+    },
+    {
+      "name": "五龙潭",
+      "district": "天桥区",
+      "kind": "nature",
+      "coords": [
+        117.0086,
+        36.6651
+      ],
+      "summary": "濒临老城西门的一处深潭，主池周围有月牙泉、古温泉等大小泉眼。",
+      "season": "夏秋降水之后可留意月牙泉，干季更适合看清澈水色与岸边光影。节假日从较开阔的步道绕行。",
+      "score": "4.6",
+      "id": "five-dragon-pool",
+      "history": [
+        {
+          "heading": "比泉眼更深的一池水",
+          "text": "五龙潭又称龙居泉、灰湾泉，是济南最深的一处泉水，主池与多个小泉构成泉群。转一圈能见到同一片街区里同时有平静的潭面、水位高时才涌出的泉，以及经人工整修的池岸。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        },
+        {
+          "heading": "泉池之外还有老城遗址",
+          "text": "五龙潭靠近旧城西门，园林整修时将附近东流水街的一处历史建筑纳入园内。今天的名士阁是潭边较高的视点。泉眼的湿度与石岸、旧街网络的年代，可以在同一次步行中看到。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "旧城时期",
+          "text": "潭水位于济南旧城西门外，与周边泉眼汇成泉群。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        },
+        {
+          "date": "1923–1927年",
+          "text": "附近东流水街建筑曾是中共山东省委秘书处办公点。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        },
+        {
+          "date": "1985年",
+          "text": "公园整修调整园内边界与建筑范围。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        },
+        {
+          "date": "2019年",
+          "text": "五龙潭景区开始免费开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "看罢趵突泉再过街",
+          "text": "从趵突泉北侧绕到五龙潭，先到主池边辨认深浅和水色。若选择从名士阁附近看全景，沿岸台阶和树木的层次更清楚。"
+        },
+        {
+          "heading": "把月牙泉留作水位观察",
+          "text": "月牙泉所处位置较高，水位达到一定程度才会喷涌。即使没有喷水，也能看出假山出水口和低处潭面之间的落差。观水请站在游览线内。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "就近吃把子肉和配菜",
+          "text": "共青团路一带有做把子肉和米饭的小店，配海带或豆腐可分成一份简餐。"
+        },
+        {
+          "heading": "往老城找甜沫",
+          "text": "想吃早点可试搭一碗甜沫和酥脆油旋。点前问清甜沫是咸口，家人若偏好甜粥也方便另选。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "五龙潭 (济南)",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E9%BE%99%E6%BD%AD_(%E6%B5%8E%E5%8D%97)"
+        },
+        {
+          "label": "Five Dragon Pool",
+          "url": "https://en.wikipedia.org/wiki/Five_Dragon_Pool"
+        }
+      ],
+      "images": [
+        {
+          "article": "五龙潭 (济南)",
+          "file": "Five dragon pool 2008 09.jpg",
+          "caption": "五龙潭水面与岸边绿植"
+        },
+        {
+          "article": "五龙潭 (济南)",
+          "file": "Five dragon pool pavilion 2008 09.jpg",
+          "caption": "五龙潭水边的游览空间"
+        },
+        {
+          "article": "五龙潭 (济南)",
+          "file": "济南五龙潭公园——名士阁.jpg",
+          "caption": "五龙潭旁的名士阁"
+        },
+        {
+          "article": "五龙潭 (济南)",
+          "file": "Five Dragon Pool 20260109.jpg",
+          "caption": "冬季的五龙潭泉池"
+        },
+        {
+          "article": "五龙潭 (济南)",
+          "file": "Xianqing Pavilion and Xianqing Spring 20260422 01.jpg",
+          "caption": "五龙潭公园里的贤清泉与贤清亭"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-five-dragon-pool-ea386894b728.webp",
+          "caption": "五龙潭水面与岸边绿植",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Five_dragon_pool_2008_09.jpg"
+        },
+        {
+          "src": "./media/jinan-five-dragon-pool-4c5425518594.webp",
+          "caption": "五龙潭水边的游览空间",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Five_dragon_pool_pavilion_2008_09.jpg"
+        }
+      ]
+    },
+    {
+      "name": "洪家楼教堂",
+      "district": "历城区",
+      "kind": "heritage",
+      "coords": [
+        117.05955,
+        36.68578
+      ],
+      "summary": "山东大学洪家楼校区西侧的双塔石造主教座堂，立面保存了哥特复兴式的尖拱与尖塔。",
+      "season": "晴天傍晚适合从广场看石立面的层次。若安排室内参观，提前核对堂区开放与礼仪时间。",
+      "score": "4.4",
+      "id": "hongjialou-cathedral",
+      "history": [
+        {
+          "heading": "双塔如何在济南落地",
+          "text": "现存主教座堂在1901至1905年间兴建，1906年继续扩建。由方济会修士庞会襄设计，济南石匠卢立成带领当地工匠施工。拉丁十字形平面配石砌尖拱和高耸钟塔，部分屋瓦和细部又带有当地工匠做法。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        },
+        {
+          "heading": "从城郊教堂到街区中心",
+          "text": "早期教堂选址时，洪家楼还在老城以东。1966年座堂关闭，1985年恢复宗教活动，1992年获列为山东省文物保护单位。后来广场和临近的花园路商街发展起来，双塔至今仍是这一街区的高度参照。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1901年",
+          "text": "现存主教座堂开始兴建。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        },
+        {
+          "date": "1905–1906年",
+          "text": "教堂建成并继续扩建。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        },
+        {
+          "date": "1985年12月",
+          "text": "长期关闭后恢复宗教活动。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        },
+        {
+          "date": "1992年",
+          "text": "列入山东省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从广场取完整立面",
+          "text": "站在洪楼广场能完整看见左右钟塔、三道尖拱和中部立面。走近时留意入口上方细小的石雕，退开后再比对主塔和小尖塔怎样把视线引向上方。"
+        },
+        {
+          "heading": "把室内参观作为可选项",
+          "text": "教堂仍有宗教活动。若对公众开放，按现场入内规则安静参观。遇仪式或暂停开放，在广场和公共街道看外观即可。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "花园路的馅饼与热汤",
+          "text": "广场出到花园路可找小份馅饼或煎饺，配馄饨或热面汤，适合散步后简单吃一顿。"
+        },
+        {
+          "heading": "洪楼片区找鲁味家常菜",
+          "text": "沿花园路择近找家常菜馆，可试辣炒鸡块和应季蔬菜。想连同大学周边散步，可把用餐放在走完广场之后。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洪家楼耶稣圣心主教座堂",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%AA%E5%AE%B6%E6%A5%BC%E8%80%B6%E7%A8%A3%E5%9C%A3%E5%BF%83%E4%B8%BB%E6%95%99%E5%BA%A7%E5%A0%82"
+        },
+        {
+          "label": "Sacred Heart Cathedral (Jinan)",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Jinan)"
+        }
+      ],
+      "images": [
+        {
+          "article": "洪家楼耶稣圣心主教座堂",
+          "file": "Cathedral of the Sacred Heart, Jinan.jpg",
+          "caption": "洪家楼教堂双塔正立面"
+        },
+        {
+          "article": "洪家楼耶稣圣心主教座堂",
+          "file": "济南洪家楼耶稣圣心主教座堂内景 2016-07-16.jpg",
+          "caption": "洪家楼主教座堂内景"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/jinan-hongjialou-cathedral-7c90faad0415.webp",
+          "caption": "洪家楼教堂双塔正立面",
+          "author": "K.Y.K.Z.K.",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cathedral_of_the_Sacred_Heart,_Jinan.jpg"
+        },
+        {
+          "src": "./media/jinan-hongjialou-cathedral-926cae774de3.webp",
+          "caption": "洪家楼耶稣圣心主教座堂 · 濟南洪樓教堂",
+          "author": "Vitsuha",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%BF%9F%E5%8D%97%E6%B4%AA%E6%A8%93%E6%95%99%E5%A0%82.jpg"
+        }
+      ]
+    }
+  ]
+}

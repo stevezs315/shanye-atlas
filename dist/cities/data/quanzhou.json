@@ -1,0 +1,848 @@
+{
+  "id": "quanzhou",
+  "name": "泉州",
+  "english": "Quanzhou",
+  "theme": "燕尾脊红砖与刺桐海蓝",
+  "subtitle": "从古城门走向宋元海路",
+  "intro": "开元寺双塔是古城的辨认点。涂门街同时留下文庙和清真寺，南门天后宫对望古城门，城外还有古桥、山刻和老君像。沿陆路和河口走，能看到航海贸易怎样改变宗教和街巷。",
+  "places": [
+    {
+      "id": "kaiyuan-temple",
+      "name": "开元寺",
+      "district": "鲤城区",
+      "kind": "heritage",
+      "coords": [
+        118.581,
+        24.9168
+      ],
+      "score": "4.9",
+      "summary": "从西街拐入唐代始建的古寺，先读东西双塔，再在殿后找两根异域石柱。",
+      "history": [
+        {
+          "heading": "一座在旧城长大的寺院",
+          "text": "唐代创寺时传说以桑园捐地，早期曾称莲花寺。唐玄宗下诏各州建开元寺后，泉州这座寺院沿用了开元年号。今天走过山门、拜亭、大雄宝殿到戒坛，仍能看到中轴和两边院落的分工。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "heading": "远洋商都留在石头里的线索",
+          "text": "东西两座宋代石塔照木构楼阁的样子刻出斗栱和檐部。大雄宝殿后檐的两根柱子则带有印度教题材，重建时被纳入佛寺。把石塔、柱雕和闽南木比例放在一起看，能体会港城工匠面对的多种图像来源。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "686年",
+          "text": "唐代始建，早期寺名在历次整修中变更。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "date": "738年",
+          "text": "依唐玄宗诏令改称开元寺。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "date": "13世纪",
+          "text": "两座塔先后改建为现存的八角五层石塔。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "date": "1637年",
+          "text": "明末重建大雄宝殿，确立今天所见殿堂的主要格局。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先站在院中央认两塔",
+          "text": "山门进来先看大殿和双塔的位置，再沿一座塔绕行，从塔基、龛像到檐角逐层观察。拍塔时从院子退开比仰拍更容易看清体量。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "heading": "殿后看柱子，再回西街",
+          "text": "走到大雄宝殿后檐可找印度教题材石柱。遇到礼佛活动给通行让位，庙里看完后由西街走向钟楼，可以用双塔重新辨认方向。",
+          "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        }
+      ],
+      "season": "春秋较宜步行。夏天宜把室外看塔放在早晨，节日西街人流增加，进寺依现场开放入口。",
+      "food": [
+        {
+          "heading": "西街面线糊",
+          "text": "细面线煮进汤中，常搭油条，也可选大肠或醋肉。先尝小碗，和甜口小吃搭着吃。",
+          "source": "https://zh.wikipedia.org/wiki/麵線糊"
+        },
+        {
+          "heading": "花生汤配油条",
+          "text": "逛完寺院可在西街支巷找花生汤。花生炖到软糯，点少糖或配一截油条都合适。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "泉州开元寺",
+          "url": "https://zh.wikipedia.org/wiki/泉州开元寺"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "26年第一站泉州📍3天2夜懒人攻略(人均800",
+          "author": "sw.",
+          "likes": null,
+          "source": "https://www.rednote.com/en/discovery/item/6973ac140000000022008e50",
+          "noteId": "6973ac140000000022008e50",
+          "takeaway": "作者把开元寺、西街和钟楼放在同一段步行路线里，再从西街找可回望双塔的天台。天台开放情况可向店家核对。",
+          "evidence": "body",
+          "likesApprox": 15500
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/quanzhou-kaiyuan-temple-96ef63295b55.webp",
+          "caption": "开元寺大雄宝殿匾额与前檐",
+          "author": "Tom@HK",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Kaiyuan_Temple-the_Hall_of_Mahavira.jpg"
+        },
+        {
+          "src": "./media/quanzhou-kaiyuan-temple-16b9386388bc.webp",
+          "caption": "开元寺西塔仁寿塔",
+          "author": "Tyg728",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Renshou_Pagoda_of_Kaiyuan_Temple_(Quanzhou)_20170727.jpg"
+        }
+      ]
+    },
+    {
+      "id": "qingjing-mosque",
+      "name": "清净寺",
+      "district": "鲤城区",
+      "kind": "heritage",
+      "coords": [
+        118.587005,
+        24.905712
+      ],
+      "score": "4.8",
+      "summary": "涂门街的北宋清真寺，青石拱门、露天礼拜殿遗构与明善堂保存了不同阶段的营建证据。",
+      "history": [
+        {
+          "heading": "来自商人社群的清真寺",
+          "text": "清净寺于北宋时期始建，阿拉伯文铭文记录其后由与设拉子相关的商人翻修。寺址留在涂门街，石门楼的尖拱、上部宣礼空间和院内的碑刻让人看到海外商人在泉州长期生活的痕迹。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "heading": "从礼拜殿遗构看空间分工",
+          "text": "奉天坛仅余石墙、石柱等构件，仍可凭墙面和柱列想象屋顶覆盖时的礼拜空间。北侧明善堂原建于明代，现存建筑经清代重建，屋顶和立面与前部石构呈现出不同面貌。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1009年",
+          "text": "按现存记载始建。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "date": "1310年",
+          "text": "阿拉伯文铭文记有这一年商人出资翻修。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "date": "1407年",
+          "text": "明永乐敕谕写入碑刻，今可在门楼后侧墙上辨认。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "date": "2021年",
+          "text": "作为泉州系列遗产点列入世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从街对面看门楼再进院",
+          "text": "在涂门街注意看两种颜色的石材和向内收缩的拱券。入内转到奉天坛，观察门楼与礼拜殿的方位变化。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "heading": "在碑刻前对照时间线",
+          "text": "祝圣亭里有重修记录，逛时可先看年号再辨不同文字。现仍为宗教场所，参观按现场着装和拍摄要求。",
+          "source": "https://zh.wikipedia.org/wiki/清净寺"
+        }
+      ],
+      "season": "秋季适合连逛涂门街。盛夏可安排在早段，前往时以宗教场所的参观公告为准。",
+      "food": [
+        {
+          "heading": "涂门街附近的咸饭",
+          "text": "尝一碗以米饭吸收菜肉香气的闽南咸饭，搭清汤更好分辨咸香。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        },
+        {
+          "heading": "中山中路润饼",
+          "text": "用薄皮卷包菜、豆干等馅料。街边可先询问是否加花生和海鲜，再按喜好选口味。",
+          "source": "https://zh.wikipedia.org/wiki/潤餅"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "清净寺",
+          "url": "https://zh.wikipedia.org/wiki/清净寺"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/quanzhou-qingjing-mosque-51893b4d190a.webp",
+          "caption": "涂门街上的清净寺石门楼",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230130_Qingjing_Mosque_01.jpg"
+        },
+        {
+          "src": "./media/quanzhou-qingjing-mosque-301f24430fe7.webp",
+          "caption": "清净寺院内的建筑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Qingjing_Si_20120229-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianhou-temple",
+      "name": "天后宫",
+      "district": "鲤城区",
+      "kind": "heritage",
+      "coords": [
+        118.58444,
+        24.89833
+      ],
+      "score": "4.7",
+      "summary": "南城妈祖庙，从照壁走到山门、正殿和寝殿，看港口信仰如何落在一进进院子里。",
+      "history": [
+        {
+          "heading": "从顺济庙到天后宫",
+          "text": "南宋在港口南城一带立顺济庙，供奉海上守护神妈祖。明代重修后称天妃宫，清代又随封号变化改称天后宫。邻近德济门，进出港城的商旅与渔民可在此祈求航程安全。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "heading": "以中轴串联闽南屋顶与院落",
+          "text": "山门、正殿、寝殿和梳妆楼相继排开，钟鼓楼和廊房分列两侧。寝殿和东廊留有明代建筑，正殿多见清代构件，山门近现代重修。看屋脊和檐下细部，可把今天的建筑群放回各次修缮中理解。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1196年",
+          "text": "顺济庙始建。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "date": "1415年",
+          "text": "重修后改称天妃宫。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "date": "1685年",
+          "text": "清代改称天后宫。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "date": "2021年",
+          "text": "随泉州系列遗产登入世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "去门外找正殿屋脊的轮廓",
+          "text": "先隔一段距离看山门和脊饰，再进院把注意力放在正殿石构件、屋檐与两侧廊房。香期现场以参拜动线为先。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "heading": "过广场接德济门",
+          "text": "出山门即可向南到德济门遗址。先看宫庙正面对着哪里，再从遗址读古城边界，连续理解两处空间的位置关系。",
+          "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        }
+      ],
+      "season": "秋冬从古城南门一带走路舒服。妈祖民俗活动期间可能限流，观礼按现场安排。",
+      "food": [
+        {
+          "heading": "天后路四果汤",
+          "text": "在南门附近找一碗清甜冰饮，石花膏、芋圆和水果按店里配料选。",
+          "source": "https://zh.wikipedia.org/wiki/四果汤"
+        },
+        {
+          "heading": "南门烧肉粽",
+          "text": "糯米裹肉和香菇等馅料，可以从小份吃起，按口味加甜辣酱。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "泉州天后宫",
+          "url": "https://zh.wikipedia.org/wiki/泉州天后宫"
+        },
+        {
+          "label": "妈祖",
+          "url": "https://zh.wikipedia.org/wiki/媽祖"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "26年第一站泉州📍3天2夜懒人攻略(人均800",
+          "author": "sw.",
+          "likes": null,
+          "source": "https://www.rednote.com/en/discovery/item/6973ac140000000022008e50",
+          "noteId": "6973ac140000000022008e50",
+          "takeaway": "作者建议按山门、戏台、正殿、寝殿和梳妆楼的次序走，逛完再从出口看邻近的德济门。",
+          "evidence": "body",
+          "likesApprox": 15500
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/quanzhou-tianhou-temple-12464f02f12f.webp",
+          "caption": "天后宫山门和闽南屋脊",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E5%B7%9E%E5%A4%A9%E5%90%8E%E5%AE%AB%E5%B1%B1%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/quanzhou-tianhou-temple-97c76a19b254.webp",
+          "caption": "天后宫正殿",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E5%B7%9E%E5%A4%A9%E5%90%8E%E5%AE%AB%E5%A4%A7%E6%AE%BF3.jpg"
+        }
+      ]
+    },
+    {
+      "id": "confucian-temple",
+      "name": "泉州府文庙",
+      "district": "鲤城区",
+      "kind": "heritage",
+      "coords": [
+        118.58556,
+        24.90889
+      ],
+      "score": "4.6",
+      "summary": "涂门街上的孔庙和府学，从泮池、盘龙石柱到明伦堂，读懂读书与祭礼的双线格局。",
+      "history": [
+        {
+          "heading": "旧城里的庙与学",
+          "text": "唐代前身位于衙城一带，北宋几经迁移后回到今址。南宋重建后形成东边府学、西边孔庙的安排。礼制与教学各用一条轴线，反映港城中官员和士人的活动空间。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "heading": "宋代格局中的明清构件",
+          "text": "今日大成殿经过清代大修，仍延续较早的结构特点，石雕盘龙柱和月台花卉纹值得慢看。明伦堂则为明代重建，穿过学池到堂前时，可看到教学空间的展开方式。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "982年",
+          "text": "北宋在庙旁设学。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "date": "1137年",
+          "text": "南宋重建，形成左学右庙格局。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "date": "1543年",
+          "text": "明代重建明伦堂。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "date": "1761年",
+          "text": "清代大修大成殿。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用两座池子找两条轴",
+          "text": "从大成门往里看泮池与大成殿，再转去明伦堂对应的学池，辨认祭孔与府学各自的主道。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "heading": "和清净寺一起读涂门街",
+          "text": "两处相隔不远。先在文庙看祭祀和教学，再走到清净寺对照建筑材料、入口高度和院落铺排。",
+          "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        }
+      ],
+      "season": "秋冬适合细看露天石雕。晴天上午光线较柔，节日广场有活动则按现场分流。",
+      "food": [
+        {
+          "heading": "涂门街的炸醋肉",
+          "text": "五花肉或瘦肉块经调味后挂粉炸制，酥脆带酸香。可作面线糊配料，也能单点少量。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        },
+        {
+          "heading": "中山路的石花膏",
+          "text": "以石花菜熬出清透凝胶，可加蜜水或和四果汤一起点，适合看完广场后歇脚。",
+          "source": "https://zh.wikipedia.org/wiki/四果汤"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "泉州府文庙",
+          "url": "https://zh.wikipedia.org/wiki/泉州府文庙"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "26年第一站泉州📍3天2夜懒人攻略(人均800",
+          "author": "sw.",
+          "likes": null,
+          "source": "https://www.rednote.com/en/discovery/item/6973ac140000000022008e50",
+          "noteId": "6973ac140000000022008e50",
+          "takeaway": "作者在美食清单中列出文庙路的水门阿琴姐石花膏，可以在文庙附近安排一站清甜小吃。",
+          "evidence": "body",
+          "likesApprox": 15500
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/quanzhou-confucian-temple-c55ca2edfd90.webp",
+          "caption": "泉州府文庙建筑群",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Confucian_Temple_018_2019-10.jpg"
+        },
+        {
+          "src": "./media/quanzhou-confucian-temple-e3aeddfdd08d.webp",
+          "caption": "从泮池及石桥望向泉州府文庙",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Wenmiao_20120229-04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "luoyang-bridge",
+      "name": "洛阳桥",
+      "district": "洛江区／惠安县",
+      "kind": "heritage",
+      "coords": [
+        118.67694,
+        24.95556
+      ],
+      "score": "4.8",
+      "summary": "踩着北宋跨海石桥走过河口，看迎水桥墩、长石梁与中洲石塔。",
+      "history": [
+        {
+          "heading": "从万安渡到跨海石桥",
+          "text": "河口风浪常影响古渡。北宋泉州地方出资修桥，蔡襄到任后参与筹资与施工。桥墩基础先铺石形成稳定基底，牡蛎附着帮助固结石料，潮汐又可用来把沉重的石梁运到桥墩。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "heading": "一座桥也是一条公共通道",
+          "text": "两岸之间以中洲为落脚点，桥上陆续设有石塔、凉亭和碑记。经过历代修葺，今天仍可从桥墩、扶栏与附属塔看出原有结构，跨河车辆则走另一座公路桥。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1053年",
+          "text": "开始营造跨海石桥。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "date": "1059年",
+          "text": "建成通行，蔡襄撰《万安桥记》。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "date": "1988年",
+          "text": "列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "date": "2021年",
+          "text": "组成泉州系列世界遗产的一处桥梁遗存。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "南岸先看蔡襄相关遗迹",
+          "text": "由洛江区一侧上桥可先读万安桥故事，再走到中洲看塔与亭。低潮时从岸上侧看容易辨认迎水尖和滩面。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "heading": "走到北岸回拍桥面",
+          "text": "回望长石梁与桥栏在水面上形成的线条。桥面无遮蔽，出发前看天气，水边不离开通行步道。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+        }
+      ],
+      "season": "秋冬通常较便于在开阔桥面久走。夏天错开正午，风雨大时缩短在桥上的停留。",
+      "food": [
+        {
+          "heading": "洛阳镇的海蛎煎",
+          "text": "在桥北或南岸街区找现煎小份，海蛎和番薯粉摊开后边缘较酥。",
+          "source": "https://zh.wikipedia.org/wiki/蚵仔煎"
+        },
+        {
+          "heading": "桥头小吃配汤",
+          "text": "步行前后可用一碗面线糊补充体力，先问海蛎、虾等配料再点。",
+          "source": "https://zh.wikipedia.org/wiki/麵線糊"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洛阳桥",
+          "url": "https://zh.wikipedia.org/wiki/洛阳桥"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/quanzhou-luoyang-bridge-c9665a84fae8.webp",
+          "caption": "洛阳桥横跨河口的石桥面",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Luoyang_Bridge%2C_Quanzhou_(20201001150149).jpg"
+        },
+        {
+          "src": "./media/quanzhou-luoyang-bridge-eac23e4875cc.webp",
+          "caption": "从洛阳桥北端沿石栏望向桥面",
+          "author": "Tyg728",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Luoyang_Bridge_North_side_20170727.jpg"
+        }
+      ]
+    },
+    {
+      "id": "laojun-rock",
+      "name": "清源山老君岩",
+      "district": "丰泽区",
+      "kind": "heritage",
+      "coords": [
+        118.60095,
+        24.94826
+      ],
+      "score": "4.8",
+      "summary": "清源山南麓的宋代老君石像。绕至侧面看天然巨石如何变成衣摆和背部。",
+      "history": [
+        {
+          "heading": "从岩块里雕出老君",
+          "text": "羽仙岩的老君像利用一整块天然花岗岩就地雕成。像高约五点六米，垂须的表情、盘腿姿态与厚重衣褶一起构成温和而安稳的形象。侧面更容易看出雕刻怎样顺应石料的体积。",
+          "source": "https://zh.wikipedia.org/wiki/清源山"
+        },
+        {
+          "heading": "一座山留下多种宗教遗迹",
+          "text": "清源山在宋元时期积累了造像、摩崖题刻和石构建筑，从南麓老君岩往山上走还可看到各代留字。老君像是泉州系列遗产的组成部分，给以港口贸易为主题的遗址群补上道教活动的线索。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代",
+          "text": "在清源山南麓凿成老君造像。",
+          "source": "https://zh.wikipedia.org/wiki/清源山"
+        },
+        {
+          "date": "2001年",
+          "text": "清源山石造像群列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/清源山"
+        },
+        {
+          "date": "2021年",
+          "text": "老君岩造像列入泉州系列世界遗产。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "把老君岩作为短线起点",
+          "text": "从清源山老君岩一侧入口进山，先绕看石像正面和侧面，再决定沿步道续行。只看造像、继续上山和车行上山是不同长度的安排。",
+          "source": "https://zh.wikipedia.org/wiki/清源山"
+        },
+        {
+          "heading": "上山前看回程与路况",
+          "text": "打算走多段石阶时，先看开放线路、返程出口和当天天气。石面雨后易滑，穿能抓地的鞋，拍照不要踏进围护区。",
+          "source": "https://zh.wikipedia.org/wiki/清源山"
+        }
+      ],
+      "season": "秋季空气干爽时宜走山路。夏季宜晨间上山，雨后优先选择低处开放步道。",
+      "food": [
+        {
+          "heading": "山脚的闽南米粉汤",
+          "text": "下山后找一口热汤和米粉，可加青菜或水丸，适合收山路。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        },
+        {
+          "heading": "泉州老茶铺泡乌龙",
+          "text": "山上路长，饮茶可移到山脚或回城。找店里用小杯试泡的铁观音，从清香入手。",
+          "source": "https://zh.wikipedia.org/wiki/鐵觀音"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "清源山",
+          "url": "https://zh.wikipedia.org/wiki/清源山"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/quanzhou-laojun-rock-bf1d831c0df7.webp",
+          "caption": "清源山老君造像的正面",
+          "author": "Tom@HK",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Statue_of_Lao_Tzu_in_Quanzhou.jpg"
+        },
+        {
+          "src": "./media/quanzhou-laojun-rock-6fc5afffc07e.webp",
+          "caption": "从近处看老君岩石雕",
+          "author": "Thanato",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Laozi_002.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jiuri-mountain",
+      "name": "九日山祈风石刻",
+      "district": "南安市",
+      "kind": "heritage",
+      "coords": [
+        118.52139,
+        24.95278
+      ],
+      "score": "4.6",
+      "summary": "三峰石壁间藏有宋代祈风记录，停在可辨年代的石刻前，想象商船如何依季风出入泉州。",
+      "history": [
+        {
+          "heading": "祈风是远洋航行的一环",
+          "text": "宋元海船利用季风安排航程，官方与相关人员到山下举行祈风祭祀。石刻留下参与官员和仪式时间，能把每次祝祷同港务管理、出海时节联系起来。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        },
+        {
+          "heading": "一座低山的碑刻档案",
+          "text": "九日山名字有登高北望、行九日而至等传说。西峰保留宋初石佛与题刻，后来不同年代的人仍在山石上题字。步道经过的断崖把多时段的痕迹保存在同一处。",
+          "source": "https://zh.wikipedia.org/wiki/九日山"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "965年",
+          "text": "按现存纪事，西峰镌造石佛为地方禳灾。",
+          "source": "https://zh.wikipedia.org/wiki/九日山"
+        },
+        {
+          "date": "南宋",
+          "text": "泉州祈风活动的记录陆续刻在山壁。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        },
+        {
+          "date": "2021年",
+          "text": "九日山祈风石刻成为泉州系列世界遗产组成部分。",
+          "source": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先读解说牌再找山壁",
+          "text": "先在入口认祈风祭祀与季风方向，再循开放栈道找石刻。侧光下看浅凿笔画更分明，勿触摸文字表面。",
+          "source": "https://zh.wikipedia.org/wiki/九日山"
+        },
+        {
+          "heading": "和泉州的桥渡遗存对照",
+          "text": "九日山在旧城之外，预留往返。走完山后若想串联海路主题，可另排洛阳桥，比较仪式记录与工程遗存。",
+          "source": "https://zh.wikipedia.org/wiki/九日山"
+        }
+      ],
+      "season": "晴朗秋日适合看石刻。雨季石面易滑，暑期错过午后高温再爬坡。",
+      "food": [
+        {
+          "heading": "丰州街边面线糊",
+          "text": "把早饭和上山接起来，面线糊可配现炸油条。",
+          "source": "https://zh.wikipedia.org/wiki/麵線糊"
+        },
+        {
+          "heading": "南安街镇小碗咸粥",
+          "text": "下山后在丰州找热粥，闽南咸粥常以米汤搭海味或肉末，口味会因店而异。",
+          "source": "https://zh.wikipedia.org/wiki/泉州市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "九日山",
+          "url": "https://zh.wikipedia.org/wiki/九日山"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/quanzhou-jiuri-mountain-955aec94270c.webp",
+          "caption": "九日山的石构遗迹与台阶",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Jiuri_Shan_20120301-17.jpg"
+        },
+        {
+          "src": "./media/quanzhou-jiuri-mountain-5f9f3cc2c580.webp",
+          "caption": "山脚广场与九日山",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Jiuri_Shan_20120301-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "deji-gate",
+      "name": "德济门遗址",
+      "district": "鲤城区",
+      "kind": "heritage",
+      "coords": [
+        118.58417,
+        24.89722
+      ],
+      "score": "4.5",
+      "summary": "在天后宫南侧俯看古城墙、瓮城和壕沟的基址，沿石线辨认古城通往码头的南门。",
+      "history": [
+        {
+          "heading": "海货由城南进出",
+          "text": "南宋修镇南门时，旧城商贸已向南发展，港口货物从这里进入城内。元代进一步向南扩城，城门改称德济门。它和临街天后宫一起说明贸易如何改变泉州城的南缘。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "heading": "露出的不是一座单独城门",
+          "text": "门楼在近现代损毁，考古发掘留下多期遗迹。内外壕沟、拱桥、城门和瓮城分属出入路线的不同层次，今天可在围护上方找到它们的残存石线。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1230年",
+          "text": "南宋始建镇南门。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "date": "1352年",
+          "text": "元代拓展翼城后改称德济门。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "date": "1948年",
+          "text": "城门楼毁于火灾。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "date": "2000年",
+          "text": "考古发掘揭露城墙与壕沟遗存。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿外围找石墙转折的位置",
+          "text": "先读遗址示意图，再沿允许参观的边缘寻找城门中轴与瓮城转角。由天后宫南望，视线较容易对上古城出入口。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "heading": "把遗址放回港口方向",
+          "text": "从广场向古城街巷回看门址，想象货物在水路和城内街道之间的转换。遗迹较低，建议在天色转暗前看。",
+          "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+        }
+      ],
+      "season": "冬春晴天步行舒适。遗址裸露部分雨后有积水，观察时走现有铺装。",
+      "food": [
+        {
+          "heading": "南门四果汤",
+          "text": "到天后路一带找石花膏、莲子和当季水果配冰糖水。午后看完露天遗址可以在店里坐一坐。",
+          "source": "https://zh.wikipedia.org/wiki/四果汤"
+        },
+        {
+          "heading": "涂门街润饼",
+          "text": "若继续往北走，可顺路用薄饼卷一份菜作加餐。",
+          "source": "https://zh.wikipedia.org/wiki/潤餅"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "德济门遗址",
+          "url": "https://zh.wikipedia.org/wiki/德济门遗址"
+        },
+        {
+          "label": "泉州世界遗产",
+          "url": "https://whc.unesco.org/en/list/1561/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "26年第一站泉州📍3天2夜懒人攻略(人均800",
+          "author": "sw.",
+          "likes": null,
+          "source": "https://www.rednote.com/en/discovery/item/6973ac140000000022008e50",
+          "noteId": "6973ac140000000022008e50",
+          "takeaway": "作者将德济门遗址安排在天后宫之后，从宫庙出口跨过广场便可接着看南城门遗迹。",
+          "evidence": "body",
+          "likesApprox": 15500
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/quanzhou-deji-gate-14848c8e3f34.webp",
+          "caption": "从围护上方看德济门遗址",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Dejimen_Yizhi_20120229-1.jpg"
+        },
+        {
+          "src": "./media/quanzhou-deji-gate-46a997f5f558.webp",
+          "caption": "德济门遗址内的城墙基址",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Dejimen_Yizhi_20120229-3.jpg"
+        }
+      ]
+    }
+  ]
+}

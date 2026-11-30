@@ -19,6 +19,16 @@ export const cities = [
   {id:'dali', name:'大理', english:'Dali', center:[100.169,25.694], minBuildingHeight:4, motif:'苍山松青与白族石墙', colors:['#263f3a','#366c62','#f3f5ee','#234139','#cfdfcb','#a5cbd5']},
   {id:'lijiang', name:'丽江', english:'Lijiang', center:[100.233,26.877], minBuildingHeight:4, motif:'纳西瓦灰与雪山靛蓝', colors:['#333c54','#4b608f','#f1f3f7','#2f3956','#d7e1d1','#b0c7df']},
   {id:'sanya', name:'三亚', english:'Sanya', center:[109.480,18.257], motif:'椰影绿与热带海蓝', colors:['#203d3b','#176d61','#f5f7e9','#1a4143','#cee6c6','#92cad6']},
+  {id:'quanzhou', name:'泉州', english:'Quanzhou', center:[118.586,24.913], motif:'燕尾脊红砖与刺桐海蓝', colors:['#40332b','#a14d39','#faf3e9','#3e3028','#dce6cb','#aec8cd']},
+  {id:'fuzhou', name:'福州', english:'Fuzhou', center:[119.303,26.080], motif:'榕荫灰瓦与闽江青', colors:['#283c37','#456853','#f4f5ec','#263a33','#d6e3ca','#a9cbd2']},
+  {id:'guilin', name:'桂林', english:'Guilin', center:[110.295,25.277], minBuildingHeight:5, motif:'漓江烟青与石灰岩灰', colors:['#243f39','#326a5e','#f1f6ee','#223f38','#d3e6d2','#9fcbd1']},
+  {id:'zhangjiajie', name:'张家界', english:'Zhangjiajie', center:[110.461,29.124], motif:'石英峰林与武陵松绿', colors:['#343a2f','#657446','#f5f4e9','#313b2b','#dce6ce','#a8c6c6']},
+  {id:'guiyang', name:'贵阳', english:'Guiyang', center:[106.714,26.574], motif:'黔山翠色与南明河青', colors:['#283c3a','#376f68','#edf5ef','#233c39','#d4e5d1','#9bc8ca']},
+  {id:'jinan', name:'济南', english:'Jinan', center:[117.023,36.668], motif:'泉水青与湖岸柳影', colors:['#243b37','#387763','#f1f6ef','#263f37','#d4e5cc','#acd6d7']},
+  {id:'shenyang', name:'沈阳', english:'Shenyang', center:[123.435,41.797], motif:'宫瓦黄与盛京赭红', colors:['#3e3028','#97483a','#f8f1e6','#422e28','#e1dfc1','#b1cbd3']},
+  {id:'dalian', name:'大连', english:'Dalian', center:[121.632,38.914], motif:'海雾蓝与广场石色', colors:['#273a50','#376b8c','#f0f5f6','#253c50','#d4e4d7','#a6cadc']},
+  {id:'lanzhou', name:'兰州', english:'Lanzhou', center:[103.797,36.066], motif:'黄河泥金与铁桥铅灰', colors:['#3c352a','#8b5a32','#f9f4e9','#3b322a','#e0e6c9','#cfbd96']},
+  {id:'jingdezhen', name:'景德镇', english:'Jingdezhen', center:[117.217,29.293], minBuildingHeight:5, motif:'青花钴蓝与窑火砖红', colors:['#28394e','#3e5c85','#f8f5ed','#24364a','#dae3d0','#adcddd']},
 ];
 
 export const kinds = {heritage:'古迹', museum:'博物馆', nature:'自然景观', district:'街区', landmark:'城市地标'};

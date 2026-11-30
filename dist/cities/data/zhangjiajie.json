@@ -1,0 +1,941 @@
+{
+  "id": "zhangjiajie",
+  "name": "张家界",
+  "english": "Zhangjiajie",
+  "theme": "石英峰林与武陵松绿",
+  "subtitle": "从武陵源峰顶到溪谷，再出发去天门洞",
+  "intro": "在袁家界、天子山和黄石寨从不同高度看砂岩峰柱，到金鞭溪沿谷底走。宝峰湖、黄龙洞与慈利大峡谷是另外的行程，永定区天门山又是另一套进出动线。先区分景区与入口，再安排接驳。",
+  "places": [
+    {
+      "id": "tianzi-mountain",
+      "name": "天子山·峰林观景台",
+      "district": "武陵源区·天子山",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "在高处远眺天子山的御笔峰与开阔峰群，看看松林如何攀着窄小的石柱顶部。",
+      "coords": [
+        110.49476,
+        29.39414
+      ],
+      "history": [
+        {
+          "heading": "旧称青岩山",
+          "text": "英语维基记载天子山旧称青岩山。当地土家传说把名字和向大坤联系起来，传说他在这一带召集农民、自称向王天子。故事给山峰与峡谷留下地名线索，传说与已证实的年代需要区别。",
+          "source": "https://en.wikipedia.org/wiki/Tianzi_Mountain"
+        },
+        {
+          "heading": "峰顶是读群峰的地方",
+          "text": "天子山位于索溪峪附近，从高地能同时看到多排砂岩柱与谷地。御笔峰一带的窄峰因顶端长松而更容易辨认。眼前峰柱陆续被云雾吞没时，可用岩柱上方的树线辨别前后距离。",
+          "source": "https://en.wikipedia.org/wiki/Wulingyuan"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地貌演化期",
+          "text": "长期抬升与侵蚀使台地分裂，形成高处见到的重叠砂岩柱。",
+          "source": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "date": "明初民间传说",
+          "text": "土家传说把这片山地的改名与向大坤联系在一起。",
+          "source": "https://en.wikipedia.org/wiki/Tianzi_Mountain"
+        },
+        {
+          "date": "1992年",
+          "text": "天子山作为武陵源组成部分列入世界自然遗产。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先到贺龙公园附近的主观景台",
+          "text": "搭乘开放索道或对应环保车，先看御笔峰和一带的观景口。若近景被云遮满，沿开放步道换一个方位，比守在拥挤台口更有机会看到山。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "决定是否连看袁家界",
+          "text": "两处都是高位俯瞰。想拍柱体细节和天然石桥再去袁家界；只想充分看天子山，可把大段时间留给贺龙公园周边。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "山顶用快餐安排换乘",
+          "text": "到主观景区前备少量水和干粮，午间可以在服务点吃快餐。若下一站接袁家界，要留出环保车等候时间。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "返城分吃湘西腊味",
+          "text": "索溪峪和永定市区的土家菜馆可见腊肉、锅菜。腊味咸香浓，搭清淡青菜和米饭更容易吃出区别。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Tianzi Mountain",
+          "url": "https://en.wikipedia.org/wiki/Tianzi_Mountain"
+        },
+        {
+          "label": "Wulingyuan",
+          "url": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "label": "武陵源世界自然遗产",
+          "url": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "张家界国家森林公园day1记录",
+          "author": "momo",
+          "likes": 7,
+          "source": "https://www.rednote.com/discovery/item/6a21631b000000003701e205",
+          "noteId": "6a21631b000000003701e205",
+          "evidence": "body",
+          "takeaway": "作者乘天子山索道上山，在贺龙公园附近依次看仙女献花、御笔峰与天子阁。三处相近，合在同一段步行里较顺。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Tianzi Mountain",
+          "file": "China Tianzi Gebirge.JPG",
+          "caption": "天子山眺望砂岩峰林"
+        },
+        {
+          "article": "Tianzi Mountain",
+          "file": "Monts Tianzi et téléphérique, Zhangjiajie (2026).jpg",
+          "caption": "天子山岩峰与索道"
+        },
+        {
+          "article": "Tianzi Mountain",
+          "file": "Sentier à flanc de falaise, monts Tianzi (2026).jpg",
+          "caption": "天子山崖侧步道"
+        },
+        {
+          "article": "Tianzi Mountain",
+          "file": "1 tianzishan wulingyuan zhangjiajie 2012.jpg",
+          "caption": "天子山高处的石英砂岩柱"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-tianzi-mountain-a62a8ee41f27.webp",
+          "caption": "天子山高处的石英砂岩柱",
+          "author": "chensiyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:1_tianzishan_wulingyuan_zhangjiajie_2012.jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-tianzi-mountain-63a19cf78d03.webp",
+          "caption": "天子山眺望砂岩峰林",
+          "author": "Jörg Radestock",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:China_Tianzi_Gebirge.JPG"
+        }
+      ],
+      "season": "春秋适合看远景；山顶风大且气温低于谷底。冬季有结冰时，索道与台阶开放状态以景区为准。"
+    },
+    {
+      "id": "yuanjiajie",
+      "name": "袁家界·迷魂台",
+      "district": "武陵源区·国家森林公园",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "在袁家界台缘从迷魂台看孤立的石英砂岩柱，再走到天然石桥附近。",
+      "coords": [
+        110.43902,
+        29.34619
+      ],
+      "history": [
+        {
+          "heading": "砂岩台地如何留下细高峰柱",
+          "text": "袁家界属于武陵源的石英砂岩峰林。岩层中相互交错的裂隙给侵蚀留出通路，地表径流与长期风化使原本相连的台地逐渐被切割。在迷魂台看峰柱时留意柱面近乎垂直的线和横向岩层，一组来自分割，一组记录沉积。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        },
+        {
+          "heading": "南天一柱和现代游客",
+          "text": "袁家界的一根代表性峰柱在2010年随《阿凡达》受到国际关注。通达山顶的百龙天梯把崖底与游步道连接起来，从梯厅到观景台仍需换乘或步行。隔谷看到的天下第一桥是一处由天然岩体形成的连桥。",
+          "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "泥盆纪",
+          "text": "武陵源一带沉积了后来构成峰柱的砂岩。",
+          "source": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "date": "1992年",
+          "text": "武陵源列入世界自然遗产。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        },
+        {
+          "date": "2010年",
+          "text": "南天一柱因电影《阿凡达》增加了新的观光名称。",
+          "source": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从迷魂台看近景和远景",
+          "text": "在开放台缘沿护栏走，从迷魂台留意近处山体的纹理，再向乾坤柱一带看孤柱与背后峰群。与其每个平台都排队，可以挑能看到不同层次的两个。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "到天下第一桥再看下山交通",
+          "text": "沿景区步道到天然石桥一带，从规定位置看桥体如何连接两个岩面。结束时先确认环保车和下山设施，天梯排队多时留出换乘时间。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "山上简单解决午餐",
+          "text": "从景区允许的补给点购买便餐或提前备水与干粮。袁家界游览常连环保车，不必在两段换乘之间安排费时的正餐。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "回武陵源尝土家三下锅",
+          "text": "出园后可在溪布街周边找明列配料的三下锅，问明是干锅还是汤锅，几人分一份并配蔬菜。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Zhangjiajie National Forest Park",
+          "url": "https://en.wikipedia.org/wiki/Zhangjiajie_National_Forest_Park"
+        },
+        {
+          "label": "武陵源世界自然遗产",
+          "url": "https://whc.unesco.org/en/list/640/"
+        },
+        {
+          "label": "袁家界·地质公园",
+          "url": "https://www.zhangjiajieuggp.org.cn/info_show.php?nt_id=14"
+        }
+      ],
+      "notes": [
+        {
+          "title": "张家界国家森林公园day1记录",
+          "author": "momo",
+          "likes": 7,
+          "source": "https://www.rednote.com/discovery/item/6a21631b000000003701e205",
+          "noteId": "6a21631b000000003701e205",
+          "evidence": "body",
+          "takeaway": "作者上午从天子山坐环保车到袁家界，步行看主要观景点后乘百龙天梯下山，提醒这一段人多、走路和等候都要留时间。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Zhangjiajie National Forest Park",
+          "file": "Zhangjiajie mountina elevator.jpg",
+          "caption": "袁家界崖侧的百龙天梯"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-yuanjiajie-93dd8ca833e3.webp",
+          "caption": "袁家界的砂岩峰林",
+          "author": "Codas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Natural_great_wall_01.jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-yuanjiajie-42b44d11b9ed.webp",
+          "caption": "袁家界崖侧的百龙天梯",
+          "author": "Bobohk2",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_mountina_elevator.jpg"
+        }
+      ],
+      "season": "春秋体感舒适；雨后云气变化快，整层浓雾会遮住对岸。峰顶临崖，恶劣天气按景区标识调路线。"
+    },
+    {
+      "id": "golden-whip-stream",
+      "name": "金鞭溪·谷底步道",
+      "district": "武陵源区·国家森林公园",
+      "kind": "nature",
+      "score": "4.8",
+      "summary": "贴着溪水走进峡谷，抬头看砂岩峰柱如何从树林、溪岸的低处陡然升高。",
+      "coords": [
+        110.4389,
+        29.33387
+      ],
+      "history": [
+        {
+          "heading": "从溪流的高度看峰林",
+          "text": "金鞭溪沿谷底穿过森林公园，名称与谷中的金鞭岩相连。武陵源的地貌既有山顶看到的孤柱，也有分割岩体的深沟和溪谷。这里可以从低处观察岩脚、河弯和湿润林下，走到空隙处才会看见完整峰形。",
+          "source": "https://zh.wikipedia.org/wiki/张家界国家森林公园"
+        },
+        {
+          "heading": "流水把山体持续带走",
+          "text": "雨水和溪流侵蚀砂岩裂隙，并把风化下来的物质向下游搬运。站在谷底能看到同一过程的两端，一边是垂直岩壁上的层理，一边是溪床积聚的碎石与小潭。石壁越贴近步道，越需要抬头才能读出尺度。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地质演化期",
+          "text": "裂隙发育、地表径流与侵蚀塑成武陵源沟谷。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        },
+        {
+          "date": "1982年",
+          "text": "张家界国家森林公园获批，金鞭溪位于公园内。",
+          "source": "https://zh.wikipedia.org/wiki/张家界国家森林公园"
+        },
+        {
+          "date": "1992年",
+          "text": "武陵源作为自然遗产列入世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "南门开始，从氧吧广场步行",
+          "text": "从森林公园南门方向进入谷地，沿主线找金鞭岩与紫草潭。只想短走时到其中一处就原路折返，无需走完整条峡谷。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "走穿峡谷先确认另一端出口",
+          "text": "全段走到水绕四门时，按现场接驳返回所选门票站。溪边容易湿滑，遇到野生猕猴收好食物，不喂食也不凑近拍照。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "谷底步道带水与轻便干粮",
+          "text": "想走完全段可先补水，少量分装。进林前将食物收进包内，停留处按景区规定处理垃圾。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "回索溪峪吃土家饭菜",
+          "text": "选一份炒菜或油茶搭主食，也可以分吃三下锅。吃完再沿溪布街找住宿，比在步道临时赶餐从容。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "张家界国家森林公园",
+          "url": "https://zh.wikipedia.org/wiki/张家界国家森林公园"
+        },
+        {
+          "label": "Wulingyuan",
+          "url": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "label": "武陵源世界自然遗产",
+          "url": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "神中神！张家界森林公园金鞭溪｜黄石寨",
+          "author": "大胡子荷西",
+          "likes": 38,
+          "source": "https://www.rednote.com/discovery/item/6a0fc812000000000702658e",
+          "noteId": "6a0fc812000000000702658e",
+          "evidence": "body",
+          "takeaway": "作者把黄石寨和金鞭溪放在同一次南门游览，从大氧吧广场一侧进溪谷，提醒连续走山顶和谷底时体力消耗会累积。"
+        }
+      ],
+      "images": [
+        {
+          "article": "张家界国家森林公园",
+          "file": "ZhangJiaJie River 1.jpg",
+          "caption": "武陵源谷底的溪岸步道"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-golden-whip-stream-8fd080423557.webp",
+          "caption": "金鞭溪的岩石溪床与林景",
+          "author": "Levaby",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%AE%B6%E7%95%8C%E9%87%91%E9%9E%AD%E6%BA%AA.jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-golden-whip-stream-e260e13895fd.webp",
+          "caption": "武陵源谷底的溪岸步道",
+          "author": "Majavar",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:ZhangJiaJie_River_1.jpg"
+        }
+      ],
+      "season": "春秋凉爽，盛夏林下也较荫凉。连日降雨前后注意现场封闭或改道信息，石面遇水容易打滑。"
+    },
+    {
+      "id": "huangshi-village",
+      "name": "黄石寨·六奇阁",
+      "district": "武陵源区·国家森林公园",
+      "kind": "nature",
+      "score": "4.7",
+      "summary": "从南门一侧上山顶环道，隔谷观察峰柱、台地和天桥遗墩。",
+      "coords": [
+        110.42621,
+        29.3328
+      ],
+      "history": [
+        {
+          "heading": "一段平台的四面何以见峰",
+          "text": "黄石寨位于森林公园内，由山顶平台、临崖林地和一圈外围观景点组成。周围谷地把平台与其它峰体隔开，因此在同一片区转过几个弯，眼前可以从近柱切到群峰和长峡。",
+          "source": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "heading": "名字里的寨与眼前的遗墩",
+          "text": "维基中文条目也记载黄狮寨这一写法。景区所说的天桥遗墩是一组像人工桥墩的独立岩柱，可把相似的顶面与间隔作为观察线索。不要把它和袁家界的天然石桥当成同一个地点。",
+          "source": "https://www.discoverzhangjiajie.org/zh/guidebook/must-visit/index.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地貌演化期",
+          "text": "长期风化和切割在岩坪四周留下石柱与峡谷。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        },
+        {
+          "date": "1982年",
+          "text": "黄石寨所在的张家界国家森林公园设立。",
+          "source": "https://zh.wikipedia.org/wiki/张家界国家森林公园"
+        },
+        {
+          "date": "1992年",
+          "text": "武陵源列入世界自然遗产。",
+          "source": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从六奇阁附近逐段走环线",
+          "text": "从南门方向进公园，按体力选开放索道或台阶上寨。到顶后可从六奇阁附近找环形游步道，先看靠近主线的两个观景口再决定是否走完。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "下到谷底再看金鞭溪",
+          "text": "黄石寨的环线看峰林俯景，金鞭溪看同一地貌的谷地视角。如果两处一起走，下寨再由谷底换线，中间记得核对返程出口。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "用山顶便饭留出爬坡时间",
+          "text": "从南门进入前可准备简餐，或者在黄石寨允许经营的服务区解决。不赶路时再到园外正式用餐。",
+          "source": "https://www.zhangjiajieuggp.org.cn/html/2026/2026032620071642379.html"
+        },
+        {
+          "heading": "回武陵源吃一份三下锅",
+          "text": "锅类分干湿，点餐前可请店家说明配料。喜欢尝几种味道可让香辣锅和清炒时蔬一起上。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Wulingyuan",
+          "url": "https://en.wikipedia.org/wiki/Wulingyuan"
+        },
+        {
+          "label": "张家界国家森林公园",
+          "url": "https://zh.wikipedia.org/wiki/张家界国家森林公园"
+        },
+        {
+          "label": "武陵源世界自然遗产",
+          "url": "https://whc.unesco.org/en/list/640/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "神中神！张家界森林公园金鞭溪｜黄石寨",
+          "author": "大胡子荷西",
+          "likes": 38,
+          "source": "https://www.rednote.com/discovery/item/6a0fc812000000000702658e",
+          "noteId": "6a0fc812000000000702658e",
+          "evidence": "body",
+          "takeaway": "作者从南门进后安排黄石寨和金鞭溪，先在武陵源城镇寄存行李。行李较多时可先安排寄存，再进入需要来回爬坡的景区。"
+        }
+      ],
+      "images": [
+        {
+          "article": "张家界国家森林公园",
+          "file": "1 zhangjiajie huangshizhai wulingyuan panorama 2012.jpg",
+          "caption": "黄石寨向外俯瞰武陵源峡谷"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-huangshi-village-258af61282b4.webp",
+          "caption": "黄石寨向外俯瞰武陵源峡谷",
+          "author": "chensiyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:1_zhangjiajie_huangshizhai_wulingyuan_panorama_2012.jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-huangshi-village-79de9148f105.webp",
+          "caption": "黄石寨六奇阁",
+          "author": "Nyx Ning",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8D%97-%E5%BC%A0%E5%AE%B6%E7%95%8C-%E5%85%AD%E5%A5%87%E9%98%81_-_panoramio.jpg"
+        }
+      ],
+      "season": "明朗天更容易看见环线远景。夏季带水，雾重时近处还能看砂岩纹理，但远眺价值会下降。"
+    },
+    {
+      "id": "tianmen-mountain",
+      "name": "天门山·天门洞",
+      "district": "永定区·天门山国家森林公园",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "永定城区南面的独立景区，从崖侧栈道、石阶和天门洞读台地边缘的高度。",
+      "coords": [
+        110.479,
+        29.052
+      ],
+      "history": [
+        {
+          "heading": "天门是一孔穿山的天然洞",
+          "text": "天门山的山名来自天门洞。有关东吴孙休得报山生大洞的叙述属于地方传说。现地能看到的是一处大尺度的天然穿洞，以及洞壁、台阶和峰顶台地之间的关系。这里的山体与武陵源砂岩峰林是在不同地点形成的景观。",
+          "source": "https://zh.wikipedia.org/wiki/天门山_(张家界)"
+        },
+        {
+          "heading": "索道把城区和山顶连起来",
+          "text": "山顶原有寺院，后经重建。二十一世纪修建的索道、环山公路与崖边栈道让同一座山有几种体验。洞下称为上天梯的长阶坡度明显，景区的不同线路会把洞、山顶和上下行设施排成不同顺序。",
+          "source": "https://en.wikipedia.org/wiki/Tianmen_Mountain"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "263年民间传说",
+          "text": "地方叙述将天门洞得名追溯至东吴孙休。",
+          "source": "https://zh.wikipedia.org/wiki/天门山_(张家界)"
+        },
+        {
+          "date": "1992年",
+          "text": "天门山获批国家森林公园。",
+          "source": "https://zh.wikipedia.org/wiki/天门山_(张家界)"
+        },
+        {
+          "date": "2005年",
+          "text": "景区开放，连通城区和山顶的索道投入使用。",
+          "source": "https://en.wikipedia.org/wiki/Tianmen_Mountain"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按进出方式选票与起点",
+          "text": "先看当日线路规定，分清城区索道下站、景区山门与洞前广场。到洞下先看洞口和石阶的整体关系，再按票面方向决定是否走长阶或使用开放替代设施。",
+          "source": "https://en.wikipedia.org/wiki/Tianmen_Mountain"
+        },
+        {
+          "heading": "峰顶按体力只选一段崖边步道",
+          "text": "山顶西线和东线的入口与出口方向不同。想看洞就给洞前广场和返程留余裕，玻璃段是独立体验，按现场条件决定是否安排。",
+          "source": "https://en.wikipedia.org/wiki/Tianmen_Mountain"
+        }
+      ],
+      "food": [
+        {
+          "heading": "永定城区补给后上山",
+          "text": "城区索道站附近可先吃米粉或便餐，再备水上山。景区路线固定时把正式晚餐留到下山。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        },
+        {
+          "heading": "下山到南门口吃湘西风味",
+          "text": "可在永定区南门口周边尝三下锅或湘西腊味，怕辣时先问能否少辣，分量按同行人数点。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天门山（张家界）",
+          "url": "https://zh.wikipedia.org/wiki/天门山_(张家界)"
+        },
+        {
+          "label": "Tianmen Mountain",
+          "url": "https://en.wikipedia.org/wiki/Tianmen_Mountain"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Tianmen Mountain",
+          "file": "Stairway to Heaven's Door 38226-Zhangjiajie (49046800828).jpg",
+          "caption": "天门洞下方的石阶"
+        },
+        {
+          "article": "Tianmen Mountain",
+          "file": "Tian Men Shan Temple 2.jpg",
+          "caption": "天门山顶的寺院"
+        },
+        {
+          "article": "Tianmen Mountain",
+          "file": "Tianmen 38330-Zhangjiajie (49047525877).jpg",
+          "caption": "张家界天门山景观"
+        },
+        {
+          "article": "Tianmen Mountain",
+          "file": "Tian Menshan Mountain 7.jpg",
+          "caption": "天门山天然穿洞"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-tianmen-mountain-7636ae7f2c63.webp",
+          "caption": "天门山的天门洞与洞前石阶",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tianmen_38330-Zhangjiajie_(49047525877).jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-tianmen-mountain-97b79d7c39d5.webp",
+          "caption": "天门山顶的寺院",
+          "author": "huangdan2060",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tian_Men_Shan_Temple_2.jpg"
+        }
+      ],
+      "season": "春秋温和，山顶风冷且易起雾。雷雨、大风或结冰可能影响索道与栈道，出发前看景区公告。"
+    },
+    {
+      "id": "baofeng-lake",
+      "name": "宝峰湖",
+      "district": "武陵源区·索溪峪",
+      "kind": "nature",
+      "score": "4.5",
+      "summary": "从索溪峪进高峡人工湖，坐船看窄水面与岸上砂岩峰林的反差。",
+      "coords": [
+        110.55281,
+        29.32253
+      ],
+      "history": [
+        {
+          "heading": "原有山谷后来蓄成湖",
+          "text": "宝峰湖位于索溪峪南侧，山谷在二十世纪七十年代筑坝蓄水，成为狭长的人工淡水湖。两岸林木从石峰一直延伸到水边，因此看起来像是水面深入谷地。湖名取自附近的宝峰山。",
+          "source": "https://en.wikipedia.org/wiki/Baofeng_Lake"
+        },
+        {
+          "heading": "水上路线是另一种看峰的方法",
+          "text": "与袁家界俯看山柱不同，宝峰湖的观景位置在谷地中。岩峰保持不动，游船角度一变，紧邻的峰体会在视线里彼此遮挡或错开。还有《西游记》等影视剧在湖区取景，让这一水面成为游客辨认的单独景观。",
+          "source": "https://en.wikipedia.org/wiki/Baofeng_Lake"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地貌演化期",
+          "text": "岩体裂隙受侵蚀，形成一处狭深的谷地。",
+          "source": "https://www.discoverzhangjiajie.org/zh/guidebook/must-visit/index.html"
+        },
+        {
+          "date": "20世纪70年代",
+          "text": "索溪峪当地筑坝，谷地蓄水成为宝峰湖。",
+          "source": "https://en.wikipedia.org/wiki/Baofeng_Lake"
+        },
+        {
+          "date": "20世纪后期",
+          "text": "湖区成为电视剧取景地。",
+          "source": "https://en.wikipedia.org/wiki/Baofeng_Lake"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "入园先确认码头与折返路线",
+          "text": "从入口走到游船区前先确认是否乘坐接驳车，以及末班的时间。上船后留意峰脚、水位与倒影的横向关系，回程看岩壁显露位置的变化。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        },
+        {
+          "heading": "把瀑布和游船当作两个停留点",
+          "text": "如果步道开放，可在瀑布附近看流水离开坡面的细节，再去平静的湖面坐船。船停航时也可把武陵源另一个陆上景点作为备选。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "近索溪峪吃家常土家菜",
+          "text": "宝峰湖近武陵源城镇一侧。出景区后可安排一份蔬菜、一份腊味或锅菜，留出下一个景区的接驳时间。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        },
+        {
+          "heading": "逛溪布街时尝油茶",
+          "text": "油茶可作为坐下休息的点心。先尝茶汤，再按自己的口味加上店里搭配的炒米或其他脆料。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Baofeng Lake",
+          "url": "https://en.wikipedia.org/wiki/Baofeng_Lake"
+        },
+        {
+          "label": "湖南省文旅厅·宝峰湖",
+          "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Baofeng Lake",
+          "file": "张家界国家森林公园-宝峰湖 - panoramio.jpg",
+          "caption": "宝峰湖水面与植被山崖"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-baofeng-lake-ab3c64b38c35.webp",
+          "caption": "宝峰湖水面景观",
+          "author": "Yoo Chung",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Baofeng_Lake.jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-baofeng-lake-5822f3ea7fef.webp",
+          "caption": "宝峰湖水面与植被山崖",
+          "author": "欧治",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%BC%A0%E5%AE%B6%E7%95%8C%E5%9B%BD%E5%AE%B6%E6%A3%AE%E6%9E%97%E5%85%AC%E5%9B%AD-%E5%AE%9D%E5%B3%B0%E6%B9%96_-_panoramio.jpg"
+        }
+      ],
+      "season": "雨后的晴天常有清晰的湿润山色。低云和强降雨会影响湖上视线或船班，出发前看园方信息。"
+    },
+    {
+      "id": "yellow-dragon-cave",
+      "name": "黄龙洞",
+      "district": "武陵源区·索溪峪",
+      "kind": "nature",
+      "score": "4.7",
+      "summary": "同一座洞分旱洞、水洞和多个洞厅，可以观察地下水和石笋如何各自留下痕迹。",
+      "coords": [
+        110.61467,
+        29.368
+      ],
+      "history": [
+        {
+          "heading": "砂岩峰林附近的一座岩溶洞",
+          "text": "黄龙洞属于喀斯特溶洞，系统中既有干燥通道，也有地下河、地下湖和瀑布。石笋和其他碳酸钙沉积物记录了水滴长期活动。把这里和附近的石英砂岩峰林对读，就能看到化学溶蚀与风化切割两种形成过程。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        },
+        {
+          "heading": "为什么游线会不断上坡下坡",
+          "text": "洞穴发育出多个高度不同的层位，干湿层之间的台阶和坡道把洞厅串起来。洞外生态广场由临近洞口的地形整理而来，草坡覆盖的哈利路亚音乐厅在入口附近，和地下洞厅是两个观察对象。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地质演化期",
+          "text": "地下水溶蚀岩体，形成不同高度的洞厅和沟道。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        },
+        {
+          "date": "1997年",
+          "text": "景区由地方直接管理转入企业运营。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        },
+        {
+          "date": "2009年",
+          "text": "洞口附近的生态广场建成。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "穿水洞时看地下河的宽窄",
+          "text": "跟随开放路线走，水上路段按现场乘船安排。在干湿交替位置看水痕、沉积和岩壁高差。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        },
+        {
+          "heading": "在旱洞辨认石笋与石幔",
+          "text": "选一个洞厅留意沉积方向，洞顶向下的是钟乳石，地面向上的是石笋。灯光可强化轮廓，辨认时以结构、位置为主。石阶湿，留意扶手。",
+          "source": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在武陵源镇里安排正餐",
+          "text": "游洞时间受团队和船段影响，可在入洞前吃便饭或结束后再去镇里。较多人同行可分吃三下锅与时蔬。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        },
+        {
+          "heading": "试一份湘西腊肉",
+          "text": "选土家菜馆问烹调方式，炒腊肉咸香偏重，配米饭或绿叶菜能稍降辛辣感。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Huanglong Cave",
+          "url": "https://en.wikipedia.org/wiki/Huanglong_Cave"
+        },
+        {
+          "label": "张家界世界地质公园",
+          "url": "https://www.zhangjiajieuggp.org.cn/t_index.php/"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Huanglong Cave",
+          "file": "Huanglongdong.JPG",
+          "caption": "张家界黄龙洞内的石笋和洞厅"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-yellow-dragon-cave-40c68a4383d1.webp",
+          "caption": "张家界黄龙洞内的石笋和洞厅",
+          "author": "Brookqi",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huanglongdong.JPG"
+        },
+        {
+          "src": "./media/zhangjiajie-yellow-dragon-cave-ea5c2321abf3.webp",
+          "caption": "黄龙洞内的定海神针石笋",
+          "author": "欧治",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%BB%84%E9%BE%99%E6%B4%9E-%E5%AE%9A%E6%B5%B7%E7%A5%9E%E9%92%88_-_panoramio.jpg"
+        }
+      ],
+      "season": "夏季洞内比户外凉，适合带薄衣。无论季节，洞内台阶和湿地都更适合鞋底防滑的鞋。"
+    },
+    {
+      "id": "grand-canyon-glass-bridge",
+      "name": "张家界大峡谷·玻璃桥",
+      "district": "慈利县·三官寺乡",
+      "kind": "landmark",
+      "score": "4.6",
+      "summary": "从桥面俯看峡谷两壁与谷底高度，再按所购线路选择是否下到峡谷步道。",
+      "coords": [
+        110.6982,
+        29.3987
+      ],
+      "history": [
+        {
+          "heading": "架在峡谷两边的透明桥面",
+          "text": "玻璃桥全长约四百三十米，由建筑师海姆·多坦参与设计。桥跨越峡谷，两端支点位于接近崖缘的位置，桥面包含透明玻璃板。站在台口可先观察桥与两岸岩体的相接位置，桥中看到的又是谷底的垂直深度。",
+          "source": "https://en.wikipedia.org/wiki/Zhangjiajie_Glass_Bridge"
+        },
+        {
+          "heading": "桥比峡谷年轻得多",
+          "text": "云天渡在2016年对游客开放，桥是一处独立的现代工程。峡谷下方另有沿水、洞口和栈道的游线。只过桥是俯看的短体验，深入谷地则能近看峡谷底部的水和岩壁。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "地貌演化期",
+          "text": "长期流水侵蚀形成峡谷、陡崖与谷底通道。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        },
+        {
+          "date": "2016年",
+          "text": "大峡谷玻璃桥开放。",
+          "source": "https://zh.wikipedia.org/wiki/张家界大峡谷玻璃桥"
+        },
+        {
+          "date": "2018年",
+          "text": "工程获得国际桥梁大会颁发的亚瑟·海顿奖。",
+          "source": "https://zh.wikipedia.org/wiki/张家界大峡谷玻璃桥"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "选清桥上与桥谷联游",
+          "text": "先看自己所选产品是包含玻璃桥、大峡谷，还是包含额外的游览项目。下到谷底后按票务规定找出口，别用地图直线距离判断回程。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        },
+        {
+          "heading": "先看一眼远景再过桥",
+          "text": "跨桥前从开放区域看桥面、支点和悬索，过桥可观察近中远三层岩壁。拍照时避开人流中间，不想向下看时顺着对岸标识通行。",
+          "source": "https://en.wikipedia.org/wiki/Zhangjiajie_Glass_Bridge"
+        }
+      ],
+      "food": [
+        {
+          "heading": "从索溪峪出发先补给",
+          "text": "大峡谷另在慈利方向，往返转车前先吃简单主食。返回武陵源再吃完整正餐，不用在桥谷转换时赶路。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        },
+        {
+          "heading": "慈利方向尝溪口牛肉",
+          "text": "路过慈利县城或溪口方向的餐馆可问当地牛肉做法，先确认辣度和出菜分量，半程赶车则吃简单米粉。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220816_27584143.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "张家界大峡谷玻璃桥",
+          "url": "https://zh.wikipedia.org/wiki/张家界大峡谷玻璃桥"
+        },
+        {
+          "label": "Zhangjiajie Glass Bridge",
+          "url": "https://en.wikipedia.org/wiki/Zhangjiajie_Glass_Bridge"
+        },
+        {
+          "label": "湖南省文旅厅·大峡谷",
+          "url": "https://whhlyt.hunan.gov.cn/whhlyt/wldhlylx/202208/t20220826_27793507.html"
+        }
+      ],
+      "notes": [
+        {
+          "title": "带我的老外爸爸来张家界飞檐走壁啦！🇨🇳",
+          "author": "米卡MIKA",
+          "likes": null,
+          "source": "https://www.rednote.com/zh/discovery/item/6a099f1c000000000701056f",
+          "noteId": "6a099f1c000000000701056f",
+          "evidence": "body",
+          "takeaway": "作者在张家界大峡谷体验索道、飞拉达和攀岩，并说明这些体验有工作人员指导。只想过桥时，可按自己的体力和兴趣取舍附加项目。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Zhangjiajie Glass Bridge",
+          "file": "Zhangjiajie Glass Bridge 20190726 (2).jpg",
+          "caption": "峡谷中两侧岩壁之间的玻璃桥"
+        },
+        {
+          "article": "Zhangjiajie Glass Bridge",
+          "file": "Zhangjiajie Glass Bridge 20190726.jpg",
+          "caption": "张家界大峡谷玻璃桥的远景"
+        },
+        {
+          "article": "Zhangjiajie Glass Bridge",
+          "file": "Glass Bridge in Zhangjiajie China.jpg",
+          "caption": "张家界大峡谷玻璃桥桥面"
+        },
+        {
+          "article": "Zhangjiajie Glass Bridge",
+          "file": "ZhangjiajieGlassByHighestBridges.jpg",
+          "caption": "玻璃桥跨越张家界大峡谷"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/zhangjiajie-grand-canyon-glass-bridge-2c29ddfca0de.webp",
+          "caption": "张家界大峡谷玻璃桥桥面与悬索",
+          "author": "Sunyiming",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_Glass_Bridge_20190726_(2).jpg"
+        },
+        {
+          "src": "./media/zhangjiajie-grand-canyon-glass-bridge-2b09d47791db.webp",
+          "caption": "从玻璃桥透明桥面俯看峡谷",
+          "author": "Sunyiming",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhangjiajie_Glass_Bridge_20190726.jpg"
+        }
+      ],
+      "season": "晴天便于看峡谷高度，阴天岩壁纹理也明显。遇强风、雷雨或维护，桥与谷底游线的开放按运营公告。"
+    }
+  ]
+}

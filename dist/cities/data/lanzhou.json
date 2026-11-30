@@ -1,0 +1,868 @@
+{
+  "id": "lanzhou",
+  "name": "兰州",
+  "english": "Lanzhou",
+  "theme": "黄河泥金与铁桥铅灰",
+  "subtitle": "过铁桥，看白塔，到河湾听水车",
+  "intro": "兰州沿着黄河伸展。先用铁桥和白塔辨认两岸，在南岸看黄河母亲和水车。想把旅行走深一点，去甘肃省博物馆看铜奔马和河西走廊的出土文物，再穿回西关与张掖路的旧城街巷。",
+  "places": [
+    {
+      "id": "zhongshan-bridge",
+      "name": "中山桥",
+      "district": "城关区",
+      "kind": "landmark",
+      "coords": [
+        103.814518,
+        36.064846
+      ],
+      "score": "4.9",
+      "summary": "从老渡口走到钢桁架桥面，能看清黄河怎样把兰州的旧城和北山连起来。",
+      "history": [
+        {
+          "heading": "从浮桥到永久跨河",
+          "text": "黄河水势变化大，兰州旧时靠浮桥跨河。清末，甘肃洋务总局与德商签订建桥合同，把钢桁架运到兰州拼装。1909 年铁桥通车，行人和车马有了固定跨河通道。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "heading": "今天的弧线是后来加上的",
+          "text": "从两岸远望，平直的下弦和上部拱形轮廓很容易分辨。上部钢拱来自 1954 年的加固，用于提高原结构的承载能力。2004 年再次整修后，兰州把桥的通行留给了行人。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1906 年",
+          "text": "甘肃方面与德商签订造桥合同。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "date": "1909 年",
+          "text": "铁桥建成通行。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "date": "1928 年",
+          "text": "铁桥改名中山桥。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "date": "1954 年",
+          "text": "重修加固，增设拱形钢梁。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "date": "2004 年",
+          "text": "再度整修后改为步行桥。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看一座桥的全貌",
+          "text": "从南岸广场沿滨河步道侧移几步，把桥的五跨和北岸山体放在同一视野里。上桥后再看桁架节点、铆接和桥墩，能把远处的轮廓与近处的构件对起来。"
+        },
+        {
+          "heading": "走过桥再选下半程",
+          "text": "到北端后回身看南岸街区。想登高就接白塔山，想走平路就回南岸往小西湖方向，从低处沿水重新看桥。夜间停在桥头拍摄，给穿桥的人留出通行线。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "西关吃牛肉面",
+          "text": "从南端回西关一带，先挑自己喜欢的面型。毛细更容易挂汤，二细稍有嚼劲。想吃得扎实可以单加牛肉，辣子请店家另放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B7%9E%E7%89%9B%E8%82%89%E9%BA%B5"
+        },
+        {
+          "heading": "河边喝三炮台",
+          "text": "河岸茶座开放时，可以点一盖碗茶休息。红枣、枸杞与冰糖的搭配因店而异，喝着也能等桥和北山从日照变成剪影。"
+        }
+      ],
+      "season": "春秋傍晚适合走桥和两岸。夏季先在阴凉处等日头降低，冬季桥面迎风，轻装走一段更舒服。",
+      "wiki": [
+        {
+          "label": "中山桥（兰州）",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E6%A1%A5_(%E5%85%B0%E5%B7%9E)"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者把中山桥和对岸的白塔山放在同一段游览。可以先从桥面看钢架和河水，再从山坡回看整座桥与黄河两岸。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        },
+        {
+          "title": "替大家试过了，兰州就只适合玩2天",
+          "author": "阿陈",
+          "likes": 770,
+          "takeaway": "作者把过桥拍照放在登白塔山之后，晚饭接大众巷夜市。想少走回头路，可以下山过桥，再从南岸转入旧城。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a4fa1a0000000001702a375"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-zhongshan-bridge-1678aca37e7b.webp",
+          "caption": "中山桥的钢桁架横跨黄河",
+          "author": "kenner116",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhongshan_Bridge_in_Lanzhou.jpg"
+        },
+        {
+          "src": "./media/lanzhou-zhongshan-bridge-e21ca3e84481.webp",
+          "caption": "从北岸看入夜后的中山桥",
+          "author": "Pieceofmetalwork",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E4%B8%AD%E5%B1%B1%E6%A1%A5%E5%A4%9C%E9%97%B4%E5%8C%97%E6%B2%B3%E5%B2%B8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "baita-mountain",
+      "name": "白塔山公园",
+      "district": "城关区",
+      "kind": "nature",
+      "coords": [
+        103.81444,
+        36.06833
+      ],
+      "score": "4.8",
+      "summary": "从黄河边一级级登山，半山先看河谷，山顶再看慈恩寺白塔的砖塔细节。",
+      "history": [
+        {
+          "heading": "山顶的塔经历过重建",
+          "text": "地方记载把早期建塔与一位途经兰州的萨迦派僧人联系起来。早期塔后来倒塌，明代刘永诚在遗址上重建。今天的砖塔下段像覆钵，上段收成八角楼阁式，走进塔院才看得清这两段比例。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "heading": "三台怎么嵌进山坡",
+          "text": "白塔在最高处，公园主体则是面对黄河依坡叠起的三台建筑。1958 年建公园时，设计者把从旧城拆下的一些建筑构件用回山麓。隔岸看屋顶层次，再上山看木构，比径直去塔下更容易读出这段地形。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1448 年",
+          "text": "据塔寺重修碑记，刘永诚重建白塔。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "date": "1715 年",
+          "text": "寺址扩建，改称慈恩寺。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "date": "1958 年",
+          "text": "山麓三台建筑兴建，白塔山辟为公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从中山桥北端上山",
+          "text": "先在低台找桥，再沿开放台阶慢慢升高。到中段回望一次，可以看到铁桥、南岸街网和黄河弯道怎样呈现出前后层次。"
+        },
+        {
+          "heading": "到塔院站远一点",
+          "text": "先看整体轮廓，再找砖雕佛像与檐角细部。遇到分段维修或临时封闭，沿现场公示折返。黄昏来要提前安排下山，索道以当天公布的运营信息为准。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "下山吃甜醅子",
+          "text": "城关区的甜醅子是把谷物发酵后做成的甜食。走完山路可以先找一家做小碗的店试口味，再决定要不要顺便买灰豆子。"
+        },
+        {
+          "heading": "桥南坐下来吃手抓",
+          "text": "同行的人多，可以在西关找做手抓羊肉的店，按份分食，再加凉菜。若之后还想沿河走，先点小份更轻松。"
+        }
+      ],
+      "season": "春秋日光柔和，适合看山河。夏季宜早上或傍晚爬坡，雨雪后按开放情况选台阶。",
+      "wiki": [
+        {
+          "label": "白塔山公园",
+          "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E5%A1%94%E5%B1%B1%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者喜欢下午上白塔山，从高处等落日前的光线照进河谷。想看桥与河面同时变色，可以留出步行登山和下山的时间。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        },
+        {
+          "title": "替大家试过了，兰州就只适合玩2天",
+          "author": "阿陈",
+          "likes": 770,
+          "takeaway": "作者从索道视角看中山桥、白塔山和黄河同框，到高处再俯瞰城区。出行前可按当天运营安排决定是否搭乘。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a4fa1a0000000001702a375"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-baita-mountain-f764f5ca27a1.webp",
+          "caption": "从山坡看慈恩寺白塔与院落",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_Ci'en_Si_Ta_2013.12.29_10-54-01.jpg"
+        },
+        {
+          "src": "./media/lanzhou-baita-mountain-c539791b8873.webp",
+          "caption": "白塔的覆钵形下段与八角楼阁式上段",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_Ci'en_Si_Ta_2013.12.29_10-36-58.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gansu-museum",
+      "name": "甘肃省博物馆",
+      "district": "七里河区",
+      "kind": "museum",
+      "coords": [
+        103.7719976,
+        36.0668241
+      ],
+      "score": "4.9",
+      "summary": "从马家窑彩陶看到东汉铜奔马，再读甘肃连接黄河上游与河西走廊的历史。",
+      "history": [
+        {
+          "heading": "省级博物馆从科学教育起步",
+          "text": "馆史始于 1939 年创建的甘肃省科学教育馆，1956 年正式定名为甘肃省博物馆。展陈同时讲自然与人文，可以从古生物展里恢复甘肃的地理尺度，再去看不同文化时期的人怎样生活。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "铜马为什么只用一足接地",
+          "text": "铜奔马出自武威雷台东汉墓。三足腾空，唯一支点落在鸟背上，鸟回头与马前冲的方向形成对照。先观察重心与支撑，再读它出土地和墓葬年代，这件文物会从熟悉的旅游标志变回一件可以细看的器物。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%B8%8F%E9%A3%9E%E7%87%95"
+        },
+        {
+          "heading": "用彩陶连接器物和生活",
+          "text": "彩陶可以按器形、纹带及花纹读。退一步先看陶罐上部怎么划出圆周，再找几何纹重复或变形的地方。与后面丝路展中材料和工艺不同的器物对照，能看出各时期的审美与交流。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1939 年",
+          "text": "甘肃省科学教育馆组建。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1956 年",
+          "text": "甘肃省博物馆正式成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1969 年",
+          "text": "武威雷台汉墓出土铜奔马。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%B8%8F%E9%A3%9E%E7%87%95"
+        },
+        {
+          "date": "2012 年",
+          "text": "被核定为国家一级博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认展品，再排参观顺序",
+          "text": "出门前看馆方预约和展讯，核实铜奔马是否在展。到馆按当日展厅开放情况安排，想重点看甘肃历史时，可优先留时间给丝路和古代彩陶两条线。",
+          "source": "https://www.gansumuseum.com/"
+        },
+        {
+          "heading": "每个展厅挑一样记下来",
+          "text": "在彩陶展挑一件识得纹样的器物，在丝路展记住一件来源具体的展品。临走前再回看一眼展厅地图，便于把武威、张掖与敦煌在河西走廊上的位置串起来。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "西津西路吃一碗宽面",
+          "text": "馆外再找牛肉面，韭叶或薄宽能尝到面体的弹性。第一次吃可以请店家少放辣，先尝一口清汤。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B7%9E%E7%89%9B%E8%82%89%E9%BA%B5"
+        },
+        {
+          "heading": "七里河找一份浆水面",
+          "text": "想换味道可找浆水面，酸味来自发酵的浆水。它适合与热炒或凉菜搭配，喜欢酸口可以先问店家当天是哪种浆水。"
+        }
+      ],
+      "season": "四季可访。节假日按官方放票和入馆安排走。馆内游览适合放在风大或午间日晒强的时候。",
+      "wiki": [
+        {
+          "label": "甘肃省博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E7%94%98%E8%82%83%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "铜奔马",
+          "url": "https://zh.wikipedia.org/wiki/%E9%A9%AC%E8%B8%8F%E9%A3%9E%E7%87%95"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者把铜奔马和丝绸之路展重点推荐给首次来馆的人，还把甘肃彩陶单列。想在展厅里听讲解，可以进馆时先问当天的场次。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        },
+        {
+          "title": "替大家试过了，兰州就只适合玩2天",
+          "author": "阿陈",
+          "likes": 770,
+          "takeaway": "作者重点看了铜奔马和彩陶，把省博放在上午。对这两类展品感兴趣，可以在入馆后先确认它们的展出位置。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a4fa1a0000000001702a375"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-gansu-museum-ac21a04f629e.webp",
+          "caption": "西津西路上的甘肃省博物馆展楼",
+          "author": "幽灵巴尼",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:New_Exhibition_Building_of_the_Gansu_Provincial_Museum.jpg"
+        },
+        {
+          "src": "./media/lanzhou-gansu-museum-5b9d3edac507.webp",
+          "caption": "铜奔马以一足踏在飞鸟背上",
+          "author": "Baomi",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bronze_Galloping_Horse.jpg"
+        }
+      ]
+    },
+    {
+      "id": "five-springs-park",
+      "name": "五泉山公园",
+      "district": "城关区",
+      "kind": "nature",
+      "coords": [
+        103.82167,
+        36.035
+      ],
+      "score": "4.6",
+      "summary": "在皋兰山北麓沿泉眼、寺院和山门慢慢上行，读旧兰州的山脚生活。",
+      "history": [
+        {
+          "heading": "山名来自五处天然泉眼",
+          "text": "五泉山在城南皋兰山北坡，甘露、掬月、摸子、蒙、惠是记载中的五处泉名。泉水沿山脚和沟谷分布，水源也影响了园内不同建筑和步道的落位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        },
+        {
+          "heading": "寺院院落与城市公园重叠",
+          "text": "山中保存崇庆寺、金刚殿等明清建筑。1955 年这里辟为公园，寺院、楼阁和泉眼因而进入城市的日常游憩空间。看建筑时可以比较主院顺山势抬高的方式，以及两侧小路怎样接入山坡。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明清时期",
+          "text": "现存古建筑群的主要寺院与楼阁逐步形成。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        },
+        {
+          "date": "1955 年",
+          "text": "五泉山辟为公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        },
+        {
+          "date": "2013 年",
+          "text": "五泉山建筑群列入第七批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿主轴找泉与院落",
+          "text": "从五泉山公园主入口进，先跟随园内导览找清楼阁、寺院与泉眼的关系。水量受季节影响，能看到哪一处就结合现场碑牌读哪一处。"
+        },
+        {
+          "heading": "留意体力和开放坡段",
+          "text": "上段台阶较多。想轻松游就在下段看建筑，想登高再走开放的山坡路。遇到湿滑台阶或施工直接原路折返。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "南关一带找灰豆子",
+          "text": "下山后从旧城方向回去，在甜食店试一小碗灰豆子。灰豆子用豆类慢煮，口感浓稠，和带发酵香的甜醅子是两种不同体验。"
+        },
+        {
+          "heading": "搭一份牛肉面当午饭",
+          "text": "在五泉山周边找街坊面馆。若想吃得简便，汤面加一碟萝卜或牛肉即可，重辣可自己后加。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B7%9E%E7%89%9B%E8%82%89%E9%BA%B5"
+        }
+      ],
+      "season": "春秋适合走台阶，夏季可利用林荫。农历四月初八常有庙会传统，想避开拥挤可选普通工作日。",
+      "wiki": [
+        {
+          "label": "五泉山",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BA%94%E6%B3%89%E5%B1%B1"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者在市内景点表里把五泉山单列为可乘公交到达的山麓公园。若从旧城去五泉山，可先用实时地图核对停靠站和回程。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-five-springs-park-b011d16651b1.webp",
+          "caption": "皋兰山北麓的五泉山公园",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_Wuquan_Shan_2013.12.29_17-05-38.jpg"
+        },
+        {
+          "src": "./media/lanzhou-five-springs-park-927339019545.webp",
+          "caption": "从五泉山一带俯瞰兰州城",
+          "author": "ElectricLemon",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_city_from_Five_Springs_Park.jpg"
+        }
+      ]
+    },
+    {
+      "id": "waterwheel-expo-park",
+      "name": "兰州水车博览园",
+      "district": "城关区",
+      "kind": "landmark",
+      "coords": [
+        103.845795,
+        36.06315
+      ],
+      "score": "4.5",
+      "summary": "沿黄河南岸近看木质提水轮，把渡河之外的另一种旧时用水方式补全。",
+      "history": [
+        {
+          "heading": "把河里的水抬上岸",
+          "text": "水车用流水推动叶板，轮缘的水斗随木轮转到高处，水再倒入架高的槽，沿水槽送往岸上。看清斗和槽的位置，就能理解低处的河水如何灌溉较高的田地。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E8%BB%8A"
+        },
+        {
+          "heading": "从生产器具变成沿河展陈",
+          "text": "博览园在沿河公园里集中展示木轮，还可见与水车相邻的握桥。古旧影像和眼前的放大构件能对照出河岸角色的变化。早期水轮服务田地，如今工程结构本身成为可以参观的对象。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Lanzhou_Waterwheel_Expo_Park"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "机械取水时期",
+          "text": "蒸汽机与电机普及以前，水轮常用于提水和带动加工。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E8%BB%8A"
+        },
+        {
+          "date": "1875 年",
+          "text": "兰州黄河边的提水木轮留有实地照片。",
+          "source": "https://commons.wikimedia.org/wiki/File:Water-Lifting_Wheel_on_the_Huang_He_(Yellow_River),_Northern_Part_of_City_Wall_of_Lanzhou,_Gansu_Province,_China,_1875_WDL2076.png"
+        },
+        {
+          "date": "2024 年",
+          "text": "公开影像记录了沿河博览园、水车和握桥。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Lanzhou_Waterwheel_Expo_Park"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从水斗找到水槽",
+          "text": "先看木轮外圈，再追随最高点的出水方向，如果当天没有转动，也可以靠结构辨认工作原理。沿步道去握桥一带换个角度看。"
+        },
+        {
+          "heading": "把两个水车点分清楚",
+          "text": "导航输入完整名称「兰州水车博览园」。它和中山桥附近的水车园是不同地点。想少走路时把博览园安排在东方红广场和黄河东段同一程。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "回到城关街区吃酿皮",
+          "text": "河边走完往市内转，可找带辣椒油、醋和蒜水的酿皮。第一次吃可少放调料，比较面皮和面筋两种口感。"
+        },
+        {
+          "heading": "沿河补一杯甜醅子",
+          "text": "夏日下午适合找甜醅子或用甜醅做的饮品，发酵甜香很突出，点单时可先问糖度。"
+        }
+      ],
+      "season": "春秋河边散步舒服。夏季在早晚到访，水轮现场展示状态以园内情况为准。",
+      "wiki": [
+        {
+          "label": "水车",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B4%E8%BB%8A"
+        },
+        {
+          "label": "黄河",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://en.wikipedia.org/wiki/Lanzhou"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者建议把博览园放进黄河沿岸的步行安排，近看旧式水车。到现场可以从木轮转动和水斗的位置理解它怎样取水。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-waterwheel-expo-park-a4daa97985c4.webp",
+          "caption": "黄河岸边的水车博览园",
+          "author": "xiquinhosilva",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E6%B0%B4%E8%BD%A6%E5%8D%9A%E8%A7%88%E5%9B%AD_2024-05-11_01.jpg"
+        },
+        {
+          "src": "./media/lanzhou-waterwheel-expo-park-a4efb4839343.webp",
+          "caption": "博览园内的握桥",
+          "author": "xiquinhosilva",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%85%B0%E5%B7%9E%E6%B0%B4%E8%BD%A6%E5%8D%9A%E8%A7%88%E5%9B%AD_%E5%85%B0%E5%B7%9E%E6%8F%A1%E6%A1%A5_2024-05-11_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yellow-river-mother",
+      "name": "黄河母亲雕塑",
+      "district": "七里河区",
+      "kind": "landmark",
+      "coords": [
+        103.7961821,
+        36.0666681
+      ],
+      "score": "4.6",
+      "summary": "在小西湖北侧的河畔，看母子像如何借黄河边的地形和石雕语言讲述一条河。",
+      "history": [
+        {
+          "heading": "把河流想象成母亲",
+          "text": "雕塑让母亲侧身卧在基座上，婴儿依偎在一侧。它紧贴黄河南岸，站在步道上可同时看到母子轮廓和河面。河流从背景进入作品的叙事，脱离河岸去看照片会少掉这一层。",
+          "source": "https://commons.wikimedia.org/wiki/File:VM_6082_Lanzhou_Xihu_Park_Mother_Yellow_River.jpg"
+        },
+        {
+          "heading": "绕到侧面读基座",
+          "text": "低处的基座上可留意水纹般的装饰，绕到侧面能看到人物和底座并非等高。远景可以把江岸、山脊与水平延展的石像一起拍下，近景则留给衣褶、手势与石纹。",
+          "source": "https://commons.wikimedia.org/wiki/File:VM_6083_Lanzhou_Xihu_Park_Mother_Huang_He.jpg"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "兰州河谷格局形成后",
+          "text": "城市聚落和交通沿黄河两岸发展。",
+          "source": "https://en.wikipedia.org/wiki/Lanzhou"
+        },
+        {
+          "date": "20 世纪后期",
+          "text": "母子主题雕塑落在黄河南岸，成为兰州沿河城市公共艺术。",
+          "source": "https://commons.wikimedia.org/wiki/File:Mother_Huang_He_Lanzhou.jpg"
+        },
+        {
+          "date": "2009 年",
+          "text": "公开影像记录了当时雕塑与河岸步道的空间关系。",
+          "source": "https://commons.wikimedia.org/wiki/File:VM_6082_Lanzhou_Xihu_Park_Mother_Yellow_River.jpg"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从小西湖方向到河边",
+          "text": "定位用「黄河母亲雕塑」，从公共步道到像前，再绕侧面观察。人多时，把全景留给沿河远处的位置，既有黄河也能少受遮挡。"
+        },
+        {
+          "heading": "再沿南岸走向中山桥",
+          "text": "如果还有体力，可以沿公开的河堤步道往东，依次用雕塑、岸线与桥体读这段城市界面。走累了可在沿线找出口回到城区。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "小西湖附近吃手抓",
+          "text": "在附近街区找以羊肉为主的馆子，喜欢清淡可以先点原味手抓，再用盐和蒜调味。"
+        },
+        {
+          "heading": "顺路尝一份热冬果",
+          "text": "天气冷时可找煮梨做的热冬果，先喝一点梨汤，再吃煮软的果肉。暖季想喝凉的，可以换甜醅或豆类甜品。"
+        }
+      ],
+      "season": "春秋光线清爽，夏季尽量选早晚。河面风大时把河边停留与城内用餐分开安排。",
+      "wiki": [
+        {
+          "label": "黄河",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BB%84%E6%B2%B3"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://en.wikipedia.org/wiki/Lanzhou"
+        }
+      ],
+      "notes": [
+        {
+          "title": "兰州旅游无广攻略，看这个就够了",
+          "author": "笛笛",
+          "likes": 3526,
+          "takeaway": "作者把雕塑作为沿黄河看兰州的地标之一，同时提到附近可留意羊皮筏体验。是否开行跟随当天的水情和经营公告。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69721a7e000000002202eca9"
+        },
+        {
+          "title": "替大家试过了，兰州就只适合玩2天",
+          "author": "阿陈",
+          "likes": 770,
+          "takeaway": "作者把雕塑安排在室内参观之后，先就近看黄河，再转向铁桥一带。只想散步时，可以把雕塑当作沿河路线的中途停靠点。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a4fa1a0000000001702a375"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/lanzhou-yellow-river-mother-5e1214c529b1.webp",
+          "caption": "小西湖畔的黄河母亲雕塑",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:VM_6082_Lanzhou_Xihu_Park_Mother_Yellow_River.jpg"
+        },
+        {
+          "src": "./media/lanzhou-yellow-river-mother-03d4cea64618.webp",
+          "caption": "雕塑基座与母子构图",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:VM_6083_Lanzhou_Xihu_Park_Mother_Huang_He.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xiguan-mosque",
+      "name": "西关清真大寺",
+      "district": "城关区",
+      "kind": "heritage",
+      "coords": [
+        103.80937,
+        36.05997
+      ],
+      "score": "4.5",
+      "summary": "走过兰州旧城西侧，读一座始于明代、历经多次重建的社区礼拜空间。",
+      "history": [
+        {
+          "heading": "从旧城边缘到街区中心",
+          "text": "维基百科记载，该寺可追溯至明万历年间，清代两次大修。兰州旧城西侧长期有清真社区和商业活动，寺院与附近街巷的距离，比独立的大广场更能说明它的日常用途。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        },
+        {
+          "heading": "看见多个年代留下的说明",
+          "text": "1990 年重建的建筑曾使用穹顶和四座宣礼塔，2023 年改造后这些构件被移除。与旧照片对照，新的建筑轮廓更平直。现地还能找入口一带的旧址说明，并看当下街景。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明万历年间",
+          "text": "旧寺始建。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        },
+        {
+          "date": "清代",
+          "text": "经历两次大规模重修。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        },
+        {
+          "date": "1990 年",
+          "text": "重建后出现穹顶和宣礼塔。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        },
+        {
+          "date": "2023 年",
+          "text": "现建筑外观改造。",
+          "source": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从公共街道观察",
+          "text": "走到西关十字附近，从公共人行空间观察入口和所在街区。若安排入内，以寺方现场公告为准，尊重礼拜空间，遇到仪式时在公共区域观看。"
+        },
+        {
+          "heading": "顺街看旧城肌理",
+          "text": "找入口的历史说明，接着往张掖路方向走。路上可以留意城市主街、生活小巷与礼拜建筑怎样相连，再到府城隍庙看另一种院落形制。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "西关的一碗清汤牛肉面",
+          "text": "面汤可以先不加辣，尝清汤和白萝卜的味道，再加辣子。店家有多种面宽时，按个人口感选择。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%98%AD%E5%B7%9E%E7%89%9B%E8%82%89%E9%BA%B5"
+        },
+        {
+          "heading": "下街巷找清真点心",
+          "text": "在沿路铺子找馓子或烤饼，小份容易边走边吃。要带走的话问是否当天制作、适合多久吃完。"
+        }
+      ],
+      "season": "四季可看街巷外观。春秋适合步行，室内参观跟随当天礼拜及开放安排。",
+      "wiki": [
+        {
+          "label": "西关清真大寺",
+          "url": "https://en.wikipedia.org/wiki/Xiguan_Mosque"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/lanzhou-xiguan-mosque-f5c81d928d8c.webp",
+          "caption": "西关清真大寺改造后的夜景",
+          "author": "Pcemzumark",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Night_View_of_the_Xiguan_Mosque%2C_Lanzhou%2C_China.jpg"
+        },
+        {
+          "src": "./media/lanzhou-xiguan-mosque-3d1b59456303.webp",
+          "caption": "介绍明代西关寺旧址的现场说明牌",
+          "author": "Pcemzumark",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_site_of_the_Xiguan_Mosque_in_Ming_Dynasty_Sign.jpg"
+        }
+      ]
+    },
+    {
+      "id": "city-god-temple",
+      "name": "兰州府城隍庙",
+      "district": "城关区",
+      "kind": "heritage",
+      "coords": [
+        103.8201611,
+        36.0613
+      ],
+      "score": "4.5",
+      "summary": "藏在张掖路的旧城院落，从牌坊、戏楼与重檐正殿读兰州的城市祭祀史。",
+      "history": [
+        {
+          "heading": "从城隍信仰读旧府城",
+          "text": "兰州府城隍庙的建造不晚于宋代，历元、明、清重修。兰州一带奉纪信为城隍。清乾隆时兰州成为省会并设府，这座庙也以府城隍庙之名延续下来。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "heading": "牌楼与戏楼各有出处",
+          "text": "现有院落顺中轴线展开，入门后依次可辨戏楼、享殿、正殿和寝殿。入口牌楼是后迁构件，戏楼也在火灾后重建。走过一座院落却遇上几层不同年代，适合一边看形制一边读修缮说明。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代或更早",
+          "text": "当地已有城隍庙。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "date": "1837 年",
+          "text": "重修形成现布局。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "date": "1956 年",
+          "text": "现入口牌坊迁入。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "date": "2003 年",
+          "text": "火灾后重建戏楼。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "date": "2013 年",
+          "text": "列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在张掖路先辨入口",
+          "text": "从步行街到入口处，先找牌坊与街墙的连接，再沿开放区域看院落向里怎样收拢。观赏重檐和门楣题额时，站在正面与侧面各看一次。"
+        },
+        {
+          "heading": "一条步行街走出两段城市史",
+          "text": "从这里回西关看清真大寺，或者朝中山桥转去河岸。只计划游老街时，可以把逛庙和看店铺连在一段步行里。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "张掖路甜品小停",
+          "text": "附近可找灰豆子和甜醅子，前者豆香厚，后者带轻微发酵甜味。第一次可以各试小碗。"
+        },
+        {
+          "heading": "到正宁路商圈尝牛奶鸡蛋醪糟",
+          "text": "想在傍晚续逛，可另走去正宁路附近。鸡蛋液和发酵米粒煮入牛奶，有的摊位另放芝麻和果干，点单前可问加料。"
+        }
+      ],
+      "season": "春秋可把它和旧城步行连起来。夏季适合从中午的露天路段转入街巷阴凉处。",
+      "wiki": [
+        {
+          "label": "兰州府城隍庙",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%BA%9C%E5%9F%8E%E9%9A%8D%E5%BA%99"
+        },
+        {
+          "label": "兰州市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%B0%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/lanzhou-city-god-temple-d6dcf1623452.webp",
+          "caption": "兰州府城隍庙建筑实景",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_Fu_Chenghuang_Miao_2013.12.29_11-19-25.jpg"
+        },
+        {
+          "src": "./media/lanzhou-city-god-temple-71981a980d2e.webp",
+          "caption": "兰州府城隍庙院内实景",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lanzhou_Fu_Chenghuang_Miao_2013.12.29_11-22-44.jpg"
+        }
+      ]
+    }
+  ]
+}

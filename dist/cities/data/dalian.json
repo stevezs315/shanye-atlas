@@ -1,0 +1,947 @@
+{
+  "id": "dalian",
+  "name": "大连",
+  "english": "Dalian",
+  "theme": "海雾蓝与广场石色",
+  "subtitle": "从星海湾潮线到旅顺口山脊",
+  "intro": "星海湾看开阔海面，中山广场看从圆心辐射的旧城街巷。沿滨海路有礁岸与小湾，往东北是金石滩，往西南则能在白玉山上看清旅顺港口的地形。",
+  "places": [
+    {
+      "name": "星海广场",
+      "district": "沙河口区",
+      "kind": "landmark",
+      "coords": [
+        121.58278,
+        38.88111
+      ],
+      "summary": "沿填海形成的长轴从城市走向星海湾，南端适合看海、跨海大桥和百年城雕。",
+      "season": "初夏到秋季较适合海边长走。阴晴或海雾会明显影响能见度，拍桥前可先看预报。",
+      "score": "4.8",
+      "id": "xinghai-square",
+      "history": [
+        {
+          "heading": "闲置盐场变成海边公共空间",
+          "text": "星海广场所在是星海湾原盐场一带。1990年代的大型改造以填海拓出地面，把会展建筑、城市活动场地和滨海步行空间连在一起。广场由同心道路与指向海湾的轴线组成，地面上仍容易辨认。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        },
+        {
+          "heading": "沿长轴看不同年代留下的构筑物",
+          "text": "1997年广场主体完成，后来海岸一端增加纪念建市百年的雕塑与足迹。中心曾设置纪念香港回归的汉白玉华表，2016年拆除。今天沿中轴走，一侧能看到城市高楼与会展建筑，另一侧面向视野开阔的星海湾。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1993年",
+          "text": "启动星海湾改造工程。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        },
+        {
+          "date": "1997年6月",
+          "text": "星海广场主体工程完成。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        },
+        {
+          "date": "1999年前后",
+          "text": "增加百年城雕与足迹雕塑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        },
+        {
+          "date": "2016年",
+          "text": "广场中心原华表拆除。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从北侧走向海面",
+          "text": "顺广场轴线南行，先看车道与草坪的弧线，再走到百年城雕和海岸，观察跨海大桥怎样横在湾口。步行距离较长，选择从中段直去海边也能看到主要景色。"
+        },
+        {
+          "heading": "沿海岸分一段侧看",
+          "text": "就近看海即可，也可沿滨海路连接星海公园或另一侧的海滩。小朋友和推车需要避开高台边缘，风浪大时留在开阔步道。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "会展路附近吃鲅鱼饺子",
+          "text": "海边走完去周边找海鲜饺子，配凉拌海带或时蔬。点单前确认馅料和一份数量。"
+        },
+        {
+          "heading": "沙河口家常海菜",
+          "text": "想吃热菜，可点辣炒杂贝或熟制海鲜配米饭。沿海商圈店铺较分散，回程可把餐厅安排在公共交通站点附近。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "星海广场 (大连市)",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%9F%E6%B5%B7%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E%E5%B8%82)"
+        },
+        {
+          "label": "Xinghai Square",
+          "url": "https://en.wikipedia.org/wiki/Xinghai_Square"
+        }
+      ],
+      "images": [
+        {
+          "article": "星海广场 (大连市)",
+          "file": "Xinghai Square .jpg",
+          "caption": "星海广场及星海湾的鸟瞰景观"
+        },
+        {
+          "article": "星海广场 (大连市)",
+          "file": "大连建市百年城雕西端西望星海广场西侧海滨.jpg",
+          "caption": "从百年城雕一带向西看星海湾"
+        }
+      ],
+      "notes": [
+        {
+          "title": "大连72h ｜9月的大连是人间理想🌊",
+          "author": "铁生",
+          "likes": 7760,
+          "takeaway": "作者在9月的实拍里把星海广场、星海湾大桥与海滨西路放在同组对照，并另外推荐了雕塑公园和七贤岭一带用于安静看海。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68cd42a3000000001301e64a"
+        },
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者把星海广场与跨海大桥观景台安排在同一海岸游线，从森林动物园南门一带远望大桥，用傍晚光线看湾口。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-xinghai-square-b6283ad0f254.webp",
+          "caption": "星海广场的开阔草坪与城市天际线",
+          "author": "JesseW900",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dalian_Xinghai_Square.jpg"
+        },
+        {
+          "src": "./media/dalian-xinghai-square-df3ac5d95dea.webp",
+          "caption": "星海湾跨海大桥与岸边夜景",
+          "author": "Air7538",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:China_Dalian_Xinghai_Square_or_Xinghai_Plaza_Night_02.jpg"
+        }
+      ]
+    },
+    {
+      "name": "中山广场",
+      "district": "中山区",
+      "kind": "district",
+      "coords": [
+        121.63886,
+        38.92071
+      ],
+      "summary": "以圆形广场为中心放射出十条街，近代旅馆、银行和邮政建筑分列车道外侧。",
+      "season": "春秋温度适合慢走。落日后看灯光时留在有照明的人行道，白天更能辨清石雕细节。",
+      "score": "4.8",
+      "id": "zhongshan-square",
+      "history": [
+        {
+          "heading": "俄租时期规划的放射形广场",
+          "text": "19世纪末，大连出现以圆形广场为节点的建设方案。十条道路向不同方向伸出，中山路与人民路是最容易追踪的东西联系。广场先后有尼古拉耶夫广场、大广场等称呼，战后改名为中山广场。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        },
+        {
+          "heading": "一圈建筑来自不同时期",
+          "text": "环广场一带的近代建筑多成于20世纪上半叶，银行、旅馆、邮局等机构共享同一地点却用途各异。原大和旅舍、原朝鲜银行大连支店和原大连民政署等建筑构成现有近代建筑群的一部分。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "19世纪末",
+          "text": "建立放射式的圆形广场。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        },
+        {
+          "date": "20世纪初",
+          "text": "周边陆续建成银行、旅社及行政建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        },
+        {
+          "date": "1945年后",
+          "text": "更名为中山广场。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        },
+        {
+          "date": "2001年",
+          "text": "部分近代建筑组成的建筑群列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从地下通道到广场中心",
+          "text": "车道繁忙，可利用地下通道安全进出广场。站在中心找十个路口，先认准中山路和人民路，再从外围看不同建筑入口和檐口。"
+        },
+        {
+          "heading": "沿街连到大连站或人民路",
+          "text": "想继续看城市肌理，可沿中山路经友好广场往大连站方向走，也可沿人民路接港湾广场。部分老建筑仍在营业，以室外公共区域观察为主。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "天津街一带尝大连焖子",
+          "text": "沿外围到天津街附近找焖子，土豆或红薯类淀粉块煎出脆壳后常拌麻酱和蒜汁，小份适合边走边吃。"
+        },
+        {
+          "heading": "人民路附近吃饺子与海菜",
+          "text": "想坐下可在人民路一带找海鲜饺子馆，试鲅鱼或虾仁口味，再搭一份熟蔬菜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中山广场 (大连)",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E5%A4%A7%E8%BF%9E)"
+        },
+        {
+          "label": "Zhongshan Square (Dalian)",
+          "url": "https://en.wikipedia.org/wiki/Zhongshan_Square_(Dalian)"
+        }
+      ],
+      "images": [
+        {
+          "article": "中山广场 (大连)",
+          "file": "Zhongshan Square, Dalian.jpg",
+          "caption": "中山广场的环形街道与近代建筑"
+        },
+        {
+          "article": "中山广场 (大连)",
+          "file": "Bank of China, Zhangshan Square, Dalian.JPG",
+          "caption": "中山广场的原横滨正金银行大楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者走中山广场外圈辨认不同风格的近代建筑，并把它与七七街、南山街等老城街段连着走。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-zhongshan-square-6e572be34866.webp",
+          "caption": "中山广场的原横滨正金银行大楼",
+          "author": "Paul Louis",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bank_of_China,_Zhangshan_Square,_Dalian.JPG"
+        },
+        {
+          "src": "./media/dalian-zhongshan-square-6661f6eda984.webp",
+          "caption": "中山广场 (大连) · Central Park from Yamato Hotel, Dairen",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Central_Park_from_Yamato_Hotel,_Dairen.jpg"
+        }
+      ]
+    },
+    {
+      "name": "老虎滩海洋公园",
+      "district": "中山区",
+      "kind": "landmark",
+      "coords": [
+        121.6696,
+        38.8775
+      ],
+      "summary": "滨海路上的海滨公园，园内海洋展馆、园外附近的岬湾步道可以分开游览。",
+      "season": "春末到秋季宜走户外段。强风或降雨时，优先按实际开放情况选馆内项目。",
+      "score": "4.6",
+      "id": "laohutan-ocean-park",
+      "history": [
+        {
+          "heading": "海边散步公园的前身",
+          "text": "老虎滩公园始建于1959年，最初提供临海散步和观景。1980年前后，公园东侧建浮码头并增加海上活动，附近山地与海滨的空间也逐步并入公园管理。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "heading": "在原山海地貌上增加海洋展馆",
+          "text": "1990年代这里改称虎滩乐园，2002年更名为老虎滩海洋公园。新的海洋展示和设施改变了停留方式，但滨海路、坡地和港湾仍决定了场馆与室外步道的起伏关系。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1959年",
+          "text": "老虎滩公园开始建设。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "date": "1980年",
+          "text": "东部水域建成浮码头并增设海上游览。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "date": "1989年",
+          "text": "相邻的秀月山庄公园并入。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        },
+        {
+          "date": "2002年",
+          "text": "改名为老虎滩海洋公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "选展馆还是滨海步行",
+          "text": "准备进园就先看开放场馆、票种和场次，给室内外转场留出时间。只想散步可把附近滨海路和渔人码头当作另一段，依据步道实际开放情况走。"
+        },
+        {
+          "heading": "走到外侧湾口看海岸",
+          "text": "走出馆区后，如果天气和体力允许，可去渔人码头或对岸公开步道看小港。东北沿海阵风明显，海边不跨护栏，改在有遮挡处看湾景。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "渔人码头附近吃海鲜",
+          "text": "若步行到渔人码头一带，可点海菜包子、虾仁饺子或熟制蛤蜊。先核对餐厅位置与营业时段。"
+        },
+        {
+          "heading": "滨海路补给做轻量安排",
+          "text": "滨海路散步上坡较多，步道上临时补给随地段而变。可带水，在主路有餐饮的节点再补热食。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "老虎滩海洋公园",
+          "url": "https://zh.wikipedia.org/wiki/%E8%80%81%E8%99%8E%E6%BB%A9%E6%B5%B7%E6%B4%8B%E5%85%AC%E5%9B%AD"
+        }
+      ],
+      "images": [
+        {
+          "article": "老虎滩海洋公园",
+          "file": "老虎滩海洋公园正门.jpg",
+          "caption": "大连老虎滩海洋公园正门"
+        },
+        {
+          "article": "老虎滩海洋公园",
+          "file": "Bird Park (Dalian).jpg",
+          "caption": "老虎滩景区内的鸟语林"
+        },
+        {
+          "article": "老虎滩海洋公园",
+          "file": "Dalian Liaoning China Laohutan-Ocean-Park-04.jpg",
+          "caption": "老虎滩海洋公园景观"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者的东段海岸线经过北大桥、渔人码头和菱角湾。想在老虎滩公园附近继续看海，可参考其中这些明确标出的岸段。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-laohutan-ocean-park-e0efe01db4ae.webp",
+          "caption": "老虎滩景区内的鸟语林",
+          "author": "Sergeisemenoff",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bird_Park_(Dalian).jpg"
+        },
+        {
+          "src": "./media/dalian-laohutan-ocean-park-6a9737754ca9.webp",
+          "caption": "老虎滩海洋公园景观",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dalian_Liaoning_China_Laohutan-Ocean-Park-04.jpg"
+        }
+      ]
+    },
+    {
+      "name": "金石滩滨海地质公园",
+      "district": "金州区",
+      "kind": "nature",
+      "coords": [
+        122.0474,
+        39.0687
+      ],
+      "summary": "金石滩东段的岩岸以层状沉积岩、海蚀崖和海边观景步道为看点。",
+      "season": "初夏到初秋更适合观察岩岸，避开大风大浪和持续降雨。出发当天核对步道开放。",
+      "score": "4.8",
+      "id": "jinshitan",
+      "history": [
+        {
+          "heading": "满家滩的岩层由海浪揭开",
+          "text": "金石滩原称满家滩。沿海数亿年前形成的沉积岩在后期抬升、风化和海蚀作用下逐渐暴露。从岸边平台能看见横向层理、断面与近岸海浪怎样处在同一剖面里。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        },
+        {
+          "heading": "地质公园与海滨度假区相邻",
+          "text": "1992年，金石滩获批建设国家旅游度假区，2005年又设立以金石滩景区为核心的滨海国家地质公园。度假区内既有沙岸、博物馆和游乐园，也有需要沿划定路线观察的岩岸，抵达地铁站后仍要区分各自入口。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "远古地质时期",
+          "text": "形成后来在岩岸出露的多套沉积岩。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        },
+        {
+          "date": "1988年",
+          "text": "相关地区成为国家重点风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        },
+        {
+          "date": "1992年",
+          "text": "批准设立金石滩国家旅游度假区。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        },
+        {
+          "date": "2005年",
+          "text": "设立大连滨海国家地质公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "导航时找地质公园入口",
+          "text": "从金石滩地铁站出站后，可按当日接驳或市内导航去地质公园。黄金海岸和地质公园观赏重点不同，想看岩层就直接安排东侧步道。"
+        },
+        {
+          "heading": "从观景台看岩石的不同切面",
+          "text": "沿正式步道找能读出层理的位置，先看同层延伸，再看风化形态。海岸步道可能因天气临时变化，遇浪或封闭就转去公开观景平台，勿下到浪区。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "度假区中段吃海鲜饺子",
+          "text": "金石滩站及度假区常见餐饮比岩岸步道集中，可在入园前后吃鲅鱼水饺或蛤蜊面。"
+        },
+        {
+          "heading": "先给步道留足水和主食",
+          "text": "长时间看地质点可携带水和面包类轻食，把海鲜正餐放回度假区餐饮集中处。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "金石滩",
+          "url": "https://zh.wikipedia.org/wiki/%E9%87%91%E7%9F%B3%E6%BB%A9"
+        }
+      ],
+      "images": [
+        {
+          "article": "金石滩",
+          "file": "金石滩2.jpg",
+          "caption": "金石滩滨海地貌"
+        },
+        {
+          "article": "金石滩",
+          "file": "金石滩3.jpg",
+          "caption": "金石滩海岸岩层"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dalian-jinshitan-069ec6f07ab2.webp",
+          "caption": "金石滩滨海地貌",
+          "author": "红烧腰果",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%9F%B3%E6%BB%A92.jpg"
+        },
+        {
+          "src": "./media/dalian-jinshitan-186a9f5502a2.webp",
+          "caption": "金石滩 · 金石滩",
+          "author": "红烧腰果",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%9F%B3%E6%BB%A9.jpg"
+        }
+      ]
+    },
+    {
+      "name": "旅顺博物馆",
+      "district": "旅顺口区",
+      "kind": "museum",
+      "coords": [
+        121.23308,
+        38.80801
+      ],
+      "summary": "太阳沟历史街区的近代博物馆，主馆馆舍、院内纪念塔与藏品可一起看。",
+      "season": "春秋适合搭配太阳沟步行。雨天仍可看馆内，出发前以展馆当日通告为准。",
+      "score": "4.8",
+      "id": "lushun-museum",
+      "history": [
+        {
+          "heading": "从物产陈列到正式博物馆",
+          "text": "建馆始于1915年，日本租借时期以物产陈列为开端。今天主馆所见的近代馆舍经过施工和搬迁后在1918年前后投入使用，样式带有古典建筑构图。日本、苏联与中国不同阶段的管理变更，也反映在馆名多次调整中。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "馆藏串起旅顺和远方物品",
+          "text": "馆藏包括大连地区出土文物与佛教造像、陶瓷等历史艺术藏品，另有新疆文物。主馆和分馆的展陈取向有区别，主馆外的纪念塔与树列将园区接到太阳沟的街道尺度。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1915年",
+          "text": "前身满蒙物产陈列所建立。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1918年前后",
+          "text": "新馆舍启用，成为今天主馆的历史建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1954年",
+          "text": "馆名恢复为旅顺博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2001年",
+          "text": "分馆落成开馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看馆舍，再按展览选馆",
+          "text": "主馆门廊与石质立面适合从庭院远看。入馆后按正式展讯挑陶瓷、佛教造像或地区考古展，别把馆藏目录等同于当天陈列。"
+        },
+        {
+          "heading": "接一段太阳沟公共街巷",
+          "text": "博物馆出来可以在列宁街周边散步，观察建筑退让和树列。旅顺和大连市区较远，确认预约、闭馆以及从地铁或公交换乘的距离。",
+          "source": "https://lvshunmuseum.cn/order/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "太阳沟周边吃一份热汤",
+          "text": "街区内店铺分散，可就近选有营业的面馆或家常馆，冬天走完街巷适合吃碗热面。"
+        },
+        {
+          "heading": "旅顺城区尝海鲜蒸饺",
+          "text": "如果还会去白玉山或车站，可到旅顺城区找海鲜蒸饺，另点蔬菜或汤。怕误车可把用餐放在最后一段。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "旅顺博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "Lüshun Museum",
+          "url": "https://en.wikipedia.org/wiki/L%C3%BCshun_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "旅顺博物馆",
+          "file": "旅顺博物馆.jpg",
+          "caption": "旅顺博物馆主馆建筑"
+        },
+        {
+          "article": "旅顺博物馆",
+          "file": "旅顺博物馆馆藏六朝时期石雕佛头像.jpg",
+          "caption": "旅顺博物馆馆藏六朝时期的石雕佛头像"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者将太阳沟和旅顺博物馆放在同一段行程，之后再去白玉山。按这组顺序，可把逛历史街区与登公园分开安排。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-lushun-museum-280b6b5e49eb.webp",
+          "caption": "旅顺博物馆主馆建筑",
+          "author": "Vitsuha",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86.jpg"
+        },
+        {
+          "src": "./media/dalian-lushun-museum-04fcab535577.webp",
+          "caption": "旅顺博物馆馆藏六朝时期的石雕佛头像",
+          "author": "红烧腰果",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%97%85%E9%A1%BA%E5%8D%9A%E7%89%A9%E9%A6%86%E9%A6%86%E8%97%8F%E5%85%AD%E6%9C%9D%E6%97%B6%E6%9C%9F%E7%9F%B3%E9%9B%95%E4%BD%9B%E5%A4%B4%E5%83%8F.jpg"
+        }
+      ]
+    },
+    {
+      "name": "白玉山",
+      "district": "旅顺口区",
+      "kind": "nature",
+      "coords": [
+        121.25217,
+        38.80922
+      ],
+      "summary": "登上近港的山脊可俯瞰旅顺口，山顶高塔与狭窄港湾直接相对。",
+      "season": "春秋晴朗时能见度较好，可以清楚看出港湾轮廓。夏季海雾和冬季大风时上山视野可能受限。",
+      "score": "4.6",
+      "id": "baiyu-hill",
+      "history": [
+        {
+          "heading": "港口地形怎样决定城市位置",
+          "text": "白玉山位于旅顺口城区近旁。近代发展海军基地时，山下水域被选作港湾。从高处俯视可以看到内港较宽而出入口较窄，半岛与坡地给航道提供遮蔽，也使这处地形在近代战争中重要。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        },
+        {
+          "heading": "山顶高塔见证战争与更名",
+          "text": "日俄战争后，日方兴建纪念战死军人的塔，1907年开始施工，1909年完工。它曾有表忠塔等称呼，现按山名叫白玉山塔。建筑被保留，成为辨认旅顺近代史和港口地形的实地参照。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "19世纪后期",
+          "text": "旅顺军港建设发展，白玉山俯临港区。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        },
+        {
+          "date": "1907–1909年",
+          "text": "山上修建纪念塔。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        },
+        {
+          "date": "1985年",
+          "text": "塔列为大连市文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        },
+        {
+          "date": "1986年",
+          "text": "正式采用白玉山塔名称。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到高处先找港湾出口",
+          "text": "走公开山路上行后，从开放的观景处辨认内港与外海如何相接，再回身看山顶塔。以现场游客路线和标识为准。"
+        },
+        {
+          "heading": "把出入口和回程坡度单独计算",
+          "text": "上坡距离对体力要求与市区散步不同。雾大或风强时，在安全开放的低处看山形即可。去太阳沟和相邻交通节点不要沿看起来最短的路径穿越管理区。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "下到城区吃家常海菜",
+          "text": "在山脚一带找经营中的馆子试炖鱼、香煎小杂鱼或饺子，配一份蔬菜和热汤。"
+        },
+        {
+          "heading": "与太阳沟串游时留正餐间隔",
+          "text": "如果拟参观旅顺博物馆，按实际交通时间安排中间午餐，别只依赖景区门口有简餐。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "白玉山塔",
+          "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E7%8E%89%E5%B1%B1%E5%A1%94"
+        },
+        {
+          "label": "Baiyu Mountain",
+          "url": "https://en.wikipedia.org/wiki/Baiyu_Mountain"
+        }
+      ],
+      "images": [
+        {
+          "article": "白玉山塔",
+          "file": "Baiyu Mountain Tower.jpg",
+          "caption": "白玉山顶砖石结构的白玉山塔"
+        },
+        {
+          "article": "白玉山塔",
+          "file": "View from Baiyu Mountain Tower.jpg",
+          "caption": "从白玉山眺望旅顺口与港湾"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者在旅顺一线把白玉山放在太阳沟和旅顺博物馆之后，前半程看街区与馆舍，后半程登高看港。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-baiyu-hill-76abb4c8f401.webp",
+          "caption": "白玉山顶砖石结构的白玉山塔",
+          "author": "Yoshi Canopus",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Baiyu_Mountain_Tower.jpg"
+        },
+        {
+          "src": "./media/dalian-baiyu-hill-c90b630ffd7d.webp",
+          "caption": "白玉山塔 · Baiyushan tower ,Lvshun,Dalian",
+          "author": "WAN233",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Baiyushan_tower_,Lvshun,Dalian.jpg"
+        }
+      ]
+    },
+    {
+      "name": "俄罗斯风情街",
+      "district": "西岗区",
+      "kind": "district",
+      "coords": [
+        121.6308,
+        38.9269
+      ],
+      "summary": "胜利桥北的团结街保存并改造过一批历史街屋，沿街可辨认老建筑与后来旅游布置的差异。",
+      "season": "春秋适合连走老城街巷。夏天遇强日晒时，可以安排在日照较低的时段。",
+      "score": "4.4",
+      "id": "russian-street",
+      "history": [
+        {
+          "heading": "露西亚町曾是近代码头城市的一段",
+          "text": "19世纪末俄方在大连建设道路和市政设施，团结街一带留下住屋及机构建筑。日方控制大连期间称露西亚町，1945年后改称团结街。街区的长度和小地块使建筑近在行人视线之内。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        },
+        {
+          "heading": "城市改造留下新的建筑层次",
+          "text": "2000年代初改造后，这段街道作为俄罗斯风情街开放。项目翻修了一部分旧房，也引入新建仿风格建筑。看街景时可辨认屋顶、门窗与山墙，再用现场说明核对哪处为有明确年代的历史建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "19世纪末",
+          "text": "胜利桥北一带随港口城市建设开始发展。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        },
+        {
+          "date": "日俄战争以后",
+          "text": "当地曾用露西亚町作为街区名。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        },
+        {
+          "date": "1945年后",
+          "text": "改称团结街。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        },
+        {
+          "date": "2001年",
+          "text": "俄罗斯风情街对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从胜利桥北端走进团结街",
+          "text": "沿公共街巷，从入口附近的老建筑一路看屋面与墙体的关系。商业装饰通常比立面更醒目，找一处安静的位置多看建筑窗洞。"
+        },
+        {
+          "heading": "和中山广场配成一条建筑散步线",
+          "text": "逛完往南回到中山路、友好广场或中山广场，看同一时期公共建筑的尺度如何变化。若想进美术场馆，提前查看展讯和开放时间。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "街内试一小份面包",
+          "text": "沿街商铺常见面包和甜点，可以先买小份，走完街道再决定要不要在附近坐下。"
+        },
+        {
+          "heading": "回胜利桥南侧尝本地小吃",
+          "text": "抵达大连站或天津街方向后可找现煎焖子、海菜包子，配一杯热饮。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大连俄罗斯风情街",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E8%BF%9E%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97"
+        }
+      ],
+      "images": [
+        {
+          "article": "大连俄罗斯风情街",
+          "file": "2001年5月，俄罗斯风情街正式开街.jpg",
+          "caption": "俄罗斯风情街正式开街时的历史照片"
+        },
+        {
+          "article": "大连俄罗斯风情街",
+          "file": "Dalian China Russian-Street-05.jpg",
+          "caption": "团结街街景与历史建筑"
+        },
+        {
+          "article": "大连俄罗斯风情街",
+          "file": "Russian Folk Street 27233-Dalian (48710877351).jpg",
+          "caption": "俄罗斯风情街的建筑立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者沿大连美术馆、俄罗斯风情街、中山广场串游，适合把团结街与中山广场周边的建筑一道观察。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-russian-street-21668a30e9b8.webp",
+          "caption": "俄罗斯风情街正式开街时的历史照片",
+          "author": "Ffggss",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2001%E5%B9%B45%E6%9C%88%EF%BC%8C%E4%BF%84%E7%BD%97%E6%96%AF%E9%A3%8E%E6%83%85%E8%A1%97%E6%AD%A3%E5%BC%8F%E5%BC%80%E8%A1%97.jpg"
+        },
+        {
+          "src": "./media/dalian-russian-street-9913529a61a0.webp",
+          "caption": "团结街街景与历史建筑",
+          "author": "CEphoto, Uwe Aranas",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dalian_China_Russian-Street-05.jpg"
+        }
+      ]
+    },
+    {
+      "name": "棒棰岛海滨",
+      "district": "中山区",
+      "kind": "nature",
+      "coords": [
+        121.706,
+        38.8808
+      ],
+      "summary": "靠近大连滨海东路的一段海滨，从陆侧岸边可隔水看棒棰岛。",
+      "season": "初夏到秋季适合海边短走。清早人少且斜光更有层次，是否适合亲水以海况与当日标志为准。",
+      "score": "4.7",
+      "id": "bangchuidao",
+      "history": [
+        {
+          "heading": "离岸小岛因形状得名",
+          "text": "棒棰岛在大连黄海沿岸，距陆地数百米。维基百科记载当地俗语也把人参称作棒棰，岛名由形状而来。日常所说的“去棒棰岛”，常是去岛对面的陆侧景区，在海岸上观岛。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%A3%92%E6%A3%B0%E5%B2%9B"
+        },
+        {
+          "heading": "海滩与山坡上的建筑",
+          "text": "岛对面的海滨原有渔村，1959年开始兴建东山宾馆，1977年改称棒棰岛宾馆。建筑散在山坡一侧，公开海滨游线顺着岬湾与卵石滩展开。今天到岸上看岛，也能辨认渔村旧址所在的山海地形。",
+          "source": "https://www.dl-library.net.cn/wenxian/dlnet/content.php?id=398643"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代",
+          "text": "邻近山顶修建海防设施，现存遗址。",
+          "source": "https://www.mee.gov.cn/home/ztbd/2021/mlhwyxalzjhd/algs/lns/202109/t20210906_899989.shtml"
+        },
+        {
+          "date": "1959年",
+          "text": "岛对岸开始兴建东山宾馆。",
+          "source": "https://www.dl-library.net.cn/wenxian/dlnet/content.php?id=398643"
+        },
+        {
+          "date": "1977年",
+          "text": "东山宾馆改称棒棰岛宾馆。",
+          "source": "https://www.dl-library.net.cn/wenxian/dlnet/content.php?id=398643"
+        },
+        {
+          "date": "1982年",
+          "text": "园林部门在岛上补植松柏。",
+          "source": "https://www.dl-library.net.cn/wenxian/dlnet/content.php?id=398643"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到陆侧海滩找看岛角度",
+          "text": "景区别名较多，导航可用棒棰岛景区入口。走到公开岸线后先远看岛的位置，再沿卵石滩边缘调角度，步行穿硬底鞋更稳。"
+        },
+        {
+          "heading": "把和海之韵的转场另算时间",
+          "text": "同处滨海东路附近，地图距离与实走路况可能不同。海滨在强风或雾天能见度较差，礁石有浪时留在有护栏的区域。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "老虎滩方向安排一顿热食",
+          "text": "棒棰岛国宾区周围餐饮点相对少，可回到老虎滩或渔人码头附近找饺子、熟海鲜或海带汤。"
+        },
+        {
+          "heading": "把便携点心带在身上",
+          "text": "计划同时走几段海岸时，先带水和易携带的面包。正式用餐可移到公交站或城区附近。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "棒棰岛",
+          "url": "https://zh.wikipedia.org/wiki/%E6%A3%92%E6%A3%B0%E5%B2%9B"
+        }
+      ],
+      "images": [
+        {
+          "article": "棒棰岛",
+          "file": "Bangchui Island.jpg",
+          "caption": "从陆侧看棒棰岛"
+        },
+        {
+          "article": "棒棰岛",
+          "file": "Bangchuidao Island.JPG",
+          "caption": "黄海上的棒棰岛与滨海景色"
+        }
+      ],
+      "notes": [
+        {
+          "title": "很少生理性喜欢大连的一个季节！！！",
+          "author": "土豆有点芒",
+          "likes": null,
+          "takeaway": "作者将棒棰岛列入滨海东段，并接上海之韵公园和晨曦沙滩。天气与体力允许时，可以从这组临海点位挑几个停留。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a729ccf0000000022014d44",
+          "likesApprox": 22000
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dalian-bangchuidao-de0347bc8e69.webp",
+          "caption": "从陆侧看棒棰岛",
+          "author": "逝水流觞",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bangchui_Island.jpg"
+        },
+        {
+          "src": "./media/dalian-bangchuidao-e9875bc7cb25.webp",
+          "caption": "黄海上的棒棰岛与滨海景色",
+          "author": "JesseW900",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bangchuidao_Island.JPG"
+        }
+      ]
+    }
+  ]
+}

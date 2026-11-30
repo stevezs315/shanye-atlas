@@ -1,0 +1,1012 @@
+{
+  "id": "guilin",
+  "name": "桂林",
+  "english": "Guilin",
+  "theme": "漓江烟青与石灰岩灰",
+  "subtitle": "由桂林城里的石刻走到阳朔的峰林与龙胜田埂",
+  "intro": "象鼻山、靖江王城和七星公园都在城区，适合把江岸、王府和摩崖石刻放在一起看。往南去兴坪和阳朔，分别沿漓江主流与遇龙河支流感受峰林的不同尺度。龙脊在桂林北面的龙胜山里，需要另留往返时间。",
+  "places": [
+    {
+      "id": "li-river",
+      "name": "漓江·兴坪黄布倒影",
+      "district": "阳朔县·兴坪镇",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "在兴坪找黄布倒影，看桂林—阳朔的石灰岩塔峰如何在江面和村落间彼此错开。",
+      "coords": [
+        110.4692,
+        24.9282
+      ],
+      "history": [
+        {
+          "heading": "从长江水系借道的漓水",
+          "text": "漓江是桂江上游的通称，出自兴安猫儿山一带，经桂林和阳朔向南，在平乐与荔浦河等河流汇合后称桂江。上游的灵渠把漓江水系和向北流的湘江联通，古代船只借此往来长江、珠江两大流域。",
+          "source": "https://en.wikipedia.org/wiki/Li_River"
+        },
+        {
+          "heading": "水面两侧为何是孤峰",
+          "text": "桂林漓江段处在古老的碳酸盐岩区。含二氧化碳的水沿裂隙溶蚀岩石，漫长的演化留下峰丛和相互分开的峰林。到兴坪可看清两种尺度，一是陡峭山体与平坦河漫滩的反差，二是河湾如何借前后不同的山体形成层次。",
+          "source": "https://whc.unesco.org/en/list/1248/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "约3.2亿至4亿年前",
+          "text": "桂林—阳朔一带的碳酸盐岩形成，为峰林发育提供了岩石基础。",
+          "source": "https://zh.wikipedia.org/wiki/漓江"
+        },
+        {
+          "date": "秦代",
+          "text": "兴安灵渠沟通湘江与漓江两水系。",
+          "source": "https://en.wikipedia.org/wiki/Li_River"
+        },
+        {
+          "date": "2014年",
+          "text": "桂林喀斯特作为扩展地列入中国南方喀斯特世界遗产。",
+          "source": "https://whc.unesco.org/en/list/1248/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "岸边看黄布倒影",
+          "text": "代表点在兴坪河段。到兴坪后按岸边步行标识去看黄布倒影一带，站定后先找江面上的山影，再看山形与近岸树影。河岸湿滑时沿公共步道走。",
+          "source": "https://zh.wikipedia.org/wiki/漓江"
+        },
+        {
+          "heading": "想坐船先分清航段",
+          "text": "桂林市区往阳朔的长线游船和兴坪附近的短程水上项目是不同产品。先核对上船码头、下船点与返程，遇涨水或强降雨以现场停航信息为准。",
+          "source": "https://en.wikipedia.org/wiki/Li_River"
+        }
+      ],
+      "food": [
+        {
+          "heading": "兴坪镇里找桂林米粉",
+          "text": "可先尝卤菜粉干拌，卤水和油酥黄豆拌开再决定加不加汤。把正餐留给镇上有明码标价的店，岸边观景时更容易控制回程。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "到阳朔吃啤酒鱼",
+          "text": "鱼与番茄、青红椒和啤酒同烧，可以先问鱼种、分量与计价，再选能一起分食的小份。",
+          "source": "https://wptour.cn/post/1173.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "漓江",
+          "url": "https://zh.wikipedia.org/wiki/漓江"
+        },
+        {
+          "label": "Li River",
+          "url": "https://en.wikipedia.org/wiki/Li_River"
+        },
+        {
+          "label": "中国南方喀斯特世界遗产",
+          "url": "https://whc.unesco.org/en/list/1248/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "我的阳朔18Live图！谁敢说不美啊啊啊",
+          "author": "一朵迟迟",
+          "likes": 364,
+          "source": "https://www.rednote.com/zh/discovery/item/691e9011000000001f008b81",
+          "noteId": "691e9011000000001f008b81",
+          "evidence": "body",
+          "takeaway": "作者搭桂林出发的漓江游船到阳朔龙山码头，提醒下船后还有一段较长的石板路。节日打车不易，带行李可提前安排岸上接驳。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Li River",
+          "file": "漓江山水.jpg",
+          "caption": "漓江河面与两岸石灰岩峰林"
+        },
+        {
+          "article": "Li River",
+          "file": "Li-Flussfahrt-244-Banknote-2012-gje.jpg",
+          "caption": "从漓江水面看沿岸峰列"
+        },
+        {
+          "article": "Li River",
+          "file": "Lijiang River scenery.jpg",
+          "caption": "漓江两岸与沿水峰林"
+        },
+        {
+          "article": "Li River",
+          "file": "87496-Li-River.jpg",
+          "caption": "漓江江岸与水面"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-li-river-c5920662466c.webp",
+          "caption": "漓江河面与两岸石灰岩峰林",
+          "author": "Charlie fong",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%BC%93%E6%B1%9F%E5%B1%B1%E6%B0%B4.jpg"
+        },
+        {
+          "src": "./media/guilin-li-river-6b7553203596.webp",
+          "caption": "游客用纸币图案对照兴坪漓江河段",
+          "author": "Gerd Eichmann",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Li-Flussfahrt-244-Banknote-2012-gje.jpg"
+        }
+      ],
+      "season": "春秋适合沿岸走。晴朗早晨常有层次清楚的山影，阴雨景致朦胧，水上项目随水位变化。"
+    },
+    {
+      "id": "elephant-trunk-hill",
+      "name": "象鼻山",
+      "district": "象山区·漓江桃花江汇口",
+      "kind": "nature",
+      "score": "4.7",
+      "summary": "桂林城徽所在。把水月洞、江面倒影和普贤塔放到一个观察顺序里。",
+      "coords": [
+        110.29216,
+        25.27045
+      ],
+      "history": [
+        {
+          "heading": "两条河交会处的大象",
+          "text": "象鼻山坐落在桃花江注入漓江的位置。「象鼻」旁贴着江水的岩拱叫水月洞，远看拱形与倒影构成一轮圆月。登山前先从江岸看清山体、岩拱和两河的关系，近处反而不容易辨认整头大象。",
+          "source": "https://zh.wikipedia.org/wiki/象鼻山"
+        },
+        {
+          "heading": "山顶的普贤塔",
+          "text": "山上有普贤塔，半山则有穿透山体的小洞。当地传说把山解释为化作岩石的巨象，并以塔比作留在背上的剑柄。实景里可以同时看到天然拱洞与人造塔，传说则记录了人们如何给奇岩命名。",
+          "source": "https://zh.wikipedia.org/wiki/象鼻山"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "古地貌形成期",
+          "text": "河岸石灰岩长期受水蚀，形成贴水的穿洞。",
+          "source": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill"
+        },
+        {
+          "date": "明代",
+          "text": "顶峰上的普贤塔相传建于明代，成为山体轮廓的一部分。",
+          "source": "https://zh.wikipedia.org/wiki/普贤塔"
+        },
+        {
+          "date": "2017年",
+          "text": "两江四湖·象山景区列入国家5A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/象鼻山"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从平岸看完整岩拱",
+          "text": "先到面向水月洞的开放沿江观景步道，取包含江面的一侧。微风小、水面平时，圆拱的倒影更容易看清。",
+          "source": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill"
+        },
+        {
+          "heading": "还有体力再登石阶",
+          "text": "在开放条件允许时，沿石阶先看半腰穿洞，再上山看塔。只有一小时的话留给江边轮廓和两河汇口，登顶是另一种角度。",
+          "source": "https://zh.wikipedia.org/wiki/象鼻山"
+        }
+      ],
+      "food": [
+        {
+          "heading": "象山出来吃一碗卤菜粉",
+          "text": "往市区街巷找米粉店，先试卤水、锅烧和酸豆角的组合，酸料可以少加一次再尝。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "滨江散步后喝油茶",
+          "text": "油茶以茶与姜等煮成，常加炒米和酥脆小料。第一次喝可以当小食点，尝一尝茶汤的微苦和姜味。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "象鼻山",
+          "url": "https://zh.wikipedia.org/wiki/象鼻山"
+        },
+        {
+          "label": "Elephant Trunk Hill",
+          "url": "https://en.wikipedia.org/wiki/Elephant_Trunk_Hill"
+        }
+      ],
+      "notes": [
+        {
+          "title": "桂林本地人推荐",
+          "author": "葡萄与西瓜",
+          "likes": 1130,
+          "source": "https://fe.xiaohongshu.com/ditto/vincent/500f7c66bc434e428edda173f8c5f01d?fullscreen=true&naviHidden=yes",
+          "noteId": "6422a2780000000013010037",
+          "evidence": "preview",
+          "takeaway": "预览把市中心象鼻山和两江四湖排在一起，建议把日月双塔一带放到傍晚或夜里。到老城区后可转去乐群路或施家园尝桂林小吃。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Elephant Trunk Hill",
+          "file": "Xiangshan Scenic Area 89468-Guilin (31130832628).jpg",
+          "caption": "隔水看象鼻山和水月洞"
+        },
+        {
+          "article": "Elephant Trunk Hill",
+          "file": "Colina de la trompa de elefante02.jpg",
+          "caption": "漓江边的象鼻状岩拱"
+        },
+        {
+          "article": "Elephant Trunk Hill",
+          "file": "Xiangshan Scenic Area 89451-Guilin (44092490435).jpg",
+          "caption": "象鼻山景区一侧的江岸视角"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-elephant-trunk-hill-aab9a6e47227.webp",
+          "caption": "隔水看象鼻山和水月洞",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89468-Guilin_(31130832628).jpg"
+        },
+        {
+          "src": "./media/guilin-elephant-trunk-hill-12240cf04fb8.webp",
+          "caption": "象鼻山景区一侧的江岸视角",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiangshan_Scenic_Area_89451-Guilin_(44092490435).jpg"
+        }
+      ],
+      "season": "晴晨适合看山体轮廓，夏季来前确认沿江步道状态。雨天台阶湿，留在低处也能看清景。"
+    },
+    {
+      "id": "reed-flute-cave",
+      "name": "芦笛岩",
+      "district": "秀峰区·光明山",
+      "kind": "nature",
+      "score": "4.6",
+      "summary": "到桂林城西北的光明山下，看石幔、石笋和千年前留下的墨书题记。",
+      "coords": [
+        110.27556,
+        25.30444
+      ],
+      "history": [
+        {
+          "heading": "从地下水体到岩洞",
+          "text": "芦笛岩藏在光明山内，洞口附近生长可制笛的芦草。水沿碳酸盐岩裂隙活动，先溶蚀岩体，水滴离开岩缝后再沉积矿物，洞顶伸下钟乳石，洞底长出石笋，两者遇合成为石柱。洞内还可看到顺岩壁成片铺展的石幔。",
+          "source": "https://zh.wikipedia.org/wiki/芦笛岩"
+        },
+        {
+          "heading": "墨迹比观光灯更早",
+          "text": "英语维基记录洞内有七十余处墨书题记，最早可追到唐贞元八年。二十世纪四十年代有人因避战进入洞中，使洞穴重新得到关注。今天路线从天然洞口进、经人工开凿的口出来，彩灯改变了岩体呈现的颜色。",
+          "source": "https://zh.wikipedia.org/wiki/芦笛岩"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "约70万年前",
+          "text": "已有古地下湖，水位变化后形成洞穴发育空间。",
+          "source": "https://zh.wikipedia.org/wiki/芦笛岩"
+        },
+        {
+          "date": "792年",
+          "text": "目前记录中最早的洞内墨书题记。",
+          "source": "https://en.wikipedia.org/wiki/Reed_Flute_Cave"
+        },
+        {
+          "date": "20世纪40年代",
+          "text": "避战者进洞，芦笛岩重新受到关注。",
+          "source": "https://en.wikipedia.org/wiki/Reed_Flute_Cave"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在洞壁上辨认石幔和石柱",
+          "text": "走天然入口的开放步道。每到一处先观察沉积是垂地、向上还是铺在岩壁上，再读景物名称。大片水平倒影一段适合站定看明暗层次。",
+          "source": "https://zh.wikipedia.org/wiki/芦笛岩"
+        },
+        {
+          "heading": "出洞后回看光明山",
+          "text": "出入口位置相近，可以看外面山坡与刚经过的洞厅相对关系。洞内照明和光亮户外转换快，台阶积水处按步道慢行。",
+          "source": "https://zh.wikipedia.org/wiki/芦笛岩"
+        }
+      ],
+      "food": [
+        {
+          "heading": "回城吃桂林米粉",
+          "text": "芦笛岩在桂林城西北，出洞后可把米粉正餐放到市区。干粉拌匀尝卤味，再按口味加酸笋或汤。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "点一小份本地鱼",
+          "text": "桂林本地菜馆可留意旱蒸剑骨鱼，清蒸口感能与阳朔啤酒鱼比较。点菜时问清做法与分量。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "芦笛岩",
+          "url": "https://zh.wikipedia.org/wiki/芦笛岩"
+        },
+        {
+          "label": "Reed Flute Cave",
+          "url": "https://en.wikipedia.org/wiki/Reed_Flute_Cave"
+        }
+      ],
+      "notes": [
+        {
+          "title": "25年桂林土著总结的桂林旅游攻略🔥快看！",
+          "author": "桂林刘导定制旅行",
+          "likes": 380,
+          "source": "https://fe.xiaohongshu.com/ditto/vincent/500f7c66bc434e428edda173f8c5f01d?fullscreen=true&naviHidden=yes",
+          "noteId": "641acbc300000000270017de",
+          "evidence": "preview",
+          "takeaway": "封面把芦笛岩当作桂林城内的喀斯特溶洞代表，并把它和象鼻山、两江四湖分作不同停留点。城里看洞与下游乘船属于不同片区。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Reed Flute Cave",
+          "file": "Stone curtains on display at Reed Flute Cave.JPG",
+          "caption": "芦笛岩地下石幔"
+        },
+        {
+          "article": "Reed Flute Cave",
+          "file": "DreamLake.jpg",
+          "caption": "芦笛岩灯光下的溶洞倒影"
+        },
+        {
+          "article": "Reed Flute Cave",
+          "file": "Reed flute cave.jpg",
+          "caption": "芦笛岩洞中的碳酸钙沉积"
+        },
+        {
+          "article": "Reed Flute Cave",
+          "file": "芦笛岩.jpg",
+          "caption": "芦笛岩内景"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-reed-flute-cave-5a3dbb5d9236.webp",
+          "caption": "芦笛岩灯光下的溶洞倒影",
+          "author": "DC",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:DreamLake.jpg"
+        },
+        {
+          "src": "./media/guilin-reed-flute-cave-dcd3a1da4943.webp",
+          "caption": "芦笛岩地下石幔",
+          "author": "Fremantle99",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Stone_curtains_on_display_at_Reed_Flute_Cave.JPG"
+        }
+      ],
+      "season": "洞内湿凉，桂林夏季闷热时可作为室内走访。洞内有台阶和滴水，全年都适合穿防滑鞋。"
+    },
+    {
+      "id": "seven-star-park",
+      "name": "七星公园",
+      "district": "七星区·漓江东岸",
+      "kind": "nature",
+      "score": "4.5",
+      "summary": "从花桥走进漓江东岸，看骆驼山轮廓、七星岩和桂海碑林的石刻。",
+      "coords": [
+        110.3041,
+        25.277
+      ],
+      "history": [
+        {
+          "heading": "七座峰组成的江东园林",
+          "text": "七星景区因园内七座山峰得名，七星岩是一套发育于石灰岩中的洞穴。与市区的象鼻山同属桂林山水，但公园把桥、坡地、洞口和数座分离的山体放在一条步行通路中，景色随视角不断移动。",
+          "source": "https://en.wikipedia.org/wiki/Seven_Star_Park"
+        },
+        {
+          "heading": "山脚的桂海碑林",
+          "text": "七星公园不仅有洞穴和骆驼山，还可在园内见到桂海碑林。摩崖上的文字是附着在石壁原位的记录，和搬进室内的独立碑石不同。若进展区，先远看洞壁布局，再按照说明辨认题记时代和字形。",
+          "source": "https://zh.wikipedia.org/wiki/七星景区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐代",
+          "text": "桂海碑林保存有唐代摩崖题刻。",
+          "source": "https://zh.wikipedia.org/wiki/桂海碑林博物馆"
+        },
+        {
+          "date": "宋代",
+          "text": "龙隐岩、龙隐洞一带留有较集中的题刻。",
+          "source": "https://zh.wikipedia.org/wiki/桂海碑林博物馆"
+        },
+        {
+          "date": "今日",
+          "text": "桂海碑林、花桥和骆驼山并列于七星景区的公共游览范围。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Qixing_Park"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "花桥进园看骆驼山",
+          "text": "从花桥方向进入后选择江东公园步道，先走到开阔地看骆驼山，那里比贴近山脚更容易辨认起伏轮廓。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Qixing_Park"
+        },
+        {
+          "heading": "看碑林和七星岩时留出支线",
+          "text": "桂海碑林与洞穴是两个停留点。更在意历史先看石刻，想观察洞穴就在可入内时另留时间。进洞前看当天开放提示。",
+          "source": "https://zh.wikipedia.org/wiki/七星景区"
+        }
+      ],
+      "food": [
+        {
+          "heading": "先吃点米粉再进公园",
+          "text": "步行线路较长，可在园外用卤菜粉做简单早餐。想要清爽可把酸菜与辣椒分开加。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "出公园后尝桂林油茶",
+          "text": "想坐着休息时，可点一壶油茶和少量炒米或小点，茶底带姜味，适合边走边尝之外的一段休息。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Seven Star Park",
+          "url": "https://en.wikipedia.org/wiki/Seven_Star_Park"
+        },
+        {
+          "label": "七星景区",
+          "url": "https://zh.wikipedia.org/wiki/七星景区"
+        },
+        {
+          "label": "七星景区实景资料",
+          "url": "https://commons.wikimedia.org/wiki/Category:Qixing_Park"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Seven Star Park",
+          "file": "Camel Hill Guilin.jpg",
+          "caption": "七星公园骆驼山"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-seven-star-park-bf834f6cc7dd.webp",
+          "caption": "七星公园骆驼山",
+          "author": "Rcdewiki",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Camel_Hill_Guilin.jpg"
+        },
+        {
+          "src": "./media/guilin-seven-star-park-5f39df051774.webp",
+          "caption": "七星景区小东江上的花桥",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Guilin_Hua_Qiao_2012.09.28_16-55-15.jpg"
+        }
+      ],
+      "season": "春秋步行舒适；雨天可减少岩洞与石阶一带的游览。盛夏适合早些去，骆驼山前的开阔地日照直接。"
+    },
+    {
+      "id": "jingjiang-palace",
+      "name": "靖江王城·独秀峰",
+      "district": "秀峰区·王城",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "从藩王府轴线、清代贡院遗址到独秀峰石刻，在一处读桂林城的几层历史。",
+      "coords": [
+        110.29444,
+        25.28389
+      ],
+      "history": [
+        {
+          "heading": "在独秀峰下建一座城",
+          "text": "朱元璋封侄孙朱守谦为靖江王，府第在独秀峰南麓兴建。群楼沿南北轴线排列，外围另设城墙和城门。如今容易辨认的明代部分主要是台基、石栏、踏道和城垣，可从石构件判断原有建筑的尺度。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "heading": "从藩王府到考场与校区",
+          "text": "清初兵火烧毁了大部分王府木构，旧址后来成为广西贡院，容纳乡试活动。民国时孙中山北伐曾以这里为大本营。战火之后部分建筑重建，广西师范学院迁入，今天校区与开放游览区并存。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1372年",
+          "text": "靖江王府开始兴建。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "date": "1652年",
+          "text": "桂林争夺战中主要木构建筑遭焚毁。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "date": "1681年",
+          "text": "广西贡院迁回王城，在旧址延续乡试。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "date": "1954年",
+          "text": "广西师范学院迁入王城。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿承运门的轴线读王府",
+          "text": "从主门进后关注城墙、石台基和主殿朝向。在开放区域沿中轴向北走，可把如今的屋顶和原有石构件分别辨读。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "heading": "再到峰脚看石刻",
+          "text": "在独秀峰附近寻找读书岩和摩崖石刻资料。体力和天气允许时再走登峰石阶，从高处辨认王城与市区屋顶。",
+          "source": "https://zh.wikipedia.org/wiki/靖江王府"
+        }
+      ],
+      "food": [
+        {
+          "heading": "去东西巷周边吃米粉",
+          "text": "王城南面是桂林老城的街巷，先吃二两卤菜粉尝卤香，酸料和汤按自己口味补。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "晚餐尝桂林鱼菜",
+          "text": "回到市区食肆，可与同伴点一份蒸鱼或阳朔做法的啤酒鱼，问清用鱼和计价方式再点。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "靖江王府",
+          "url": "https://zh.wikipedia.org/wiki/靖江王府"
+        },
+        {
+          "label": "Jingjiang Princes’ Palace",
+          "url": "https://en.wikipedia.org/wiki/Jingjiang_Princes%27_Palace"
+        }
+      ],
+      "notes": [],
+      "images": [
+        {
+          "article": "Jingjiang Princes' Palace",
+          "file": "Jingjiang Princes City 89785-Guilin (49040802591).jpg",
+          "caption": "靖江王城院内与独秀峰"
+        },
+        {
+          "article": "Jingjiang Princes' Palace",
+          "file": "Guilin Jingjiang Wangfu 2012.09.28 13-00-49.jpg",
+          "caption": "靖江王府建筑与院落"
+        },
+        {
+          "article": "Jingjiang Princes' Palace",
+          "file": "Guilin Jingjiang Wangfu 2012.09.28 12-17-40.jpg",
+          "caption": "桂林靖江王城内景"
+        },
+        {
+          "article": "Jingjiang Princes' Palace",
+          "file": "Guilin Jingjiang Wangfu 2012.09.28 12-11-58.jpg",
+          "caption": "靖江王府建筑细部"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-jingjiang-palace-a0978de98028.webp",
+          "caption": "独秀峰下的靖江王城城门",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jingjiang_Princes_City_89785-Guilin_(49040802591).jpg"
+        },
+        {
+          "src": "./media/guilin-jingjiang-palace-6743680cf043.webp",
+          "caption": "靖江王府建筑与院落",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Guilin_Jingjiang_Wangfu_2012.09.28_13-00-49.jpg"
+        }
+      ],
+      "season": "春秋温和天适合登峰。夏季雷雨和湿热天气以城内台基与展陈为主，石阶狭窄处放慢。"
+    },
+    {
+      "id": "yangshuo-west-street",
+      "name": "阳朔西街",
+      "district": "阳朔县·阳朔镇",
+      "kind": "district",
+      "score": "4.4",
+      "summary": "从蟠桃路一头走到漓江边，清晨看石板街与老房子，入夜再感受山城的商业街。",
+      "coords": [
+        110.49485,
+        24.77687
+      ],
+      "history": [
+        {
+          "heading": "一条横到江边的老街",
+          "text": "西街在阳朔县城中部，西面接蟠桃路，东端到滨江路，途中与县前街等支路相交。县的建置可以追到隋代，街上如今可见的房子属于不同年代，老石板路与近现代商业更新共存。",
+          "source": "https://zh.wikipedia.org/wiki/阳朔西街"
+        },
+        {
+          "heading": "背包旅行改变了招牌",
+          "text": "二十世纪后期，对外旅游带来海外背包客，西街集中形成餐馆、客栈和酒吧，中英文并用的招牌随之普及。往漓江那端走，可以从商业街的密集门面马上切换到河岸和峰林。",
+          "source": "https://en.wikipedia.org/wiki/Yangshuo_County"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "590年",
+          "text": "隋代析始安县置阳朔县，早期县城街道逐渐发展。",
+          "source": "https://en.wikipedia.org/wiki/Yangshuo_County"
+        },
+        {
+          "date": "20世纪70年代以后",
+          "text": "阳朔对外旅游发展，西街成为外国游客集中的街区。",
+          "source": "https://en.wikipedia.org/wiki/Yangshuo_County"
+        },
+        {
+          "date": "1981年",
+          "text": "阳朔县划归桂林市管辖。",
+          "source": "https://zh.wikipedia.org/wiki/阳朔县"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "早晨从蟠桃路走到漓江",
+          "text": "早些从西口进，沿石板路向滨江路走，顺便往县前街看一眼。到河岸后回头观察西街和山体之间的比例。",
+          "source": "https://zh.wikipedia.org/wiki/阳朔西街"
+        },
+        {
+          "heading": "夜里逛街把住宿和宵夜分开",
+          "text": "如果只是吃晚饭或找酒吧，可从河岸原路返回。需要早睡时，住宿可选距离主街更远的区域，行李很多时先和住宿方确认车辆能到的位置。",
+          "source": "https://zh.wikipedia.org/wiki/阳朔西街"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在阳朔尝啤酒鱼",
+          "text": "阳朔的代表做法用啤酒与番茄、椒类烹鱼。可先问鱼种和每斤价格，想轻松走街时选小份搭蔬菜。",
+          "source": "https://wptour.cn/post/1173.html"
+        },
+        {
+          "heading": "早餐去主街两侧找桂林米粉",
+          "text": "卤菜粉是快速的早餐，先拌开米粉与卤汁，锅烧与酸菜可依喜好选择。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "阳朔西街",
+          "url": "https://zh.wikipedia.org/wiki/阳朔西街"
+        },
+        {
+          "label": "Yangshuo County",
+          "url": "https://en.wikipedia.org/wiki/Yangshuo_County"
+        }
+      ],
+      "notes": [
+        {
+          "title": "别说桂林坑了，一篇攻略给大家整明白‼️",
+          "author": "徐领队",
+          "likes": 4500,
+          "source": "https://www.rednote.com/zh/discovery/item/69ec86d7000000003502a130",
+          "noteId": "69ec86d7000000003502a130",
+          "evidence": "body",
+          "takeaway": "作者把西街附近的碧莲巷、抗战路和戏楼一带列为住在县城的方便选项；偏好山水环境则可分别比较十里画廊和遇龙河片区。"
+        }
+      ],
+      "images": [
+        {
+          "article": "West Street (Yangshuo)",
+          "file": "Xijie-m.jpg",
+          "caption": "阳朔西街街景"
+        },
+        {
+          "article": "West Street (Yangshuo)",
+          "file": "Yangshuo-4335.JPG",
+          "caption": "西街石板路与沿街铺面"
+        },
+        {
+          "article": "West Street (Yangshuo)",
+          "file": "2018.08.26 广西阳朔 益田西街.jpg",
+          "caption": "西街一带的街口"
+        },
+        {
+          "article": "West Street (Yangshuo)",
+          "file": "Yangshuo 0017s.jpg",
+          "caption": "阳朔西街旧街景"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-yangshuo-west-street-34ae8dc765bb.webp",
+          "caption": "夜色中的阳朔西街与沿街铺面",
+          "author": "Emitchan",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yangshuo-4335.JPG"
+        },
+        {
+          "src": "./media/guilin-yangshuo-west-street-4bbae456e6f1.webp",
+          "caption": "阳朔西街街景",
+          "author": "Gisling",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xijie-m.jpg"
+        }
+      ],
+      "season": "春秋适合逛街与江边步行。傍晚热闹、早上容易看街巷和招牌。雨后石板发滑。"
+    },
+    {
+      "id": "yulong-river",
+      "name": "遇龙河·遇龙桥",
+      "district": "阳朔县·白沙镇",
+      "kind": "nature",
+      "score": "4.8",
+      "summary": "从老石桥俯看阳朔支流与村田，走一段乡道或按水况选择竹筏。",
+      "coords": [
+        110.423,
+        24.8574
+      ],
+      "history": [
+        {
+          "heading": "阳朔村落旁的一条支流",
+          "text": "遇龙河流经阳朔白沙、阳朔和高田一带，最终汇进漓江。水道规模比主流小，峰脚、田块、村口和浅滩因而集中落在近景里。沿遇龙桥看上下游，能读出房屋与农田如何沿狭长谷地展开。",
+          "source": "https://en.wikipedia.org/wiki/Yulong_River"
+        },
+        {
+          "heading": "桥、渡口和后来兴起的竹筏",
+          "text": "遇龙桥是一座单孔石拱桥，老桥承担跨河通行。后来兴起的旅游竹筏将不同码头连接成游览河段，桥边步行、乡道骑行和在水面漂行各有不同观察角度。",
+          "source": "https://zh.wikipedia.org/wiki/遇龙河"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代",
+          "text": "遇龙桥等石桥服务于河谷村落之间的交通。",
+          "source": "https://zh.wikisource.org/zh-hans/自治区人民政府关于公布第五批广西壮族自治区文物保护单位的通知"
+        },
+        {
+          "date": "近现代",
+          "text": "河道以灌溉和村落生产生活用水为主。",
+          "source": "https://zh.wikipedia.org/wiki/遇龙河"
+        },
+        {
+          "date": "今日",
+          "text": "遇龙河形成步行、骑行与竹筏并行的游览方式。",
+          "source": "https://en.wikipedia.org/wiki/Yulong_River"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从遇龙桥看水道和山",
+          "text": "先从桥头在安全停留点看桥拱再上桥。往上下游看水面与田块，顺村道可以看近处石墙和小巷。",
+          "source": "https://en.wikipedia.org/wiki/Yulong_River"
+        },
+        {
+          "heading": "竹筏与骑行按天气选",
+          "text": "竹筏先核对码头和漂流段，返程上下岸点常不同。骑行沿开放乡道行进，村口和桥面主动让行，强雨后先确认码头运行状态。",
+          "source": "https://en.wikipedia.org/wiki/Yulong_River"
+        }
+      ],
+      "food": [
+        {
+          "heading": "白沙或阳朔县城吃米粉",
+          "text": "遇龙桥一段多乡道，先决定在哪个镇吃正餐再走进村。早餐可尝卤菜粉，下午回阳朔也容易找轻便小食。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxly_29594/mytc/t18386724.shtml"
+        },
+        {
+          "heading": "在阳朔用一份啤酒鱼收尾",
+          "text": "几人同行可点一份鱼分食，搭青菜。骑行前吃得轻些，回县城再把鱼端上桌。",
+          "source": "https://wptour.cn/post/1173.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "遇龙河",
+          "url": "https://zh.wikipedia.org/wiki/遇龙河"
+        },
+        {
+          "label": "Yulong River",
+          "url": "https://en.wikipedia.org/wiki/Yulong_River"
+        }
+      ],
+      "notes": [
+        {
+          "title": "当我以为景区审美完蛋时，阳朔不会让你失望",
+          "author": "野生小夫",
+          "likes": 5229,
+          "source": "https://www.rednote.com/zh/discovery/item/6a0ea13200000000360321d0",
+          "noteId": "6a0ea13200000000360321d0",
+          "evidence": "body",
+          "takeaway": "作者拍的是遇龙河夜间金龙巡游，建议在日落后蓝调时段拍下亮灯竹筏与远处的山体剪影。巡游场次、桥上观览位置按当期安排。"
+        },
+        {
+          "title": "我的阳朔18Live图！谁敢说不美啊啊啊",
+          "author": "一朵迟迟",
+          "likes": 364,
+          "source": "https://www.rednote.com/zh/discovery/item/691e9011000000001f008b81",
+          "noteId": "691e9011000000001f008b81",
+          "evidence": "body",
+          "takeaway": "作者从水厄底码头体验竹筏，也骑行经过十里画廊的稻田与咖啡馆。想兼顾水面与田间风景可分开安排两段。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yulong River",
+          "file": "View from Yulong Bridge near Baisha, Yangshuo, China.jpg",
+          "caption": "在遇龙桥上俯看遇龙河"
+        },
+        {
+          "article": "Yulong River",
+          "file": "Yulong River Valley.JPG",
+          "caption": "遇龙河谷田园与峰林"
+        },
+        {
+          "article": "Yulong River",
+          "file": "Yangshuo Yulong He 2012.09.30 09-10-15.jpg",
+          "caption": "遇龙河河岸风光"
+        },
+        {
+          "article": "Yulong River",
+          "file": "Yulong.JPG",
+          "caption": "遇龙河近水视角"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-yulong-river-e956e424d0a2.webp",
+          "caption": "在遇龙桥上俯看遇龙河",
+          "author": "Kit Rawson",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:View_from_Yulong_Bridge_near_Baisha,_Yangshuo,_China.jpg"
+        },
+        {
+          "src": "./media/guilin-yulong-river-264d26e0515b.webp",
+          "caption": "遇龙河谷田园与峰林",
+          "author": "Ben Hodgson",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yulong_River_Valley.JPG"
+        }
+      ],
+      "season": "春秋凉爽适合骑行，稻田有季节变化。雨季水位和竹筏班次可能变动。"
+    },
+    {
+      "id": "longji-rice-terraces",
+      "name": "龙脊梯田·平安寨",
+      "district": "龙胜各族自治县·龙脊镇",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "从平安寨往上走，看水田、寨屋和山脊如何随着等高线层层展开。",
+      "coords": [
+        110.1243,
+        25.7628
+      ],
+      "history": [
+        {
+          "heading": "沿山势开出来的水田",
+          "text": "龙脊梯田不是一处单独的坝田，而是龙胜县多个村寨相连的坡地耕作景观。田块顺等高线分层开凿，山上来水沿田埂、沟渠向下灌溉。平安寨的壮族村屋密集分布在梯田下方，田埂与屋脊会同时出现在俯瞰画面中。",
+          "source": "https://en.wikipedia.org/wiki/Longsheng_Rice_Terraces"
+        },
+        {
+          "heading": "从生产用地到农业遗产",
+          "text": "梯田在明清长期发展，种稻和村落建设相互依赖。今天不同片区仍在耕作，灌水、栽插、成熟和收割各有季节。看梯田时留意梯级间的引水和排水小口，人走景区步道，田埂仍留给耕作。",
+          "source": "https://www.fao.org/giahs/around-the-world/detail/china-rice-terrace-hilly-areas/zh"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "约650年前",
+          "text": "维基百科记载，今日可见的梯田多始建于这一时期。",
+          "source": "https://en.wikipedia.org/wiki/Longsheng_Rice_Terraces"
+        },
+        {
+          "date": "长期耕作阶段",
+          "text": "村民沿山坡维护田埂和灌溉通道，形成与村寨相连的坡地稻田。",
+          "source": "https://www.fao.org/giahs/around-the-world/detail/china-rice-terrace-hilly-areas/zh"
+        },
+        {
+          "date": "2018年",
+          "text": "龙胜龙脊梯田随中国南方山地稻作梯田系统获认定为全球重要农业文化遗产。",
+          "source": "https://www.fao.org/giahs/around-the-world/detail/china-rice-terrace-hilly-areas/zh"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用平安寨步行线看稻田和村落",
+          "text": "先从寨内沿有标识的台阶前往七星伴月和九龙五虎观景方向；想看村屋与梯田叠在一起，选较靠寨子的高处。时间少只选其中一个观景点。",
+          "source": "https://en.wikipedia.org/wiki/Longsheng_Rice_Terraces"
+        },
+        {
+          "heading": "想看金坑需要另核对交通",
+          "text": "金坑大寨和平安寨是不同片区，不能按地图直线距离估算步行。从桂林来时先确定所选寨子和回程车辆，再决定是否连访。",
+          "source": "https://en.wikipedia.org/wiki/Longsheng_Rice_Terraces"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在寨内尝竹筒饭",
+          "text": "竹筒饭可作简单正餐，米饭带着蒸烤竹筒的香气。走梯田前带水，留一段时间在寨内坐下用餐。",
+          "source": "https://gx.weather.com.cn/sjgx/gxlytq/1585174.shtml"
+        },
+        {
+          "heading": "分享一小份米酒或糯米点心",
+          "text": "龙胜村寨常见糯米食物。可以先问米酒酒精度，同行有人开车时选无酒精的糯米点心。",
+          "source": "https://gx.weather.com.cn/sjgx/gxlytq/1585174.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Longsheng Rice Terraces",
+          "url": "https://en.wikipedia.org/wiki/Longsheng_Rice_Terraces"
+        },
+        {
+          "label": "龙脊梯田",
+          "url": "https://zh.wikipedia.org/wiki/龍脊梯田"
+        },
+        {
+          "label": "桂林龙胜梯田系统·粮农组织",
+          "url": "https://www.fao.org/giahs/around-the-world/detail/china-rice-terrace-hilly-areas/zh"
+        }
+      ],
+      "notes": [
+        {
+          "title": "来我家乡玩一天 | 📍龙脊梯田一日游",
+          "author": "想要去哪里",
+          "likes": 480,
+          "source": "https://fe.xiaohongshu.com/ditto/vincent/500f7c66bc434e428edda173f8c5f01d?fullscreen=true&naviHidden=yes",
+          "noteId": "64f3fb8c000000001f0066f2",
+          "evidence": "preview",
+          "takeaway": "小红书专题收录了一则家乡视角的龙脊梯田游览笔记。公开预览可核对地点和一日游主题，具体行走线路以寨子开放步道为准。"
+        }
+      ],
+      "images": [
+        {
+          "article": "Longsheng Rice Terraces",
+          "file": "1 longsheng ping an rice terrace 2011.jpg",
+          "caption": "平安寨与沿山坡展开的梯田"
+        },
+        {
+          "article": "Longsheng Rice Terraces",
+          "file": "Longsheng Rice Terraces November 2017 014.jpg",
+          "caption": "龙脊层叠的田埂"
+        },
+        {
+          "article": "Longsheng Rice Terraces",
+          "file": "LongshengRiceTerrace.jpg",
+          "caption": "龙胜梯田从山腰铺向谷地"
+        },
+        {
+          "article": "Longsheng Rice Terraces",
+          "file": "Ping An village in the middle of the terrace.jpg",
+          "caption": "梯田中的平安寨"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/guilin-longji-rice-terraces-e126027b33c9.webp",
+          "caption": "平安寨与沿山坡展开的梯田",
+          "author": "chensiyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:1_longsheng_ping_an_rice_terrace_2011.jpg"
+        },
+        {
+          "src": "./media/guilin-longji-rice-terraces-183a4698e339.webp",
+          "caption": "龙脊层叠的田埂",
+          "author": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Longsheng_Rice_Terraces_November_2017_014.jpg"
+        }
+      ],
+      "season": "插秧前后有水面反光，秋收前稻田成熟发黄。准确灌水、收割时间受气候和村寨安排影响，出发前看当年公告。"
+    }
+  ]
+}

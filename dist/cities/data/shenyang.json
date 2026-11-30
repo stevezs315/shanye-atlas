@@ -1,0 +1,914 @@
+{
+  "id": "shenyang",
+  "name": "沈阳",
+  "english": "Shenyang",
+  "theme": "宫瓦黄与盛京赭红",
+  "subtitle": "从盛京宫阙到近代铁路街区",
+  "intro": "老城的沈阳故宫和张氏帅府隔街相望，北陵松径与东陵石阶保留了早期清代陵寝。向西走到中山广场和沈阳站，环形街网、红砖站房与宫墙是两种不同年代留下的城市尺度。",
+  "places": [
+    {
+      "name": "沈阳故宫",
+      "district": "沈河区",
+      "kind": "heritage",
+      "coords": [
+        123.45071,
+        41.79616
+      ],
+      "summary": "盛京老城里的清初宫殿，东路大政殿、中路居住区和西路藏书楼各有不同用途。",
+      "season": "春秋适合细看室外院落。冬天风冷时，优先看东路与中路外观，再安排开放展厅。",
+      "score": "4.9",
+      "id": "mukden-palace",
+      "history": [
+        {
+          "heading": "从议政广场看清初的宫殿",
+          "text": "努尔哈赤迁都沈阳后，修筑大政殿和分列广场两侧的十王亭。独立的小亭面向开敞场地，与中路层层进院的礼制空间相差很大。由东路走入西面的中路，能看见早期议政场所如何与随后扩建的皇宫相接。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        },
+        {
+          "heading": "盛京行宫多了一座藏书楼",
+          "text": "皇太极调整宫殿和周围街道，留下崇政殿、凤凰楼与清宁宫等中路建筑。清迁都北京后，沈阳故宫继续用作东巡行宫。乾隆年间增建西路文溯阁等建筑，皇家藏书和演戏的功能也进了这一组院落。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1625年",
+          "text": "努尔哈赤迁都沈阳并着手修筑殿亭。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        },
+        {
+          "date": "1631–1636年",
+          "text": "皇太极改建宫城，定名多座中路建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        },
+        {
+          "date": "1780年",
+          "text": "乾隆时期增建西路建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        },
+        {
+          "date": "2004年",
+          "text": "加入北京及沈阳的明清皇家宫殿世界遗产项目。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先由大政殿向两边看",
+          "text": "在东路找到大政殿正面，看十王亭如何排在两侧，再回到中路对比崇政殿的台基和院门。先看平面组织，再读匾额和展牌，往往比挨个拍门楼更容易记住。"
+        },
+        {
+          "heading": "中路与西路按开放情况接走",
+          "text": "看完崇政殿与凤凰楼外围，可往清宁宫方向观察高台上的寝宫。如果西路开放，再去文溯阁一带。入馆前查看预约和当日开放范围。",
+          "source": "https://www.sypm.org.cn/daolan_1/19.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "中街吃老式饺子",
+          "text": "从宫院出来往北走到中街一带，想先吃主食可找老式蒸饺，配一碟凉菜。两人可点两种馅，比较蒸饺和水饺的皮馅。"
+        },
+        {
+          "heading": "逛街前吃碗鸡架",
+          "text": "老城餐馆常见鸡架，干拌突出蒜和香料，烤制则有焦香。想坐下吃得简单，可配面和酱拌小菜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "沈阳故宫",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB"
+        },
+        {
+          "label": "Mukden Palace",
+          "url": "https://en.wikipedia.org/wiki/Mukden_Palace"
+        }
+      ],
+      "images": [
+        {
+          "article": "沈阳故宫",
+          "file": "Mukden Palace drone view 5 (cropped & rotated).jpg",
+          "caption": "俯瞰沈阳故宫的宫殿院落"
+        },
+        {
+          "article": "沈阳故宫",
+          "file": "Mukden palace Chongzheng Hall 04.jpg",
+          "caption": "中路崇政殿正面与台基"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南方人➡️沈阳｜两天省钱打卡攻略小白必看",
+          "author": "周末皮皮虾",
+          "likes": 732,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/68faf3da000000000301b0cf",
+          "takeaway": "作者把沈阳故宫放在张学良旧居和中街之间，出故宫后继续往中街走。想看夜景，可以在街区晚一点离开。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shenyang-mukden-palace-b220d4563123.webp",
+          "caption": "沈阳故宫东路的大政殿",
+          "author": "Wilson44691",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dazheng_Hall_070314.jpg"
+        },
+        {
+          "src": "./media/shenyang-mukden-palace-db1ee4c2fe32.webp",
+          "caption": "沈阳故宫大政殿彩色檐部与台基",
+          "author": "KangTyngrwey",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E6%95%85%E5%AE%AB%E5%A4%A7%E6%94%BF%E6%AE%BF.jpg"
+        }
+      ]
+    },
+    {
+      "name": "北陵公园 · 清昭陵",
+      "district": "皇姑区",
+      "kind": "heritage",
+      "coords": [
+        123.42161,
+        41.84987
+      ],
+      "summary": "北陵公园尽深处是皇太极与孝端文皇后的陵寝，神道两旁排列石兽与古松。",
+      "season": "春秋适合走长神道，入秋能看到松树与阔叶树颜色不同。冬季台阶可能结冰，选日照较好的白天。",
+      "score": "4.8",
+      "id": "zhaoling",
+      "history": [
+        {
+          "heading": "城北长神道的用途",
+          "text": "清昭陵为皇太极与孝端文皇后的陵寝，1643至1651年营建。中轴先经过林地，再进入陵寝的石兽、碑亭、礼殿和方城。礼仪设置对应不同的祭献者和行走路线，开阔神道与封闭墙院之间的变化能在步行中感受到。",
+          "source": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        },
+        {
+          "heading": "从皇家禁地到松林公园",
+          "text": "陵寝周围的土地曾专供皇家使用，20世纪20年代末逐渐成为北陵公园。南部步道、湖面和园林可以独立游览，古陵的礼仪空间仍在更北侧。墙内陵冢和未开放地宫也保持了原本的封闭性。",
+          "source": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1643年",
+          "text": "皇太极去世，昭陵开始营建。",
+          "source": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        },
+        {
+          "date": "1651年",
+          "text": "早期主要工程完成。",
+          "source": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        },
+        {
+          "date": "1920年代末",
+          "text": "陵区外围作为北陵公园向市民开放。",
+          "source": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        },
+        {
+          "date": "2004年",
+          "text": "作为明清皇家陵寝扩展项目列入世界遗产。",
+          "source": "https://en.wikipedia.org/wiki/Imperial_Tombs_of_the_Ming_and_Qing_Dynasties"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "南入口沿主轴慢走",
+          "text": "从公园南侧沿长神道往北，先把湖与树林作为指路参照。到石兽处看成对排列和建筑转折，想读碑时再停下来，回程可从一侧松林步道绕回。"
+        },
+        {
+          "heading": "把逛公园和进陵寝分开安排",
+          "text": "只想散步可在水边或松林走一圈，有兴趣看建筑再走到陵寝门。两段管理范围不同，临行前确认入口、开放安排和票务。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "泰山路附近的东北盒饭",
+          "text": "走累后可在公园南侧泰山路一带找家常热菜，酸菜炖粉条、豆腐和米饭容易搭配。"
+        },
+        {
+          "heading": "皇姑区面馆配鸡架",
+          "text": "一人吃可选面条加一份熏鸡架，鸡架肉量有限，配一碗主食更合适。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Zhao Mausoleum (Qing dynasty)",
+          "url": "https://en.wikipedia.org/wiki/Zhao_Mausoleum_(Qing_dynasty)"
+        }
+      ],
+      "images": [
+        {
+          "article": "昭陵 (清太宗)",
+          "file": "Beiling Park 24617-Shenyang (49052226601).jpg",
+          "caption": "沈阳北陵公园的昭陵陵寝建筑"
+        },
+        {
+          "article": "昭陵 (清太宗)",
+          "file": "Beiling Park Zhao Mausoleum (Qing dynasty) drone view 16.jpg",
+          "caption": "昭陵院墙与松林俯视图"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-zhaoling-52a452b6875e.webp",
+          "caption": "沈阳北陵公园的昭陵陵寝建筑",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Beiling_Park_24617-Shenyang_(49052226601).jpg"
+        },
+        {
+          "src": "./media/shenyang-zhaoling-920bad08cb78.webp",
+          "caption": "昭陵院墙与松林俯视图",
+          "author": "Techyan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Beiling_Park_Zhao_Mausoleum_(Qing_dynasty)_drone_view_16.jpg"
+        }
+      ]
+    },
+    {
+      "name": "东陵公园 · 清福陵",
+      "district": "浑南区",
+      "kind": "heritage",
+      "coords": [
+        123.58361,
+        41.83222
+      ],
+      "summary": "沈阳老城东侧山地的早期清陵，正红门上接神道与一百零八级石阶。",
+      "season": "春秋适合走坡道，冰冻或下雨后石阶湿滑。上午出发能给郊区往返留余量。",
+      "score": "4.7",
+      "id": "fuling-tomb",
+      "history": [
+        {
+          "heading": "后金建立者的陵寝",
+          "text": "清福陵是努尔哈赤和孝慈高皇后叶赫那拉氏的陵寝。陵址建在沈阳旧城东面丘地，故有东陵之称。与北陵前段的平缓空间相比，这里的神道通过成段石阶爬高，游人可顺地形看到门、碑亭和陵殿的先后层次。",
+          "source": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        },
+        {
+          "heading": "一条登坡的礼仪线路",
+          "text": "由正红门入内后，沿神道经过石柱、石兽和一百零八级石阶，再进入隆恩门所在的上层院落。陵寝中同时保存有祭礼准备空间和享殿。它和北陵等早期皇家陵寝一道列入世界遗产。",
+          "source": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清初",
+          "text": "在盛京城东营建努尔哈赤与孝慈高皇后的陵寝。",
+          "source": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        },
+        {
+          "date": "清代",
+          "text": "皇室在陵区举行纪念与祭礼活动。",
+          "source": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        },
+        {
+          "date": "2004年",
+          "text": "福陵成为世界遗产明清皇家陵寝的组成部分。",
+          "source": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "正红门是第一座地形标尺",
+          "text": "先从低处看陵门，继续走到神道中段再回望，能看出石阶逐段抬高的效果。体力一般可在阶下多停一会儿，按开放路线选择折返。"
+        },
+        {
+          "heading": "对照北陵的长直神道",
+          "text": "上行至隆恩门与隆恩殿一带观察墙院尺度，回程看林坡怎么收窄视线。郊区交通和陵区开放范围建议分别确认。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "返回东陵路再安排用餐",
+          "text": "景区附近餐饮选择相对分散，可进园前补水，出园后择沿线找热汤面或东北水饺。"
+        },
+        {
+          "heading": "回城吃一顿炖菜",
+          "text": "同行多人可选酸菜白肉、炖豆腐加主食，适合和另一道清淡小菜搭配。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Fuling Tomb",
+          "url": "https://en.wikipedia.org/wiki/Fuling_Tomb"
+        }
+      ],
+      "images": [
+        {
+          "article": "福陵",
+          "file": "2014 East Tomb (Fuling, Tomb of Manchu Chief Nurhachi) 01, cropped.jpg",
+          "caption": "清福陵的陵门与石板中轴路"
+        },
+        {
+          "article": "福陵",
+          "file": "沈阳清福陵隆恩殿2025.10 (2).jpg",
+          "caption": "清福陵的隆恩殿"
+        },
+        {
+          "article": "福陵",
+          "file": "沈阳清福陵隆恩殿2025.10 (1).jpg",
+          "caption": "清福陵的隆恩殿"
+        },
+        {
+          "article": "福陵",
+          "file": "Shenyang Dongling.jpg",
+          "caption": "清福陵建筑"
+        },
+        {
+          "article": "福陵",
+          "file": "2014 East Tomb (Fuling, Tomb of Manchu Chief Nurhachi) 50.jpg",
+          "caption": "清福陵陵区遗存"
+        },
+        {
+          "article": "福陵",
+          "file": "2014 East Tomb (Fuling, Tomb of Manchu Chief Nurhachi) 72.jpg",
+          "caption": "清福陵陵区建筑"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-fuling-tomb-258bd6c101bf.webp",
+          "caption": "从上方看松林间的清福陵陵区",
+          "author": "Great Brightstar",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:2014_East_Tomb_(Fuling,_Tomb_of_Manchu_Chief_Nurhachi)_01,_cropped.jpg"
+        },
+        {
+          "src": "./media/shenyang-fuling-tomb-4b4560fdadf4.webp",
+          "caption": "清福陵的隆恩殿",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E6%B8%85%E7%A6%8F%E9%99%B5%E9%9A%86%E6%81%A9%E6%AE%BF2025.10_(2).jpg"
+        }
+      ]
+    },
+    {
+      "name": "张氏帅府",
+      "district": "沈河区",
+      "kind": "museum",
+      "coords": [
+        123.4551,
+        41.7942
+      ],
+      "summary": "张作霖和张学良曾居住的复合院落，一侧是传统四合院，另一侧为砖砌西式楼房。",
+      "season": "春秋适合在两院慢走。节假日人多时可以优先看外部建筑，再排开放展厅。",
+      "score": "4.7",
+      "id": "zhang-legacy",
+      "history": [
+        {
+          "heading": "从公馆到三个院子",
+          "text": "张作霖购置原有公馆后，于1914年起改建传统三进四合院。东边1922年建起大青楼，院落又经多次增添。中院的檐下尺度与大青楼的楼层、外廊不同，说明住宅、会客和公务空间可以相邻。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        },
+        {
+          "heading": "近代建筑经历多次改用",
+          "text": "院落后来一度被用作图书收藏场所，靠近沈阳故宫的地理位置使它与盛京旧档案等资料产生了联系。20世纪80年代旧居开始对外开放，随后接管整修大青楼，形成今日供公众走读的院落群。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1914年",
+          "text": "开始改建为三进四合院。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        },
+        {
+          "date": "1922年",
+          "text": "在东院增加大青楼。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        },
+        {
+          "date": "1988年",
+          "text": "张学良旧居陈列馆首次对游客开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        },
+        {
+          "date": "1996年",
+          "text": "列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走中院再进东院",
+          "text": "在中院观察院落怎样层层收束，再进东院退开看大青楼的山墙和砖石窗洞。登楼路线及房间开放情况以现场为准。"
+        },
+        {
+          "heading": "跨出门楼再看建筑比例",
+          "text": "在大青楼外拍到全貌后，可去走赵一荻故居所在街巷。游线与票务范围可能调整。故宫就在同片老城，可按各自预约之间的步行时间安排。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "少帅府巷附近吃冷面",
+          "text": "老城周边容易找到冷面，搭配拌菜和一份烤肉或煎饺。冬天想吃热的，先问是否有热汤面。"
+        },
+        {
+          "heading": "中街找熏肉大饼",
+          "text": "想随走随吃，可以找熏肉大饼，留意饼的厚薄和酱的甜咸，配酸菜或萝卜口味更平衡。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "张氏帅府",
+          "url": "https://zh.wikipedia.org/wiki/%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C"
+        }
+      ],
+      "images": [
+        {
+          "article": "张氏帅府",
+          "file": "沈阳张氏帅府大青楼2024.10 (2).jpg",
+          "caption": "张氏帅府大青楼的砖石立面"
+        },
+        {
+          "article": "张氏帅府",
+          "file": "Zhaoyidi former residence.JPG",
+          "caption": "帅府东侧的赵一荻故居"
+        },
+        {
+          "article": "张氏帅府",
+          "file": "沈阳张氏帅府小青楼2024.10 (1).jpg",
+          "caption": "张氏帅府小青楼"
+        },
+        {
+          "article": "张氏帅府",
+          "file": "张氏帅府正厅2019.jpg",
+          "caption": "张氏帅府中院正厅"
+        },
+        {
+          "article": "张氏帅府",
+          "file": "张氏帅府小青楼2019.jpg",
+          "caption": "张氏帅府小青楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南方人➡️沈阳｜两天省钱打卡攻略小白必看",
+          "author": "周末皮皮虾",
+          "likes": 732,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/68faf3da000000000301b0cf",
+          "takeaway": "作者从小南教堂步行串联张学良旧居和沈阳故宫。到帅府时可留意老虎厅，再顺院落看旧居建筑。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shenyang-zhang-legacy-9d12886ccf29.webp",
+          "caption": "张氏帅府大青楼的砖石立面",
+          "author": "ScareCriterion12",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E5%BC%A0%E6%B0%8F%E5%B8%85%E5%BA%9C%E5%A4%A7%E9%9D%92%E6%A5%BC2024.10_(2).jpg"
+        },
+        {
+          "src": "./media/shenyang-zhang-legacy-d6d2eb269460.webp",
+          "caption": "帅府东侧的赵一荻故居",
+          "author": "Farm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhaoyidi_former_residence.JPG"
+        }
+      ]
+    },
+    {
+      "name": "“九·一八”历史博物馆",
+      "district": "大东区",
+      "kind": "museum",
+      "coords": [
+        123.46036,
+        41.83222
+      ],
+      "summary": "从馆前残历碑进入关于九一八事变及其后果的常设纪念展览。",
+      "season": "馆内参观受天气影响较小。纪念日的开放及交通可能另有安排，出发前读当日馆讯。",
+      "score": "4.8",
+      "id": "september-18-museum",
+      "history": [
+        {
+          "heading": "先有残历碑和地下展厅",
+          "text": "九一八事变发生在1931年，日军随后展开对中国东北的占领。纪念馆最早以一座残历碑和地下展厅向公众开放。日期直接出现在纪念建筑上，把看展前的停步同历史时间联系起来。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "从建筑进入文献和人的故事",
+          "text": "1999年落成的新馆扩充了展览空间，保存展示照片、档案和文物。馆区也设有由日本遗孤为中国养父母所立的纪念碑，从侵略史延伸到战后个人生活恢复的另一段历史。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1931年9月18日",
+          "text": "九一八事变发生。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%E4%B8%80%E5%85%AB%E4%BA%8B%E8%AE%8A"
+        },
+        {
+          "date": "1991年",
+          "text": "残历碑与地下展厅对公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1997年",
+          "text": "在原展馆基础上启动扩建。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1999年9月18日",
+          "text": "新馆落成并开馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "馆前先读纪念碑",
+          "text": "前广场看残历碑外形与日期，进馆后按陈列时间顺序走，给照片、地图和文献留些阅读时间。参观中如需摄影，遵循馆内提示。"
+        },
+        {
+          "heading": "给参观后留一个缓冲段",
+          "text": "这一主题的信息密度高，建议和娱乐景点分开安排。预先确认预约及开放时间，出来后可在街区稍作休息，再继续下一段。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "望花南街附近吃热面",
+          "text": "走出展馆后，可到望花南街沿线找面馆，选家常汤面、饺子和小菜，一人也好安排。"
+        },
+        {
+          "heading": "往市区找东北炖菜",
+          "text": "想坐下来吃正餐可往城市主路沿线找炖菜馆，酸菜白肉或排骨炖豆角适合共享。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "九·一八历史博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B9%9D%C2%B7%E4%B8%80%E5%85%AB%E5%8E%86%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "images": [
+        {
+          "article": "九·一八历史博物馆",
+          "file": "Jiǔ-yībā Lìshǐ Bówùguǎn九・一八歴史博物館106997.jpg",
+          "caption": "九·一八历史博物馆建筑"
+        },
+        {
+          "article": "九·一八历史博物馆",
+          "file": "Shenyang Museum.jpg",
+          "caption": "博物馆入口广场及纪念建筑"
+        },
+        {
+          "article": "九·一八历史博物馆",
+          "file": "九一八事变残历碑 Mukden Incident - panoramio.jpg",
+          "caption": "馆前广场的残历碑"
+        },
+        {
+          "article": "九·一八历史博物馆",
+          "file": "沈阳“九一八”历史博物馆展示的平顶山村复原模型.jpg",
+          "caption": "历史展厅里的平顶山村复原模型"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-september-18-museum-00744ad7b18a.webp",
+          "caption": "九·一八历史博物馆馆前残历碑",
+          "author": "陳炬燵",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ji%C7%94-y%C4%ABb%C4%81_L%C3%ACsh%C7%90_B%C3%B3w%C3%B9gu%C7%8En%E4%B9%9D%E3%83%BB%E4%B8%80%E5%85%AB%E6%AD%B4%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8106997.jpg"
+        },
+        {
+          "src": "./media/shenyang-september-18-museum-957daa40a64d.webp",
+          "caption": "博物馆入口广场及纪念建筑",
+          "author": "Savkovich Y",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shenyang_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "name": "辽宁省博物馆",
+      "district": "浑南区",
+      "kind": "museum",
+      "coords": [
+        123.45917,
+        41.69278
+      ],
+      "summary": "浑南的综合博物馆，古代书画、辽代器物、红山文化玉器和历代陶瓷是几条不同的观展线。",
+      "season": "严寒或降雨时适合安排室内参观。想慢看可在平日较早到馆。",
+      "score": "4.8",
+      "id": "liaoning-museum",
+      "history": [
+        {
+          "heading": "早期馆史跨过多个馆址",
+          "text": "博物馆的前身包括20世纪上半叶在奉天设立的馆所。1949年东北博物馆正式开放，1959年更名为辽宁省博物馆。后续经历市府广场和浑南等馆址的迁建，展陈面积与文物保护空间逐步扩大。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "书画之外看辽墓与考古",
+          "text": "辽博有被反复研究的古代书画，也保存从东北地区考古中获得的器物。辽代鸭形玻璃注等馆藏能用来观察材料和造型。书画通常按展期轮换，适合把调查某件作品的展讯和浏览馆藏史分开做。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1949年7月",
+          "text": "东北博物馆对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1959年",
+          "text": "改称辽宁省博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2004年",
+          "text": "市府广场馆舍开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2015年",
+          "text": "浑南馆舍对公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用感兴趣的器物确定路线",
+          "text": "入馆先看楼层图，可先从区域考古或辽金陈列开始，把同一题材的玻璃、陶瓷和金属器各挑一件对照。人多时选两间展厅深读更从容。"
+        },
+        {
+          "heading": "看书画先查展览公告",
+          "text": "优先确认当天的临展与书画轮换。常态参观取消预约，特别活动以馆方公告为准。去浑南馆认准智慧三街地址，并给从馆门到交通站点的步行留出时间。",
+          "source": "https://wlgd.shenyang.gov.cn/xxfb/ywbb/202407/t20240723_4705387.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "浑南片区找午间套餐",
+          "text": "从馆区去附近商业区，面、饺子或东北家常菜都可选，重点是给馆外步行和午餐排队预留时间。"
+        },
+        {
+          "heading": "回老城再吃小吃",
+          "text": "看完展后可回老城吃鸡架、冷面或中街糕点。若下午还排了其他展馆，先补一份方便携带的点心。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "辽宁省博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "Liaoning Provincial Museum",
+          "url": "https://en.wikipedia.org/wiki/Liaoning_Provincial_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "辽宁省博物馆",
+          "file": "辽宁省博物馆06418.jpg",
+          "caption": "浑南区辽宁省博物馆展馆外观"
+        },
+        {
+          "article": "辽宁省博物馆",
+          "file": "鸭形玻璃注06329.jpg",
+          "caption": "辽宁省博物馆馆藏鸭形玻璃注"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-liaoning-museum-f3011ae312fc.webp",
+          "caption": "浑南区辽宁省博物馆展馆外观",
+          "author": "Augusthaiho",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%BE%BD%E5%AE%81%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%8606418.jpg"
+        },
+        {
+          "src": "./media/shenyang-liaoning-museum-ac28ef74ba37.webp",
+          "caption": "辽宁省博物馆 · Dragon bowl",
+          "author": "WAN233",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dragon_bowl.jpg"
+        }
+      ]
+    },
+    {
+      "name": "中山广场",
+      "district": "和平区",
+      "kind": "district",
+      "coords": [
+        123.41056,
+        41.79667
+      ],
+      "summary": "中山路与南京街在环形广场交汇，外围保留一批20世纪早期的近代建筑。",
+      "season": "春秋适合街区步行。冬天路面可能有结冰，过街时拍摄暂停，留意信号与地面。",
+      "score": "4.5",
+      "id": "zhongshan-square",
+      "history": [
+        {
+          "heading": "铁路附属地的中央广场",
+          "text": "日俄战争结束后，南满铁路管理机构围绕沈阳站铺设城市用地。1913年开辟中央广场，东西与南北方向的道路在圆形节点交会。沿外围走一圈，可以读清这种从街口放射出去的格局。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        },
+        {
+          "heading": "改名之后仍保有原有路网",
+          "text": "广场在1919年改称浪速广场，20世纪后来的不同时期又有名称变化。大型人物群雕和后建城市设施陆续加入，而路口位置与外围部分建筑延续至今。建筑群现已列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1913年",
+          "text": "铁路附属地内开辟中央广场。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        },
+        {
+          "date": "1919年",
+          "text": "改称浪速广场。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        },
+        {
+          "date": "1981年",
+          "text": "恢复中山广场名称。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        },
+        {
+          "date": "2013年",
+          "text": "中山广场建筑群列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "走外围观察路口如何对齐",
+          "text": "用人行道在外圈看南京街与中山路的对角关系，找一个能同时看见弧形路口和老建筑的停点。避免为取景穿越车流。"
+        },
+        {
+          "heading": "向太原街或西塔延伸",
+          "text": "喜欢近代建筑可往太原街方向继续走，接沈阳站东广场。想吃朝鲜族餐食，可从广场向西塔片区转场。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "西塔冷面与拌饭",
+          "text": "西塔片区可找朝鲜族餐馆，单人点冷面或石锅拌饭，再按需要加一碟拌菜。多人可共享烤肉。"
+        },
+        {
+          "heading": "太原街附近吃东北锅包肉",
+          "text": "沿中山路往太原街找家常东北菜馆，锅包肉配素菜与米饭即可成餐，提前看看餐厅份量。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中山广场 (沈阳)",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA_(%E6%B2%88%E9%98%B3)"
+        }
+      ],
+      "images": [
+        {
+          "article": "中山广场 (沈阳)",
+          "file": "City view of Nanjing North Street (Shenyang) 20260331101850.jpg",
+          "caption": "从南京北街看中山广场及沿街建筑"
+        },
+        {
+          "article": "中山广场 (沈阳)",
+          "file": "Mukden Central Plaza.jpg",
+          "caption": "中山广场前身的历史照片"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-zhongshan-square-bec3a379bf33.webp",
+          "caption": "从南京北街看中山广场及沿街建筑",
+          "author": "TurnOnTheNight",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:City_view_of_Nanjing_North_Street_(Shenyang)_20260331101850.jpg"
+        },
+        {
+          "src": "./media/shenyang-zhongshan-square-d509c5de7017.webp",
+          "caption": "中山广场 (沈阳) · 沈阳中山广场纪念碑（战后民国政府统治时期）",
+          "author": "Old Chinese photo",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B2%88%E9%98%B3%E4%B8%AD%E5%B1%B1%E5%B9%BF%E5%9C%BA%E7%BA%AA%E5%BF%B5%E7%A2%91%EF%BC%88%E6%88%98%E5%90%8E%E6%B0%91%E5%9B%BD%E6%94%BF%E5%BA%9C%E7%BB%9F%E6%B2%BB%E6%97%B6%E6%9C%9F%EF%BC%89.jpg"
+        }
+      ]
+    },
+    {
+      "name": "沈阳站东广场",
+      "district": "和平区",
+      "kind": "landmark",
+      "coords": [
+        123.39603,
+        41.79213
+      ],
+      "summary": "正在运营的铁路大站东面保留奉天驿旧站房，红砖和浅色饰带从站前广场就能看清。",
+      "season": "阴天也能看清红砖与浅色饰带，侧向日光更突出轮廓。赶车时在东广场短停即可。",
+      "score": "4.5",
+      "id": "shenyang-railway-station",
+      "history": [
+        {
+          "heading": "从谋克敦站到红砖新站房",
+          "text": "1899年的初代站址在今站以北。日俄战争后改名奉天驿，1910年由太田毅和吉田宗太郎设计的红砖站房启用，站址移至今天的位置。立面的浅色水平线与深色砖墙相互交错，是这一批近代车站的辨识点。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        },
+        {
+          "heading": "旧立面仍服务现代铁路",
+          "text": "车站在战后更换站名，1950年定名沈阳站。后来引入高铁并新建西站房，东面老站房、东广场与街区的旧结构仍在使用。路过时可在广场看建筑，再由中山路的放射道路读它与城市格局的关系。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1899年",
+          "text": "铁路初代站舍投入使用。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        },
+        {
+          "date": "1910年",
+          "text": "奉天驿新站房启用。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        },
+        {
+          "date": "1950年",
+          "text": "车站定名沈阳站。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        },
+        {
+          "date": "2013年",
+          "text": "奉天驿旧址和广场周边建筑列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在东广场看整个长立面",
+          "text": "用地图搜沈阳站东广场，留在公共广场便可看懂红砖外墙、浅色线脚和屋顶组合。车站是客运场所，拍照时避开进站人流。"
+        },
+        {
+          "heading": "分清沈阳站和沈阳北站",
+          "text": "到站后若还有时间，可顺中山路往广场方向走，连接太原街一带。返程乘车要核对车票车站及进站侧，沈阳北站和沈阳南站是另外的站点。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "站前吃饺子或熏肉大饼",
+          "text": "太原街和东广场周边可选主食小店。若还要乘车，点易打包的饼或单份饺子并留出安检时间。"
+        },
+        {
+          "heading": "中山路找坐得住的家常菜",
+          "text": "不赶时间可在中山路沿线找家常馆，点地三鲜搭配一份炖菜，二人共享比各点大菜更方便。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "沈阳站",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B2%88%E9%98%B3%E7%AB%99"
+        },
+        {
+          "label": "Shenyang railway station",
+          "url": "https://en.wikipedia.org/wiki/Shenyang_railway_station"
+        }
+      ],
+      "images": [
+        {
+          "article": "沈阳站",
+          "file": "Shenyang Railway Station 2.jpg",
+          "caption": "沈阳站东站房的红砖立面"
+        },
+        {
+          "article": "沈阳站",
+          "file": "Old Shenyang Railway Station 303.JPG",
+          "caption": "沈阳站旧站房的建筑细部"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shenyang-shenyang-railway-station-7e1d71b8d92b.webp",
+          "caption": "沈阳站东站房的红砖立面",
+          "author": "E2568",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shenyang_Railway_Station_2.jpg"
+        },
+        {
+          "src": "./media/shenyang-shenyang-railway-station-aa8de60e4df9.webp",
+          "caption": "20世纪早期从街道回看奉天驿旧站房",
+          "author": "old photo",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mukden_Chiyoda-dori_1910s.jpg"
+        }
+      ]
+    }
+  ]
+}

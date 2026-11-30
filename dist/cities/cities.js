@@ -103,13 +103,20 @@ function blocks(items,cls) {
 
 function travelNotes(notes) {
   if (!notes?.length) return '<p class="source-note">这处景点暂无可核实的小红书笔记。</p>';
-  const ordered=[...notes].sort((a,b)=>(b.likes??-1)-(a.likes??-1));
-  const credit=ordered.some(note=>Number.isInteger(note.likes))?'<p class="source-note">点赞数为采集时的记录。</p>':'';
-  return `${credit}<div class="note-grid">${ordered.map(note=>`<article class="note">
-    <p class="note-credit"><span>${html(note.author)}</span><span>${Number.isInteger(note.likes)?`${note.likes.toLocaleString('zh-CN')} 赞`:'点赞数未核实'}</span></p>
-    <h4>${html(note.title)}</h4><p>${html(note.takeaway)}</p>
-    <p class="source-note">${evidenceLabels[note.evidence] || evidenceLabels.preview}</p>
-  </article>`).join('')}</div>`;
+  const likeCount=note=>note.likes??note.likesApprox??-1;
+  const ordered=[...notes].sort((a,b)=>likeCount(b)-likeCount(a));
+  const credit=ordered.some(note=>likeCount(note)>=0)?'<p class="source-note">点赞数为采集时的记录。</p>':'';
+  const cards=ordered.map(note=>{
+    const count=likeCount(note);
+    const prefix=Number.isInteger(note.likesApprox)&&note.likes==null?'约 ':'';
+    const likes=count>=0?`${prefix}${count.toLocaleString('zh-CN')} 赞`:'点赞数未核实';
+    return `<article class="note">
+      <p class="note-credit"><span>${html(note.author)}</span><span>${likes}</span></p>
+      <h4>${html(note.title)}</h4><p>${html(note.takeaway)}</p>
+      <p class="source-note">${evidenceLabels[note.evidence] || evidenceLabels.preview}</p>
+    </article>`;
+  });
+  return `${credit}<div class="note-grid">${cards.join('')}</div>`;
 }
 
 function historyCard(place) {
