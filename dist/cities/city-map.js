@@ -260,6 +260,10 @@ export function mountCityMap(viewport, city, base, onSelect) {
   requestDraw();
 
   return {
+    setBasemap(next) {
+      base=next;
+      requestDraw();
+    },
     show(places) {
       pins.replaceChildren();
       markers=places.map(place=>{

@@ -1,5 +1,5 @@
 import {cities,kinds} from './catalog.js';
-import {mountCityMap} from './city-map.js';
+import {mountCityMap} from './city-map.js?v=2';
 
 const $ = selector => document.querySelector(selector);
 const html = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -252,15 +252,24 @@ addEventListener('hashchange',()=>{
   else if (guide.open) guide.close();
 });
 
-const [citiesData,base]=await Promise.allSettled([readJson(`./data/${theme.id}.json`),readJson(`./maps/${theme.id}.json`)]);
-if (citiesData.status==='fulfilled' && citiesData.value.places.length) {
-  city={...citiesData.value,center:theme.center};
-  map=mountCityMap($('#map'),city,base.status==='fulfilled'?base.value:null,id=>openGuide(id,document.activeElement));
+const basemapRequest=readJson(`./maps/${theme.id}.json`).catch(()=>null);
+const cityData=await readJson(`./data/${theme.id}.json`).catch(()=>null);
+if (cityData?.places?.length) {
+  city={...cityData,center:theme.center};
+  map=mountCityMap($('#map'),city,null,id=>openGuide(id,document.activeElement));
   populateCity();
   const id=location.hash.slice(1);
   if (id) openGuide(id);
+  feedback.textContent='正在加载底图。';
+  feedback.hidden=false;
+  const basemap=await basemapRequest;
+  if (basemap) {
+    map.setBasemap(basemap);
+    feedback.hidden=true;
+  } else {
+    feedback.textContent='底图暂时无法加载，景点列表仍可使用。';
+  }
 } else {
   feedback.textContent='这座城市的攻略暂时无法加载。';
   feedback.hidden=false;
 }
-if (base.status==='rejected' && city) {feedback.textContent='底图暂时无法加载，景点列表仍可使用。';feedback.hidden=false;}
