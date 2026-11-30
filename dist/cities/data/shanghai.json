@@ -1,0 +1,1002 @@
+{
+  "id": "shanghai",
+  "name": "上海",
+  "english": "Shanghai",
+  "theme": "海派砖红与江水青",
+  "subtitle": "从黄浦江的两岸天际线，走进石库门、梧桐街与江南园林。",
+  "intro": "上海的建筑年代可以用脚步丈量。沿外滩读银行、海关和饭店组成的街墙，再到浦东看新一代高楼如何抬起江面另一侧的天际线。进入老城厢、武康路和龙华，街巷的尺度立刻缩小，花窗、石门框和木构塔檐开始主导视线。",
+  "places": [
+    {
+      "id": "the-bund",
+      "name": "外滩",
+      "district": "黄浦区",
+      "kind": "landmark",
+      "coords": [
+        121.486139,
+        31.238028
+      ],
+      "summary": "在黄浦江西岸，把近代金融街、苏州河河口和浦东天际线放进一段步行路线。",
+      "history": [
+        {
+          "heading": "码头一侧的金融街",
+          "text": "外滩最初是一条沿江地带。英国和美国租界在1863年合为公共租界后，银行、洋行和领事机构在沿江街区集中。临江的立面把商业机构的不同身份写在了柱式、山花、钟楼和屋顶轮廓里。",
+          "source": "https://en.wikipedia.org/wiki/The_Bund"
+        },
+        {
+          "heading": "走路时看两层城市",
+          "text": "20世纪中叶，一批金融机构迁出，部分饭店和办公楼改作其他用途。此后滨江地区经历防洪和道路工程。2010年整治完成后，一部分车流转入隧道，滨水步道拓宽。如今从步道回看地面街道，仍能看到防洪高差与旧楼入口并存。",
+          "source": "https://en.wikipedia.org/wiki/The_Bund"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1863年",
+          "text": "英美租界合并为公共租界，外滩成为其沿江商贸地带。",
+          "source": "https://en.wikipedia.org/wiki/The_Bund"
+        },
+        {
+          "date": "20世纪初",
+          "text": "银行、海关和商务楼成片发展，塑造了沿江立面。",
+          "source": "https://en.wikipedia.org/wiki/The_Bund"
+        },
+        {
+          "date": "2010年",
+          "text": "世博会前滨江改造完成，拓宽后的步道重新开放。",
+          "source": "https://en.wikipedia.org/wiki/The_Bund"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从外白渡桥走向海关大楼",
+          "text": "从苏州河口进入滨江步道。到海关大楼附近停一下，依次辨认钟楼、原汇丰银行大楼的穹顶、和平饭店的尖顶，每一种轮廓都能从江边看清。"
+        },
+        {
+          "heading": "沿江看浦东，再走回街角",
+          "text": "完整天际线从滨水高台看，想看石材和门窗细部就回到中山东一路街面一侧。带相机可在天未全黑时拍江面和楼群，随后往南京东路方向离开。"
+        }
+      ],
+      "season": "春秋晴朗的傍晚适合步行，雨后能见度好时也适合拍远处。冬天江风偏冷，选贴街一侧走会轻松一些。",
+      "food": [
+        {
+          "heading": "葱油拌面",
+          "text": "回到江西中路或南京东路后街找面馆。葱段炸出的香气和酱油是主体，拌齐后再吃，想加蛋或浇头可单点。"
+        },
+        {
+          "heading": "本帮浓油赤酱",
+          "text": "想坐下来吃一顿可选老城常见的红烧肉或油爆虾，搭时蔬和米饭。两人点一荤一素就能尝到酱香和鲜甜的对照。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "外滩",
+          "url": "https://en.wikipedia.org/wiki/The_Bund"
+        },
+        {
+          "label": "外白渡桥",
+          "url": "https://en.wikipedia.org/wiki/Waibaidu_Bridge"
+        },
+        {
+          "label": "黄浦江",
+          "url": "https://en.wikipedia.org/wiki/Huangpu_River"
+        }
+      ],
+      "images": [
+        {
+          "article": "The Bund",
+          "file": "The Bund 2.jpg",
+          "caption": "黄浦江西岸的外滩建筑群"
+        },
+        {
+          "article": "The Bund",
+          "file": "Bund at night Shanghai.jpg",
+          "caption": "入夜后的外滩滨水建筑"
+        },
+        {
+          "article": "The Bund",
+          "file": "ICBC building on the Bund, Shanghai.jpg",
+          "caption": "原汇丰银行大楼的临江立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "本人在沪接待外地朋友SOP（旅游版）",
+          "author": "半片馨光",
+          "likes": 3800,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a87e2070000000005014d96",
+          "takeaway": "从北外滩滨江沿苏州河走到外白渡桥和乍浦路桥。体力充足再经过新天安堂到外滩观景台，最后看亮灯后的海关大楼。"
+        },
+        {
+          "title": "江浙沪怎么玩",
+          "author": "枣点睡a",
+          "likes": 4903,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a6f59150000000005028283",
+          "takeaway": "初访可以把南京路步行街、和平饭店、外滩和北外滩按街区串起来。作者提醒外滩人流容易集中，想从容拍江景可早点到。"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/shanghai-the-bund-f8cd2ea34589.webp",
+          "caption": "黄浦江西岸的外滩建筑群",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_Bund_2.jpg"
+        },
+        {
+          "src": "./media/shanghai-the-bund-c1dd6774c2e9.webp",
+          "caption": "入夜后的外滩滨水建筑",
+          "author": "Ernest Jourdier",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bund_at_night_Shanghai.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yu-garden",
+      "name": "豫园",
+      "district": "黄浦区",
+      "kind": "heritage",
+      "coords": [
+        121.4875,
+        31.22917
+      ],
+      "summary": "上海老城厢的明代私家园林，假山、漏窗、廊道和池水把小尺度空间分成多重景别。",
+      "history": [
+        {
+          "heading": "潘氏的家园",
+          "text": "明代潘允端于1559年着手营造园子，希望父亲潘恩晚年有处休憩。仕途带来的离沪经历使建设中断，后来才继续。园林在家族衰落后流转，随后经地方商人购修，逐渐与城隍庙地区的公共活动产生联系。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        },
+        {
+          "heading": "一座修复过的古园",
+          "text": "点春堂曾在1850年代被小刀会用作活动据点，园林在近代多次受损。20世纪中期的修复重建了今日可见的园林空间。逛到玉玲珑时可观察假山石的孔洞和形体，留意庭院怎样用墙和廊把视线切成段。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1559年",
+          "text": "潘允端开始营造豫园。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        },
+        {
+          "date": "1853—1855年",
+          "text": "小刀会在点春堂设活动据点。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        },
+        {
+          "date": "1956—1961年",
+          "text": "园林获修复，1961年面向公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        },
+        {
+          "date": "1982年",
+          "text": "豫园列入全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Yu_Garden"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "给园内留一段安静时间",
+          "text": "把导航终点设在豫园入园口，九曲桥和豫园商城毗邻园林。入园后通过三穗堂及大假山进入纵深，沿廊走到点春堂和玉华堂附近。"
+        },
+        {
+          "heading": "对着窗框和屋脊看",
+          "text": "先从洞门看假山和水，再站到另一侧回看同一处。留意墙头龙形装饰，最后比较内园的紧凑庭院与大假山一带的尺度。"
+        }
+      ],
+      "season": "春秋适合慢逛。灯会期间商城人流集中，想看园林细节可选普通工作日上午，出发前核对园区开放与入口。",
+      "food": [
+        {
+          "heading": "小笼馒头",
+          "text": "外皮薄且内有热汤。夹起后在勺里咬开小口，等蒸汽出来再喝汤，配姜丝和香醋更清爽。"
+        },
+        {
+          "heading": "梨膏糖和茶",
+          "text": "愿意边逛边吃，可在商城附近看看梨膏糖、松子糖或糕团，挑小份尝味。想歇脚可以选能看到池水的茶座。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "豫园",
+          "url": "https://en.wikipedia.org/wiki/Yu_Garden"
+        },
+        {
+          "label": "上海老城厢",
+          "url": "https://en.wikipedia.org/wiki/Old_City_of_Shanghai"
+        },
+        {
+          "label": "上海城隍庙",
+          "url": "https://en.wikipedia.org/wiki/City_God_Temple_of_Shanghai"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yu Garden",
+          "file": "Shanghai - Yu Garden - 0035.jpg",
+          "caption": "豫园中的水面与园林建筑"
+        },
+        {
+          "article": "Yu Garden",
+          "file": "上海豫园玉玲珑-1.jpg",
+          "caption": "玉华堂前的玉玲珑"
+        },
+        {
+          "article": "Yu Garden",
+          "file": "Huxinting Teahouse at the Yu Garden pond, Old City, Shanghai.jpg",
+          "caption": "豫园外围的湖心亭茶楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "上海2026年豫园元宵灯会🏮时间门票疑问解答",
+          "author": "Allen Yuan",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a65xxkdg/",
+          "takeaway": "把豫园园林、城隍庙和商城灯会分别设成行程点。若冲着灯会去，先核对当届活动日期、入口和票务。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shanghai-yu-garden-21ad0bbffd00.webp",
+          "caption": "豫园中的水面与园林建筑",
+          "author": "Stefan Fussan",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shanghai_-_Yu_Garden_-_0035.jpg"
+        },
+        {
+          "src": "./media/shanghai-yu-garden-19045437979d.webp",
+          "caption": "玉华堂前的玉玲珑",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%8A%E6%B5%B7%E8%B1%AB%E5%9B%AD%E7%8E%89%E7%8E%B2%E7%8F%91-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-museum",
+      "name": "上海博物馆·人民广场馆",
+      "district": "黄浦区",
+      "kind": "museum",
+      "coords": [
+        121.470556,
+        31.230278
+      ],
+      "summary": "从上海现存的文物收藏史走到人民广场的圆顶方座建筑，按当期展览选主题参观。",
+      "history": [
+        {
+          "heading": "从跑马厅到人民广场",
+          "text": "博物馆1952年建立，先在原跑马总会大楼开放，1959年迁至河南南路的中汇大楼。不同来源的馆藏持续汇入，旧楼空间渐紧。馆方和馆长马承源推动新馆建设，1996年人民广场馆正式启用。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        },
+        {
+          "heading": "用器物读形制",
+          "text": "人民广场馆由邢同和设计，外形用圆形上部和方形基座表达“天圆地方”。馆藏的青铜礼器、书画与陶瓷提供了几条不同线索。看青铜器可以先辨形器，再看纹饰、铭文和说明中为何断定年代。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1952年",
+          "text": "上海博物馆正式建立，并在原跑马总会大楼开放。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        },
+        {
+          "date": "1959年",
+          "text": "博物馆迁入河南南路中汇大楼。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        },
+        {
+          "date": "1996年",
+          "text": "人民广场馆落成启用。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先核对馆址和当期展览",
+          "text": "上海博物馆有人民广场馆和东馆。查看展览页的馆址与入场方式，按目标展览选场馆。若想看一件特定文物，请先核对它的所在馆区和展厅。"
+        },
+        {
+          "heading": "把一两间展厅看深",
+          "text": "先读入口的年代导览，从熟悉的一类器物开始。遇到一件感兴趣的展品，观察器形与纹饰，再回头读展签。出馆可走到人民广场中央回望圆顶建筑。"
+        }
+      ],
+      "season": "适合四季，雨天和暑热时尤其方便。特展高峰或周末留出安检和步行时间。",
+      "food": [
+        {
+          "heading": "排骨年糕",
+          "text": "馆外可在人民广场周边找旧式点心。薄排骨口感偏脆，年糕吸酱偏软，甜辣酱可以少量试再加。"
+        },
+        {
+          "heading": "鲜肉月饼",
+          "text": "南京西路方向的糕点店可留意热出炉的鲜肉月饼。酥皮掉渣很正常，趁温热吃能尝到肉馅汁水。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "上海博物馆·人民广场馆",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Museum"
+        },
+        {
+          "label": "人民广场",
+          "url": "https://en.wikipedia.org/wiki/People%27s_Square"
+        },
+        {
+          "label": "大克鼎",
+          "url": "https://en.wikipedia.org/wiki/Da_Ke_ding"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shanghai Museum",
+          "file": "Shanghai Museum exterior 5.jpg",
+          "caption": "人民广场馆的圆顶方座建筑"
+        },
+        {
+          "article": "Shanghai Museum",
+          "file": "Shanghai Museum exterior 1.jpg",
+          "caption": "人民广场一侧的上海博物馆"
+        },
+        {
+          "article": "Shanghai Museum",
+          "file": "Da Ke ding.jpg",
+          "caption": "上海博物馆馆藏大克鼎"
+        }
+      ],
+      "notes": [
+        {
+          "title": "上海博物馆（人民广场）打卡",
+          "author": "风行者",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ax6xp4r9/",
+          "takeaway": "出发前先选清展览和馆址。人民广场馆可以按喜欢的特展去，想看古代书画、青铜或陶瓷时再核对东馆当期陈列。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shanghai-shanghai-museum-378a16738bc2.webp",
+          "caption": "人民广场一侧的上海博物馆",
+          "author": "Hanjiang 2009 (寒江2009)",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_exterior_1.jpg"
+        },
+        {
+          "src": "./media/shanghai-shanghai-museum-3f22f48b1aef.webp",
+          "caption": "人民广场馆的圆顶方座建筑",
+          "author": "HeroicLife",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shanghai_Museum_exterior_5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wukang-road",
+      "name": "武康路",
+      "district": "徐汇区",
+      "kind": "district",
+      "coords": [
+        121.4401,
+        31.2076
+      ],
+      "summary": "从武康大楼的狭长转角进入梧桐街，沿低层花园住宅和名人旧居慢行。",
+      "history": [
+        {
+          "heading": "福开森路如何形成",
+          "text": "这条路起初与近代学校的通行需求有关。美国教育者福开森参与修筑，后来以他得名。1907年铺筑并经租界当局拓宽之后，多种形式的花园住宅、联排住宅和公寓沿路发展。1943年道路改名武康路。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        },
+        {
+          "heading": "大楼之外还有花园住宅",
+          "text": "始建于20世纪的武康大楼在1924年竣工，由邬达克设计。狭长地块让它形成非常醒目的街角，沿路走开后还可看到带院落的住宅。巴金曾住在武康路113号，这处建筑后来以故居身份开放。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1897年",
+          "text": "福开森参与修筑道路，改善南洋公学一带的通行。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        },
+        {
+          "date": "1924年",
+          "text": "邬达克设计的公寓竣工，后称武康大楼。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        },
+        {
+          "date": "1943年",
+          "text": "福开森路更名武康路。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        },
+        {
+          "date": "2011年",
+          "text": "武康路列入中国历史文化名街，巴金故居同年开放。",
+          "source": "https://en.wikipedia.org/wiki/Wukang_Road"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先观察大楼怎么解决拐角",
+          "text": "从淮海中路和武康路口的人行道看大楼尖端与底层连续的拱廊。换到侧街再看立面，能明白不同方向的道路怎样塑造平面。"
+        },
+        {
+          "heading": "从门牌继续读一条街",
+          "text": "由南向北经过巴金故居附近，用门牌、栏杆、树荫和花园退界观察建筑的差异。到安福路补咖啡或转上乌鲁木齐中路，保留支路的弹性。"
+        }
+      ],
+      "season": "春秋较舒适。夏天可早走利用树荫，冬天落叶后适合拍完整立面。周末街角容易拥挤，拍大楼时不要在车道停留。",
+      "food": [
+        {
+          "heading": "咖啡与小面包",
+          "text": "武康路与安福路一带可选有座位的街边店。步行前只想快速垫肚子，可以点一杯短咖啡和一份面包。"
+        },
+        {
+          "heading": "生煎搭汤",
+          "text": "在支路找生煎或点心店，趁热吃脆底。配一碗清汤或小馄饨，能把这顿控制在轻食分量。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "武康路",
+          "url": "https://en.wikipedia.org/wiki/Wukang_Road"
+        },
+        {
+          "label": "武康大楼",
+          "url": "https://en.wikipedia.org/wiki/Wukang_Mansion"
+        },
+        {
+          "label": "上海法租界",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_French_Concession"
+        }
+      ],
+      "images": [
+        {
+          "article": "Wukang Road",
+          "file": "Normandie Apartment.jpg",
+          "caption": "淮海中路转角的武康大楼"
+        },
+        {
+          "article": "Wukang Road",
+          "file": "WukangRd sh.JPG",
+          "caption": "梧桐下的武康路路段"
+        },
+        {
+          "article": "Wukang Road",
+          "file": "Ba Jin house front door, Shanghai.JPG",
+          "caption": "武康路的巴金故居入口"
+        }
+      ],
+      "notes": [
+        {
+          "title": "上海City Walk 武康路—安福路/☕️盖章📷彩蛋",
+          "author": "周日见",
+          "likes": 14581,
+          "takeaway": "从武康大楼沿武康路往北，路过宋庆龄故居和巴金故居，再转入安福路。对老房子更有兴趣的话，可以在五原路一带绕去张乐平故居，把街景和人物故事一起看。",
+          "evidence": "preview",
+          "source": "https://fe.xiaohongshu.com/ditto/vincent/eb2d2b023baa46b5ae2451dbc5048f46?fullscreen=true&naviHidden=yes"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/shanghai-wukang-road-e09f495a87b5.webp",
+          "caption": "淮海中路转角的武康大楼",
+          "author": "Elyn Y Wang",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Normandie_Apartment.jpg"
+        },
+        {
+          "src": "./media/shanghai-wukang-road-a9e898986872.webp",
+          "caption": "梧桐下的武康路路段",
+          "author": "Shypanda",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:WukangRd_sh.JPG"
+        }
+      ]
+    },
+    {
+      "id": "xintiandi",
+      "name": "新天地",
+      "district": "黄浦区",
+      "kind": "district",
+      "coords": [
+        121.4701,
+        31.2226
+      ],
+      "summary": "在兴业路和马当路附近辨认石库门的尺度，从历史会址走到今天的商业街院落。",
+      "history": [
+        {
+          "heading": "石库门是怎么住的",
+          "text": "石库门把街道、弄堂、石门框和院落串成由公共向私密过渡的空间。兴业路原有的砖墙里弄也留下重要政治史。1921年中国共产党第一次全国代表大会的上海会址就在这里的石库门住宅里。",
+          "source": "https://en.wikipedia.org/wiki/Xintiandi"
+        },
+        {
+          "heading": "改造留下的不同尺度",
+          "text": "1996年开始的太平桥片区开发把里弄改造与商业空间结合，2001年新天地建成。北里借用更多旧里弄的空间，南里采用较多新建内容。并排走过几个弄口，可以辨认外墙、门楼和商户室内各处改造的程度。",
+          "source": "https://en.wikipedia.org/wiki/Xintiandi"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1921年",
+          "text": "中共一大的上海会议在今兴业路一处石库门住宅举行。",
+          "source": "https://en.wikipedia.org/wiki/Xintiandi"
+        },
+        {
+          "date": "1996年",
+          "text": "太平桥片区更新项目启动，纳入新天地所在街块。",
+          "source": "https://en.wikipedia.org/wiki/Xintiandi"
+        },
+        {
+          "date": "2001年",
+          "text": "新天地改造完成，街区成为商业与公共步行空间。",
+          "source": "https://en.wikipedia.org/wiki/Xintiandi"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看兴业路两侧的石库门",
+          "text": "在兴业路观察会址外观和对街尺度，可按当日预约与开放规则访问纪念馆。想只逛建筑，可进北里沿小巷走一圈。"
+        },
+        {
+          "heading": "把夜景放在步行收尾",
+          "text": "从北里经过南里到太平桥公园附近，能感受窄巷逐渐展开成开阔水边。想拍砖墙细节在日落前，夜间更适合拍灯光与户外座席。"
+        }
+      ],
+      "season": "四季均可，工作日午前更适合看门楼，傍晚更适合停下来吃饭。雨天地面砖石易滑。",
+      "food": [
+        {
+          "heading": "本帮熏鱼",
+          "text": "逛完石库门可以找上海菜点一份凉菜熏鱼。常见做法是鱼段过油后浸在味汁中，嚼起来外缘有韧性，味道偏甜咸。"
+        },
+        {
+          "heading": "上海粗炒面",
+          "text": "想快速吃点主食，可选酱香较重的上海炒面，配青菜和小份小菜。要找更朴素的面馆，可走向马当路或顺昌路附近。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "新天地",
+          "url": "https://en.wikipedia.org/wiki/Xintiandi"
+        },
+        {
+          "label": "石库门",
+          "url": "https://en.wikipedia.org/wiki/Shikumen"
+        },
+        {
+          "label": "中共一大会址",
+          "url": "https://en.wikipedia.org/wiki/Site_of_the_First_National_Congress_of_the_Chinese_Communist_Party"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xintiandi",
+          "file": "Xintiandi5.jpg",
+          "caption": "新天地北里的石库门街景"
+        },
+        {
+          "article": "Xintiandi",
+          "file": "Location of the First Congress of the Chinese Communist Party Xintiandi Shanghai July 1921.jpg",
+          "caption": "兴业路的中共一大会址建筑"
+        },
+        {
+          "article": "Xintiandi",
+          "file": "Xintiandi gem.jpg",
+          "caption": "改造后街区中的砖墙与店面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "上海首店！！ANOTHER ROOM🏠",
+          "author": "无敌小Q",
+          "likes": 667,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69e5c7f6000000001a0319e6",
+          "takeaway": "在新天地想坐下来吃一顿偏西式的轻食，作者试了提拉米苏松饼和焦糖三文鱼饭，也提醒雪花冰个人觉得偏甜。"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/shanghai-xintiandi-24f66b97d587.webp",
+          "caption": "兴业路的中共一大会址建筑",
+          "author": "Uploadalt",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Location_of_the_First_Congress_of_the_Chinese_Communist_Party_Xintiandi_Shanghai_July_1921.jpg"
+        },
+        {
+          "src": "./media/shanghai-xintiandi-7c7de4b536ee.webp",
+          "caption": "新天地北里的石库门街景",
+          "author": "ヌンヌン",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xintiandi5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jade-buddha-temple",
+      "name": "玉佛禅寺",
+      "district": "普陀区",
+      "kind": "heritage",
+      "coords": [
+        121.440528,
+        31.243192
+      ],
+      "summary": "在安远路读两尊玉佛的来沪故事，再沿院落看都市寺院的殿堂和日常。",
+      "history": [
+        {
+          "heading": "由海路来到上海的造像",
+          "text": "晚清僧人慧根经缅甸取得玉佛造像，其中坐佛和小卧佛由海路来到上海。初建寺院用于安置造像，后来历经迁移。坐像和卧像代表不同的姿态，读过说明牌再看，能区分材料工艺和宗教题材。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        },
+        {
+          "heading": "现址重建后的寺院",
+          "text": "旧寺在1911年前后发生变动，玉佛一度迁置。可成法师主持另建寺院，工程自1918年持续至1928年。大雄宝殿、造像所在空间和院落各有功能，今天依然可在同一处见到参观、礼佛和佛事活动如何共处。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1882年",
+          "text": "为安置来自缅甸的玉佛造像创建寺院。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        },
+        {
+          "date": "1918—1928年",
+          "text": "现址一带的新寺工程持续十年。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        },
+        {
+          "date": "1983年",
+          "text": "上海佛学院在玉佛禅寺设立。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从安远路进院再读殿堂",
+          "text": "先在院里观察主殿屋脊、檐口和院落宽度，再按现场导向寻找玉佛所在空间。临近佛事时给礼佛者留出通道。"
+        },
+        {
+          "heading": "看清坐佛与卧佛的语境",
+          "text": "坐佛的手势、体量与卧像形成对照。遇到殿内禁止摄影的提示可读展牌或作手记，供奉区域的光线也值得留心。"
+        }
+      ],
+      "season": "四季可访。节日和寺院活动日人流较集中，偏好安静可以选普通工作日白天。",
+      "food": [
+        {
+          "heading": "素面",
+          "text": "先看寺内外素食供应的当日安排。香菇、面筋和青菜的浇头能体现上海素面鲜甜的一面。"
+        },
+        {
+          "heading": "油豆腐粉丝汤",
+          "text": "附近若遇到街坊点心店，可搭一碗油豆腐粉丝汤。薄汤适合配略油的点心，一碗就能吃得轻松。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "玉佛禅寺",
+          "url": "https://en.wikipedia.org/wiki/Jade_Buddha_Temple"
+        },
+        {
+          "label": "中国佛教",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Buddhism"
+        }
+      ],
+      "images": [
+        {
+          "article": "Jade Buddha Temple",
+          "file": "(2024) Mahavira Hall, Jade Buddha Temple, Shanghai - img 04.jpg",
+          "caption": "玉佛禅寺大雄宝殿"
+        },
+        {
+          "article": "Jade Buddha Temple",
+          "file": "Shanghai-jade-buddha-temple.jpg",
+          "caption": "寺中殿堂与院落"
+        },
+        {
+          "article": "Jade Buddha Temple",
+          "file": "Shanghai (Jade Buddha Temple) 008.jpg",
+          "caption": "玉佛禅寺内的建筑细节"
+        }
+      ],
+      "notes": [
+        {
+          "title": "宝藏手信🎁适合送老外的上海特产",
+          "author": "小红薯CA70E050",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw0qr49/",
+          "takeaway": "想找一件小份伴手礼，可以留意作者提到的玉佛寺素食巧克力。原帖把它放在上海伴手礼清单里，现场供应以实际为准。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shanghai-jade-buddha-temple-8d2a195a7841.webp",
+          "caption": "玉佛禅寺大雄宝殿",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:(2024)_Mahavira_Hall,_Jade_Buddha_Temple,_Shanghai_-_img_04.jpg"
+        },
+        {
+          "src": "./media/shanghai-jade-buddha-temple-38e4e623c4c7.webp",
+          "caption": "寺中殿堂与院落",
+          "author": "Pratyeka",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shanghai-jade-buddha-temple.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shanghai-tower",
+      "name": "上海中心大厦",
+      "district": "浦东新区",
+      "kind": "landmark",
+      "coords": [
+        121.501,
+        31.2355
+      ],
+      "summary": "在陆家嘴地面仰看扭转外壳，再从高处辨认黄浦江转弯和两岸街区。",
+      "history": [
+        {
+          "heading": "陆家嘴三座塔拔地而起",
+          "text": "陆家嘴1990年代的规划已经设想把三座超高层建筑并置。金茂大厦、上海环球金融中心建成后，上海中心于2008年开工并于2013年封顶。三座塔的位置接近，但用比例、顶部和外壳做出了不同轮廓。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        },
+        {
+          "heading": "扭转背后的工程",
+          "text": "Gensler设计的上海中心高约632米。建筑沿高度分为九个区段，外层玻璃幕墙随高度旋转，并与内部结构形成双层表皮。在街面走一圈会发现轮廓并非从所有方向都一样，扭转还参与降低风荷载。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1993年",
+          "text": "陆家嘴规划模型已显示三座超高层建筑的组合。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        },
+        {
+          "date": "2008年",
+          "text": "上海中心大厦工程开工。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        },
+        {
+          "date": "2013年",
+          "text": "大厦达到结构封顶。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        },
+        {
+          "date": "2017年",
+          "text": "118、119层观光区域全面向公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "地面仰拍三塔",
+          "text": "先围绕银城中路和陆家嘴环形天桥看三塔站位，走到建筑之间再仰拍。留一点空天，让上海中心的曲线和环球金融中心的棱线容易分辨。"
+        },
+        {
+          "heading": "上楼前先看能见度",
+          "text": "入场楼层与产品可能不同，购票按官方项目选。到了观景层先寻找黄浦江弯道、外滩和东方明珠，再找脚下的金茂大厦，用远近景建立方位。"
+        }
+      ],
+      "season": "晴天或雨后空气清透时更适合远眺。阴天的低云容易挡住观景层，想看黄昏可给上楼和等候留出余量。",
+      "food": [
+        {
+          "heading": "本帮鲜咸口作正餐",
+          "text": "商场餐厅集中，想尝上海菜可选腌笃鲜或清炒河虾仁一类较清鲜的菜。时令笋汤按菜单供应为准。"
+        },
+        {
+          "heading": "米糕或青团作点心",
+          "text": "若只停留片刻，可到地铁通道或附近商场买小份糕点。春天常见青团，其他时候可选松糕或海棠糕。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "上海中心大厦",
+          "url": "https://en.wikipedia.org/wiki/Shanghai_Tower"
+        },
+        {
+          "label": "陆家嘴",
+          "url": "https://en.wikipedia.org/wiki/Lujiazui"
+        },
+        {
+          "label": "金茂大厦",
+          "url": "https://en.wikipedia.org/wiki/Jin_Mao_Tower"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shanghai Tower",
+          "file": "20191114 Shanghai Tower (2).jpg",
+          "caption": "上海中心大厦的扭转形态"
+        },
+        {
+          "article": "Shanghai Tower",
+          "file": "View from the Shanghai Tower observatory deck.jpg",
+          "caption": "从上海中心观景层俯瞰陆家嘴"
+        },
+        {
+          "article": "Shanghai Tower",
+          "file": "View on the observatory level of Shanghai Tower.jpg",
+          "caption": "观景层的落地窗与视野"
+        }
+      ],
+      "notes": [
+        {
+          "title": "来我家乡玩一天｜上海旅行怎么玩？（浦东版",
+          "author": "安娜安娜",
+          "likes": 1199,
+          "takeaway": "陆家嘴可以留一个仰拍机位。预览把上海中心、环球金融中心和金茂大厦摆在画面边缘，中间留给天空，适合拍出三座楼各自的轮廓。",
+          "evidence": "preview",
+          "source": "https://fe.xiaohongshu.com/ditto/vincent/3c1d337319b0460cbe93b3426f4af1b4?fullscreen=true&naviHidden=yes"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/shanghai-shanghai-tower-8754218a4ed6.webp",
+          "caption": "上海中心大厦的扭转形态",
+          "author": "Balon Greyjoy",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:20191114_Shanghai_Tower_(2).jpg"
+        },
+        {
+          "src": "./media/shanghai-shanghai-tower-654198e5ab52.webp",
+          "caption": "从上海中心观景层俯瞰陆家嘴",
+          "author": "Chatterjee.kaushik",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:View_from_the_Shanghai_Tower_observatory_deck.jpg"
+        }
+      ]
+    },
+    {
+      "id": "longhua-temple",
+      "name": "龙华寺",
+      "district": "徐汇区",
+      "kind": "heritage",
+      "coords": [
+        121.451261,
+        31.172658
+      ],
+      "summary": "在龙华塔和中轴殿堂之间读上海古寺的重修史，顺路可接龙华街区和徐汇滨江。",
+      "history": [
+        {
+          "heading": "传说和能确认的年代",
+          "text": "龙华寺的早期故事追溯到三国东吴。对始建年代，地方史料也有将建设归于吴越的版本。较能确定的是，977年前后吴越重建寺院和塔，其中今天龙华塔的砖构核心仍可追溯到这一时期。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        },
+        {
+          "heading": "宋式布局里的晚清建筑",
+          "text": "龙华塔外的木结构经反复修缮，寺内多数现存殿宇在清末重建，寺院1954年又进行整体修复。沿轴线行走时，可以对比七层塔的逐层收分和殿堂从开敞院落向主殿推进的布局。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "977年",
+          "text": "寺院重建，现存龙华塔砖构核心可追溯到这一时期。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        },
+        {
+          "date": "1064年",
+          "text": "北宋时期一度更名为空相寺。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        },
+        {
+          "date": "19世纪后半叶",
+          "text": "同治、光绪年间陆续重建多座现存殿宇。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        },
+        {
+          "date": "1954年",
+          "text": "寺院进行现代修复。",
+          "source": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在塔外留一个观赏点",
+          "text": "龙华塔从外部看比例和层檐。移到广场侧面拍八角塔的折面，保留塔身与地面距离，比只截塔顶更容易看出层次。"
+        },
+        {
+          "heading": "沿寺内中轴往里读",
+          "text": "前殿和主殿之间留有院落，走几步便能比较檐口、屋顶和香炉相互遮挡的景象。想把古寺和当代上海一并看，可再沿龙华街区往徐汇滨江走。"
+        }
+      ],
+      "season": "春秋适合寺院与滨江连走。春节或传统节日活动会带来人流，想看建筑更适合工作日。",
+      "food": [
+        {
+          "heading": "龙华素面",
+          "text": "在寺院附近找素面，观察浇头中笋、菌菇、面筋的搭配。想少吃油可选汤面，分量以门店当日菜单为准。"
+        },
+        {
+          "heading": "传统糕团",
+          "text": "龙华街区适合找糯米类点心，米糕、条头糕一类可少量购买，趁鲜做步行间隙的补给。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "龙华寺",
+          "url": "https://en.wikipedia.org/wiki/Longhua_Temple"
+        },
+        {
+          "label": "龙华寺所在的徐汇区",
+          "url": "https://en.wikipedia.org/wiki/Xuhui%2C_Shanghai"
+        },
+        {
+          "label": "吴越",
+          "url": "https://en.wikipedia.org/wiki/Wuyue"
+        }
+      ],
+      "images": [
+        {
+          "article": "Longhua Temple",
+          "file": "Longhuasi.JPG",
+          "caption": "龙华寺的塔与外部街景"
+        },
+        {
+          "article": "Longhua Temple",
+          "file": "Longhua temple1.JPG",
+          "caption": "龙华寺院内的殿堂"
+        },
+        {
+          "article": "Longhua Temple",
+          "file": "Longhua Pagoda.JPG",
+          "caption": "七层八角形的龙华塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "龙华寺素面&工厂店糕点攻略和口味测评",
+          "author": "大木",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a8wgeq80/",
+          "takeaway": "喜欢素面可以尝试搭配清脆的凉拌萝卜。作者觉得面量偏大，想再尝糕点或食量小的话可以考虑两人分一碗。"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/shanghai-longhua-temple-0400b782708a.webp",
+          "caption": "龙华寺的塔与外部街景",
+          "author": "Fayhoo",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Longhuasi.JPG"
+        },
+        {
+          "src": "./media/shanghai-longhua-temple-34d3d40c3194.webp",
+          "caption": "龙华塔的层层出檐",
+          "author": "Corinne Launay",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Longhua_Pagoda.JPG"
+        }
+      ]
+    }
+  ]
+}

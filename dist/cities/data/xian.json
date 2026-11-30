@@ -1,0 +1,1025 @@
+{
+  "id": "xian",
+  "name": "西安",
+  "english": "Xi’an",
+  "theme": "唐俑赭土与石榴红",
+  "subtitle": "从骊山秦俑读到长安灯火",
+  "intro": "陕西省会西安的古迹散在城里城外。到临潼，在成列的陶俑前看秦人的军阵。回到城里，沿明城墙辨认街巷的走向，在碑林读唐人刻下的文字，再到雁塔和曲江看古寺砖塔与今日园林。想歇脚时，找家泡馍馆慢慢掰馍，或在街边吃碗油泼面。",
+  "places": [
+    {
+      "id": "terracotta-army",
+      "name": "秦始皇帝陵兵马俑",
+      "district": "临潼区",
+      "kind": "heritage",
+      "coords": [
+        109.2731083,
+        34.3849194
+      ],
+      "summary": "从一号坑望进秦军方阵，再从俑的发髻、甲片和姿态辨认不同兵种。",
+      "history": [
+        {
+          "heading": "在陵墓东边布阵",
+          "text": "嬴政即位秦王后不久便开始营建陵墓，工程延续到他死后的秦二世时期。兵马俑坑分布在陵墓封土以东约一点五公里，是陵园陪葬体系的一部分。除了列队的士兵、战车和陶马，陵园其他陪葬坑还发现了百戏俑和文官俑，映出帝王生前宫廷生活的不同面向。",
+          "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        },
+        {
+          "heading": "从掘井陶片到考古发掘",
+          "text": "一九七四年三月，当地农民在骊山北麓打井时掘出陶俑残片。考古人员随后发掘，逐步确认俑坑的范围和军阵布局。出土陶俑原有彩绘，表面漆层出土后易受湿度变化影响而收缩起翘，也带走颜料。展厅里常见的陶土本色，因此只是秦俑今天的模样。",
+          "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "前246年",
+          "text": "嬴政即位为秦王不久，陵墓工程开工。",
+          "source": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+        },
+        {
+          "date": "前210至前209年",
+          "text": "秦始皇下葬，陶制军阵作为陪葬布置在陵园东侧。",
+          "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        },
+        {
+          "date": "1974年3月",
+          "text": "临潼农民打井发现陶俑残片，随后展开考古调查。",
+          "source": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        },
+        {
+          "date": "1987年",
+          "text": "秦始皇帝陵及兵马俑入列联合国教科文组织《世界遗产名录》。",
+          "source": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "一号坑先看整队，再沿侧边看陶马",
+          "text": "在坑前先辨认前锋与后方纵列，再移到侧边，顺着夯土隔梁找战车陶马所在的位置。同一个坑里，正面和侧面最值得看的细节不同。",
+          "source": "https://www.bmy.com.cn/guide/scenic.html?tid=2"
+        },
+        {
+          "heading": "二、三号坑对照不同任务",
+          "text": "到二号坑先看曲尺形的布局，分辨弩兵、骑兵与战车的编组。再看三号坑小得多的空间与车马组合，考古解释通常把它看作军阵的指挥部。",
+          "source": "https://www.bmy.com.cn/guide/scenic.html?tid=2"
+        },
+        {
+          "heading": "铜车马另看丽山园",
+          "text": "若主要想看秦陵铜车马，把秦始皇陵考古遗址公园一并标记。官方把铜车马博物馆列在丽山园，三个俑坑则在兵马俑博物馆，两处宜分别留出参观时间。",
+          "source": "https://bmy.com.cn/relic.html"
+        }
+      ],
+      "season": "俑坑在展厅里，换馆和前往丽山园仍有露天路段。夏日准备防晒，秋天可顺道尝临潼当季石榴。",
+      "food": [
+        {
+          "heading": "临潼石子馍",
+          "text": "离馆后可在临潼找这种用热石子烙出凹纹的干馍。当地还有夹馅做法，把麦面与核桃仁、花生仁炒香作馅，咸香耐嚼。",
+          "source": "https://www.xakpw.com/single/19425"
+        },
+        {
+          "heading": "临潼石榴",
+          "text": "秋天在临潼城区或返程时买当季鲜果。秦陵街道也是产区，可问果摊产地和甜酸口味，再选整果或现剥果粒。",
+          "source": "https://nyncj.xa.gov.cn/nyfw/mytc/5da60d8265cbd86d49564517.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "兵马俑",
+          "url": "https://en.wikipedia.org/wiki/Terracotta_Army"
+        },
+        {
+          "label": "秦始皇陵",
+          "url": "https://en.wikipedia.org/wiki/Mausoleum_of_Qin_Shi_Huang"
+        }
+      ],
+      "images": [
+        {
+          "article": "Terracotta Army",
+          "file": "2015-09-22-081415 - Terrakotta-Armee, Grosse Halle.jpg",
+          "caption": "兵马俑一号坑大厅与成列的陶俑"
+        },
+        {
+          "article": "Terracotta Army",
+          "file": "Terracotta Army Pit 1 - 2.jpg",
+          "caption": "一号坑里保存下来的陶俑阵列"
+        },
+        {
+          "article": "Terracotta Army",
+          "file": "Xi'an Terracotta Army coloured statuettes.jpg",
+          "caption": "展陈中可辨识的秦俑彩绘"
+        }
+      ],
+      "notes": [
+        {
+          "title": "西安人是有点搞笑在身上的",
+          "author": "星星鱼干",
+          "likes": null,
+          "takeaway": "作者拍下秦陵博物院旧展《我是一个兵》的海报，上面是一尊披甲陶俑的侧脸。看实物时，也可以从侧面留意陶俑的下颌、发髻和肩头甲片。",
+          "evidence": "repost",
+          "source": "https://m.dzplus.dzng.com/share/general/0/NEWS1671547SZMFOQUDTSIIN"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/xian-terracotta-army-e630c5263879.webp",
+          "caption": "兵马俑一号坑大厅与成列的陶俑",
+          "author": "Zossolino",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2015-09-22-081415_-_Terrakotta-Armee,_Grosse_Halle.jpg"
+        },
+        {
+          "src": "./media/xian-terracotta-army-b690cd97f14d.webp",
+          "caption": "一号坑里保存下来的陶俑阵列",
+          "author": "Maros M r a z (Maros)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_Pit_1_-_2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xian-city-wall",
+      "name": "西安城墙",
+      "district": "碑林区、莲湖区、新城区",
+      "kind": "heritage",
+      "coords": [
+        108.94235,
+        34.25314
+      ],
+      "summary": "从永宁门看吊桥、瓮城和箭楼，再上城墙俯瞰南大街与护城河。",
+      "history": [
+        {
+          "heading": "从隋唐皇城到明代府城",
+          "text": "明初扩建西安府城时，西、南两段借用并延伸了隋唐皇城旧墙，北、东两面向外拓展。城墙早期主体为夯土，明隆庆年间在外侧和顶部加砌青砖。清乾隆年间又修整排水和垛口，后来多次修护，今天仍能看到城防工事当年相互配合的布局。",
+          "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        },
+        {
+          "heading": "一座南门有三道防线",
+          "text": "永宁门前身是隋唐皇城的安上门，明代沿用为府城南门，并将三门洞改成砖砌单拱券。吊桥内的闸楼、箭楼与正楼层层相接，瓮城把通道围成一段可防守的空间。箭楼在一九二六年围城中毁坏，二〇一四年依历史资料复建，今天可看清三重城楼的相对位置。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1378年",
+          "text": "明代扩建的西安城墙基本完工，永宁门正楼统一形制重建。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%AE%89%E5%9F%8E%E5%A2%99"
+        },
+        {
+          "date": "1568年",
+          "text": "明隆庆年间在夯土墙外侧和顶部加砌青砖。",
+          "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        },
+        {
+          "date": "1781年",
+          "text": "清乾隆年间增修城墙，调整排水设施和垛口。",
+          "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        },
+        {
+          "date": "1961年",
+          "text": "列入中国第一批全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        },
+        {
+          "date": "2014年",
+          "text": "曾在围城战火中毁坏的永宁门箭楼复建。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "永宁门先从城外看纵深",
+          "text": "地图定位在永宁门。从南门广场沿中轴看吊桥、闸楼和箭楼的前后次序，再进瓮城回望高墙，体会门道怎样把入城路径收窄。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8"
+        },
+        {
+          "heading": "上墙后在一段里看里外两面",
+          "text": "登墙后可沿南墙向东走到文昌门附近。隔一段回望永宁门，朝外找护城河，朝内看老城街巷，留意伸出墙面的马面如何多给守军一个观察角度。",
+          "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        }
+      ],
+      "season": "城顶开阔少遮挡，夏天可把步行放在清晨或日落前。冬季墙头风较大，宜备防风外层。",
+      "food": [
+        {
+          "heading": "中山门内的永兴坊",
+          "text": "若从东墙下城，可往中山门内的永兴坊比较陕西各地小吃。想吃得轻巧些，可以找酸辣的岐山擀面皮，口感比一般水洗凉皮更紧实。",
+          "source": "https://zhuanti.mct.gov.cn/xcss2024_xcyfw/shanxi1/detail/7532.html"
+        },
+        {
+          "heading": "牛羊肉泡馍",
+          "text": "打算在城里坐下来吃一餐，可点一碗泡馍。想体验老吃法就问店家能不能自己掰馍，把馍掰成细粒，再交给厨房同肉汤煮；糖蒜适合间歇解腻。",
+          "source": "https://www.ihchina.cn/project_details/17522.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西安城墙",
+          "url": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+        },
+        {
+          "label": "永宁门",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8"
+        }
+      ],
+      "images": [
+        {
+          "article": "Fortifications of Xi'an",
+          "file": "Yongningmen 2016 01.jpg",
+          "caption": "永宁门及其城楼"
+        },
+        {
+          "article": "Fortifications of Xi'an",
+          "file": "Xi'an - City wall - 014.jpg",
+          "caption": "南城墙上的步道与垛口"
+        },
+        {
+          "article": "Fortifications of Xi'an",
+          "file": "Yongningmen moat 01.jpg",
+          "caption": "永宁门外的护城河"
+        }
+      ],
+      "notes": [
+        {
+          "title": "即将去西安，收拾行李已力竭😖",
+          "author": "萌萌",
+          "likes": 1431,
+          "takeaway": "笔记提醒，城墙顶有些路段的铺装不平。冬天如果骑车，记得戴手套和围巾，尤其是傍晚风凉时。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69885075000000001a036f49"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/xian-xian-city-wall-30ce7f1ea4be.webp",
+          "caption": "永宁门及其城楼",
+          "author": "Shujianyang",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yongningmen_2016_01.jpg"
+        },
+        {
+          "src": "./media/xian-xian-city-wall-3f07ab29412a.webp",
+          "caption": "南城墙上的步道与垛口",
+          "author": "Maros M r a z (Maros)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xi%27an_-_City_wall_-_014.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bell-drum-towers",
+      "name": "西安钟鼓楼",
+      "district": "碑林区、莲湖区",
+      "kind": "landmark",
+      "coords": [
+        108.942377,
+        34.261015
+      ],
+      "summary": "一座压住四条大街的交点，一座跨在回坊南口。明代西安的晨钟暮鼓，如今仍能从两座楼的位置读出来。",
+      "history": [
+        {
+          "heading": "钟楼为何东迁",
+          "text": "西安钟楼始建于明洪武十七年，最初在西大街广济街口附近，与鼓楼相对。随着明代城池向东扩展，原址渐渐偏离城中心。万历十年，官府把钟楼迁到东、西、南、北四条大街的交会处。工程重筑底座，木构楼身沿用了原有材料，今天看见的位置由此定下来。",
+          "source": "https://en.wikipedia.org/wiki/Bell_Tower_of_Xi%27an"
+        },
+        {
+          "heading": "一城听晨钟与暮鼓",
+          "text": "鼓楼建于明洪武十三年，比钟楼早四年，所在的北院门一带后来成为回坊。旧时两座楼分担报时，清晨听钟，日暮听鼓，城里人借声音掌握时辰。鼓楼外廊南北两侧陈列二十四面节气鼓，鼓面按传统历法写上节气名称，楼内还有一九九六年制作的闻天鼓。",
+          "source": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1380年",
+          "text": "明洪武十三年，西安鼓楼建成。",
+          "source": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"
+        },
+        {
+          "date": "1384年",
+          "text": "钟楼在西大街广济街口附近建成，与鼓楼相望。",
+          "source": "https://en.wikipedia.org/wiki/Bell_Tower_of_Xi%27an"
+        },
+        {
+          "date": "1582年",
+          "text": "钟楼东迁四大街交会处，以旧木构配新基座重建。",
+          "source": "https://en.wikipedia.org/wiki/Bell_Tower_of_Xi%27an"
+        },
+        {
+          "date": "1953年",
+          "text": "唐代景云钟移入碑林保藏。",
+          "source": "https://en.wikipedia.org/wiki/Bell_Tower_of_Xi%27an"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在西大街认四条街的交点",
+          "text": "地图定位在钟楼，鼓楼在广场西侧。先从钟鼓楼广场东侧看钟楼，留意方形砖台和四条大街的交会。想走近钟楼，可沿地下通道的钟楼指引。",
+          "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1794984167304376322.html"
+        },
+        {
+          "heading": "走到鼓楼南侧再绕向北院门",
+          "text": "在广场从南面看「文武盛地」匾额和鼓楼的砖台轮廓，再绕到北院门一侧看「声闻于天」。若登楼，留意南北两侧鼓面上写的节气名。",
+          "source": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"
+        }
+      ],
+      "season": "想拍两楼与街面的层次，可在春秋选晴天，从傍晚天光尚在时开始看，留一会儿等楼体亮灯。",
+      "food": [
+        {
+          "heading": "回坊牛羊肉泡馍",
+          "text": "从鼓楼北面进回坊，找一家愿意让你自己掰馍的泡馍馆。把饦饦馍掰成小粒交给后厨下汤，糖蒜可留着佐食，衬出肉汤的醇厚。",
+          "source": "https://www.ihchina.cn/project_details/23792"
+        },
+        {
+          "heading": "回坊腊牛羊肉夹馍",
+          "text": "想边走边吃，可在回坊街巷买一份腊牛羊肉夹馍。馍里夹的是卤制后切碎的牛羊肉，和西安另一支用猪肉的腊汁肉夹馍各有做法。",
+          "source": "https://www.sxfycc.com/home/Index/library_detail.html?id=350"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西安钟楼",
+          "url": "https://en.wikipedia.org/wiki/Bell_Tower_of_Xi%27an"
+        },
+        {
+          "label": "西安鼓楼",
+          "url": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"
+        }
+      ],
+      "images": [
+        {
+          "article": "Bell Tower of Xi'an",
+          "file": "Bell Tower during Sunset in Xi'an, Jun 21 2023.jpg",
+          "caption": "日落时分的西安钟楼与街面"
+        },
+        {
+          "article": "Drum Tower of Xi'an",
+          "file": "2023-10-09 Drum Tower of Xi'an (西安鼓樓) 01.jpg",
+          "caption": "西安鼓楼的砖石台基与重檐木楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "西安钟楼夜景出片指南‼️6⃣️个必拍机位+隐藏",
+          "author": "洞见law",
+          "likes": null,
+          "takeaway": "想把钟楼和晚间街景一起拍进去，可参考笔记收录的开元商城高处机位。从广场地面拍完，再换个高度看钟楼与四条大街的关系。",
+          "evidence": "repost",
+          "source": "https://todd.scuteee.com/daily/2025/2025-04-11-xi-an-tour/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/xian-bell-drum-towers-780bc1912b54.webp",
+          "caption": "日落时分的西安钟楼与街面",
+          "author": "A Chinese ID",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bell_Tower_during_Sunset_in_Xi%27an,_Jun_21_2023.jpg"
+        },
+        {
+          "src": "./media/xian-bell-drum-towers-ea95b234282b.webp",
+          "caption": "西安鼓楼的砖石台基与重檐木楼",
+          "author": "源義信",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2023-10-09_Drum_Tower_of_Xi%27an_(%E8%A5%BF%E5%AE%89%E9%BC%93%E6%A8%93)_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "giant-wild-goose-pagoda",
+      "name": "大雁塔",
+      "district": "雁塔区",
+      "kind": "heritage",
+      "coords": [
+        108.959354,
+        34.219842
+      ],
+      "summary": "大慈恩寺内的七层砖塔，由玄奘主持兴建。看七重塔檐，也别错过塔底的唐代线刻与书法。",
+      "history": [
+        {
+          "heading": "玄奘为经卷建塔",
+          "text": "唐永徽三年，玄奘在大慈恩寺西院主持兴建藏经塔，安置从印度带回的梵文佛经和佛像。初建的塔只有五层，外砌砖、内填土，最初称慈恩寺塔。荐福寺后来也有一座雁塔，两塔才以大小相区别。大雁塔由此与玄奘的译经事业一道，见证了佛教典籍如何传入唐代长安。",
+          "source": "https://zh.wikipedia.org/wiki/大雁塔"
+        },
+        {
+          "heading": "七层砖塔的修缮痕迹",
+          "text": "武周长安年间，武则天与王公捐资拆除已经损坏的旧塔，重建为七层方塔。此后塔身经历增层、战火与再建，五代后唐维修后格局基本定型。明万历年间又在唐代塔身外加砌约六十厘米厚的砖层，并重装各层阶梯。今天看到的砖面，也留下了明代修缮的痕迹。",
+          "source": "https://zh.wikipedia.org/wiki/大雁塔"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "652年",
+          "text": "玄奘在大慈恩寺西院主持修建五层藏经塔，收藏西行带回的经像。",
+          "source": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda"
+        },
+        {
+          "date": "701—704年",
+          "text": "武周长安年间，旧塔拆除后改建为七层方形楼阁式塔。",
+          "source": "https://zh.wikipedia.org/wiki/大雁塔"
+        },
+        {
+          "date": "1604年",
+          "text": "明万历年间重修塔内阶梯，并在唐代塔身外加砌砖层。",
+          "source": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda"
+        },
+        {
+          "date": "2014年",
+          "text": "作为丝绸之路长安—天山廊道路网的一处遗产点列入《世界遗产名录》。",
+          "source": "https://zh.wikipedia.org/wiki/大雁塔"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南广场看塔的轴线",
+          "text": "先到南广场，在玄奘像前朝北看塔。到大慈恩寺内再沿山门和大雄宝殿的方向靠近，从低处数七层塔檐，留意塔身逐层收窄，以及砖砌柱、枋怎样仿出木构的轮廓。",
+          "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1821383069511815170.html"
+        },
+        {
+          "heading": "把目光放到塔底的碑和门楣",
+          "text": "先找底层南门两侧的石碑，一方是唐太宗为玄奘译经写的序，一方是唐高宗写的序记，两方均为褚遂良书写。再看西门青石门楣上的阿弥陀佛说法图，比较刻线表现佛像与衣纹的方式。",
+          "source": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda#Structures"
+        }
+      ],
+      "season": "想细看碑刻和砖饰，尽量留在天亮时。夏天广场日晒强，可把外观拍摄留到傍晚；冬天在空旷广场停留时注意挡风。",
+      "food": [
+        {
+          "heading": "秦镇米皮",
+          "text": "逛完寺院可到小寨东路一带找陕西小吃。秦镇米皮用米浆蒸成薄皮，常以蒜汁、醋和辣油凉拌。想尝米皮的滑软口感，点单时直接说“秦镇米皮”。",
+          "source": "https://www.ccmapp.cn/news/detail?categoryid=&newsid=b3bdb8fd-44db-4b49-af89-aaca2c06a5b0"
+        },
+        {
+          "heading": "油泼扯面",
+          "text": "想坐下来吃热食，可在寺外找做扯面的面馆。宽面上放辣椒面，用热油激香，再拌开吃。辣度主要来自辣椒面，口味清淡可在点单时请店家少放。",
+          "source": "https://www.mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/sx_9787/202509/t20250909_962096.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大雁塔",
+          "url": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda"
+        },
+        {
+          "label": "大慈恩寺",
+          "url": "https://en.wikipedia.org/wiki/Daci%27en_Temple"
+        }
+      ],
+      "images": [
+        {
+          "article": "Giant Wild Goose Pagoda",
+          "file": "Giant Wild Goose Pagoda, Xi'an, May, 2018-1.jpg",
+          "caption": "从寺内近看大雁塔的层叠砖檐"
+        },
+        {
+          "article": "Giant Wild Goose Pagoda",
+          "file": "Giant Wild Goose Pagoda, Xi'an, May, 2018-2.jpg",
+          "caption": "大雁塔与北广场的水景"
+        },
+        {
+          "article": "大雁塔",
+          "file": "雁塔 大唐不夜城和大雁塔.jpg",
+          "caption": "从大唐不夜城向北望夜色中的大雁塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "西安大雁塔30分钟机位打卡攻略🏮唐诡3同款",
+          "author": "目光所及",
+          "likes": null,
+          "takeaway": "图中从唐大慈恩寺遗址公园一侧取景，让佛像入画，再把大雁塔与水面留在同一画面。想找类似的角度，可以在水边调整站位，避免佛像与塔身重叠。",
+          "evidence": "repost",
+          "source": "https://m.yuanjinglvxing.com/cn/nd.jsp?id=313"
+        },
+        {
+          "title": "避雷｜千万不要去大雁塔找黄牛拍照",
+          "author": "Ruifei📸",
+          "likes": 8,
+          "takeaway": "这篇汉服约拍帖把一对一动作指导和拍摄点数量分开列出。打算在大雁塔一带约拍，可以先确认能拍几处、是否包含动作指导，再比较报价。",
+          "evidence": "repost",
+          "source": "https://m.21jingji.com/article/20230908/herald/5ddbb3d9050216ab5ffe749244a508f8.html"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/xian-giant-wild-goose-pagoda-bff2aa2792f2.webp",
+          "caption": "从寺内近看大雁塔的层叠砖檐",
+          "author": "Alexey Komarov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda,_Xi%27an,_May,_2018-1.jpg"
+        },
+        {
+          "src": "./media/xian-giant-wild-goose-pagoda-03cd4c0c0dbe.webp",
+          "caption": "大雁塔与北广场的水景",
+          "author": "Alexey Komarov",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda,_Xi%27an,_May,_2018-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shaanxi-history-museum",
+      "name": "陕西历史博物馆",
+      "district": "雁塔区",
+      "kind": "museum",
+      "coords": [
+        108.950329,
+        34.225757
+      ],
+      "summary": "小寨东路的陕历博本馆，把周秦汉唐摆进同一条展线。看过宫阙、俑像和壁画，再从唐人的金银器追索长安的对外交流。",
+      "history": [
+        {
+          "heading": "从碑林旧馆到小寨新馆",
+          "text": "陕西历史博物馆的前身可追溯到一九四四年设在西安碑林的陕西省历史博物馆。随着陕西各地考古出土文物不断增加，旧址逐渐难以容纳新的收藏和陈列。一九八三年开始筹建这座新馆，一九九一年正式开放。建筑师张锦秋以唐代宫殿为设计参照，用中央大殿和四角楼组织馆舍。",
+          "source": "https://zh.wikipedia.org/wiki/陕西历史博物馆"
+        },
+        {
+          "heading": "从陶土、壁画读到金银器",
+          "text": "馆藏从秦代鹿纹瓦当、西汉皇后玉玺延伸到唐代墓葬壁画和金银器。唐墓画上的马球场面保留了贵族骑乘活动的细节，一九七〇年发现的何家村窖藏则出土了鎏金舞马银壶、兽首玛瑙杯等器物。把墓中图像和窖藏器皿放在一起看，可以看到盛唐工匠怎样表现人与动物。",
+          "source": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1944年",
+          "text": "陕西省历史博物馆依托西安碑林等机构的文物藏品成立，这段馆史后来由陕历博承续。",
+          "source": "https://zh.wikipedia.org/wiki/陕西历史博物馆"
+        },
+        {
+          "date": "1970年",
+          "text": "西安何家村发现唐代窖藏，出土金银器等文物成为陕历博的重要收藏。",
+          "source": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum"
+        },
+        {
+          "date": "1983年",
+          "text": "现代化新馆开始筹建，馆舍采用仿唐建筑布局。",
+          "source": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum"
+        },
+        {
+          "date": "1991年6月20日",
+          "text": "小寨东路的新馆正式建成并对公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认小寨本馆，再按朝代看",
+          "text": "前往小寨东路的本馆时，预约页面也选本馆。进展厅后沿「陕西古代文明」的顺序走，从周代青铜器看到秦俑，再找唐三彩俑像，比较三类器物的用途和工艺。",
+          "source": "https://www.sxhm.com/about.html"
+        },
+        {
+          "heading": "给唐代专题留出时间",
+          "text": "看何家村专题时，找银壶腹部的舞马和马口衔着的杯子。对墓室图像感兴趣，则优先安排唐代壁画专题，去前用官网导览核对当期预约及展陈。",
+          "source": "https://www.sxhm.com/guide.html"
+        }
+      ],
+      "season": "博物馆主体在室内，适合西安盛夏的暑热和冬天有风的时段。假日出发前把预约确认到小寨本馆，并给安检与换展厅留出时间。",
+      "food": [
+        {
+          "heading": "小寨商圈的腊汁肉夹馍",
+          "text": "参观后可往西到小寨商圈吃一份白吉馍夹的腊汁肉。白吉馍烙得外脆内软，肉可按口味选偏瘦或肥瘦相间。",
+          "source": "https://www.sxfycc.com/home/Index/library_detail.html?id=350"
+        },
+        {
+          "heading": "小寨街面的油泼宽面",
+          "text": "想坐下来吃一顿，就在小寨周边面馆找油泼宽面。宽面出锅后在辣椒、蒜末上浇热油，吃前从碗底拌开。怕辣可在点单时先讲。",
+          "source": "https://www.neixiang.gov.cn/rwnx/jtwx/2015-03-16/7153.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "陕西历史博物馆",
+          "url": "https://en.wikipedia.org/wiki/Shaanxi_History_Museum"
+        },
+        {
+          "label": "何家村唐代窖藏",
+          "url": "https://zh.wikipedia.org/wiki/何家村唐代窖藏"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shaanxi History Museum",
+          "file": "2023-10-10 Shaanxi History Museum 陝西歷史博物館 01.jpg",
+          "caption": "小寨本馆的仿唐建筑与庭院"
+        },
+        {
+          "article": "Shaanxi History Museum",
+          "file": "Sancai musicians on camel, front.jpg",
+          "caption": "唐三彩载乐骆驼俑正面的乐伎与骆驼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "即将去西安，收拾行李已力竭😖",
+          "author": "萌萌",
+          "likes": 1431,
+          "takeaway": "作者把陕历博列为要提前做预约功课的一站，也专门提到了自拍杆。准备带拍摄器材的话，出发前可一并核对馆方的预约和携带规定。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69885075000000001a036f49"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/xian-shaanxi-history-museum-0ac602ff0935.webp",
+          "caption": "小寨本馆的仿唐建筑与庭院",
+          "author": "源義信",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2023-10-10_Shaanxi_History_Museum_%E9%99%9D%E8%A5%BF%E6%AD%B7%E5%8F%B2%E5%8D%9A%E7%89%A9%E9%A4%A8_01.jpg"
+        },
+        {
+          "src": "./media/xian-shaanxi-history-museum-eeed7d7fac99.webp",
+          "caption": "唐三彩载乐骆驼俑正面的乐伎与骆驼",
+          "author": "Deadkid dk",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sancai_musicians_on_camel,_front.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tang-paradise",
+      "name": "大唐芙蓉园",
+      "district": "雁塔区",
+      "kind": "landmark",
+      "coords": [
+        108.9691,
+        34.2149
+      ],
+      "summary": "曲江畔的现代仿唐园林。以芙蓉湖为中心，看紫云楼、廊桥和水面倒影怎样构成一幅长安园景。",
+      "history": [
+        {
+          "heading": "唐长安的曲江游宴",
+          "text": "芙蓉园一带的园林记忆与曲江池相连。隋代兴建大兴城，将曲江池纳入城郭，并改称芙蓉池。到了唐代，曲江池经过大规模营建，成为长安重要的游赏胜地。贵族到池边游宴，新科进士也会相约设宴，曲江的水岸因此和长安的节令游赏、科举及第紧密相连。",
+          "source": "https://zh.wikipedia.org/wiki/曲江池遗址公园"
+        },
+        {
+          "heading": "新园如何借用唐代意象",
+          "text": "今天的大唐芙蓉园在古曲江池和唐代芙蓉园故址附近兴建，二〇〇二年开工，二〇〇五年开放。园区把开阔的湖面作为布局中心，在水边布置紫云楼等仿唐建筑和园林。楼台、展陈和舞台演出共同讲述唐代宫苑文化，呈现的是当代人对盛唐长安的理解。",
+          "source": "https://en.wikipedia.org/wiki/Tang_Paradise"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "隋代",
+          "text": "大兴城营建时，曲江池纳入城郭，并改称芙蓉池。",
+          "source": "https://zh.wikipedia.org/wiki/曲江池遗址公园"
+        },
+        {
+          "date": "唐代",
+          "text": "曲江池经大规模营建，池畔成为长安游赏及新科进士聚宴之地。",
+          "source": "https://zh.wikipedia.org/wiki/曲江池遗址公园"
+        },
+        {
+          "date": "2002年",
+          "text": "在古曲江与芙蓉园历史区域附近兴建现代唐文化主题园。",
+          "source": "https://en.wikipedia.org/wiki/Tang_Paradise"
+        },
+        {
+          "date": "2005年",
+          "text": "大唐芙蓉园对外开放，以芙蓉湖、紫云楼等景观呈现唐代宫苑主题。",
+          "source": "https://en.wikipedia.org/wiki/Tang_Paradise"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先隔湖定方位，再走近紫云楼",
+          "text": "到湖边先找园区主楼紫云楼，在对岸看多重屋檐和沿湖建筑的关系，再顺湖岸走近看台基和檐下细节。比起贴着楼拍，隔水更容易把建筑和倒影收进一张照片。",
+          "source": "https://www.tangparadise.cn/map.html"
+        },
+        {
+          "heading": "给唐诗峡或湖景留出时间",
+          "text": "想看园子如何讲唐代诗歌，循园区导览找唐诗峡，走近看石壁上的诗文。偏爱园林，可把时间留给彩霞长廊，沿廊换几个角度看湖面和楼阁，天黑前后各看一次。",
+          "source": "https://www.tangparadise.cn/its.html?id=753"
+        }
+      ],
+      "season": "夏季湖边开阔，日落前到园可先看檐口细节，再等暮色和倒影。冬夜沿湖风凉，想拍夜景可提前选一处视野开阔的岸段。",
+      "food": [
+        {
+          "heading": "葫芦鸡",
+          "text": "想吃一顿陕菜正餐，可在出园后到曲江一带找陕菜馆。葫芦鸡以整鸡先煮、再蒸、后炸的工序做出酥皮和嫩肉，适合几个人分食。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/5d983c9bfe2248a38d9fbf5cb8c6a4ce"
+        },
+        {
+          "heading": "岐山臊子面",
+          "text": "园外吃简餐可以找陕西面馆的汤臊子面。岐山臊子面来自宝鸡，调汤用醋与辣椒提味，猪肉臊子切小丁，味道酸香，和油泼干拌面的吃法不同。",
+          "source": "https://zhuanti.mct.gov.cn/xcss2024_xcyfw/shanxi1/detail/7532.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大唐芙蓉园",
+          "url": "https://en.wikipedia.org/wiki/Tang_Paradise"
+        },
+        {
+          "label": "曲江池遗址公园",
+          "url": "https://zh.wikipedia.org/wiki/曲江池遗址公园"
+        }
+      ],
+      "images": [
+        {
+          "article": "Tang Paradise",
+          "file": "XiAn qujiang.jpg",
+          "caption": "大唐芙蓉园环湖楼阁的夜间全景"
+        },
+        {
+          "article": "Tang Paradise",
+          "file": "FRY Ziyun.jpg",
+          "caption": "大唐芙蓉园的仿唐主楼紫云楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "从0.5公顷到5300亩，西安公园全能手册！",
+          "author": "长安探店-阿南",
+          "likes": null,
+          "takeaway": "作者把大唐芙蓉园作为夜游和汉服取景的一个选择。想兼顾看景和拍照，可以把紫云楼与湖岸当成固定的步行段，再按园区当天的水幕演出安排决定是否留到晚间。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw0wm20/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/xian-tang-paradise-cc2013598575.webp",
+          "caption": "大唐芙蓉园环湖楼阁的夜间全景",
+          "author": "Charlie fong冯成",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:XiAn_qujiang.jpg"
+        },
+        {
+          "src": "./media/xian-tang-paradise-b0878e86faa2.webp",
+          "caption": "大唐芙蓉园的仿唐主楼紫云楼",
+          "author": "W:zh:User:WaitinZ",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:FRY_Ziyun.jpg"
+        }
+      ]
+    },
+    {
+      "id": "beilin-museum",
+      "name": "西安碑林博物馆",
+      "district": "碑林区",
+      "kind": "museum",
+      "coords": [
+        108.948118,
+        34.255174
+      ],
+      "summary": "从三学街的文庙旧址走进一部刻在石头上的书史，读唐代石经、名家书法与同碑并刻的汉字和叙利亚文。",
+      "history": [
+        {
+          "heading": "唐代典籍为何刻在石上",
+          "text": "唐文宗时，朝廷把十二部儒家经典刻成《开成石经》，一百一十四方石碑原立于长安国子监。唐末都城缩小后，石碑辗转迁徙。北宋元祐年间，地方官员将《开成石经》和《石台孝经》等集中保存，府学、文庙与碑刻收藏逐渐连成一处，成为今日碑林的起点。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        },
+        {
+          "heading": "同一块石头记录两种文字",
+          "text": "唐建中二年所立的《大秦景教流行中国碑》，以汉字和叙利亚文记录东方教会在唐代中国的传播。碑在一九〇七年移入碑林。与它同馆的《曹全碑》《颜氏家庙碑》等，则分别留下汉隶与唐楷的形态。碑林的收藏从经典正文延伸到宗教记录、家族题铭与书法传承。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "781年",
+          "text": "《大秦景教流行中国碑》立于唐代长安，碑上刻有汉文与叙利亚文。",
+          "source": "https://en.wikipedia.org/wiki/Xi%27an_Stele"
+        },
+        {
+          "date": "833—837年",
+          "text": "唐文宗时期组织刻成《开成石经》，初立于长安国子监。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        },
+        {
+          "date": "1087年",
+          "text": "北宋府学开始集中保藏唐代石经等碑刻，形成碑林的核心收藏。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        },
+        {
+          "date": "1907年",
+          "text": "《大秦景教流行中国碑》移入碑林。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        },
+        {
+          "date": "2025年",
+          "text": "西安碑林博物馆完成改扩建，形成老馆区与北区场馆。",
+          "source": "https://zh.wikipedia.org/wiki/西安碑林博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在文庙旧址辨识府学格局",
+          "text": "到三学街后，先看文庙院落里的棂星门和泮池，再找《开成石经》。沿成列石板读一段经文，留意密排文字如何把一部大书摊在石面上。",
+          "source": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691503913127938.html"
+        },
+        {
+          "heading": "选两块碑比较笔画与文字",
+          "text": "优先找《曹全碑》和颜真卿《颜氏家庙碑》，从横画收笔辨认汉隶与唐楷。再看景教碑上部的十字纹样，以及碑上两种文字各占的位置。",
+          "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+        }
+      ],
+      "season": "石碑与拓片适合慢读，遇雨可把时间留给展室。文庙院落仍有露天路段，三学街与馆内石地湿后宜缓步。",
+      "food": [
+        {
+          "heading": "南院门葫芦头泡馍",
+          "text": "从碑林往南院门一带找这口老城味。葫芦头用处理过的猪大肠配汤泡馍，汤浓，肠段带韧劲。可搭少量泡菜压一压厚味。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/4b6bd8e1cefb4b94af42287ec8beaa40"
+        },
+        {
+          "heading": "油茶麻花",
+          "text": "想在老城吃早饭，可到勿幕门内的早市找一碗油茶麻花。咸香的面糊里泡着掰碎的麻花，喜欢脆口就趁刚下碗先吃几口。",
+          "source": "https://esb.sxdaily.com.cn/pc/content/202506/18/content_909963.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西安碑林",
+          "url": "https://en.wikipedia.org/wiki/Stele_Forest"
+        },
+        {
+          "label": "大秦景教流行中国碑",
+          "url": "https://en.wikipedia.org/wiki/Xi%27an_Stele"
+        }
+      ],
+      "images": [
+        {
+          "article": "Stele Forest",
+          "file": "西安文庙-泮池、棂星门.jpg",
+          "caption": "碑林老馆区文庙泮池与棂星门"
+        },
+        {
+          "article": "Xi'an Stele",
+          "file": "Nestorian Stone, 781 AD (9913306745).jpg",
+          "caption": "唐《大秦景教流行中国碑》碑身及其刻文"
+        }
+      ],
+      "notes": [
+        {
+          "title": "西安！被严重低估的小众博物馆！（附攻略！）",
+          "author": "Vivi倩小薇",
+          "likes": null,
+          "takeaway": "图集从题着“碑林”二字的彩绘亭拍到成排碑石，也记录了石雕佛像与石兽。逛完碑刻，还可以留一段时间看石雕造像。",
+          "evidence": "repost",
+          "source": "https://m.yuanjinglvxing.com/cn/nd.jsp?id=313"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/xian-beilin-museum-e6747e57f4d5.webp",
+          "caption": "碑林老馆区文庙泮池与棂星门",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%AE%89%E6%96%87%E5%BA%99-%E6%B3%AE%E6%B1%A0%E3%80%81%E6%A3%82%E6%98%9F%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/xian-beilin-museum-2327f32c3cfe.webp",
+          "caption": "唐《大秦景教流行中国碑》碑身及其刻文",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nestorian_Stone,_781_AD_(9913306745).jpg"
+        }
+      ]
+    },
+    {
+      "id": "huaqing-palace",
+      "name": "华清宫",
+      "district": "临潼区",
+      "kind": "heritage",
+      "coords": [
+        109.20722,
+        34.365
+      ],
+      "summary": "骊山脚下的唐代御汤遗址与近代西安事变旧址，同在一处温泉宫苑。",
+      "history": [
+        {
+          "heading": "温泉养成的唐代离宫",
+          "text": "骊山北麓的地热泉早在唐代之前就被用作离宫温泉。唐玄宗于七二三年整修温泉宫，七四七年改称华清宫，杨贵妃也随玄宗在此居住。宫苑在安史之乱中受到重创，白居易后来把华清池写进《长恨歌》，温泉沐浴遂成后世最熟悉的华清宫场景之一。",
+          "source": "https://en.wikipedia.org/wiki/Huaqing_Pool"
+        },
+        {
+          "heading": "五间厅回到一九三六年",
+          "text": "华清池在近代也进入了政治史。一九三六年十二月，蒋介石在西安期间居于华清池。张学良与杨虎城为促成停止内战、共同抗日而发动西安事变，蒋介石在华清池附近被扣留。事变经谈判和平解决，促成国共双方此后逐步形成联合抗日的局面。",
+          "source": "https://en.wikipedia.org/wiki/Xi%27an_Incident"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "723年",
+          "text": "唐玄宗整修骊山温泉宫。",
+          "source": "https://en.wikipedia.org/wiki/Huaqing_Pool"
+        },
+        {
+          "date": "747年",
+          "text": "温泉宫改称华清宫。",
+          "source": "https://en.wikipedia.org/wiki/Huaqing_Pool"
+        },
+        {
+          "date": "755年起",
+          "text": "安史之乱爆发，华清宫在战乱中受损。",
+          "source": "https://en.wikipedia.org/wiki/Huaqing_Pool"
+        },
+        {
+          "date": "1936年12月",
+          "text": "西安事变发生，华清池成为事变现场之一。",
+          "source": "https://en.wikipedia.org/wiki/Xi%27an_Incident"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "御汤遗址先比池形",
+          "text": "先看唐御汤遗址中的莲花汤与贵妃汤。对照馆内说明找池壁和踏步，再去九龙湖边把御汤遗址、湖畔殿宇和背后的骊山放进同一视野。",
+          "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35090"
+        },
+        {
+          "heading": "转到五间厅，换一段时间线",
+          "text": "到五间厅先辨房间分布，再读西安事变的说明，按人物和地点理清当夜经过。若还想走骊山，给上坡与折返另留时间。",
+          "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35090"
+        }
+      ],
+      "season": "春秋便于沿湖与山脚步行。雨后若往骊山上走，石阶可能湿滑，穿抓地力好的鞋。",
+      "food": [
+        {
+          "heading": "临潼铁炉油馍",
+          "text": "出园后在临潼城区找油馍当加餐。铁炉油馍适合趁热用手撕，薄层会散开，吃起来有麦香和油香。",
+          "source": "https://wlj.xa.gov.cn/wbdw/fwzwhyc/6261100af8fd1c0bdc90f772.html"
+        },
+        {
+          "heading": "火晶柿子",
+          "text": "秋末在临潼果摊可留意火晶柿子。挑熟软的鲜果即食，果肉细软多汁。想尝面食也可找用柿肉和面做成的黄桂柿子饼。",
+          "source": "https://dfz.shaanxi.gov.cn/zslm/fzzlk/xbsxsxz/xbsxz/xas_16198/201405/P020240923621412068228.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "华清池",
+          "url": "https://en.wikipedia.org/wiki/Huaqing_Pool"
+        },
+        {
+          "label": "华清宫遗址",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%8E%E6%B8%85%E5%AE%AB"
+        },
+        {
+          "label": "西安事变",
+          "url": "https://en.wikipedia.org/wiki/Xi%27an_Incident"
+        }
+      ],
+      "images": [
+        {
+          "article": "Huaqing Pool",
+          "file": "华清池飞霜殿.JPG",
+          "caption": "华清池的飞霜殿"
+        },
+        {
+          "article": "Huaqing Pool",
+          "file": "Hua-Qing-Chi-Lian-Hua-Tang.jpg",
+          "caption": "唐代御汤莲花汤池遗址"
+        },
+        {
+          "article": "Huaqing Pool",
+          "file": "Lintong Xian China Huaqing-Pool-06.jpg",
+          "caption": "华清宫内西安事变旧址五间厅"
+        }
+      ],
+      "notes": [
+        {
+          "title": "即将去西安，收拾行李已力竭😖",
+          "author": "萌萌",
+          "likes": 1431,
+          "takeaway": "如果打算在华清宫看《长恨歌》，笔记建议选座时先对照舞台和座区的位置。冬天露天久坐容易冷，衣服要比白天游园多备一层。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69885075000000001a036f49"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/xian-huaqing-palace-7f018efa14b5.webp",
+          "caption": "华清池的飞霜殿",
+          "author": "赵文博",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%8E%E6%B8%85%E6%B1%A0%E9%A3%9E%E9%9C%9C%E6%AE%BF.JPG"
+        },
+        {
+          "src": "./media/xian-huaqing-palace-7b96a39a5965.webp",
+          "caption": "唐代御汤莲花汤池遗址",
+          "author": "Alex Kwok",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hua-Qing-Chi-Lian-Hua-Tang.jpg"
+        }
+      ]
+    }
+  ]
+}

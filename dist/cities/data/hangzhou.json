@@ -1,0 +1,1031 @@
+{
+  "id": "hangzhou",
+  "name": "杭州",
+  "english": "Hangzhou",
+  "theme": "龙井绿，西湖烟青",
+  "subtitle": "湖堤、茶山与运河人家",
+  "intro": "逛西湖可以从苏堤六桥看两面湖水，也可以沿冷泉溪辨认飞来峰的岩壁造像。龙井茶园靠着山坡，西溪湿地的塘埂留着养鱼的格局，拱宸桥边的旧厂房则见证了运河生意。河坊街的老药号和钱塘江畔的六和塔，仍能读到杭州更早的来历。",
+  "places": [
+    {
+      "id": "su-causeway",
+      "name": "西湖苏堤与曲院风荷",
+      "district": "西湖区",
+      "kind": "nature",
+      "coords": [
+        120.13123,
+        30.25245
+      ],
+      "summary": "从北山街拐入跨虹桥，一边是外湖的开阔水面，一边是曲院的荷塘。沿堤走几座拱桥，就能看清长堤如何把西湖分成内外两片水域。",
+      "history": [
+        {
+          "heading": "从疏湖工程到六桥长堤",
+          "text": "北宋苏轼任杭州知州时主持疏浚西湖，把挖出的淤泥和葑草筑成贯通湖西南北的长堤。它把西里湖与外西湖分开，六座桥又让水面保持相通。到南宋，这条连接南北山的通道渐成市集，堤上的桃柳和春日晨景也被写进了西湖十景。",
+          "source": "https://zh.wikipedia.org/wiki/苏堤"
+        },
+        {
+          "heading": "从官家酒坊到临水赏荷",
+          "text": "南宋时，官家在西湖北岸设麯院制曲酿酒，旁边的荷塘使这里得名“麯院荷风”。一六九九年康熙巡游杭州，在跨虹桥畔留下“曲院风荷”题字。今天仍可在碑身上见到乾隆后来的几次题诗，南宋酒坊的旧称由此也留在了园名里。",
+          "source": "https://zh.wikipedia.org/wiki/曲院风荷"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "北宋元祐年间",
+          "text": "苏轼在杭州主持疏浚西湖，以清出的湖泥和葑草筑堤。",
+          "source": "https://zh.wikipedia.org/wiki/苏堤"
+        },
+        {
+          "date": "南宋",
+          "text": "官酿作坊与荷塘构成“麯院荷风”，苏堤春晓和荷塘景观一同进入西湖十景。",
+          "source": "https://zh.wikipedia.org/wiki/西湖十景"
+        },
+        {
+          "date": "1699年",
+          "text": "康熙题写“蘇隄春曉”，压堤桥畔的御碑后来又增刻乾隆的题诗。",
+          "source": "https://zh.wikipedia.org/wiki/苏堤"
+        },
+        {
+          "date": "1983年",
+          "text": "曲院风荷整修后的公园对外开放，形成可沿水游赏的荷花园。",
+          "source": "https://zh.wikipedia.org/wiki/曲院风荷"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "北口先认两边水面",
+          "text": "地图点落在苏堤北口一带。由北山街往南走到跨虹桥，东侧是开阔的外西湖，西侧是岳湖方向的曲院水面。想走短程，可看过东浦桥便折返。",
+          "source": "https://mapcarta.com/N4427429072"
+        },
+        {
+          "heading": "跨虹桥西侧转入曲院",
+          "text": "先找跨虹桥畔的曲院风荷御碑，再沿岳湖向玉带桥走。从桥头平视，荷叶、拱桥和远处山峦会依次叠在一起。",
+          "source": "https://wbdl.hzwbzx.cn/house?id=113"
+        },
+        {
+          "heading": "全程走到映波桥",
+          "text": "想走完约二点八公里长堤，就从北口继续向南，在压堤桥畔找苏堤春晓御碑，再经过望山、锁澜、映波三桥，从花港观鱼一侧收尾。",
+          "source": "https://zh.wikipedia.org/wiki/苏堤"
+        }
+      ],
+      "season": "春晨看柳芽和桃花，夏季看荷塘。盛夏想拍荷叶层次，可先走曲院水边，待光线变硬再去走有树荫的堤段。",
+      "food": [
+        {
+          "heading": "孤山一带的西湖醋鱼",
+          "text": "从苏堤北口可往孤山路方向找杭帮菜馆。传统西湖醋鱼常用草鱼，趁热尝糖醋薄芡的酸甜，细刺较多，适合坐下来慢慢吃。",
+          "source": "https://zh.wikipedia.org/wiki/西湖醋鱼"
+        },
+        {
+          "heading": "西湖藕粉",
+          "text": "莲藕磨成粉，冲开后呈半透明的稠羹，常用糖桂花提香。三家村是传统产地，北山街一带歇脚时可留意甜品菜单，买袋装也可看配料。",
+          "source": "https://www.hzarchives.org.cn/info/6935"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "苏堤",
+          "url": "https://zh.wikipedia.org/wiki/苏堤"
+        },
+        {
+          "label": "曲院风荷",
+          "url": "https://zh.wikipedia.org/wiki/曲院风荷"
+        },
+        {
+          "label": "西湖",
+          "url": "https://en.wikipedia.org/wiki/West_Lake"
+        }
+      ],
+      "images": [
+        {
+          "article": "苏堤",
+          "file": "杭州 西湖 苏堤（压堤桥） - panoramio.jpg",
+          "caption": "苏堤压堤桥一带的湖面与堤岸"
+        },
+        {
+          "article": "曲院风荷",
+          "file": "Lotus in the Breeze at the Winding Courtyard.JPG",
+          "caption": "曲院风荷的玉带晴虹水景"
+        },
+        {
+          "article": "曲院风荷",
+          "file": "杭州.曲院风荷（荷花展） - panoramio (1).jpg",
+          "caption": "曲院风荷荷花展中的盛开荷花"
+        }
+      ],
+      "notes": [
+        {
+          "title": "杭州赏梅｜曲院风荷藏着西湖赏梅C位·湛碧楼",
+          "author": "星海的看展日常",
+          "likes": 677,
+          "takeaway": "梅花开时可去曲院风荷的湛碧楼一带，借月洞门框住梅枝，也可从临湖一侧把花枝与远处苏堤纳入同一画面。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/explore/69870ec6000000001a02b7be"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/hangzhou-su-causeway-d3afc08469f0.webp",
+          "caption": "苏堤向北的柳荫步道与两侧水面",
+          "author": "DXR",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Su_Causeway_near_West_Lake,_looking_towards_north_20120529_1.jpg"
+        },
+        {
+          "src": "./media/hangzhou-su-causeway-8e5cfed1b076.webp",
+          "caption": "曲院风荷荷花展中的盛开荷花",
+          "author": "zhiyin586@163.com",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E.%E6%9B%B2%E9%99%A2%E9%A3%8E%E8%8D%B7%EF%BC%88%E8%8D%B7%E8%8A%B1%E5%B1%95%EF%BC%89_-_panoramio_(1).jpg"
+        }
+      ]
+    },
+    {
+      "id": "lingyin-temple",
+      "name": "灵隐寺与飞来峰",
+      "district": "西湖区",
+      "kind": "heritage",
+      "coords": [
+        120.096666667,
+        30.242777778
+      ],
+      "summary": "冷泉溪一侧是飞来峰的岩壁石佛，另一侧是灵隐寺的殿宇。从弥勒石龛走到大雄宝殿，能看到江南佛教在山岩和寺院里的两种面貌。",
+      "history": [
+        {
+          "heading": "从东晋山寺到江南禅院",
+          "text": "灵隐寺的开山传说追溯到东晋，相传由来自印度的僧人慧理创建。到吴越国时期，寺院已有成片殿宇与僧房，南宋又成为江南重要的禅宗道场。此后寺院屡毁屡建，历代修复留下的殿堂、经幢和造像，记录着灵隐如何在同一处山谷延续。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        },
+        {
+          "heading": "岩壁上几代人的造像",
+          "text": "飞来峰与寺院隔溪相望，佛像刻在石灰岩洞窟和岩壁上。青林洞附近的阿弥陀佛、观音和大势至三尊属于五代造像，两宋和元代继续在溪畔开龛。看过宋代弥勒与罗汉，再看元代造像，多样的衣纹和装饰显示了不同的艺术传统。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "东晋",
+          "text": "相传僧人慧理在飞来峰与北高峰之间的山麓开创灵隐寺。",
+          "source": "https://zh.wikipedia.org/wiki/灵隐寺"
+        },
+        {
+          "date": "五代吴越",
+          "text": "灵隐寺在吴越国时期扩展，飞来峰青林洞附近留下早期佛龛。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        },
+        {
+          "date": "南宋",
+          "text": "灵隐寺跻身江南重要的禅宗寺院，飞来峰造像继续增加。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        },
+        {
+          "date": "1982年",
+          "text": "飞来峰造像列入第二批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/飞来峰造像"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿冷泉溪辨认石龛",
+          "text": "顺溪走到飞来峰岩壁，先找青林洞一带的早期三尊像，再找溪边袒腹微笑的布袋弥勒与环绕其旁的罗汉。观察洞口光线如何照出浮雕的层次。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        },
+        {
+          "heading": "入寺后沿中轴抬头看",
+          "text": "先辨认天王殿东西两侧刻有经文和浮雕的经幢，再沿中轴穿过庭院，到院中抬头数大雄宝殿的三重屋檐。遇礼佛或诵经人群，在两侧停步观察。",
+          "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        }
+      ],
+      "season": "溪谷树荫多。雨后石灰岩与青苔颜色更深，洞边石阶也更滑。阴天的柔光适合在洞口观察浅雕轮廓。",
+      "food": [
+        {
+          "heading": "十方苑罗汉面",
+          "text": "灵隐寺介绍的斋面以菌菇、木耳、素火腿和时蔬做浇头。喜欢从汤里尝食材鲜味，可留意这道素面。",
+          "source": "https://www.lingyinsi.com/detail_6612.html"
+        },
+        {
+          "heading": "灵隐菜包",
+          "text": "云林素食介绍的菜包用青菜、香菇、笋和豆腐干做馅，以香油提味。几种食材切丁，咬起来既有青菜的清甜，也有笋丁的脆感。",
+          "source": "https://www.lingyinsi.com/list_34.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "灵隐寺",
+          "url": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+        },
+        {
+          "label": "飞来峰造像",
+          "url": "https://zh.wikipedia.org/wiki/飞来峰造像"
+        }
+      ],
+      "images": [
+        {
+          "article": "Lingyin Temple",
+          "file": "Mahavira Hall of Lingyin Temple 20061010.jpg",
+          "caption": "灵隐寺大雄宝殿与重檐屋顶"
+        },
+        {
+          "article": "飞来峰造像",
+          "file": "浙江省杭州市灵隐寺石窟佛像雕刻.jpg",
+          "caption": "飞来峰岩龛里的布袋弥勒"
+        },
+        {
+          "article": "Lingyin Temple",
+          "file": "Lingyin grotto.JPG",
+          "caption": "飞来峰石壁上的多组浮雕造像"
+        }
+      ],
+      "notes": [
+        {
+          "title": "七百年了，它一定和很多人对视过吧",
+          "author": "山野咸鱼",
+          "likes": 4669,
+          "takeaway": "在飞来峰下的冷泉溪边找水月观音。作者记下阳光落在石像上的斑驳光影，也留意到观音低垂的目光。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/683edbd90000000012005ce0"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/hangzhou-lingyin-temple-ba70808c29b6.webp",
+          "caption": "灵隐寺大雄宝殿与重檐屋顶",
+          "author": "Yiwa",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mahavira_Hall_of_Lingyin_Temple_20061010.jpg"
+        },
+        {
+          "src": "./media/hangzhou-lingyin-temple-42bb06e4326f.webp",
+          "caption": "飞来峰岩龛里的布袋弥勒",
+          "author": "Wshzhcn",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E7%81%B5%E9%9A%90%E5%AF%BA%E7%9F%B3%E7%AA%9F%E4%BD%9B%E5%83%8F%E9%9B%95%E5%88%BB.jpg"
+        }
+      ]
+    },
+    {
+      "id": "leifeng-pagoda",
+      "name": "雷峰塔",
+      "district": "西湖区",
+      "kind": "landmark",
+      "coords": [
+        120.145,
+        30.23389
+      ],
+      "summary": "先在塔底读旧砖和石座，再登高辨认苏堤、湖心三岛与北岸山脊。如今的塔身立在夕照山老基址上，把西湖十景和吴越考古接到了一起。",
+      "history": [
+        {
+          "heading": "吴越佛塔与西湖夕照",
+          "text": "十世纪末，吴越王钱俶在夕照山兴建佛塔，供奉佛教舍利，建成后名皇妃塔。塔的位置使它逐渐有了雷峰塔之名。南宋重修后的塔身成为西湖十景“雷峰夕照”的中心，后来《白蛇传》又把白素贞被镇于塔下的传说系于此处。",
+          "source": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        },
+        {
+          "heading": "从残砖识别新旧两座塔",
+          "text": "明代火灾烧去了老塔外围的木构部分，留下裸露的砖塔心。民间长期取砖，加上塔身年久失修，旧塔在一九二四年倒塌。重建前的考古清理发现了地宫和鎏金银阿育王塔等文物，二〇〇二年开放的新塔把旧塔基础保留在下方。",
+          "source": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "977年",
+          "text": "吴越王钱俶主持兴建的皇妃塔完工，用于供奉佛教舍利。",
+          "source": "https://zh.wikipedia.org/wiki/雷峰塔"
+        },
+        {
+          "date": "南宋",
+          "text": "佛塔重修，夕照山上的塔影成为“雷峰夕照”景观的主体。",
+          "source": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        },
+        {
+          "date": "1924年9月25日",
+          "text": "外部木构早已毁于火灾的旧塔倒塌，夕照山留下塔基。",
+          "source": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        },
+        {
+          "date": "2002年10月25日",
+          "text": "原址重建的雷峰塔开放，旧塔遗址保留在新塔下方。",
+          "source": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先读旧塔遗址",
+          "text": "到塔底先看遗址展示，从石砌底座与残砖辨认原塔范围，再看地宫和出土文物的说明，理清脚下的古塔与头顶的新塔各是什么年代。",
+          "source": "https://wbdl.hzwbzx.cn/house?id=85"
+        },
+        {
+          "heading": "从栏边辨认西湖地形",
+          "text": "登高远看时，先从西侧认苏堤的狭长轮廓，再找外湖的岛和北边宝石山上的保俶塔。想把塔本身收入湖景，可以走到南山路长桥公园，从水边回望。",
+          "source": "https://en.wikipedia.org/wiki/West_Lake"
+        }
+      ],
+      "season": "晴天傍晚适合在南岸看暖色塔影，春秋雨后则常见层叠的灰青山色。雾重时把时间留给塔下遗址展陈。",
+      "food": [
+        {
+          "heading": "南山路一带的宋嫂鱼羹",
+          "text": "西湖南岸用正餐时可以留意这道杭帮羹汤。鱼肉拆丝后勾成薄羹，姜醋提味，适合想喝热汤又不想点一整条鱼的人。",
+          "source": "https://hzmm.hangzhou.gov.cn/art/2025/8/4/art_1229702325_10339.html"
+        },
+        {
+          "heading": "西湖莼菜汤",
+          "text": "西湖南岸的杭帮菜馆可留意这道清汤。莼菜的嫩叶滑润，传统做法用鸡丝与火腿衬鲜，想尝清口热汤时可与鱼羹择一。",
+          "source": "https://www.ttbz.org.cn/upload/file/20240924/6386280672229757988215082.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "雷峰塔",
+          "url": "https://zh.wikipedia.org/wiki/雷峰塔"
+        },
+        {
+          "label": "雷峰塔英文条目",
+          "url": "https://en.wikipedia.org/wiki/Leifeng_Pagoda"
+        }
+      ],
+      "images": [
+        {
+          "article": "Leifeng Pagoda",
+          "file": "Leifeng Pagoda and Willow Tree across West Lake.jpg",
+          "caption": "越过西湖水面和垂柳远望雷峰塔"
+        },
+        {
+          "article": "Leifeng Pagoda",
+          "file": "Leifeng Pagoda 20250505.jpg",
+          "caption": "重建后的八角雷峰塔"
+        },
+        {
+          "article": "Leifeng Pagoda",
+          "file": "Leifeng Pagoda taken before 1924 01.jpg",
+          "caption": "一九一九年拍摄的雷峰旧塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "howto|接下来的杭州,堪称秋日旅行天花板❗️",
+          "author": "岩小元在户外",
+          "likes": 2949,
+          "takeaway": "到长桥公园的双投亭，把镜头放低，可把秋日红枫、西湖与对岸的雷峰塔收进同一画面。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a929b82000000002503a3a5"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/hangzhou-leifeng-pagoda-482caf7aa32f.webp",
+          "caption": "近看重建后的雷峰塔和开敞基座",
+          "author": "HoweyYuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_20240729_103559.jpg"
+        },
+        {
+          "src": "./media/hangzhou-leifeng-pagoda-40729cabd1f5.webp",
+          "caption": "越过西湖水面和垂柳远望雷峰塔",
+          "author": "Yinweichen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_Willow_Tree_across_West_Lake.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xixi-wetland",
+      "name": "西溪国家湿地公园",
+      "district": "西湖区、余杭区",
+      "kind": "nature",
+      "coords": [
+        120.0625,
+        30.27056
+      ],
+      "summary": "六条水道串起鱼塘、芦苇荡与水村。走福堤能看清塘岸格局，到深潭口则能读到蒋村龙舟的来路。",
+      "history": [
+        {
+          "heading": "水乡的塘、田与园林",
+          "text": "汉唐时期，西溪周边已有聚落。到了明清，当地一边治理水患，一边在陆地养蚕、在水中养鱼。附近的水景也吸引文人来此作诗绘画。今天还能从密集的鱼塘、塘埂和交错的港汊里，看出这里的水陆布局怎样服务于日常生计。",
+          "source": "https://en.wikipedia.org/wiki/Xixi_National_Wetland_Park"
+        },
+        {
+          "heading": "从受损水网到湿地公园",
+          "text": "城市扩张过程中，填塘建屋和圈地养殖一度恶化水质。杭州于2003年启动西溪湿地综合保护工程，2005年首期开放，二期增设高庄、绿堤等游览点，三期把西区纳入公园格局。湿地也划出生态保护和恢复空间，让水网修复与游览在不同地段展开。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明清时期",
+          "text": "当地开始整治水患，沿岸居民养蚕、养鱼。",
+          "source": "https://en.wikipedia.org/wiki/Xixi_National_Wetland_Park"
+        },
+        {
+          "date": "2003年",
+          "text": "杭州启动西溪湿地综合保护工程。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0"
+        },
+        {
+          "date": "2005年",
+          "text": "西溪国家湿地公园首期开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0"
+        },
+        {
+          "date": "2008年",
+          "text": "三期所在的西区开始开放，公园东、西两区格局基本形成。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "想贴近水面，从周家村起步",
+          "text": "从周家村往烟水渔庄和深潭口走，也可选择坐船看这两个点。在烟水渔庄附近留意塘埂怎样分隔水面，抵达深潭口再看开阔河汊，顺路往蒋村集市与河渚街走。",
+          "source": "https://acv.zju.edu.cn/site/bgxw_view.html?id=2658"
+        },
+        {
+          "heading": "想步行，从福堤北端走",
+          "text": "从文二西路一侧上福堤，先往河渚街找河渚塔和古戏台，再沿堤南走一段。走上带“福”字的桥，回头看左右两侧河港和鱼塘的形状。",
+          "source": "https://www.eco.gov.cn/news_info/40310.html"
+        }
+      ],
+      "season": "秋天可留意柿树和芦花，入冬后芦苇枯黄，水面更显开阔。端午前后若专程看蒋村龙舟，按当年活动公告安排。",
+      "food": [
+        {
+          "heading": "河渚街西溪米酒",
+          "text": "河渚街把米酒列为地方物产。想尝发酵米香可以小份试饮，先问店家酒精度，再决定是否搭一份糕团。",
+          "source": "https://www.eco.gov.cn/news_info/40310.html"
+        },
+        {
+          "heading": "西溪火柿",
+          "text": "西溪有火柿、扁柿、方柿等品种，火柿又叫“树头红”，熟得较早，汁水多。秋天若碰到鲜果摊，可先问品种和熟度。",
+          "source": "https://ori.hangzhou.com.cn/ornews/content/2023-09/22/content_8621174.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西溪湿地",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E6%BA%AA%E6%BF%95%E5%9C%B0"
+        },
+        {
+          "label": "Xixi National Wetland Park",
+          "url": "https://en.wikipedia.org/wiki/Xixi_National_Wetland_Park"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xixi National Wetland Park",
+          "file": "Xixi Wetland Park, Hangzhou, China.jpg",
+          "caption": "西溪国家湿地公园中的水域与岸边植被"
+        },
+        {
+          "article": "西溪濕地",
+          "file": "Zhoujiacun Entrance of Xixi National Wetland Park 20250125.jpg",
+          "caption": "西溪国家湿地公园周家村出入口"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🍃 杭州西溪湿地0元穷游攻略（双路线版）",
+          "author": "是雪胖呀",
+          "likes": 2239,
+          "takeaway": "以高庄作起点，沿福堤走到河渚街，再到蒋村慢生活街区。想多看些湿地生境，可把莲花滩观鸟区接在高庄之前。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/explore/69ea458a000000001f030c00"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/hangzhou-xixi-wetland-bf15382bf9e8.webp",
+          "caption": "西溪国家湿地公园中的水域与岸边植被",
+          "author": "Yoshi Canopus",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xixi_Wetland_Park,_Hangzhou,_China.jpg"
+        },
+        {
+          "src": "./media/hangzhou-xixi-wetland-d8978533070b.webp",
+          "caption": "西溪国家湿地公园周家村出入口",
+          "author": "4084470 0.smil",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhoujiacun_Entrance_of_Xixi_National_Wetland_Park_20250125.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gongchen-bridge",
+      "name": "大运河拱宸桥",
+      "district": "拱墅区",
+      "kind": "heritage",
+      "coords": [
+        120.134722,
+        30.320472
+      ],
+      "summary": "从运河广场跨过三孔石拱，西岸连着旧码头、老厂房和桥西街巷。站在岸边，比站在桥顶更容易看清三道拱券。",
+      "history": [
+        {
+          "heading": "从明代初建到清代重修",
+          "text": "拱宸桥在明崇祯四年始建，今天所见的石桥在清光绪十一年重建。全桥长约九十二米，中间的拱孔最高，两边各有一孔。桥身用条石交错砌筑，桥面顺着中拱缓缓隆起。东接台州路，西通桥弄街，在杭州城北的运河上，两岸市街由此相接。",
+          "source": "https://zh.wikipedia.org/wiki/拱宸桥"
+        },
+        {
+          "heading": "运河码头旁的纺织厂",
+          "text": "清同治年间，拱宸桥西已是繁忙的水陆码头。晚清商人又在这一带筹办缫丝和棉纺工厂，码头旁逐渐有了成片的工业建筑。通益公纱厂的旧厂房后来纳入中国扇博物馆，原本存放土特产的仓库则改作伞博物馆，沿街仍能辨认不同用途留下的建筑尺度。",
+          "source": "https://zh.wikipedia.org/wiki/桥西历史文化街区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1631年",
+          "text": "明崇祯四年，拱宸桥初建。",
+          "source": "https://en.wikipedia.org/wiki/Gongchen_Bridge"
+        },
+        {
+          "date": "1885年",
+          "text": "清光绪十一年重建，形成今天所见的三孔石拱桥。",
+          "source": "https://zh.wikipedia.org/wiki/拱宸桥"
+        },
+        {
+          "date": "1896年",
+          "text": "拱宸桥地区设立通商场和日租界。",
+          "source": "https://zh.wikipedia.org/wiki/杭州市"
+        },
+        {
+          "date": "2014年",
+          "text": "拱宸桥及桥西历史街区作为杭州段遗产点，随中国大运河列入世界文化遗产。",
+          "source": "https://zh.wikipedia.org/wiki/桥西历史文化街区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从东岸先看三孔",
+          "text": "从运河广场一侧到东岸，先沿河向南走几步，看中孔与两侧矮拱的比例。再循桥面石阶上桥，留意石栏柱顶的莲瓣和脚下桥面的坡度。",
+          "source": "https://zh.wikipedia.org/wiki/拱宸桥"
+        },
+        {
+          "heading": "过桥辨认旧厂房",
+          "text": "下桥从西堍入桥弄街，再拐进小河路。沿中国扇博物馆一带看纱厂旧屋，继续找原土特产仓库改建的中国伞博物馆，对照厂房和仓库的外观。",
+          "source": "https://zh.wikipedia.org/wiki/桥西历史文化街区"
+        }
+      ],
+      "season": "秋天傍晚可从桥南一侧看石拱和水面倒影。雨后石阶容易湿滑，想看错缝条石和栏板细节，可以在桥堍放慢脚步。",
+      "food": [
+        {
+          "heading": "运河边的片儿川",
+          "text": "在桥西或小河直街一带找杭式面馆。片儿川的汤里常有雪菜、笋片和肉片，想吃一碗带腌菜鲜味的热汤面，可以从这道点起。",
+          "source": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "heading": "胜利河美食街",
+          "text": "从桥区沿运河往南另找一站吃晚饭。胜利河一带也有小龙虾、鱼头和各地菜馆，适合几个人点菜分食。千岛湖鱼头来自杭州辖内淳安的饮食传统。",
+          "source": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "拱宸桥",
+          "url": "https://zh.wikipedia.org/wiki/拱宸桥"
+        },
+        {
+          "label": "桥西历史文化街区",
+          "url": "https://zh.wikipedia.org/wiki/桥西历史文化街区"
+        },
+        {
+          "label": "京杭大运河",
+          "url": "https://en.wikipedia.org/wiki/Grand_Canal_(China)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Gongchen Bridge",
+          "file": "拱宸橋·浙江杭州·（航拍自東南往西北）.jpg",
+          "caption": "从东南上空看拱宸桥横跨运河，桥西街区在对岸"
+        },
+        {
+          "article": "Gongchen Bridge",
+          "file": "Gongchen Bridge 01 2013-07.JPG",
+          "caption": "运河水面上的拱宸桥石拱和桥身"
+        }
+      ],
+      "notes": [
+        {
+          "title": "杭州京杭大运河❤️全线一日游打卡攻略",
+          "author": "秋鱼",
+          "likes": null,
+          "takeaway": "拱宸桥紧挨桥西街区，过桥后可以挑扇、伞或刀剪剑博物馆参观，想继续沿河走，再去小河公园看旧油罐。",
+          "evidence": "repost",
+          "source": "https://www.sina.cn/news/detail/5349136062221490.html"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/hangzhou-gongchen-bridge-f44abc2749c6.webp",
+          "caption": "从东南上空看拱宸桥横跨运河，桥西街区在对岸",
+          "author": "Legolas1024",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%8B%B1%E5%AE%B8%E6%A9%8B%C2%B7%E6%B5%99%E6%B1%9F%E6%9D%AD%E5%B7%9E%C2%B7%EF%BC%88%E8%88%AA%E6%8B%8D%E8%87%AA%E6%9D%B1%E5%8D%97%E5%BE%80%E8%A5%BF%E5%8C%97%EF%BC%89.jpg"
+        },
+        {
+          "src": "./media/hangzhou-gongchen-bridge-95d12a2e59a3.webp",
+          "caption": "运河水面上的拱宸桥石拱和桥身",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Gongchen_Bridge_01_2013-07.JPG"
+        }
+      ]
+    },
+    {
+      "id": "hefang-street",
+      "name": "河坊街（清河坊）",
+      "district": "上城区",
+      "kind": "district",
+      "coords": [
+        120.1662607,
+        30.2426088
+      ],
+      "summary": "把地图定位在河坊街与中山中路的四拐角。沿主街看店面，拐入大井巷看药号、旧井和吴山脚下的街巷尺度。",
+      "history": [
+        {
+          "heading": "吴山脚下的清河郡王府",
+          "text": "清河坊的坊名与南宋将领张俊有关。他在建炎三年于明州抗金，晚年获封清河郡王，王府就建在今河坊街太平巷一带。街区沿吴山北麓展开，河坊街与昔日南宋御街相交，四拐角一带自宋至民国初年一直是杭州商业最集中的地方之一。",
+          "source": "https://zh.wikipedia.org/wiki/清河坊"
+        },
+        {
+          "heading": "大井巷里的前店后坊",
+          "text": "同治十三年，胡雪岩创办胡庆余堂。大井巷的药号把临街商铺、制作空间和江南庭院收在一组建筑里，形成前店后坊的格局。药铺后来的经营几经易手，河坊街和南山路墙面还留有民国时期的大字广告，可以沿街辨认药商当年的招牌。",
+          "source": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南宋",
+          "text": "张俊获封清河郡王，在今河坊街太平巷一带置府，清河坊由此得名。",
+          "source": "https://zh.wikipedia.org/wiki/清河坊"
+        },
+        {
+          "date": "1874年",
+          "text": "胡雪岩创办胡庆余堂，大井巷药号成为河坊街一带的老字号。",
+          "source": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+        },
+        {
+          "date": "1926年",
+          "text": "万隆火腿店在失火后改建，张允升、宓大昌、孔凤春的临街楼房也于同年改建，四拐角有了成组的三层西式店屋。",
+          "source": "https://zh.wikipedia.org/wiki/四拐角近代建筑"
+        },
+        {
+          "date": "1988年",
+          "text": "胡庆余堂古建筑列入第三批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先到四拐角认店屋",
+          "text": "从吴山广场一侧沿河坊街向东，走到中山中路交叉口，再抬头看上层的砖墙、拱形门窗和山花。万隆与孔凤春的旧址分占两个街角。",
+          "source": "https://zh.wikipedia.org/wiki/四拐角近代建筑"
+        },
+        {
+          "heading": "从主街折入大井巷",
+          "text": "沿街认胡庆余堂的大字墙，再进大井巷找药号门楼与钱塘第一井。想继续看老城街巷，可回到中山中路向南走到鼓楼。",
+          "source": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+        }
+      ],
+      "season": "春秋适合沿主街走到大井巷。想看四拐角的砖饰和老招牌，白天光线更足；更在意街灯和夜间小吃，可把主街留到傍晚。",
+      "food": [
+        {
+          "heading": "现压葱包烩",
+          "text": "河坊街常见的杭式小吃，用薄面皮卷小葱和油条，压烤后刷甜酱或辣酱。趁热吃外壳更脆，走街时可以选一份分着尝。",
+          "source": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        },
+        {
+          "heading": "定胜糕",
+          "text": "在清河坊找现蒸糕点。定胜糕用米粉入模蒸制，常见豆沙馅，热吃偏松软。想配茶歇，可以挑小份，顺便看看糕模压出的花纹。",
+          "source": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "河坊街",
+          "url": "https://zh.wikipedia.org/wiki/河坊街"
+        },
+        {
+          "label": "清河坊",
+          "url": "https://zh.wikipedia.org/wiki/清河坊"
+        },
+        {
+          "label": "胡庆余堂",
+          "url": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+        },
+        {
+          "label": "四拐角近代建筑",
+          "url": "https://zh.wikipedia.org/wiki/四拐角近代建筑"
+        }
+      ],
+      "images": [
+        {
+          "article": "河坊街",
+          "file": "Hefang Street 20240729.jpg",
+          "caption": "清河坊段的河坊街主街与临街店面"
+        },
+        {
+          "article": "清河坊",
+          "file": "大井巷 - panoramio.jpg",
+          "caption": "河坊街相邻的大井巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "除西湖，会带每个来杭州的朋友来这citywalk",
+          "author": "炸裂泡泡",
+          "likes": 8276,
+          "takeaway": "从鼓楼进入清河坊后，可拐进河坊街旁的大井巷，沿着较清静的街巷找胡庆余堂旧址和钱塘老井。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a252ba0000000003503ac8f"
+        },
+        {
+          "title": "本人在杭招待外地朋友已有SOP（工作日版）",
+          "author": "笑笑的记事本",
+          "likes": 8827,
+          "takeaway": "从南宋御街走进河坊街，沿街尝定胜糕或葱包烩，再经鼓楼往十五奎巷散步。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a97f54d000000001001f88c"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/hangzhou-hefang-street-3f30c81846e3.webp",
+          "caption": "清河坊段的河坊街主街与临街店面",
+          "author": "HoweyYuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hefang_Street_20240729.jpg"
+        },
+        {
+          "src": "./media/hangzhou-hefang-street-441fe01a8871.webp",
+          "caption": "河坊街相邻的大井巷",
+          "author": "工匠",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BA%95%E5%B7%B7_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tea-museum",
+      "name": "中国茶叶博物馆（双峰馆区）",
+      "district": "西湖区",
+      "kind": "museum",
+      "coords": [
+        120.11556,
+        30.23467
+      ],
+      "summary": "龙井路88号的双峰馆区把茶史展厅、茶具和园中茶树放在一起，适合先看西湖龙井怎么制，再去茶园认叶形。",
+      "history": [
+        {
+          "heading": "双峰开馆，一馆扩为两区",
+          "text": "中国茶叶博物馆于1991年4月在杭州西湖区双峰村对外开放，展览围绕茶的生产、茶类与饮用习俗展开。后来增设龙井馆区，形成一馆两区格局。2020年，中国博物馆协会将它列为国家一级博物馆。双峰是最早的馆址，至今仍是了解西湖龙井和中国茶史的入口。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "龙井从村井之名成为茶名",
+          "text": "龙井茶的名字来自龙井村附近的一口井。入清以后，它成为贡茶。十八世纪乾隆到西湖一带巡游，又留下狮峰十八棵御茶树的传说。今天在双峰馆区看西湖龙井专题展，可从产地和锅炒工艺两头理解这种茶，看一片鲜叶如何变成扁平的干茶。",
+          "source": "https://en.wikipedia.org/wiki/Longjing_tea"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1991年4月",
+          "text": "龙井路上的双峰馆区对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2015年5月",
+          "text": "翁家山的龙井馆区对外开放，博物馆形成一馆两区。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"
+        },
+        {
+          "date": "2020年12月",
+          "text": "中国茶叶博物馆获评国家一级博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86#%E5%8F%82%E8%80%83%E8%B5%84%E6%96%99"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认双峰馆区，再看西湖龙井展",
+          "text": "导航选龙井路88号。先进“南方嘉木”中华茶文化展，比较器具和饮法的变化，再到“注春啜香”西湖龙井茶专题展，留意鲜叶与干茶的形状差别。",
+          "source": "https://www.teamuseum.cn/message/memorabilia.htm"
+        },
+        {
+          "heading": "出展厅看茶树，按兴趣选第二馆",
+          "text": "沿双峰馆区的园路看成行茶树和溪水。想看不同国家怎样喝茶，再另去翁家山268号的龙井馆区，把时间留给世界茶文化展。",
+          "source": "https://www.teamuseum.cn/mobile/basicIntroduction.htm"
+        }
+      ],
+      "season": "清明前后是理解春茶与“明前”分界的好时候，实际采摘进度随当年天气变化。雨天可以把时间留给室内茶史和茶具展。",
+      "food": [
+        {
+          "heading": "西湖龙井",
+          "text": "龙井是锅炒绿茶。附近茶馆点一杯清饮，先观察干茶的扁平条形，再闻冲泡后的香气。挑茶时可以问清产地与采摘时段。",
+          "source": "https://en.wikipedia.org/wiki/Longjing_tea"
+        },
+        {
+          "heading": "龙井虾仁",
+          "text": "这是把虾仁与龙井茶结合的杭帮菜，茶香清淡，适合搭清口的菜一起点。想吃正餐可以往龙井村或茅家埠的杭帮菜馆找。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%AD%E5%B7%9E%E5%B8%82"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中国茶叶博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "China National Tea Museum",
+          "url": "https://en.wikipedia.org/wiki/China_National_Tea_Museum"
+        },
+        {
+          "label": "龙井茶",
+          "url": "https://en.wikipedia.org/wiki/Longjing_tea"
+        }
+      ],
+      "images": [
+        {
+          "article": "China National Tea Museum",
+          "file": "Teeplantage des Museums.jpg",
+          "caption": "中国茶叶博物馆双峰馆区的成行茶树"
+        },
+        {
+          "article": "中国茶叶博物馆",
+          "file": "中国茶叶博物馆双峰馆区, 2022-05-01 01.jpg",
+          "caption": "中国茶叶博物馆双峰馆区"
+        },
+        {
+          "article": "中国茶叶博物馆",
+          "file": "中国茶叶博物馆龙井馆区, 2022-05-03 01.jpg",
+          "caption": "位于翁家山的龙井馆区"
+        }
+      ],
+      "notes": [
+        {
+          "title": "不愧是最美博物馆！来杭州一定要去一次！",
+          "author": "橙子和润润",
+          "likes": 778,
+          "takeaway": "双峰馆区可先在展厅留意唐代茶碗、宋式盏托和清代茶具，再到馆外的竹径与茶园走走。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/explore/6a7481ba000000002500b5a1"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/hangzhou-tea-museum-5f8cc450e661.webp",
+          "caption": "中国茶叶博物馆双峰馆区的成行茶树",
+          "author": "Bernhard2 at German Wikipedia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Teeplantage_des_Museums.jpg"
+        },
+        {
+          "src": "./media/hangzhou-tea-museum-90a8642f5555.webp",
+          "caption": "中国茶叶博物馆双峰馆区",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA,_2022-05-01_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "liuhe-pagoda",
+      "name": "六和塔",
+      "district": "西湖区",
+      "kind": "heritage",
+      "coords": [
+        120.12661,
+        30.19833
+      ],
+      "summary": "月轮山面向钱塘江的宋代古塔。从塔脚数十三层叠檐，再转向江面看钱塘江大桥。",
+      "history": [
+        {
+          "heading": "江潮边的吴越古塔",
+          "text": "吴越国于九七〇年在钱塘江边兴建六和塔。塔名取自佛教的六和敬，建塔有镇护江潮的寓意。据李约瑟援引杭州府志的记载，塔身高出江岸，也曾给夜间寻找锚地的舟船指路。初塔在一一二一年的战事中毁去，南宋又在月轮山重建。",
+          "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        },
+        {
+          "heading": "十三重塔檐藏着七层塔心",
+          "text": "塔的八角砖砌塔身保存了南宋重建的格局，现见木檐则于清光绪年间重建。仰看外檐共十三层，里面实际只有七层。每层塔室有叠涩砖砌出的藻井，甬道壁龛的基座上还能见到飞禽、走兽、乐伎砖雕。外面数檐，里面看砖，能分辨两次建造留下的结构。",
+          "source": "https://zh.wikipedia.org/wiki/六和塔"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "970年",
+          "text": "吴越国在月轮山钱塘江畔兴建六和塔。",
+          "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        },
+        {
+          "date": "1121年",
+          "text": "吴越旧塔毁于战乱。",
+          "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        },
+        {
+          "date": "南宋",
+          "text": "旧址重建砖木塔，形成现存塔身的主体。",
+          "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        },
+        {
+          "date": "1900年",
+          "text": "清光绪年间重建外檐，形成现存外部木构的主体。",
+          "source": "https://zh.wikipedia.org/wiki/六和塔"
+        },
+        {
+          "date": "1961年",
+          "text": "六和塔列入第一批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/六和塔"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在塔脚数檐",
+          "text": "沿月轮山坡上行，接近塔身后先在开阔处停一下，从八角轮廓数外檐。能登塔时，再对照塔内七层的层数，注意回廊怎样绕过砖砌塔壁。",
+          "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        },
+        {
+          "heading": "转向江面看钱塘江大桥",
+          "text": "绕到临江一面，先找东侧钱塘江大桥的钢桁架，再顺着江面看两岸堤线。想同时看江和塔，走远一些回望月轮山的树冠与塔檐。",
+          "source": "https://hznews.hangzhou.com.cn/chengshi/content/2022-09/04/content_8345267.htm"
+        }
+      ],
+      "season": "农历八月前后常是钱塘潮受关注的时段，专程看潮应按当天潮汐预报和现场指定观潮区安排。江面能见度好时，塔外看钢桁架和江岸线更清楚。",
+      "food": [
+        {
+          "heading": "江洋畈一带的东坡肉",
+          "text": "游塔后可另到虎玉路江洋畈一带吃杭帮菜或参观中国杭帮菜博物馆。东坡肉是连皮五花切方块慢炖，酒香酱浓，适合配白饭。",
+          "source": "https://ywhz.hangzhou.com.cn/scms/content/content_6218751.htm"
+        },
+        {
+          "heading": "时令油焖春笋",
+          "text": "春天在江洋畈或虎跑周边的杭帮菜馆留意这道时令菜。嫩笋用油焖出甜鲜，保留一点脆劲，适合与酱色较重的荤菜同点。",
+          "source": "https://wgly.hangzhou.gov.cn/attach/538/2307051510367229.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "六和塔",
+          "url": "https://zh.wikipedia.org/wiki/六和塔"
+        },
+        {
+          "label": "六和塔（英文）",
+          "url": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+        }
+      ],
+      "images": [
+        {
+          "article": "Liuhe Pagoda",
+          "file": "Liuhe Pagoda 2016 January.jpg",
+          "caption": "月轮山六和塔的八角塔身与重叠外檐"
+        },
+        {
+          "article": "Liuhe Pagoda",
+          "file": "Liuhe Pagoda (The interior).jpg",
+          "caption": "六和塔内部的砖砌构造"
+        }
+      ],
+      "notes": [
+        {
+          "title": "杭州六和塔竟然长这样？",
+          "author": "梦妍sunny",
+          "likes": 540,
+          "takeaway": "作者夏天到访时觉得塔内闷热、人多，却很喜欢塔身的古建细节和远处的钱塘江景，推荐想慢慢看的游客考虑凉爽的季节。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/explore/6914399600000000050319eb"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/hangzhou-liuhe-pagoda-8e2d35fa9541.webp",
+          "caption": "月轮山六和塔的八角塔身与重叠外檐",
+          "author": "Morio",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_2016_January.jpg"
+        },
+        {
+          "src": "./media/hangzhou-liuhe-pagoda-4c9208ce6ceb.webp",
+          "caption": "六和塔内部的砖砌构造",
+          "author": "Sekino Tadashi",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_(The_interior).jpg"
+        }
+      ]
+    }
+  ]
+}

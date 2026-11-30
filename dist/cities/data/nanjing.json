@@ -1,0 +1,1013 @@
+{
+  "id": "nanjing",
+  "name": "南京",
+  "english": "Nanjing",
+  "theme": "玄武湖松绿与城砖灰",
+  "subtitle": "湖山之间，读一座都城",
+  "intro": "紫金山南麓的陵道、玄武湖边的明城砖、内秦淮的庙学与考场，勾出南京几次建都留下的地形。再到长江路看近代政权如何沿用旧官署，在南京博物院把街巷、山林里的历史放回江苏的时间线上。",
+  "places": [
+    {
+      "id": "fuzimiao-qinhuai",
+      "name": "夫子庙秦淮风光带",
+      "district": "秦淮区",
+      "kind": "district",
+      "coords": [
+        118.783786,
+        32.022579
+      ],
+      "summary": "以夫子庙为中心读一段内秦淮。北岸看文庙和贡院，南岸看隔水相对的大照壁，入夜后再看桥和倒影。",
+      "history": [
+        {
+          "heading": "以秦淮河为泮池",
+          "text": "北宋景祐元年，南京在东晋学宫旧址上建起文宣王庙。文庙沿中轴布置，棂星门之后是大成门、大成殿，后面还有学宫的明德堂和尊经阁。庙前直接借秦淮河作泮池，北岸留有明代石栏，隔水相对的是南岸的大照壁，仪礼空间由此延伸到河上。",
+          "source": "https://zh.wikipedia.org/wiki/南京夫子庙"
+        },
+        {
+          "heading": "文庙旁的江南考场",
+          "text": "江南贡院始建于南宋，因紧邻夫子庙，祭孔的礼制建筑和举行科举的考场集中在同一片河岸。明清时期贡院扩建，鼎盛时考生使用的号舍超过两万间。贡院旧址后来设立中国科举博物馆，考场的规模可从号舍的排列和考场管理制度理解。",
+          "source": "https://en.wikipedia.org/wiki/Jiangnan_Examination_Hall"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1034年",
+          "text": "北宋在东晋学宫旧址扩建文宣王庙，奠定夫子庙格局。",
+          "source": "https://en.wikipedia.org/wiki/Nanjing_Fuzimiao"
+        },
+        {
+          "date": "1168年",
+          "text": "南宋始建江南贡院，后逐渐发展为大型科举考场。",
+          "source": "https://en.wikipedia.org/wiki/Jiangnan_Examination_Hall"
+        },
+        {
+          "date": "1514年",
+          "text": "明代建成庙前秦淮河北岸的石栏，为今天辨认泮池边界留下实物。",
+          "source": "https://zh.wikipedia.org/wiki/南京夫子庙"
+        },
+        {
+          "date": "1984年",
+          "text": "南京市与秦淮区决定复建曾在1937年严重受损的夫子庙。",
+          "source": "https://zh.wikipedia.org/wiki/南京夫子庙"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从棂星门把中轴看到河对岸",
+          "text": "在贡院街找到棂星门，先朝里辨认大成殿的方向，再回身沿北岸石栏看南岸照壁。白天容易看清石栏和照壁纹样，想拍两岸的关系可以稍移到桥上取斜角。",
+          "source": "https://zh.wikipedia.org/wiki/南京夫子庙"
+        },
+        {
+          "heading": "给号舍和明远楼留时间",
+          "text": "对科举感兴趣，可从贡院街走到中国科举博物馆，先用展陈弄清乡试，再对照江南贡院明远楼和号舍的尺度。若主要想看水景，把停留时间留给桥面与两岸步行。",
+          "source": "https://en.njiemuseum.com/"
+        }
+      ],
+      "season": "春节至元宵前后是秦淮灯会的传统时段，步行看灯可避开人流最密集的傍晚入场时段。雨后石阶容易湿滑，桥头停留时给通行留出空间。",
+      "food": [
+        {
+          "heading": "奇芳阁的鸭油酥烧饼",
+          "text": "贡院西街的传统小吃。鸭油做酥，趁热能尝到一层层脆皮和油香。想坐下来吃一口清爽的，可以搭一碟细切、淋麻油的素干丝。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202607/t20260702_5869824.html"
+        },
+        {
+          "heading": "莲湖糕团店的赤豆元宵",
+          "text": "秦淮河边逛累后可去街区试一碗甜口。糯米小元宵配煮软的赤豆，口感比单吃糕团更润。想和同伴分着带走，可以改选五色糕。",
+          "source": "https://www.nbs.cn/news/7/202602/t20260218_777807.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南京夫子庙",
+          "url": "https://en.wikipedia.org/wiki/Nanjing_Fuzimiao"
+        },
+        {
+          "label": "江南贡院",
+          "url": "https://en.wikipedia.org/wiki/Jiangnan_Examination_Hall"
+        },
+        {
+          "label": "秦淮河",
+          "url": "https://en.wikipedia.org/wiki/Qinhuai_River"
+        }
+      ],
+      "images": [
+        {
+          "article": "Nanjing Fuzimiao",
+          "file": "Night View of Nanjing Fuzimiao.jpg",
+          "caption": "夜色下的夫子庙正门与棂星门"
+        },
+        {
+          "article": "Qinhuai River",
+          "file": "Night View of the Qinhuai River at Confucius Temple in Nanjing.jpg",
+          "caption": "夫子庙段秦淮河的石桥、灯笼与画舫倒影"
+        },
+        {
+          "article": "Nanjing Fuzimiao",
+          "file": "Nanjing FuziMiao DaZhaobi3.jpg",
+          "caption": "秦淮河南岸大照壁的龙纹与夜景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "江浙沪怎么玩",
+          "author": "枣点睡a",
+          "likes": 4903,
+          "takeaway": "作者在南京把秦淮河与夫子庙放在一起逛，河岸和庙前一带可以接着走。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a6f59150000000005028283"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/nanjing-fuzimiao-qinhuai-377cd51bf984.webp",
+          "caption": "秦淮河南岸大照壁的龙纹与夜景",
+          "author": "Kenneth Lu from Sunnyvale, CA",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanjing_FuziMiao_DaZhaobi3.jpg"
+        },
+        {
+          "src": "./media/nanjing-fuzimiao-qinhuai-96da4f8f6e8a.webp",
+          "caption": "夜色下的夫子庙正门与棂星门",
+          "author": "纳瓦拉的亨利",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Night_View_of_Nanjing_Fuzimiao.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nanjing-museum",
+      "name": "南京博物院",
+      "district": "玄武区",
+      "kind": "museum",
+      "coords": [
+        118.8201722,
+        32.0426444
+      ],
+      "summary": "中山门内的省级博物院。可以从仿辽老大殿进入江苏古代文明史，也可挑一项专展细看器物。",
+      "history": [
+        {
+          "heading": "从三馆构想到老大殿",
+          "text": "蔡元培参与倡建的国立中央博物院是南博的前身，原拟建人文、工艺、自然三馆。人文馆于1936年开工，抗战爆发后工程停顿，1948年才竣工开放，其余两馆未及建成。这座老大殿后来成为历史馆，平缓的庑殿屋面和粗壮斗栱取法辽代建筑。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        },
+        {
+          "heading": "从江苏通史到器物专题",
+          "text": "1954年南京博物院改由江苏省管理，考古工作随之以省内为主。1960年设置江苏历史基本陈列，1999年增建艺术馆，把玉器、青铜、明清瓷器等分为专题。2009年启动的改扩建于2013年完成，今天既能沿年代看江苏通史，也能单独追踪一种器物的变化。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1933年",
+          "text": "开始筹建国立中央博物院，蔡元培参与早期筹办并提出三馆构想。",
+          "source": "https://en.wikipedia.org/wiki/Nanjing_Museum"
+        },
+        {
+          "date": "1948年",
+          "text": "中山门内人文馆在战后续建完成并开放。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        },
+        {
+          "date": "1950年3月",
+          "text": "举行国立南京博物院成立典礼。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        },
+        {
+          "date": "2013年",
+          "text": "二期改扩建完工，展馆增至六馆。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先用历史馆读懂江苏的时间线",
+          "text": "在院内草坪一侧先看老大殿的屋顶与斗栱，再进历史馆。时间有限可以挑吴越、六朝两个单元，分别用青铜器和墓葬器物辨认不同的区域风格与时代。",
+          "source": "https://zh.wikipedia.org/wiki/南京博物院"
+        },
+        {
+          "heading": "用一馆聚焦器物或日常生活",
+          "text": "想细看器物，按当天展讯选一项瓷器、书画或其他专题，先看展厅分区再挑两三件对照。若更想看老南京街景，就下到民国馆，留意店招、橱窗和不同铺面的布置。",
+          "source": "https://www.njmuseum.com/files/nb/news/files/2020/08/24/53051e98422907625d07351f96bbe507.pdf"
+        }
+      ],
+      "season": "主体是室内展馆，春夏阵雨时也能安排参观。想看老大殿与紫金山同框，优先在能见度较好的时段先拍外观，节假日出发前查馆方预约与展讯。",
+      "food": [
+        {
+          "heading": "后宰门的鲜肉汤包",
+          "text": "从博物院出来可去后宰门一带找小笼汤包，薄皮里是肉馅和热汤。用勺托住先咬开一角，再少蘸一点香醋，能吃清楚汤汁的鲜味。",
+          "source": "https://www.greentourasia.com/article/nanbozhoubianmeishituijian"
+        },
+        {
+          "heading": "老城东卤菜店的盐水鸭",
+          "text": "馆外吃饭可顺路找熟食卤菜铺，按份斩盐水鸭配米饭。清卤煮出的鸭肉咸鲜，皮白肉嫩，适合想尝南京鸭馔又不想专门排一顿大餐的时候。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202605/t20260507_5835258.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南京博物院",
+          "url": "https://en.wikipedia.org/wiki/Nanjing_Museum"
+        },
+        {
+          "label": "南京博物院馆舍与院史",
+          "url": "https://zh.wikipedia.org/wiki/南京博物院"
+        }
+      ],
+      "images": [
+        {
+          "article": "Nanjing Museum",
+          "file": "Nanjing Museum - main building.jpg",
+          "caption": "南京博物院历史馆的仿辽大殿与台基"
+        },
+        {
+          "article": "Nanjing Museum",
+          "file": "Nanjing Museum front door.jpg",
+          "caption": "南京博物院正门与馆名匾额"
+        }
+      ],
+      "notes": [
+        {
+          "title": "给想到南京旅游的朋友打一些预防针",
+          "author": "🐒 Lucky",
+          "likes": 1539,
+          "takeaway": "博物院附近想坐下吃一餐，作者记下了大明王朝南京菜的洪武鸭和鱼头。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a714a4d0000000005022b71"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/nanjing-nanjing-museum-58084e8ca204.webp",
+          "caption": "南京博物院历史馆的仿辽大殿与台基",
+          "author": "維基小霸王",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanjing_Museum_-_main_building.jpg"
+        },
+        {
+          "src": "./media/nanjing-nanjing-museum-9dbafe15a813.webp",
+          "caption": "南京博物院正门与馆名匾额",
+          "author": "Yisu FANG",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanjing_Museum_front_door.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ming-xiaoling",
+      "name": "明孝陵",
+      "district": "玄武区",
+      "kind": "heritage",
+      "coords": [
+        118.839631,
+        32.058271
+      ],
+      "summary": "钟山南麓的明代开国帝陵，从绕过梅花山的石兽神道，走到砖石垒起的方城明楼。",
+      "history": [
+        {
+          "heading": "钟山南麓的开国帝陵",
+          "text": "明孝陵为明太祖朱元璋与马皇后的合葬陵寝，选址在紫金山独龙阜的玩珠峰下。朱元璋在世时便着手营建，工程延续至朱棣即位后。朱棣为父亲撰写颂功碑文，碑下以巨大的石雕赑屃承重，所在的方形碑亭也因此成为辨认神道起段的地标。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%AD%9D%E9%99%B5"
+        },
+        {
+          "heading": "神道绕山，陵宫对峰",
+          "text": "谒陵神道绕过梅花山而转折，先由成对的石兽列队，再由石雕文臣、武将迎送。过棂星门转向东北，才接上通往享殿、方城明楼和宝顶的陵宫轴线。十九世纪战事毁去多处木构，今天还能从石柱础和砖石墙体辨认原有的建筑尺度。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%AD%9D%E9%99%B5"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1381年",
+          "text": "洪武十四年，明孝陵在钟山南麓动工。",
+          "source": "https://en.wikipedia.org/wiki/Xiao_Mausoleum"
+        },
+        {
+          "date": "1413年",
+          "text": "永乐十一年，四方城碑亭建成，内立朱棣为朱元璋撰文的神功圣德碑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%AD%9D%E9%99%B5"
+        },
+        {
+          "date": "1853年",
+          "text": "太平天国战事中，孝陵享殿毁于兵火，殿前石阶和一批石柱础留存。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%8E%E5%AD%9D%E9%99%B5"
+        },
+        {
+          "date": "2003年",
+          "text": "明孝陵随扩展项目纳入世界遗产名录中的明清皇家陵寝。",
+          "source": "https://en.wikipedia.org/wiki/Imperial_Tombs_of_the_Ming_and_Qing_Dynasties"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿石象路辨认六种石兽",
+          "text": "想先看神道，可以从景区五号门往石象路走。沿途看狮、獬豸、骆驼、象、麒麟和马如何成对排列，尤其留意同一种石兽的卧姿和立姿。继续走到翁仲路，石兽队列便换成文臣武将。",
+          "source": "https://zschina.nanjing.gov.cn/lyzx/202608/t20260821_5897707.html"
+        },
+        {
+          "heading": "过金水桥看陵宫如何抬高",
+          "text": "从棂星门转往金水桥，经文武方门进陵宫。先看孝陵殿遗留的石柱础，再沿内红门方向走到方城明楼，站在城台前看门洞、砖墙与背后的山体如何叠在一起。",
+          "source": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/"
+        }
+      ],
+      "season": "冬末春初把梅花山留出些时间，花期看当季物候。深秋可把重心放回石象路，乌桕等树木的叶色和灰白石兽相衬。雨后石路湿滑，走到陵宫时留意坡阶。",
+      "food": [
+        {
+          "heading": "梅花山里的咖啡",
+          "text": "逛完石象路仍想留在园里歇一会儿，可以去梅花山一带的紫金山森林科普馆找咖啡。这里适合短歇和喝饮料，想吃午饭可下山再找面馆或小吃店。",
+          "source": "https://zschina.nanjing.gov.cn/lyzx/202511/t20251120_5695009.html"
+        },
+        {
+          "heading": "卫岗巷里的小馄饨",
+          "text": "想吃轻一点，可在苜蓿园站通往卫岗的生活街巷找小馄饨。南京常见的做法用薄皮裹一小撮肉馅，端上来是一碗能喝汤的热食，可按口味加辣油。",
+          "source": "https://www.xhby.net/content/s66f65abfe4b019ce5659f282.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "明孝陵",
+          "url": "https://en.wikipedia.org/wiki/Xiao_Mausoleum"
+        },
+        {
+          "label": "明清皇家陵寝",
+          "url": "https://en.wikipedia.org/wiki/Imperial_Tombs_of_the_Ming_and_Qing_Dynasties"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xiao Mausoleum",
+          "file": "Ming Xiaoling Mausoleum, Nanjing.jpg",
+          "caption": "方城高台承托明楼，城台下保留拱券门洞"
+        },
+        {
+          "article": "Xiao Mausoleum",
+          "file": "Ming Xiaoling Mausoleum Spirit Way.jpg",
+          "caption": "明孝陵石象路，成对的石像生立在神道两旁"
+        }
+      ],
+      "notes": [
+        {
+          "title": "秋天一定要去的6个地方｜接下来的3个月绝美",
+          "author": "左左同学吖",
+          "likes": 565,
+          "takeaway": "明孝陵的秋色可以从石象路看起，作者特别留意了泛黄的银杏和红墙。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a8eb31000000000280072a6"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/nanjing-ming-xiaoling-36b3a7d6b555.webp",
+          "caption": "方城高台承托明楼，城台下保留拱券门洞",
+          "author": "Anne Oeldorf-Hirsch",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_Mausoleum,_Nanjing.jpg"
+        },
+        {
+          "src": "./media/nanjing-ming-xiaoling-91fb88f53605.webp",
+          "caption": "明孝陵石象路，成对的石像生立在神道两旁",
+          "author": "Kimon Berlin",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_Mausoleum_Spirit_Way.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sun-yat-sen-mausoleum",
+      "name": "中山陵",
+      "district": "玄武区",
+      "kind": "landmark",
+      "coords": [
+        118.8482694,
+        32.0644167
+      ],
+      "summary": "从博爱牌坊沿中轴登高，穿过写有“天下为公”的陵门，抵达白石蓝瓦的祭堂。",
+      "history": [
+        {
+          "heading": "从北平移灵到钟山",
+          "text": "孙中山于1925年3月在北京逝世后，治丧方依其遗愿在南京钟山选址，并公开征集陵墓设计。吕彦直的方案入选，主体建筑在1929年春建成。灵柩于当年五月下旬从北平启程抵达南京，六月一日在新落成的陵寝举行奉安大典。",
+          "source": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum"
+        },
+        {
+          "heading": "把纪念建筑放进山势",
+          "text": "吕彦直以警钟形组织陵园平面，牌坊、墓道、陵门、碑亭与祭堂沿中轴逐段抬高。整条轴线平距约七百米，高差约七十米，石阶之间插入平台。白花岗石、钢筋混凝土与蓝色琉璃瓦并用，使传统陵寝的形制有了近代建筑的尺度和构造。",
+          "source": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum#Architecture"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1925年",
+          "text": "葬事筹备方公开征集陵墓设计，吕彦直的警钟形方案中选。",
+          "source": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum#Selection_of_the_design"
+        },
+        {
+          "date": "1926年1月",
+          "text": "中山陵在钟山中茅峰南坡开工。",
+          "source": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum"
+        },
+        {
+          "date": "1929年6月1日",
+          "text": "举行奉安大典，孙中山由北平移运而来的灵柩正式安葬。",
+          "source": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum#Burial"
+        },
+        {
+          "date": "1931年底",
+          "text": "主体建成并举行奉安典礼后，陵墓剩余工程继续建设，至此全部完成。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E9%99%B5"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从博爱牌坊读中轴",
+          "text": "先在博爱广场正对牌坊站定，看中央的祭堂如何越过前方建筑露出屋顶。往上依次经过墓道、陵门和碑亭，到了陵门前抬头辨认“天下为公”四字。",
+          "source": "https://zschina.nanjing.gov.cn/lyzx/202504/t20250425_5135983.html"
+        },
+        {
+          "heading": "分段登阶，到祭堂前回望",
+          "text": "将392级石阶分成几段走，停在平台边换气，也顺便看祭堂从远处的蓝瓦屋顶变成完整立面。到祭堂前再朝南回望，两侧松柏和依次退下去的平台让钟山坡度一目了然。",
+          "source": "https://zschina.nanjing.gov.cn/fjms/jqjd/zsljq/jdjj/202303/t20230310_3858987.html"
+        }
+      ],
+      "season": "春秋登阶较舒适，深秋可留意墓道两侧的银杏。夏季台阶开阔，宜趁较凉的时段登陵，把休息安排在平台。",
+      "food": [
+        {
+          "heading": "石象路的淮扬菜",
+          "text": "想在钟山一带坐下来吃正餐，可以到石象路。想尝清鲜口，点一道清炖狮子头，先喝汤再分食肉丸。这类馆子适合两三人搭配时蔬一起吃。",
+          "source": "https://zschina.nanjing.gov.cn/lyzx/202511/t20251120_5695009.html"
+        },
+        {
+          "heading": "苜蓿园古法糖芋苗",
+          "text": "下山后可到苜蓿园站附近的南京菜馆找这碗甜汤。糖水以小芋头煮出绵糯口感，桂花香从热汤里散出来，适合饭后分食。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202503/t20250318_5098212.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中山陵",
+          "url": "https://en.wikipedia.org/wiki/Sun_Yat-sen_Mausoleum"
+        },
+        {
+          "label": "中山陵建筑与奉安史",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%B1%B1%E9%99%B5"
+        }
+      ],
+      "images": [
+        {
+          "article": "Sun Yat-sen Mausoleum",
+          "file": "Sun Yat-sen Mausoleum, August 2016.jpg",
+          "caption": "中山陵主轴，摄于石阶中段"
+        },
+        {
+          "article": "Sun Yat-sen Mausoleum",
+          "file": "Sun Yat-sen Mausoleum Sacrificial Hall in Nanjing, Jiangsu, China 20170520.jpg",
+          "caption": "祭堂正立面的题字与石作细节"
+        }
+      ],
+      "notes": [
+        {
+          "title": "给想到南京旅游的朋友打一些预防针",
+          "author": "🐒 Lucky",
+          "likes": 1539,
+          "takeaway": "作者把梧桐大道放在中山陵之前，还把音乐台接在陵园之后。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a714a4d0000000005022b71"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/nanjing-sun-yat-sen-mausoleum-57991f9e2367.webp",
+          "caption": "中山陵主轴，摄于石阶中段",
+          "author": "Jason Zhang",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Mausoleum,_August_2016.jpg"
+        },
+        {
+          "src": "./media/nanjing-sun-yat-sen-mausoleum-89e1cc85ca80.webp",
+          "caption": "祭堂正立面的题字与石作细节",
+          "author": "4084470 0.smil",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Mausoleum_Sacrificial_Hall_in_Nanjing,_Jiangsu,_China_20170520.jpg"
+        }
+      ]
+    },
+    {
+      "id": "zhonghua-gate",
+      "name": "南京城墙·中华门",
+      "district": "秦淮区",
+      "kind": "heritage",
+      "coords": [
+        118.7764861,
+        32.0146861
+      ],
+      "summary": "从长干桥望过去，城门像一座横在老城南的砖石堡垒。穿过门洞，才看得清三重瓮城怎样把南北通道一节节收紧。",
+      "history": [
+        {
+          "heading": "聚宝门与老城南",
+          "text": "明初朱元璋营建南京都城，在南唐都城南门旧址上建聚宝门，后来改称中华门。它是明代南京十三座京城城门中规模最大的一座，夹在内、外秦淮河之间：向南过长干桥通往雨花台，向北过镇淮桥可入城。这道门既守着都城南缘，也是老城南的交通要道。",
+          "source": "https://zh.wikipedia.org/wiki/中华门"
+        },
+        {
+          "heading": "四道门券，三重瓮城",
+          "text": "沿南北轴线，四道砖石拱门串起三重长方形瓮城，各道门原有木门和可升降的千斤闸。第一道门的主城台分层布置，通道两旁、上层城台及东西马道下面分布着藏兵洞。沿马道可由地面登到城台，储备军需、调动人员和控制城门通行的设施因此集中在同一座城堡内。",
+          "source": "https://en.wikipedia.org/wiki/Zhonghua_Gate,_Nanjing"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明初",
+          "text": "在南唐都城南门旧址上营建聚宝门，成为明南京城的正南门。",
+          "source": "https://en.wikipedia.org/wiki/Zhonghua_Gate,_Nanjing"
+        },
+        {
+          "date": "1931年",
+          "text": "民国时期，聚宝门改称中华门。",
+          "source": "https://en.wikipedia.org/wiki/Zhonghua_Gate,_Nanjing"
+        },
+        {
+          "date": "1988年",
+          "text": "中华门所在的南京城墙列入全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/City_Wall_of_Nanjing"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从长干桥看正南门",
+          "text": "从门南的长干桥回望，先看外秦淮河与城台的距离，再沿中轴穿门。到瓮城里回头数一数门券，抬头看券洞内的闸槽，能从地面理解城门怎样分层封闭。",
+          "source": "https://wlj.nanjing.gov.cn/ztzl/mcq/gzqk/202302/t20230228_3838766.html"
+        },
+        {
+          "heading": "从马道换到城台视角",
+          "text": "沿一侧坡道登城，回看城门轴线和一个接一个的院落，再找城台北壁并列的藏兵洞。若只安排这一处登城，先把瓮城上下看完整，再决定是否往雨花门方向延伸。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202404/t20240416_4209910.html"
+        }
+      ],
+      "season": "春秋适合把登城和老门东步行接在一起。夏天城台上遮阴少，宜选早晚。雨后门洞和坡道易湿滑，可以先在长干桥看城堡外形，再挑一侧马道登城。",
+      "food": [
+        {
+          "heading": "老门东牛肉锅贴",
+          "text": "出城堡后沿马道街往老门东找。南京的清真牛肉锅贴以煎得金黄的脆底和带汁的牛肉馅见长，刚出锅时趁热吃，配牛肉汤便是一餐。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202509/t20250928_5658526.html"
+        },
+        {
+          "heading": "老门东糖藕粥",
+          "text": "这是城堡外街巷里的甜口小吃，适合在锅贴之后分一碗。找同时有软糯藕片和稠粥的糖藕粥，可和单独切片卖的糯米藕区分开。",
+          "source": "https://dfz.nanjing.gov.cn/gzdt/202411/t20241101_4998828.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中华门",
+          "url": "https://en.wikipedia.org/wiki/Zhonghua_Gate,_Nanjing"
+        },
+        {
+          "label": "南京城墙",
+          "url": "https://en.wikipedia.org/wiki/City_Wall_of_Nanjing"
+        },
+        {
+          "label": "中华门瓮城",
+          "url": "https://zh.wikipedia.org/wiki/中华门"
+        }
+      ],
+      "images": [
+        {
+          "article": "Zhonghua Gate, Nanjing",
+          "file": "Zhonghua Gate 20250503-3.jpg",
+          "caption": "中华门城堡的砖石城台与拱门"
+        },
+        {
+          "article": "Zhonghua Gate, Nanjing",
+          "file": "Nanjing-Zhonghua-Gate-inner-courtyard-3123.jpg",
+          "caption": "中华门内的瓮城院落"
+        },
+        {
+          "article": "Zhonghua Gate, Nanjing",
+          "file": "Nanjing-Zhonghua-Gate-horse-ramp-3103.jpg",
+          "caption": "城堡一侧用于登城的马道"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南京城墙 | 一场穿越六百年的浪漫之旅👣",
+          "author": "罗马假日",
+          "likes": null,
+          "takeaway": "公开摘要把中华门瓮城列为城墙南段的主要看点，建议游览后接着逛老门东。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/azzg447r/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/nanjing-zhonghua-gate-683cee1d2c40.webp",
+          "caption": "中华门城堡的砖石城台与拱门",
+          "author": "Suicasmo",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhonghua_Gate_20250503-3.jpg"
+        },
+        {
+          "src": "./media/nanjing-zhonghua-gate-95b09f2f603a.webp",
+          "caption": "中华门内的瓮城院落",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanjing-Zhonghua-Gate-inner-courtyard-3123.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xuanwu-lake",
+      "name": "玄武湖",
+      "district": "玄武区",
+      "kind": "nature",
+      "coords": [
+        118.79833,
+        32.07306
+      ],
+      "summary": "湖西靠明城墙，向东能望见紫金山。玄武门长堤接入湖中五洲，走一段柳岸，也可以到梁洲读一段明代档案史。",
+      "history": [
+        {
+          "heading": "从北湖到后湖黄册库",
+          "text": "玄武湖古称桑泊，六朝时既是皇家游赏的水面，也供水军操练。到了明初，朝廷把湖中洲岛用作后湖黄册库，集中保管各地申报的户籍、赋役册籍，并限制外人出入。今天在梁洲看湖水围合的地形，仍能理解明代为何会把这片水域选为存放国家档案的地方。",
+          "source": "https://en.wikipedia.org/wiki/Xuanwu_Lake"
+        },
+        {
+          "heading": "在明城墙上开一座公园的门",
+          "text": "清末筹办南洋劝业会，为方便到湖边游览，南京在明城墙上开辟丰润门，也就是今天的玄武门。1928年，玄武湖作为公园正式对公众开放。今天从玄武门沿堤进环洲，再走桥到其余洲岛，仍可体会这道城门怎样把城内街道和湖上园林接到一起。",
+          "source": "https://zh.wikipedia.org/wiki/玄武湖"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "446年",
+          "text": "南朝宋元嘉二十三年，已有玄武湖之名。",
+          "source": "https://zh.wikipedia.org/wiki/玄武湖"
+        },
+        {
+          "date": "明初",
+          "text": "在湖中洲岛设后湖黄册库，储存全国各地上报的赋役黄册。",
+          "source": "https://zh.wikipedia.org/wiki/玄武湖"
+        },
+        {
+          "date": "1909年",
+          "text": "为筹办南洋劝业会，清末在城墙上辟建丰润门，便利游客往来。",
+          "source": "https://zh.wikipedia.org/wiki/玄武湖"
+        },
+        {
+          "date": "1928年8月19日",
+          "text": "玄武湖以公园身份正式对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/玄武湖"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "玄武门进湖，走翠红堤到环洲",
+          "text": "过城门先沿翠红堤走到环洲，回望城墙与柳岸，随后沿洲边到樱桥一带。只想看湖和山时，走这一段便能看到开阔水面，可从原路折返。",
+          "source": "https://www.xuanwuhu.net/lyzn/detail.aspx?id=210"
+        },
+        {
+          "heading": "到梁洲看明代黄册",
+          "text": "想了解湖史，从环洲过桥到梁洲，找后湖黄册库遗址展馆。先看黄册怎样记录一户人家的户口与赋役，再回到岸边看水面如何把洲岛与城岸分开。",
+          "source": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=51"
+        }
+      ],
+      "season": "春天可从环洲多走一站去樱洲看花，初夏到盛夏可去太平门一侧的赏荷栈道。花期随气温变化，天热时从玄武门只走环洲、梁洲也能看见湖洲和水面。",
+      "food": [
+        {
+          "heading": "湖南路鸡鸣汤包",
+          "text": "可从玄武门出湖后到湖南路一带吃。鸡鸣汤包有鲜肉和蟹黄等口味，吃时先用勺托住，在边上咬开小口，等汤汁稍凉再喝。",
+          "source": "https://wlj.nanjing.gov.cn/whyw/202608/t20260821_5897660.html"
+        },
+        {
+          "heading": "鸭血粉丝汤",
+          "text": "出园后在玄武门附近街巷找这一碗南京小吃。常见配料有鸭血、鸭肠、鸭肝和粉丝，可按口味选配料，先喝一口原汤再决定要不要添辣油。",
+          "source": "https://tb.nanjing.gov.cn/njjj/njms/202105/t20210517_2938736.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "玄武湖",
+          "url": "https://en.wikipedia.org/wiki/Xuanwu_Lake"
+        },
+        {
+          "label": "玄武湖公园及五洲沿革",
+          "url": "https://zh.wikipedia.org/wiki/玄武湖"
+        },
+        {
+          "label": "玄武门",
+          "url": "https://zh.wikipedia.org/wiki/玄武门_(南京)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xuanwu Lake",
+          "file": "View of Xuanwu Lake from the city wall, Nanjing, Apr 2021.jpg",
+          "caption": "从南京城墙俯瞰玄武湖水面和洲岛"
+        },
+        {
+          "article": "Xuanwu Lake",
+          "file": "20260803 Xuanwu Lake and Purple Mountain.jpg",
+          "caption": "玄武湖与东面的紫金山"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南京玄武湖这些机位超出片❗️全机位速达指路",
+          "author": "羊咩咩爱做攻略",
+          "likes": null,
+          "takeaway": "公开摘要推荐从解放门走到武庙闸拍湖边的树，或到情侣园一侧的十里长堤看夕阳。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/an50kp73/"
+        },
+        {
+          "title": "给想到南京旅游的朋友打一些预防针",
+          "author": "🐒 Lucky",
+          "likes": 1539,
+          "takeaway": "作者把鸡鸣寺安排在玄武湖前一站，逛完寺院接着走湖边。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a714a4d0000000005022b71"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/nanjing-xuanwu-lake-cf34304c61ea.webp",
+          "caption": "从南京城墙俯瞰玄武湖水面和洲岛",
+          "author": "HMGiovanniV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:View_of_Xuanwu_Lake_from_the_city_wall,_Nanjing,_Apr_2021.jpg"
+        },
+        {
+          "src": "./media/nanjing-xuanwu-lake-8af6ee06fdaf.webp",
+          "caption": "玄武湖与东面的紫金山",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg"
+        }
+      ]
+    },
+    {
+      "id": "presidential-palace",
+      "name": "南京总统府",
+      "district": "玄武区",
+      "kind": "landmark",
+      "coords": [
+        118.79222,
+        32.04528
+      ],
+      "summary": "同一座长江路院落留有清代督署、太平天国与民国的痕迹。中轴看政务建筑，向西转入煦园。",
+      "history": [
+        {
+          "heading": "督署与天王府的旧址",
+          "text": "这处院落在明代曾是汉王朱高煦的府邸，清代成为两江总督署，乾隆南巡时还曾在此驻跸。1853年太平军进入南京，洪秀全把旧址扩为天王府。清军攻占南京后，大部分宫殿毁于战火，曾国藩于1870年又在这一带重建督署建筑。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        },
+        {
+          "heading": "临时大总统府与国民政府",
+          "text": "辛亥革命后，孙中山在原两江总督署就任临时大总统。1927年国民政府以此为办公中枢，1929年新建西式门楼。从门楼往里的办公建筑仍经历多次用途变化，子超楼先作国民政府办公楼，1948年又成为总统、副总统的办公地。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1853年",
+          "text": "太平天国定都南京，将两江总督署旧址扩为天王府。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        },
+        {
+          "date": "1912年1月1日",
+          "text": "孙中山在原两江总督署就任中华民国临时大总统。",
+          "source": "https://zh.wikipedia.org/wiki/南京总统府"
+        },
+        {
+          "date": "1927年",
+          "text": "国民政府在南京设立，使用这座院落及相邻建筑办公。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        },
+        {
+          "date": "1948年5月",
+          "text": "国民政府改组后，子超楼承担总统府办公职能。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        },
+        {
+          "date": "1949年4月",
+          "text": "中国人民解放军进入南京并占领总统府，院落后来由江苏省政府使用。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿中轴比较三种建筑",
+          "text": "从长江路门楼向里走，先看西式柱身，再到中式大堂读门额与旧址说明，最后到子超楼辨认政务办公区。这样走能把礼仪空间和日常办公空间对应起来。",
+          "source": "https://www.njztf.cn/en/scenic_spots.html?data_id=864&sid=31"
+        },
+        {
+          "heading": "转进西花园看旱船的做法",
+          "text": "看完中轴再进煦园，沿太平湖找不系舟。留意石砌船身怎样模仿木船，再从池岸另一侧回看它与亭阁的位置关系。",
+          "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        }
+      ],
+      "season": "中轴院落和煦园都要走户外。春秋可给水边多留一会儿，盛夏把园林安排在较凉快的时段。下雨时中轴各厅之间仍有露天路段。",
+      "food": [
+        {
+          "heading": "科巷的皮肚面",
+          "text": "出府后往大行宫南侧的科巷一带找面馆。皮肚是油炸猪皮，入汤后孔隙吸饱鲜汤。想吃扎实一些可以加大肉，大肉指卤过的厚切猪肉。",
+          "source": "https://doss.xhby.net/zpaper/yzwb/pad/att/202401/13/b4084a6a-24f3-43eb-984f-f5846231222c.pdf"
+        },
+        {
+          "heading": "科巷新市集的糕饼",
+          "text": "只想带一点零嘴，可以去大行宫商圈的科巷新市集挑藕饼或鸡蛋糕。藕饼有煎面的焦香，鸡蛋糕更轻软，适合作为长江路散步后的加餐。",
+          "source": "https://doss.xhby.net/zpaper/jsjjb/pc/att/202601/15/786becdc-ad88-461b-a249-492d178763b3.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南京总统府",
+          "url": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+        },
+        {
+          "label": "总统府沿革与中轴建筑",
+          "url": "https://zh.wikipedia.org/wiki/南京总统府"
+        }
+      ],
+      "images": [
+        {
+          "article": "Presidential Palace (Nanjing)",
+          "file": "Main gate of the Presidential Palace, Nanjing 2015-05-04 090518.jpg",
+          "caption": "长江路上的总统府西式门楼与石狮"
+        },
+        {
+          "article": "Presidential Palace (Nanjing)",
+          "file": "The Presidential Building, Nanjing, Jan 2018 (2).jpg",
+          "caption": "中轴北端的子超楼南立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "礼貌请教 南京有什么东西是必吃的吗？",
+          "author": "人才便利店",
+          "likes": 1294,
+          "takeaway": "作者把总统府旁的1912街区列作正餐备选，清单里提到梅花颂金陵小馆。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a5ecaba0000000010024e4c"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/nanjing-presidential-palace-bc91d1096589.webp",
+          "caption": "长江路上的总统府西式门楼与石狮",
+          "author": "David290",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Main_gate_of_the_Presidential_Palace,_Nanjing_2015-05-04_090518.jpg"
+        },
+        {
+          "src": "./media/nanjing-presidential-palace-8879bb6683fd.webp",
+          "caption": "中轴北端的子超楼南立面",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_Presidential_Building,_Nanjing,_Jan_2018_(2).jpg"
+        }
+      ]
+    },
+    {
+      "id": "niushoushan",
+      "name": "牛首山",
+      "district": "江宁区",
+      "kind": "landmark",
+      "coords": [
+        118.74507,
+        31.91322
+      ],
+      "summary": "南京南郊的佛教文化地标，山顶留有明代砖塔，佛顶宫的双穹顶覆盖着西峰旧矿坑。",
+      "history": [
+        {
+          "heading": "幽栖寺与牛头禅",
+          "text": "牛首山因两峰相对、形似牛角而得名。南朝宋已在山中建幽栖寺，唐代法融在寺北岩间辟禅室、授徒，牛头禅一脉由此兴起。山中亦有弘觉寺塔早在唐代始建的记载，今天峰顶所见的塔为明代建筑，留下了山中佛寺的历史线索。",
+          "source": "https://en.wikipedia.org/wiki/Niushoushan"
+        },
+        {
+          "heading": "从旧矿坑到佛顶宫",
+          "text": "近代铁矿开采在牛首山西峰留下深逾六十米的矿坑。秦淮区大报恩寺遗址的宋代长干寺地宫出土阿育王塔，塔内发现佛教界尊奉的佛顶骨舍利。牛首山利用废弃矿坑建造地下宫殿安奉舍利，山顶可见的大小穹顶与下沉的殿堂属于同一座建筑。",
+          "source": "https://en.wikipedia.org/wiki/Niushoushan"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "459年",
+          "text": "南朝宋大明三年，牛首山建幽栖寺。",
+          "source": "https://en.wikipedia.org/wiki/Niushoushan#Year_459"
+        },
+        {
+          "date": "643年",
+          "text": "相传法融在幽栖寺北岩设禅室、授徒，开创牛头禅。",
+          "source": "https://en.wikipedia.org/wiki/Niushoushan#Year_643"
+        },
+        {
+          "date": "2008年7月",
+          "text": "考古人员在大报恩寺遗址的长干寺地宫发现藏有佛顶骨舍利的铁函。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%89%9B%E9%A6%96%E5%B1%B1"
+        },
+        {
+          "date": "2015年10月27日",
+          "text": "牛首山举行佛顶骨舍利安奉典礼，文化旅游区同时正式开放。",
+          "source": "https://en.wikipedia.org/wiki/Niushoushan#October_27,_2015"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从广场认清双穹顶和双塔",
+          "text": "登到佛顶广场，先在宫外看大小穹顶如何贴合山肩。再用塔形辨别当代新建的高大佛顶塔与尺度较小的明代弘觉寺砖塔，二者共同构成峰顶轮廓。",
+          "source": "https://www.niushoushan.net/Notify/3172.html"
+        },
+        {
+          "heading": "从卧佛走向地下千佛殿",
+          "text": "进佛顶宫先看地面层禅境大观的卧佛，再循导览下到地下千佛殿。沿环廊移动几步，留意佛龛、列柱和藻井怎样把视线引向厅心，能感到地面和地下空间的尺度变化。",
+          "source": "https://www.niushoushan.net/ScenicSpot.html"
+        }
+      ],
+      "season": "春日山林返青，适合把佛顶宫外的步行段走完整。伏天可先走山顶无遮阴的广场，再进宫看室内，雨天绕行湿滑石坡。",
+      "food": [
+        {
+          "heading": "牛首山素面",
+          "text": "想在景区里简便用餐，可以留意素面和蔬食。想按斋食口味吃，可点一碗素汤面搭配豆制品，介意荤油或五辛时点单前问清汤底。",
+          "source": "https://www.niushoushan.net/Notify/3172.html"
+        },
+        {
+          "heading": "江宁东山老鹅",
+          "text": "离开牛首山后，若往江宁东山街道吃正餐，可点一锅老鹅和土豆。鹅肉先煸炒、再带香料红烧，土豆吸进浓汁，适合几个人分着配饭。",
+          "source": "https://www.jiangning.gov.cn/jnqrmzf/202505/t20250522_5568265.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "牛首山",
+          "url": "https://en.wikipedia.org/wiki/Niushoushan"
+        },
+        {
+          "label": "牛首山沿革与主要建筑",
+          "url": "https://zh.wikipedia.org/wiki/%E7%89%9B%E9%A6%96%E5%B1%B1"
+        }
+      ],
+      "images": [
+        {
+          "article": "Niushoushan",
+          "file": "2024-Apr Niushoushan Nanjing - 佛顶宫 Foding Palace (exterior) 01.jpg",
+          "caption": "牛首山佛顶宫外观，穹顶覆盖西峰旧矿坑"
+        },
+        {
+          "article": "Niushoushan",
+          "file": "Thousand Buddha Hall of Usnisa Palace, Niushoushan 20250327.jpg",
+          "caption": "佛顶宫地下千佛殿，可见佛龛与殿内顶饰"
+        },
+        {
+          "article": "Niushoushan",
+          "file": "Foding Pagoda, Niushoushan, Nanjing 20250327.jpg",
+          "caption": "牛首山峰顶的新建佛顶塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南京本地人说点真话！热门景点的正确玩法",
+          "author": "爱旅游爱摄影的 Leo",
+          "likes": null,
+          "takeaway": "公开摘要建议园区内乘观光车到佛顶宫，把步行体力留给核心建筑周边。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a46oprzx/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/nanjing-niushoushan-ddcf45a43d8e.webp",
+          "caption": "牛首山佛顶宫外观，穹顶覆盖西峰旧矿坑",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2024-Apr_Niushoushan_Nanjing_-_%E4%BD%9B%E9%A1%B6%E5%AE%AB_Foding_Palace_(exterior)_01.jpg"
+        },
+        {
+          "src": "./media/nanjing-niushoushan-ba79d362812d.webp",
+          "caption": "佛顶宫地下千佛殿，可见佛龛与殿内顶饰",
+          "author": "颐园居",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Thousand_Buddha_Hall_of_Usnisa_Palace,_Niushoushan_20250327.jpg"
+        }
+      ]
+    }
+  ]
+}

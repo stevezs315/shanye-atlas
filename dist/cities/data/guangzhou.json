@@ -1,0 +1,898 @@
+{
+  "id": "guangzhou",
+  "name": "广州",
+  "english": "Guangzhou",
+  "theme": "lingnan",
+  "subtitle": "沿珠江读老城与新城",
+  "intro": "从西关祠堂的彩脊、象岗山的汉墓，到沙面的外廊和珠江两岸的城市天际线，广州的故事写在地面、屋顶和水边。逛老城时可以把祠堂、寺塔与早茶放在一起，到了珠江边，再用一段步行把花城广场、海心沙和广州塔串起来。",
+  "places": [
+    {
+      "id": "chen-clan-academy",
+      "name": "陈家祠",
+      "district": "荔湾区",
+      "kind": "heritage",
+      "coords": [
+        113.2405,
+        23.129758
+      ],
+      "summary": "顺着三进院落走，从脚下的砖石一路看到屋脊上的岭南戏文。",
+      "history": [
+        {
+          "heading": "为赴考的族人留下落脚处",
+          "text": "清末，海内外陈姓族人共同筹资建起陈氏书院。它既供各地族人祭祖，也为进省城参加科举的子弟提供居住、读书和准备考试的场所。由许多支系共建，解释了它为何同时有大祠堂的礼制空间和书院的房舍布局。",
+          "source": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        },
+        {
+          "heading": "屋面是露天的工艺展",
+          "text": "建筑群的院落和厅堂沿轴线展开。门脸适合看砖雕，厅内适合看梁架和木雕，屋面则保留繁密的石湾陶塑与灰塑。今天这里是广东民间工艺博物馆，建筑本身和馆内陈列可以放在一起读。",
+          "source": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1894 年",
+          "text": "由广东多地及海外陈姓族人筹资营建的建筑群落成。",
+          "source": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        },
+        {
+          "date": "1957 年",
+          "text": "广州市将建筑列入专项保护，作为后来开展工艺陈列的基础。",
+          "source": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        },
+        {
+          "date": "1959 年",
+          "text": "祠堂用于广东民间工艺陈列，逐步形成今天的博物馆。",
+          "source": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "站远看屋脊，再走近看砖雕",
+          "text": "进门前先退到空地，读出正面屋脊人物与亭台的高低层次。进门后对照两侧砖雕的浅浮雕与厅堂木件的通透感。",
+          "source": "https://www.gzcjc.com.cn/"
+        },
+        {
+          "heading": "用聚贤堂和天井找空间秩序",
+          "text": "沿中轴走到聚贤堂，再折向两侧展室。抬头看梁架，回到天井看光线怎样照进门廊。出发前在馆方入口核对开放和购票。",
+          "source": "https://www.gzcjc.com.cn/"
+        }
+      ],
+      "season": "秋冬干爽时院落好走。南方雨季可重点看廊下砖雕和室内展品，屋脊细节留给天光较好的时段。",
+      "food": [
+        {
+          "heading": "西关肠粉",
+          "text": "中山七路往西关一带找布拉肠粉，先点一碟基础肉馅或鸡蛋款，看看米浆皮薄度和酱汁咸甜。"
+        },
+        {
+          "heading": "艇仔粥或及第粥",
+          "text": "想坐下歇脚，可在老西关找粥铺。艇仔粥重配料层次，及第粥常见猪杂，口味选择很明确。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "陈家祠 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Chen_Clan_Ancestral_Hall"
+        }
+      ],
+      "images": [
+        {
+          "article": "Chen Clan Ancestral Hall",
+          "file": "20170305 Chen Clan Ancestral Hall.jpg",
+          "caption": "陈家祠正面和屋脊"
+        },
+        {
+          "article": "Chen Clan Ancestral Hall",
+          "file": "Chen Clan Academy Wall Carving.jpg",
+          "caption": "祠堂墙面的雕刻细部"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🎨儿童插画｜手绘版攻略｜广州旅游攻略",
+          "author": "皮浪🌊",
+          "likes": null,
+          "takeaway": "这份亲子手绘攻略把陈家祠屋顶当作孩子观察岭南建筑的入口。站在院中找人物和神兽，进厅后用屋脊与梁架对照同一座建筑的两种装饰手法。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/aqk2qd07/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/guangzhou-chen-clan-academy-0eff4b88b423.webp",
+          "caption": "陈家祠正面和屋脊",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20170305_Chen_Clan_Ancestral_Hall.jpg"
+        },
+        {
+          "src": "./media/guangzhou-chen-clan-academy-8d1103f8563b.webp",
+          "caption": "祠堂墙面的雕刻细部",
+          "author": "Chinatravelsavvy",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Academy_Wall_Carving.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nanyue-king-tomb",
+      "name": "南越王博物院王墓展区",
+      "district": "越秀区",
+      "kind": "museum",
+      "coords": [
+        113.25556,
+        23.14028
+      ],
+      "summary": "在象岗山原址看汉代石室墓，再去展厅比较玉衣、金印和异域器物。",
+      "history": [
+        {
+          "heading": "象岗山下的南越王",
+          "text": "南越国第二代王赵眜在公元前二世纪在位。1983 年，广州象岗山的一处施工现场发现了他的墓葬。发掘出的姓名印和称号印帮助辨明墓主，墓室格局和随葬器物也让研究者得以把有限的史书记载和实物互相对照。",
+          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        },
+        {
+          "heading": "随葬品里的岭南和远方",
+          "text": "原址墓室由前室、主棺室及多间侧室构成。丝缕玉衣和文帝行玺指向墓主身份，铜器、陶器、玻璃等器物则留下了本地制作与跨区域交流的线索。一些器物的产地和流通经历仍应以展厅说明为准。",
+          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "公元前 137—前 122 年",
+          "text": "赵眜统治南越国，后葬于象岗山。",
+          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        },
+        {
+          "date": "1983 年",
+          "text": "在市区工程施工中发现王墓，考古人员展开清理发掘。",
+          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        },
+        {
+          "date": "1988 年",
+          "text": "以墓葬原址和出土器物为中心的博物馆开放。",
+          "source": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "导航到解放北路的王墓馆",
+          "text": "订票或查地图时选择王墓展区。北京路附近还有另一处王宫展区，两处参观入口分开。想进入墓室下层，先查馆方是否需要另行预约。",
+          "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit-0"
+        },
+        {
+          "heading": "先看墓室平面，再按器物找出处",
+          "text": "看原址前把前室、主棺室、库藏空间对应到平面图。回到展厅，从金印、玉衣和角形玉杯三件东西读身份、礼仪和工艺。",
+          "source": "https://www.nywmuseum.org.cn/Exhibition/BDetails/jbcl?nid=7647"
+        }
+      ],
+      "season": "全年可逛。闷热或下雨时可多留时间给展厅，节假日先确认入馆与墓室下层的预约安排。",
+      "food": [
+        {
+          "heading": "一盅两件",
+          "text": "解放北路和流花路一带可安排一次早茶，两人先分虾饺和烧卖，喜欢再添粥粉，参观前吃得从容。"
+        },
+        {
+          "heading": "云吞面",
+          "text": "若再去北京路王宫展区，可在公园前一带找窄面的云吞面。分开尝汤、面和云吞，留意虾肉鲜味与汤底口感。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南越王博物院王墓展区 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Museum_of_the_Mausoleum_of_the_Nanyue_King"
+        },
+        {
+          "label": "南越王博物院 · 维基百科",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E8%B6%8A%E7%8E%8B%E5%8D%9A%E7%89%A9%E9%99%A2"
+        }
+      ],
+      "images": [
+        {
+          "article": "Museum of the Mausoleum of the Nanyue King",
+          "file": "Site of King’s Tomb, Nanyue King Museum 2025.06-01.jpg",
+          "caption": "南越王博物院王墓展区"
+        },
+        {
+          "article": "Museum of the Mausoleum of the Nanyue King",
+          "file": "View of Mausoleum of the Nanyue King.jpg",
+          "caption": "南越王墓遗址观察视角"
+        }
+      ],
+      "notes": [
+        {
+          "title": "广州重磅新展！尼罗河的赠礼攻略🐱",
+          "author": "Kristy爱吃",
+          "likes": null,
+          "takeaway": "作者在 2026 年已经结束的临展里，比较了南越王丝缕玉衣与古埃及长方形棺。现在看王墓常设展，也可以借这个比较，观察玉片缀连方式和保护墓主遗体的不同材料。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/amorp3x4/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/guangzhou-nanyue-king-tomb-a33f6fb0e0f8.webp",
+          "caption": "南越王博物院王墓展区",
+          "author": "Shujianyang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Site_of_King%E2%80%99s_Tomb,_Nanyue_King_Museum_2025.06-01.jpg"
+        },
+        {
+          "src": "./media/guangzhou-nanyue-king-tomb-8c958384916d.webp",
+          "caption": "南越王墓遗址观察视角",
+          "author": "BabelStone",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:View_of_Mausoleum_of_the_Nanyue_King.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shamian",
+      "name": "沙面",
+      "district": "荔湾区",
+      "kind": "district",
+      "coords": [
+        113.23944,
+        23.10944
+      ],
+      "summary": "沿榕荫下的横街看外廊、旧领事馆和珠江岸边的城市切面。",
+      "history": [
+        {
+          "heading": "从沙洲到租界",
+          "text": "沙面原是珠江边的沙洲，名称与地貌有关。十九世纪中叶，英法在此设置租界，开挖水道后形成与陆地隔开的街区。桥梁、滨水商业建筑和旧领事机构，让它保留了近代广州对外贸易与不平等条约时代的空间痕迹。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        },
+        {
+          "heading": "外廊为湿热而留",
+          "text": "岛上部分洋楼用斜屋顶、大外廊和连排窗应对湿热多雨的环境。一些房屋曾是教堂、洋行和邮局，后来变换用途或成为受保护的历史建筑。看一条街的立面，也可以注意露德圣母堂等建筑与相邻住宅的尺度差。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1859 年",
+          "text": "沙面英国与法国租界形成。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        },
+        {
+          "date": "1861 年",
+          "text": "英国租界一侧的石拱桥建成，连接岛与市区。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        },
+        {
+          "date": "1925 年",
+          "text": "沙基惨案发生在附近，成为广州近代史的重要节点。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        },
+        {
+          "date": "1946 年",
+          "text": "法国租界交还中国。",
+          "source": "https://en.wikipedia.org/wiki/Shamian"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从桥认岛，再进平行街巷",
+          "text": "从黄沙一侧步行过桥，沿沙面大街走一段，再挑南街或横街折回。用桥、水道和珠江边界记住岛的方向。"
+        },
+        {
+          "heading": "用外廊看三种立面",
+          "text": "选旧领事馆、露德圣母堂与普通洋楼各一处，对照窗、柱、檐与建筑用途。门牌能帮助定位，仍在使用的建筑以外部观察为主。"
+        }
+      ],
+      "season": "晴朗的秋冬午后适合拍街景，夏天宜早晨或近傍晚。阵雨天沿外廊短走，石桥与光滑路面注意脚下。",
+      "food": [
+        {
+          "heading": "多宝路一带的老式点心",
+          "text": "离开沙面后往西关走，可以点咸水角或芋角。两种油炸点心的外皮一个偏糯，一个偏松酥。"
+        },
+        {
+          "heading": "鱼皮和粥粉",
+          "text": "由黄沙向上下九一带找爽鱼皮，拌料常见葱、姜或花生。若要正餐，另点一碗粥或一碟炒粉更合适。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "沙面 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Shamian"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shamian",
+          "file": "Bridge to Shamian Island in Guangzhou, China.jpg",
+          "caption": "通往沙面的桥和沿岸树影"
+        },
+        {
+          "article": "Shamian",
+          "file": "Former Building of Poste Francaise, Shamian Island 20220119.jpg",
+          "caption": "沙面法国邮局旧址立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "假期二人游｜广州+顺德，吃饱喝足烦恼消除",
+          "author": "旺旺小李包",
+          "likes": 9997,
+          "takeaway": "沙面有许多分散的街角和建筑，作者事后建议先选想看的点，到了直接去，省下反复绕路的体力。可用一座桥、一处旧洋楼和一个滨江转角组成自己的短线。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69886f4d000000001d011089"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/guangzhou-shamian-0e8bc1d92e5e.webp",
+          "caption": "沙面大街的榕荫与历史街区",
+          "author": "Renek78",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shamian_Main_Street_in_September_2025.jpg"
+        },
+        {
+          "src": "./media/guangzhou-shamian-294e1e45923f.webp",
+          "caption": "沙面法国邮局旧址立面",
+          "author": "善行者无疆",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Former_Building_of_Poste_Francaise,_Shamian_Island_20220119.jpg"
+        }
+      ]
+    },
+    {
+      "id": "canton-tower",
+      "name": "广州塔",
+      "district": "海珠区",
+      "kind": "landmark",
+      "coords": [
+        113.31889,
+        23.10889
+      ],
+      "summary": "在江岸看双曲线塔身，也可视天气登高辨认珠江新城的中轴。",
+      "history": [
+        {
+          "heading": "亚运会前的城市新地标",
+          "text": "广州塔于 2005 年开工，在 2010 年广州亚运会前面向公众开放。建筑把电视发射、观景和休闲空间组织在同一垂直结构中，在珠江南岸与北岸的花城广场、海心沙形成隔水对望的关系。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        },
+        {
+          "heading": "为什么中间会收紧",
+          "text": "结构用旋转错位的椭圆布置外侧柱网，形成中部收细、上下展开的轮廓。远看是城市地标，走到塔脚则能看清倾斜柱与斜向支撑相接的位置。塔的照明强调了这副外骨架在夜里呈现的曲线。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2005 年",
+          "text": "广州塔开工建设。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        },
+        {
+          "date": "2009 年",
+          "text": "塔体结构封顶。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        },
+        {
+          "date": "2010 年",
+          "text": "广州亚运会前向公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        },
+        {
+          "date": "2011 年",
+          "text": "屋顶观景区正式开放。",
+          "source": "https://en.wikipedia.org/wiki/Canton_Tower"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "上塔之前，先看云底与能见度",
+          "text": "登高想看城市轮廓，先查天气和各观景设施的开放情况。下过雨但低云仍多时，可把上塔留给天气更通透的一天。",
+          "source": "https://www.cantontower.com/"
+        },
+        {
+          "heading": "不上塔也有两种视角",
+          "text": "南岸塔脚适合读斜柱、金属节点与垂直尺度。换到北岸花城广场或海心沙，隔江看整塔和城市天际线。想步行过海心桥，先看当日通行安排。"
+        }
+      ],
+      "season": "清透的秋冬傍晚可从天光看到亮灯。夏季雷雨变化快，夜拍前查风雨与设施公告。",
+      "food": [
+        {
+          "heading": "江边散步前吃一碟烧味饭",
+          "text": "在客村一带用餐再去江边，想吃脆皮可选烧鹅，偏爱蜜甜和焦边则选叉烧。搭一份青菜就能成餐。"
+        },
+        {
+          "heading": "消夜可选干炒牛河",
+          "text": "走完珠江边想吃热食，可从滨水商圈转向客村找粤式小馆。干炒牛河留意河粉完整、牛肉和芽菜火候，适合一两人分享。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "广州塔 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Canton_Tower"
+        }
+      ],
+      "images": [
+        {
+          "article": "Canton Tower",
+          "file": "Canton Tower, sunset - panoramio.jpg",
+          "caption": "暮色中的广州塔与珠江"
+        },
+        {
+          "article": "Canton Tower",
+          "file": "Hai Xin Bridge of Guangzhou 01.jpg",
+          "caption": "海心桥连接两岸的步行视线"
+        }
+      ],
+      "notes": [
+        {
+          "title": "假期二人游｜广州+顺德，吃饱喝足烦恼消除",
+          "author": "旺旺小李包",
+          "likes": 9997,
+          "takeaway": "作者觉得专程只到塔脚拍几张照片容易来回奔波，更适合把广州塔放进同一段滨江路线。先决定拍外观还是登高，再安排是否走到北岸。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69886f4d000000001d011089"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/guangzhou-canton-tower-c29141a101ec.webp",
+          "caption": "从北岸望海心桥和广州塔",
+          "author": "Shujianyang",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hai_Xin_Bridge_of_Guangzhou_01.jpg"
+        },
+        {
+          "src": "./media/guangzhou-canton-tower-52eb87d590c9.webp",
+          "caption": "广州塔顶观景设施映着日落天光",
+          "author": "Kovacs Bela-Hungary",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Canton_Tower,_sunset_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yuexiu-park",
+      "name": "越秀公园",
+      "district": "越秀区",
+      "kind": "nature",
+      "coords": [
+        113.2603,
+        23.1429
+      ],
+      "summary": "从五羊石像走到镇海楼，看山上的广州城防与城市记忆。",
+      "history": [
+        {
+          "heading": "城市北部的山和城墙",
+          "text": "越秀山又称粤秀山，山势曾纳入广州城防。明代在山上建镇海楼，所在位置便于观察城内外。现今走入山间，仍能在镇海楼及邻近城墙附近读到旧城空间，也能看到后来加入的体育场、纪念建筑和公共花园。",
+          "source": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        },
+        {
+          "heading": "五羊传说在公园落地",
+          "text": "五位仙人和五只羊送来谷穗的传说，是广州「羊城」称呼的来源之一。公园五羊石像建于 1960 年，由大量花岗岩块组合而成。雕塑和镇海楼分别对应城市自我讲述与实际营造的历史，适合在一趟步行里比较。",
+          "source": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1380 年",
+          "text": "越秀山上的镇海楼前身建成。",
+          "source": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        },
+        {
+          "date": "1950 年",
+          "text": "山脚旧运动场翻修后启用，成为越秀山体育场。",
+          "source": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        },
+        {
+          "date": "1960 年",
+          "text": "五羊石像建成，成为羊城辨识度很高的地标。",
+          "source": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿山势串五羊、城墙和镇海楼",
+          "text": "先按公园导览找到五羊石像，再往镇海楼与明城墙方向走。石像周边适合观察雕塑姿态，城墙边能读出早期防御设施怎样顺着山体布置。"
+        },
+        {
+          "heading": "短线看一高一低",
+          "text": "不想连爬台阶，可从湖边或平缓园道开始，再只选一个高处点位。镇海楼如遇开放调整，可在外部看轮廓并沿城墙走一段。"
+        }
+      ],
+      "season": "10 月至翌年春季通常更适合走坡道。夏天尽量避开午后高温，遇湿滑台阶可改走主园路。",
+      "food": [
+        {
+          "heading": "流花路的粤式茶点",
+          "text": "逛山前在流花路一带吃虾饺或干蒸烧卖。想要耐饿一点，可加荷叶糯米鸡，分食更轻松。"
+        },
+        {
+          "heading": "下山后喝炖汤",
+          "text": "下山后想先补点汤水，可在越秀老城找炖盅配一小份米饭。比起急着继续走，坐下来喝完一盅再去博物馆更舒适。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "越秀公园 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Yuexiu_Hill"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yuexiu Hill",
+          "file": "Yuexiu Park Main Gate 20260518.jpg",
+          "caption": "越秀公园入口"
+        },
+        {
+          "article": "Yuexiu Hill",
+          "file": "Ancient Buildings in Yuexiu Park 20220403-02.jpg",
+          "caption": "越秀山上的历史建筑与园路"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🎆广州春节不打烊｜16个必逛景点全攻略",
+          "author": "广东中国青年旅行社海珠-就趣玩",
+          "likes": null,
+          "takeaway": "这份春节城市笔记把越秀公园列入自然休闲线，点明主要看五羊石像。偏好建筑还可把附近中山纪念堂串起来，想轻松散步就只走公园一段。",
+          "evidence": "repost",
+          "source": "https://post.m.smzdm.com/p/an50z4l2/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/guangzhou-yuexiu-park-4d8a8ecd267e.webp",
+          "caption": "越秀公园入口",
+          "author": "Cygz",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yuexiu_Park_Main_Gate_20260518.jpg"
+        },
+        {
+          "src": "./media/guangzhou-yuexiu-park-5e2d2ac1dd29.webp",
+          "caption": "越秀山上的历史建筑与园路",
+          "author": "中少",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ancient_Buildings_in_Yuexiu_Park_20220403-02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sacred-heart-cathedral",
+      "name": "石室圣心大教堂",
+      "district": "越秀区",
+      "kind": "heritage",
+      "coords": [
+        113.254833,
+        23.117317
+      ],
+      "summary": "走进一德路街巷，在花岗岩双塔下辨认尖拱、玫瑰窗与立面分层。",
+      "history": [
+        {
+          "heading": "一座城市中心的石构教堂",
+          "text": "十九世纪中叶，天主教广州教区在一德路一带建设主教座堂。法国建筑师参与设计和工程监督，本地工匠则用已有的石作经验解决大型花岗岩构件的施工。因为墙体与立柱采用大量石材，广州人常称它为石室。",
+          "source": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        },
+        {
+          "heading": "从立面读哥特建筑",
+          "text": "两侧尖塔把立面视线拉高，中央玫瑰窗和尖拱窗把中轴与两翼区分开。开放时进入中殿，可把视线从柱列移到上方的拱顶，观察高窗怎样把彩色的光落进石材空间。教堂作为礼拜场所至今仍在使用。",
+          "source": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1861 年",
+          "text": "教堂基础工程开始。",
+          "source": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        },
+        {
+          "date": "1863 年",
+          "text": "举行奠基仪式，安置分别刻有罗马和耶路撒冷名称的基石。",
+          "source": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        },
+        {
+          "date": "1888 年",
+          "text": "花岗岩结构的大教堂竣工。",
+          "source": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在南面看双塔和玫瑰窗",
+          "text": "一德路附近街巷窄，站在允许停留且不挡路的地方退远看正面。再看尖拱门与窗的石材纹理，近看比只拍门面更清楚。"
+        },
+        {
+          "heading": "把进堂视为可选的一段",
+          "text": "到访前核对针对游客的开放时段。若遇礼仪活动，以现场指引为准，保持安静。关门时绕到许可通行的街巷看外部石柱与侧窗。"
+        }
+      ],
+      "season": "全年适合从外侧看建筑。湿雨天可选择路面较干的时段，想看窗光请选择白天并提前核实能否入内。",
+      "food": [
+        {
+          "heading": "一德路附近喝碗粥",
+          "text": "教堂周边的批发街白天繁忙，可找开在街巷的粥粉铺，点皮蛋瘦肉粥或肠粉，把休息留在窄巷之外。"
+        },
+        {
+          "heading": "往海珠广场吃粤式甜品",
+          "text": "参观后往海珠广场或北京路方向走，可找姜撞奶和芝麻糊。想暖胃时选热的，想清爽就点凉的糖水。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "石室圣心大教堂 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Sacred_Heart_Cathedral_(Guangzhou)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Sacred Heart Cathedral (Guangzhou)",
+          "file": "20110718 Sacred Heart Cathedral of Guangzhou.jpg",
+          "caption": "石室圣心大教堂双塔立面"
+        },
+        {
+          "article": "Sacred Heart Cathedral (Guangzhou)",
+          "file": "Aerial View, Sacred Heart Cathedral, Guangzhou 20230722-A.jpg",
+          "caption": "教堂及周边老城街巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "假期二人游｜广州+顺德，吃饱喝足烦恼消除",
+          "author": "旺旺小李包",
+          "likes": 9997,
+          "takeaway": "作者提醒教堂要对准游客可入内的时段，外立面和内部都有看点，内部停留不必预留太久。附近还可另安排一碗云吞面，给步行留个休息段。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69886f4d000000001d011089"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/guangzhou-sacred-heart-cathedral-1691c47cc034.webp",
+          "caption": "石室圣心大教堂双塔立面",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20110718_Sacred_Heart_Cathedral_of_Guangzhou.jpg"
+        },
+        {
+          "src": "./media/guangzhou-sacred-heart-cathedral-9ad2989237d0.webp",
+          "caption": "教堂及周边老城街巷",
+          "author": "Tim Wu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Aerial_View,_Sacred_Heart_Cathedral,_Guangzhou_20230722-A.jpg"
+        }
+      ]
+    },
+    {
+      "id": "guangdong-museum",
+      "name": "广东省博物馆",
+      "district": "天河区",
+      "kind": "museum",
+      "coords": [
+        113.326336,
+        23.11475
+      ],
+      "summary": "从花城广场进入像宝盒的博物馆，在木雕、陶瓷和自然标本之间选主题。",
+      "history": [
+        {
+          "heading": "从文明路到珠江新城",
+          "text": "广东省博物馆创立于 1959 年，旧馆在文明路。随着珠江新城文化设施建设，新馆在花城广场东侧落成，2010 年对外开放。新址与大剧院、图书馆聚在一起，体现了公共文化设施在广州新中轴上的布局。",
+          "source": "https://en.wikipedia.org/wiki/Guangdong_Museum"
+        },
+        {
+          "heading": "把广东拆成历史、艺术、自然三条线",
+          "text": "博物馆的常设方向包括广东历史文化、地方工艺和自然资源。木雕厅适合看繁密的透雕，端砚与陶瓷则能比较不同材料怎样塑造使用方式。自然展陈从另一个角度解释岭南的地形、海岸和生物资源。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1959 年",
+          "text": "文明路的广东省博物馆创立。",
+          "source": "https://en.wikipedia.org/wiki/Guangdong_Museum"
+        },
+        {
+          "date": "2004 年",
+          "text": "珠江新城新馆开始兴建。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2010 年",
+          "text": "广东省博物馆新馆开放，城市文化设施群逐步形成。",
+          "source": "https://en.wikipedia.org/wiki/Guangdong_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用一主一副两主题安排体力",
+          "text": "第一次进馆可把广东历史文化作为主线，再在潮州木雕、陶瓷或自然资源中选一个。看多层展厅前先查馆方当天楼层图及预约。",
+          "source": "https://www.gdmuseum.org.cn/"
+        },
+        {
+          "heading": "离开前把建筑放回广场",
+          "text": "在馆内读中庭和楼层动线，出馆到花城广场退后看深色方形外壳、镂空纹样与南侧江岸方向。天气好还可步行到海心沙。"
+        }
+      ],
+      "season": "全年适合，回南天或炎热午后尤宜。展览换陈、假日预约和闭馆安排以馆方发布为准。",
+      "food": [
+        {
+          "heading": "珠江新城一餐粤菜",
+          "text": "看完展想尽快用餐，可以在花城广场地下步行空间或附近商圈找粤式简餐。点白切鸡、青菜和米饭，适合几人分享。"
+        },
+        {
+          "heading": "喝茶歇半小时",
+          "text": "如果还要继续走广场和江岸，可先喝一壶普洱或单丛，搭半份叉烧包或萝卜糕，给下午留出余量。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "广东省博物馆 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Guangdong_Museum"
+        },
+        {
+          "label": "广东省博物馆 · 维基百科",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E4%B8%9C%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "images": [
+        {
+          "article": "Guangdong Museum",
+          "file": "53334088348 Guangdong Museum (cropped).jpg",
+          "caption": "广东省博物馆方形馆体"
+        },
+        {
+          "article": "Guangdong Museum",
+          "file": "Guangdong Museum - 1F(Look down).jpg",
+          "caption": "广东省博物馆中庭俯看"
+        }
+      ],
+      "notes": [
+        {
+          "title": "✨广东省博物馆「群星点亮的夜空」看展攻略",
+          "author": "Ann睿",
+          "likes": null,
+          "takeaway": "作者写的是 2025 年波斯艺术临展，特别留意虹彩人物纹陶碗和形状独特的釉砖。这个看法也适合逛常设陶瓷厅：挑一只碗，分别看釉色、纹样与器形，有讲解时再听它的制作和使用背景。",
+          "evidence": "repost",
+          "source": "https://post.m.smzdm.com/zz/p/a34dngqk/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/guangzhou-guangdong-museum-bb8f7c8560ca.webp",
+          "caption": "广东省博物馆方形馆体",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:53334088348_Guangdong_Museum_(cropped).jpg"
+        },
+        {
+          "src": "./media/guangzhou-guangdong-museum-cf87e95b2f20.webp",
+          "caption": "广东省博物馆中庭俯看",
+          "author": "XiaoGuoQuQ233",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Guangdong_Museum_-_1F(Look_down).jpg"
+        }
+      ]
+    },
+    {
+      "id": "six-banyans",
+      "name": "六榕寺",
+      "district": "越秀区",
+      "kind": "heritage",
+      "coords": [
+        113.260642,
+        23.128185
+      ],
+      "summary": "在老城街巷间看一座八角花塔，分辨砖塔、层檐和寺院朝向。",
+      "history": [
+        {
+          "heading": "南朝寺院，北宋题名",
+          "text": "六榕寺的历史可以追溯到南朝梁时期，曾名宝庄严寺，后称净慧寺。寺院历经火灾、修建和名称流变。苏轼与「六榕」题名的故事让这个称呼广为流传，今天仍可从寺名追问广州老城宗教空间的来历。",
+          "source": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        },
+        {
+          "heading": "花塔是多次营建留下的",
+          "text": "北宋在原有塔址的历史基础上修建八角形花塔。经历火灾后，后世重建、修葺多次。今天最容易从院落地面读到的是八面出檐和塔身由宽到窄的轮廓，彩色层檐也是花塔俗名的来处。",
+          "source": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "537 年",
+          "text": "南朝梁时期兴建舍利塔，六榕寺早期寺院历史由此展开。",
+          "source": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        },
+        {
+          "date": "1097 年",
+          "text": "北宋八角形花塔建成。",
+          "source": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        },
+        {
+          "date": "1358 年",
+          "text": "花塔重修，铸有佛像的铜柱被安置在塔顶。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%AD%E6%A6%95%E5%AF%BA"
+        },
+        {
+          "date": "1900 年",
+          "text": "花塔再次修缮。",
+          "source": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "转过山门再仰望花塔",
+          "text": "站开一些数塔面和檐角，找出塔身由下往上逐层收分的位置。随后把塔和旁边殿宇的屋顶并看，辨认建筑尺度与用途的差别。"
+        },
+        {
+          "heading": "给寺院和街巷各留一段",
+          "text": "先安静走完开放院落，在题额处看「六榕」字样。离开时走六榕路看寺墙如何贴着老城尺度，想连逛可继续去中山路一带。"
+        }
+      ],
+      "season": "院落不大，清晨或工作日更适合慢看细节。逢宗教活动与节日人流变化大，按现场参观路径走。",
+      "food": [
+        {
+          "heading": "六榕路附近的布拉肠",
+          "text": "想快吃可选一碟肉片肠粉配白粥，尝到米浆的软滑，还能在去下一处之前歇脚。"
+        },
+        {
+          "heading": "中山路上的陈皮甜汤",
+          "text": "在越秀老城找糖水铺，可试有陈皮气味的红豆沙或一碗绿豆沙。搭点小咸食，甜味不容易盖过茶香。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "六榕寺 · 维基百科",
+          "url": "https://en.wikipedia.org/wiki/Temple_of_the_Six_Banyan_Trees"
+        },
+        {
+          "label": "六榕寺 · 维基百科",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%AD%E6%A6%95%E5%AF%BA"
+        }
+      ],
+      "images": [
+        {
+          "article": "Temple of the Six Banyan Trees",
+          "file": "Liurong Temple.jpg",
+          "caption": "六榕寺院落与花塔"
+        },
+        {
+          "article": "Temple of the Six Banyan Trees",
+          "file": "Shanmen, Temple of the Six Banyan Trees, in 2017.jpg",
+          "caption": "六榕寺山门与匾额"
+        }
+      ],
+      "notes": [],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/guangzhou-six-banyans-006a0be78034.webp",
+          "caption": "六榕寺八角花塔与层檐",
+          "author": "Shujianyang",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Temple_of_the_Six_Banyan_Trees_pagoda.jpg"
+        },
+        {
+          "src": "./media/guangzhou-six-banyans-22f13fdd3a20.webp",
+          "caption": "六榕寺山门与匾额",
+          "author": "Huangdan2060",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shanmen,_Temple_of_the_Six_Banyan_Trees,_in_2017.jpg"
+        }
+      ]
+    }
+  ]
+}

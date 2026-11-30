@@ -1,3 +1,5 @@
+import {cities as cityAtlases} from './cities/catalog.js';
+
 const icons = {
   bookmark: '<path d="M6 4h12v16l-6-4-6 4z"/>',
   search: '<circle cx="10.6" cy="10.6" r="6.1"/><path d="m15.1 15.1 4.6 4.6"/>',
@@ -266,6 +268,7 @@ function references(city, placement) {
 
 function showGuide(city) {
   const wikiGuide = city.province.code === '110000';
+  const atlas = cityAtlases.find(entry=>city.slug===entry.id || city.slug.startsWith(`${entry.id}-`));
   const photo = photoFor(city);
   const extras = state.photos[city.slug]?.slice(1) || [];
   const gallery = extras.length ? `<div class="guide-gallery">${extras.map((p) => `<figure>
@@ -295,7 +298,7 @@ function showGuide(city) {
         ${photo ? external(photo.credit, '封面照片', 'hero-image-credit') : ''}
       </header>
       <div class="guide-wrap">
-        ${wikiGuide ? '<a href="./beijing/" class="city-map-entry">' + icon('map') + ' 打开北京景点地图与维基百科名片</a>' : ''}
+        ${wikiGuide ? '<a href="./beijing/" class="city-map-entry">' + icon('map') + ' 打开北京景点地图与维基百科名片</a>' : atlas ? `<a href="./cities/?city=${atlas.id}" class="city-map-entry">${icon('map')} 打开${atlas.name}深度景点地图</a>` : ''}
         <div class="guide-actions">
           <nav class="guide-jumps" aria-label="攻略目录"><button data-jump="guide-season">适合什么时候去</button><button data-jump="guide-spots">必打卡景点</button><button data-jump="guide-tips">食住行</button><button data-jump="guide-sources">来源</button></nav>
           <div class="guide-save">${bookmark(city)}<button class="share-button" id="copy-guide">${icon('link')} 复制链接</button></div>

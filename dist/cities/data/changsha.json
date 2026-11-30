@@ -1,0 +1,998 @@
+{
+  "id": "changsha",
+  "name": "长沙",
+  "english": "Changsha",
+  "theme": "橘洲橙·湘江青",
+  "subtitle": "沿湘江读一座城",
+  "intro": "湘江穿过长沙，西岸的岳麓山藏着林间古亭，山脚的岳麓书院留着讲堂和碑刻。河心的橘子洲把江面分成两道，东岸的老街、城墙和江阁各有一段长沙往事。想把时间往前拨，就到湖南省博物馆看马王堆汉墓出土的帛画和漆器。",
+  "places": [
+    {
+      "id": "orange-isle",
+      "name": "橘子洲",
+      "district": "岳麓区",
+      "kind": "nature",
+      "coords": [
+        112.9548198,
+        28.1701708
+      ],
+      "summary": "湘江在长沙城中绕过这条狭长的沙洲。走到南端的橘子洲头，能隔江辨认岳麓山和城东高楼。",
+      "history": [
+        {
+          "heading": "沙洲怎样进入长沙的诗里",
+          "text": "橘子洲位于湘江长沙段江心，旧称橘洲、水陆洲，南北延伸约五公里，最窄处只有约四十米。唐代杜甫在《岳麓山道林二寺行》中写到橘洲田地肥沃。后来，潇湘八景里的《江天暮雪》也与这里相联系，一片江心沙洲由此留在了诗画中。",
+          "source": "https://en.wikipedia.org/wiki/Orange_Isle"
+        },
+        {
+          "heading": "从商埠到洲头雕塑",
+          "text": "清末长沙开埠后，橘子洲逐渐有了领事馆和外侨活动。青年毛泽东在长沙生活期间，常与蔡和森、向警予等友人到湘江游泳。二〇〇九年，取材于青年毛泽东形象的大型雕塑在洲头落成。如今许多人从雕塑前再走向江尖，回望当年游泳的江面。",
+          "source": "https://en.wikipedia.org/wiki/Orange_Isle"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "公元305年",
+          "text": "旧志将江中泥沙堆积成洲追溯至晋惠帝永兴二年。",
+          "source": "https://en.wikipedia.org/wiki/Changsha#Orange_Island"
+        },
+        {
+          "date": "1925年",
+          "text": "毛泽东写下《沁园春·长沙》，把橘子洲头和北去的湘江写入词中。",
+          "source": "https://zh.wikipedia.org/wiki/橘子洲#历史"
+        },
+        {
+          "date": "2009年",
+          "text": "橘子洲头的毛泽东青年艺术雕塑落成，花岗岩雕塑高三十二米。",
+          "source": "https://en.wikipedia.org/wiki/Young_Mao_Zedong_statue"
+        },
+        {
+          "date": "2014年4月29日",
+          "text": "长沙地铁二号线一期通车，岛上的橘子洲站同时启用。",
+          "source": "https://zh.wikipedia.org/wiki/橘子洲站"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从洲中段往南走",
+          "text": "以橘子洲站为起点，先看导览图确定洲头和回程方向。只想看雕塑和江景，就把步行集中在往南的一段，沿途可轮流从东西两侧看对岸。",
+          "source": "https://en.wikipedia.org/wiki/Orange_Isle#Transportation"
+        },
+        {
+          "heading": "再往前走到问天台",
+          "text": "在雕塑前看正面，到侧边留意发梢与山石相接的轮廓。继续到南端问天台，面向湘江上游，可从同一个位置分辨江流绕过洲头的两侧。",
+          "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403826.html"
+        }
+      ],
+      "season": "十月前后可留意步道旁橘树挂果。夏日沿江开阔处遮阴有限，可把长距离步行放在早晚。冬天洲头迎风，沿水走可加一层挡风外套。",
+      "food": [
+        {
+          "heading": "坡子街的姊妹团子",
+          "text": "逛完洲头可到湘江东岸的坡子街试火宫殿小吃。姊妹团子以糯米作皮，一尖一圆，尖的是肉馅咸团子，圆的是糖馅甜团子，适合两种各尝一口。",
+          "source": "https://hunan.ifeng.com/c/8X5Yg7DoyU9"
+        },
+        {
+          "heading": "猪油拌粉",
+          "text": "在东岸老城的小吃店，可以把一碗猪油拌粉当作简餐。葱香、酱汁和猪油趁热拌开，第一口先尝咸香，再按口味添辣。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202309/t20230911_29481768.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "橘子洲",
+          "url": "https://zh.wikipedia.org/wiki/橘子洲"
+        },
+        {
+          "label": "毛泽东青年艺术雕塑",
+          "url": "https://en.wikipedia.org/wiki/Young_Mao_Zedong_statue"
+        }
+      ],
+      "images": [
+        {
+          "article": "Orange Isle",
+          "file": "长沙橘子洲.jpg",
+          "caption": "横望湘江中的橘子洲，可见狭长的沙洲与对岸城区。"
+        },
+        {
+          "article": "Orange Isle",
+          "file": "Orange Isle 2021122626.jpg",
+          "caption": "橘子洲上的新诗词碑。"
+        }
+      ],
+      "notes": [
+        {
+          "title": "一上午搞定橘子洲+岳麓山旅游💥不绕路攻略",
+          "author": "CS_这就是长沙",
+          "likes": 2155,
+          "takeaway": "作者先在青年雕塑两侧取景，再沿中轴走到望江亭，把亭子和雕塑拍进同一张照片。洲头还有问天台，可以一并走到。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a9915b00000000012036539"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/changsha-orange-isle-938c0e610a8d.webp",
+          "caption": "从湘江岸边望橘子洲与长沙天际线",
+          "author": "JULIANISME",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiang_River_and_Orange_Isle,_Changsha.jpg"
+        },
+        {
+          "src": "./media/changsha-orange-isle-c971a677f932.webp",
+          "caption": "橘子洲上的新诗词碑。",
+          "author": "Huangdan2060",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Orange_Isle_2021122626.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yuelu-mountain",
+      "name": "岳麓山",
+      "district": "岳麓区",
+      "kind": "nature",
+      "coords": [
+        112.930898,
+        28.190982
+      ],
+      "summary": "湘江西岸的城市山林。清风峡里看爱晚亭，沿坡可到麓山寺，天晴再上山脊望江。",
+      "history": [
+        {
+          "heading": "佛寺在山腰，道观在山上",
+          "text": "岳麓山在湘江西岸，主峰海拔约三百米。山腰的麓山寺始建于西晋泰始四年，历经多次毁建，二十世纪八十年代又一次重建。明成化十四年，云麓宫始建于山上。山下另有岳麓书院，在一座山的不同高度，可以看到佛寺、道观和儒家教育留下的建筑。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Mountain"
+        },
+        {
+          "heading": "爱晚亭的名字和匾额",
+          "text": "清乾隆五十七年，岳麓书院山长罗典在清风峡建红叶亭，后来湖广总督毕沅从杜牧《山行》的诗句中取意，改名爱晚亭。亭子在抗战期间遭到破坏，一九五二年重建，毛泽东为它题名。今天看红底匾额和绿色琉璃瓦，可以辨认出诗意与修复历史都留在这一处建筑上。",
+          "source": "https://en.wikipedia.org/wiki/Autumn-Admiring_Pavilion"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "268年",
+          "text": "麓山寺初建于岳麓山山腰，是山中佛教建筑的重要源头。",
+          "source": "https://en.wikipedia.org/wiki/Lushan_Temple"
+        },
+        {
+          "date": "1478年",
+          "text": "明成化年间，吉简王朱见浚在岳麓山云麓峰建云麓宫。",
+          "source": "https://zh.wikipedia.org/wiki/云麓宫"
+        },
+        {
+          "date": "1792年",
+          "text": "岳麓书院山长罗典在清风峡建亭，起初名为红叶亭。",
+          "source": "https://en.wikipedia.org/wiki/Autumn-Admiring_Pavilion"
+        },
+        {
+          "date": "1975年",
+          "text": "岳麓山辟为公园，山林、古迹和纪念设施逐渐纳入城市公共游览空间。",
+          "source": "https://zh.wikipedia.org/wiki/岳麓山#沿革"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走清风峡，再决定爬多高",
+          "text": "从登高路南门一带往爱晚亭走，隔溪看亭子在谷地里的位置，再走近看重檐、红柱和匾额。带长辈或想少爬坡，可在清风峡折返。",
+          "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403750.html"
+        },
+        {
+          "heading": "由麓山寺上山脊",
+          "text": "想爬山就沿指示上行至麓山寺，看山门和院里的古树，再择路往云麓宫。晴天经过观景处时，向东找湘江和江中的橘子洲。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Mountain#Scenic_Spots_on_Yuelu_Mountain"
+        }
+      ],
+      "season": "想专程赏枫，可关注深秋到初冬的清风峡叶色，每年转红时间会随天气变化。雨后峡谷与石阶湿滑，可把步行集中在坡缓的一段。",
+      "food": [
+        {
+          "heading": "麓山南路的糖油粑粑",
+          "text": "从湖南大学一侧下山，可到山脚麓山南路找糖油粑粑。糯米粉团下锅裹糖，趁热吃能尝到外层的焦甜和内里的软糯。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202309/t20230911_29481768.html"
+        },
+        {
+          "heading": "登高路一带的长沙米粉",
+          "text": "想坐下来吃一碗正餐，可在南门外找粉店。试试扁粉配肉丝码，长沙人把浇在粉上的肉丝等配料叫作码子，辣椒可按口味加。",
+          "source": "https://www.hunan.gov.cn/topic/ccjhl/djz/202107/t20210713_19909838.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "岳麓山",
+          "url": "https://en.wikipedia.org/wiki/Yuelu_Mountain"
+        },
+        {
+          "label": "爱晚亭",
+          "url": "https://zh.wikipedia.org/wiki/爱晚亭"
+        },
+        {
+          "label": "麓山寺",
+          "url": "https://en.wikipedia.org/wiki/Lushan_Temple"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yuelu Mountain",
+          "file": "Mount Yuelu top1.jpg",
+          "caption": "从岳麓山山顶望出去的长沙城。"
+        },
+        {
+          "article": "Autumn-Admiring Pavilion",
+          "file": "Autumn-Admiring Pavilion in Changsha 20230904.jpg",
+          "caption": "清风峡爱晚亭的红柱、重檐和绿瓦。"
+        }
+      ],
+      "notes": [
+        {
+          "title": "岳麓山⛰️免爬山打卡路线！！！建议收藏……",
+          "author": "特立独行的猪",
+          "likes": 3980,
+          "takeaway": "想少爬坡，作者以地铁湖南大学站为起点，从南门进出，把山下的美食街和低处景点留在同一侧。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a70ba3b000000002202f769"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/changsha-yuelu-mountain-f7145c418c7e.webp",
+          "caption": "从岳麓山山顶望出去的长沙城。",
+          "author": "FreeePedia",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mount_Yuelu_top1.jpg"
+        },
+        {
+          "src": "./media/changsha-yuelu-mountain-bb9ae460e4a9.webp",
+          "caption": "清风峡爱晚亭的红柱、重檐和绿瓦。",
+          "author": "Huangdan2060",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Autumn-Admiring_Pavilion_in_Changsha_20230904.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yuelu-academy",
+      "name": "岳麓书院",
+      "district": "岳麓区",
+      "kind": "heritage",
+      "coords": [
+        112.935412,
+        28.18394
+      ],
+      "summary": "岳麓山东麓的书院，从大门楹联、讲堂到御书楼，沿着一条中轴就能读出讲学与藏书的分工。",
+      "history": [
+        {
+          "heading": "山脚下的讲学之所",
+          "text": "北宋开宝九年，岳麓书院正式创立，办学地点在湘江西岸的岳麓山东麓。到南宋，张栻主持讲学，朱熹也曾来此论学。山脚下的这些院落由此成为研习儒家经典、交流学术见解的场所，岳麓书院的声名也随讲学传开。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        },
+        {
+          "heading": "经世之学与近代学堂",
+          "text": "十九世纪初，书院士人的研究已从修身与经学延及水利、财政和政务，校友魏源后来编纂《海国图志》，把域外地理纳入经世之学。清末书院改制为湖南高等学堂，此后又经历多次办学调整，至一九二六年定名湖南大学。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "976年",
+          "text": "北宋开宝九年，岳麓书院在岳麓山东麓创立。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        },
+        {
+          "date": "1167年",
+          "text": "朱熹到访，与主持讲学的张栻会讲，后世称为“朱张会讲”。",
+          "source": "https://zh.wikipedia.org/wiki/岳麓书院"
+        },
+        {
+          "date": "1903年",
+          "text": "清末改制，办学机构转为湖南高等学堂。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        },
+        {
+          "date": "1926年",
+          "text": "历经师范、工专等办学阶段，正式定名湖南大学。",
+          "source": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从赫曦台沿中轴走进讲堂",
+          "text": "先在赫曦台看面向书院的台口，再回身读大门两侧“惟楚有材，于斯为盛”。穿过二门到讲堂，先抬头找“实事求是”匾，再看厅内张栻《岳麓书院记》，把门联、匾额与办学宗旨对照着读。",
+          "source": "https://ltxc.hnu.edu.cn/info/1008/2928.htm"
+        },
+        {
+          "heading": "在御书楼和文庙看两种空间",
+          "text": "从讲堂继续往中轴深处走，御书楼的层高和院落里的低廊形成对比。留出时间再绕到讲堂旁的文庙，看大成殿与讲堂各占哪条轴线，体会祭祀、讲学、藏书怎样各有其所。",
+          "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403698.html"
+        }
+      ],
+      "season": "春雨时廊檐下看碑刻较从容，石阶湿时放慢脚步。盛夏从校园穿过来，留一点体力给进出院落的台阶。",
+      "food": [
+        {
+          "heading": "兰花干子",
+          "text": "出书院回到岳麓大学城，找小吃时可以留意长沙的兰花干子。豆干表面切出交错的刀纹，炸过再卤，掰开时能尝到刀口里吸住的卤汁。",
+          "source": "https://www.icswb.com/h/103042/20190725/602141_m.html"
+        },
+        {
+          "heading": "辣椒炒肉",
+          "text": "想坐下来吃正餐，可在岳麓大学城一带找家常湘菜馆。青椒和薄猪肉炒到带锅气，肉汁拌饭很搭，点菜时可以先问辣度。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202309/t20230911_29481768.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "岳麓书院",
+          "url": "https://en.wikipedia.org/wiki/Yuelu_Academy"
+        },
+        {
+          "label": "岳麓书院沿革",
+          "url": "https://zh.wikipedia.org/wiki/岳麓书院"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yuelu Academy",
+          "file": "Entrance of Yuelu Academy 20131120.jpg",
+          "caption": "岳麓书院大门与“惟楚有材，于斯为盛”楹联"
+        },
+        {
+          "article": "Yuelu Academy",
+          "file": "Lecture Hall of Yuelu Academy 20251018.jpg",
+          "caption": "岳麓书院讲堂檐下悬“实事求是”匾"
+        }
+      ],
+      "notes": [
+        {
+          "title": "一上午搞定橘子洲+岳麓山旅游💥不绕路攻略",
+          "author": "CS_这就是长沙",
+          "likes": 2155,
+          "takeaway": "作者从湖南大学红楼走到岳麓书院。想把书院和爱晚亭接在一起，可留意靠清风峡一侧的西门和周边指示。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a9915b00000000012036539"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/changsha-yuelu-academy-845638bbe4bc.webp",
+          "caption": "岳麓书院大门与“惟楚有材，于斯为盛”楹联",
+          "author": "颐园新居",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Entrance_of_Yuelu_Academy_20131120.jpg"
+        },
+        {
+          "src": "./media/changsha-yuelu-academy-0cf005357e6a.webp",
+          "caption": "岳麓书院讲堂檐下悬“实事求是”匾",
+          "author": "颐园居",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lecture_Hall_of_Yuelu_Academy_20251018.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hunan-museum",
+      "name": "湖南省博物馆",
+      "district": "开福区",
+      "kind": "museum",
+      "coords": [
+        112.988196,
+        28.215329
+      ],
+      "summary": "原名湖南博物院，位于东风路烈士公园旁。马王堆的帛画与漆器、三湘通史陈列，分别带你看一个西汉家庭和更辽阔的湖南。",
+      "history": [
+        {
+          "heading": "从东风路旧馆到扩建",
+          "text": "一九五一年始建的湖南省级博物馆，于一九五六年七月向公众开放，馆址在开福区东风路，毗邻烈士公园。二〇一二年，馆方为改扩建暂停开放。现馆舍由中央美术学院在建筑师矶崎新的协助下设计，于二〇一七年重新迎接观众。",
+          "source": "https://en.wikipedia.org/wiki/Hunan_Museum"
+        },
+        {
+          "heading": "三座汉墓留下的物证",
+          "text": "一九七二至一九七四年发掘的马王堆汉墓，安葬了长沙国丞相利苍、夫人辛追，以及一位推测为其家人的男性。多数出土物入藏湖南省博物馆。一号墓有绘漆套棺和覆盖其上的帛画，三号墓则有涉及医学、天文等内容的帛书。",
+          "source": "https://en.wikipedia.org/wiki/Mawangdui"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1951年",
+          "text": "湖南省级博物馆始建。",
+          "source": "https://en.wikipedia.org/wiki/Hunan_Museum"
+        },
+        {
+          "date": "1956年7月",
+          "text": "博物馆对公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Hunan_Museum"
+        },
+        {
+          "date": "1972—1974年",
+          "text": "长沙马王堆三座西汉墓陆续发掘，多数出土文物后来由馆方收藏和陈列。",
+          "source": "https://en.wikipedia.org/wiki/Mawangdui"
+        },
+        {
+          "date": "2017年11月29日",
+          "text": "改扩建后的博物馆重新向公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Hunan_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按新馆名查找展厅与预约",
+          "text": "在官方渠道搜“湖南省博物馆”，地址认东风路50号。旧版攻略常写“湖南博物院”，馆方于2025年更回现名。出发前核对馆方当天的展厅公告和预约安排。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/gzdt/202510/t20251013_33823787.html"
+        },
+        {
+          "heading": "沿墓葬线索看马王堆",
+          "text": "先在“长沙马王堆汉墓陈列”看发掘示意，认清一号墓和三号墓，再沿展柜从漆器走到简帛。遇到一号墓T形帛画的展示时，可顺着画面的上下分区辨认天上、人间与地下。",
+          "source": "https://wwj.hunan.gov.cn/wwj/c100310/c100311/202505/t20250527_33683535.html"
+        },
+        {
+          "heading": "把视线从长沙国转向三湘",
+          "text": "看完汉墓再转到“湖南人——三湘历史文化陈列”。选几件史前陶器和商周青铜器，对照展签上的出土地名，看看馆藏怎样从长沙一个墓地延展到湖南各地。",
+          "source": "https://wwj.hunan.gov.cn/wwj/c100310/c100313/202605/t20260518_33979286.html"
+        }
+      ],
+      "season": "暑天或淋雨时适合把主要时间留给馆内，烈士公园可当作天气转好时的散步去处。节假日把选展和预约放在订行程前。",
+      "food": [
+        {
+          "heading": "一碗肉丝扁粉",
+          "text": "出馆可往八一路一带的湖南米粉街找粉店。想尝长沙家常吃法，可以点扁粉配肉丝码，调味留在上桌后按口味加。这里的“码”指浇在粉上的配菜。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202309/t20230911_29481768.html"
+        },
+        {
+          "heading": "发丝牛百叶",
+          "text": "想吃开福区代表湘菜，可在馆外湘菜馆留意这道菜。牛百叶切得细长，吃的是薄丝下锅快炒后的爽脆，和辣椒的鲜辣很配，适合几个人分着尝。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/202309/t20230911_29481768.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "湖南省博物馆",
+          "url": "https://en.wikipedia.org/wiki/Hunan_Museum"
+        },
+        {
+          "label": "马王堆汉墓",
+          "url": "https://en.wikipedia.org/wiki/Mawangdui"
+        }
+      ],
+      "images": [
+        {
+          "article": "Hunan Museum",
+          "file": "New building of Hunan Museum 20230403a.jpg",
+          "caption": "东风路湖南省博物馆新馆外观"
+        },
+        {
+          "article": "Mawangdui",
+          "file": "Mawangdui painted silk funeral banner.jpg",
+          "caption": "马王堆一号汉墓出土的T形帛画"
+        }
+      ],
+      "notes": [
+        {
+          "title": "长沙旅游全攻略🔥地铁各线景点速查",
+          "author": "歪歪宝喜欢静静",
+          "likes": 519,
+          "takeaway": "作者按地铁线整理景点，把东风路的省博归到六号线，将马王堆汉墓遗址另列在五号线。看出土文物和去遗址，导航要搜不同地点。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/692aae2e000000001d03827b"
+        },
+        {
+          "title": "我很少用「震撼」来形容展览！不愧是湖南省博！",
+          "author": "长腿表哥",
+          "likes": null,
+          "takeaway": "转载照片记录了馆里曾办过的佛像特展。作者把巨型造像、观众和案上的小灯拍进同一画面，看得出挑高展厅的尺度。想看特展，可另查馆方当期展讯。",
+          "evidence": "repost",
+          "source": "https://www.yuanjinglvxing.com/cn/sys-nd/117.html"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/changsha-hunan-museum-cda13c2c3510.webp",
+          "caption": "东风路湖南省博物馆新馆外观",
+          "author": "Huangdan2060",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:New_building_of_Hunan_Museum_20230403a.jpg"
+        },
+        {
+          "src": "./media/changsha-hunan-museum-1bb082fc0664.webp",
+          "caption": "马王堆一号汉墓出土的T形帛画",
+          "author": "anonymous",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mawangdui_painted_silk_funeral_banner.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianxin-pavilion",
+      "name": "天心阁",
+      "district": "天心区",
+      "kind": "heritage",
+      "coords": [
+        112.975807,
+        28.187126
+      ],
+      "summary": "长沙老城里少见的古城墙遗存。先从墙脚看地势，再抬头分辨游廊连起的主阁与两座附阁。",
+      "history": [
+        {
+          "heading": "南城墙上的高阁",
+          "text": "天心阁建在长沙城南的古城墙高处，乾隆十一年杨锡被主持重修，城南书院也曾迁到阁下的城墙一带。到咸丰二年太平军围攻长沙时，这一带又是南城防守的要地。如今从墙脚仰望阁楼，还能看出城台借地势往上抬高的用意。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        },
+        {
+          "heading": "火后的城墙与重建的楼阁",
+          "text": "一九三八年文夕大火中，墙上的楼阁被焚毁，阁下城墙仍保存下来。长沙在二十世纪八十年代组织重建，一九八四年完工。现存楼阁以三层主阁为中心，南北各有两层附阁，游廊把三座阁连起来，顺着城墙展开起伏的屋顶。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1746年",
+          "text": "清乾隆十一年，杨锡被在旧址重修天心阁。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        },
+        {
+          "date": "1852年",
+          "text": "太平军围攻长沙，天心阁所在的南城高处成为守城要地。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        },
+        {
+          "date": "1938年",
+          "text": "长沙文夕大火烧毁天心阁楼阁，阁下古城墙得以留存。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        },
+        {
+          "date": "1984年",
+          "text": "重建工程完工，现天心阁落成。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从墙脚仰看城台",
+          "text": "沿天心公园里靠城墙的步道先从下方看墙身，比较砖墙上缘和红柱楼阁的高度。走近可观察排砖与转角，再退开看主阁与两座附阁怎样用游廊接在一起。",
+          "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/201909/t20190910_5475088.html"
+        },
+        {
+          "heading": "绕到崇烈门看近代纪念建筑",
+          "text": "看过阁楼，再找崇烈门与附近的崇烈亭。花岗岩门柱上刻有楹联，亭子是多边形木构，两处和城墙并置，能把古城防御遗迹和抗战纪念空间放在一起看。",
+          "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion#Architecture"
+        }
+      ],
+      "season": "看砖缝和屋檐层次可以选有日光的午后。骤雨后城墙旁的斜道和石阶容易湿滑，想少爬坡也可留在墙脚观察。",
+      "food": [
+        {
+          "heading": "南门口的葱油粑粑",
+          "text": "出了公园可往南门口找咸口的葱油粑粑。粳米浆里拌葱花，在中间带孔的模具里炸成圈，刚起锅时边缘更脆，和甜味的糖油粑粑是两种做法。",
+          "source": "https://searchs.hunan.gov.cn/hnszf/jxxx/hxwh/cwd/201711/t20171111_4685384.html"
+        },
+        {
+          "heading": "甜酒冲蛋",
+          "text": "从天心阁下到南门口，想吃热甜口可以找一碗甜酒冲蛋。糯米酒酿冲进打散的鸡蛋，浮起细细的蛋花，甜味里有淡淡米香和酒香。",
+          "source": "https://www.hunan.gov.cn/hnszf/jxxx/hxwh/cwd/201711/t20171111_4685408.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天心阁",
+          "url": "https://en.wikipedia.org/wiki/Tianxin_Pavilion"
+        },
+        {
+          "label": "长沙古城墙",
+          "url": "https://zh.wikipedia.org/wiki/长沙城墙"
+        }
+      ],
+      "images": [
+        {
+          "article": "Tianxin Pavilion",
+          "file": "Changsha Tianxin Pavilion.jpg",
+          "caption": "天心阁三座阁楼和相连的游廊"
+        },
+        {
+          "article": "Tianxin Pavilion",
+          "file": "Changsha City Wall Remnant, Tianxin Park (10114675805).jpg",
+          "caption": "天心公园内留存的长沙古城墙"
+        }
+      ],
+      "notes": [],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/changsha-tianxin-pavilion-8e08b1126726.webp",
+          "caption": "天心公园内留存的长沙古城墙",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Changsha_City_Wall_Remnant,_Tianxin_Park_(10114675805).jpg"
+        },
+        {
+          "src": "./media/changsha-tianxin-pavilion-cf634e04f1c4.webp",
+          "caption": "天心阁 · Tianxin Pavilion in 1912",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tianxin_Pavilion_in_1912.jpg"
+        }
+      ]
+    },
+    {
+      "id": "taiping-old-street",
+      "name": "太平老街",
+      "district": "天心区",
+      "kind": "district",
+      "coords": [
+        112.96643,
+        28.197
+      ],
+      "summary": "五一大道与解放西路之间的麻石老街。沿主街看店铺，拐进金线街和孚嘉巷，再到南端找贾谊故居。",
+      "history": [
+        {
+          "heading": "贾谊来到长沙",
+          "text": "西汉文帝时，贾谊在朝廷提出改革意见，受到一些资深大臣排挤，被派到长沙国担任年轻诸侯王的太傅。南下途中，他借凭吊屈原寄托失意，在长沙又写下了《鵩鸟赋》。几年后，汉文帝把他召回长安，任命他为皇子刘揖的太傅。后人纪念贾谊的故居就在太平老街南端。",
+          "source": "https://en.wikipedia.org/wiki/Jia_Yi"
+        },
+        {
+          "heading": "故宅几经修建",
+          "text": "太平街上的贾谊故居曾兼具纪念祠堂的功能。明万历八年，当地官员重修此处，改称屈贾二先生祠，将屈原与贾谊合祀。文夕大火烧毁了故居大部分建筑，太傅殿得以幸存。长沙市后来启动重修，故居于一九九九年开放，院内有贾太傅祠、寻秋草堂和太傅井等遗存与纪念建筑。",
+          "source": "https://en.wikipedia.org/wiki/Former_Residence_of_Jia_Yi"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "西汉文帝时",
+          "text": "贾谊出任长沙王太傅，在后来太平街南端的故居一带居住。",
+          "source": "https://en.wikipedia.org/wiki/Former_Residence_of_Jia_Yi"
+        },
+        {
+          "date": "1580年",
+          "text": "贾谊故居重修，改称屈贾二先生祠。",
+          "source": "https://en.wikipedia.org/wiki/Former_Residence_of_Jia_Yi"
+        },
+        {
+          "date": "清代",
+          "text": "当地在大西门与小西门之间增辟太平门，方便居民通行和货物进出，太平街由此得名。",
+          "source": "https://zh.wikipedia.org/wiki/太平街历史文化街区"
+        },
+        {
+          "date": "1938年",
+          "text": "文夕大火烧毁贾谊故居大部分建筑，太傅殿幸存。",
+          "source": "https://en.wikipedia.org/wiki/Former_Residence_of_Jia_Yi"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从解放西路看南端",
+          "text": "从解放西路拐进主街，先认太平街28号的贾谊故居门面。若能入内，可先找院北的长怀井，再看太傅殿，留意建筑题额如何称呼贾谊。",
+          "source": "https://www.hunan.gov.cn/hnszf/c101474/202108/t20210827_20403812.html"
+        },
+        {
+          "heading": "沿横巷辨认街区格局",
+          "text": "沿主街往五一大道走，拐进金线街看麻石路，再从孚嘉巷口回望主街。沿途可留意乾益升粮栈、利生盐号等旧址的标牌，过去买卖粮盐的店铺就开在这片鱼骨状街巷里。",
+          "source": "https://zh.wikipedia.org/wiki/太平街历史文化街区"
+        }
+      ],
+      "season": "想看门楣和麻石路的纹理，白天进巷更清楚。夏日晚间逛吃可沿主街行走，遇到人流密集时，在巷口停顿或拍照前先让出通道。",
+      "food": [
+        {
+          "heading": "长沙臭豆腐",
+          "text": "太平街一带可把它当一份咸口小吃。豆腐经卤水浸制后油炸，深色外壳酥，内里软嫩。点单时可先问辣汁能否少放。",
+          "source": "https://sdaj.hunan.gov.cn/sdaj/ggfw/hnts/msmr/202105/t20210510_16528119.html"
+        },
+        {
+          "heading": "糖油粑粑",
+          "text": "想尝甜口，可在老街找现做的糖油粑粑。糯米粉团裹上糖油，外层泛亮，内里软糯。刚出锅黏烫，放一会儿再吃。",
+          "source": "https://hunan.gov.cn/topic/ccjhl/djz/202107/t20210713_19909838.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "太平街历史文化街区",
+          "url": "https://zh.wikipedia.org/wiki/太平街历史文化街区"
+        },
+        {
+          "label": "贾谊故居",
+          "url": "https://en.wikipedia.org/wiki/Former_Residence_of_Jia_Yi"
+        },
+        {
+          "label": "贾谊",
+          "url": "https://en.wikipedia.org/wiki/Jia_Yi"
+        }
+      ],
+      "images": [
+        {
+          "article": "太平街历史文化街区",
+          "file": "太平街 牌楼.jpg",
+          "caption": "太平街入口牌楼"
+        },
+        {
+          "article": "太平街历史文化街区",
+          "file": "Taiping Street at night, Changsha.jpg",
+          "caption": "入夜后的太平街"
+        }
+      ],
+      "notes": [
+        {
+          "title": "长沙土著整理！！长沙老字号一次性全收录！！",
+          "author": "星星气泡水✨",
+          "likes": 2379,
+          "takeaway": "作者把王嗲刮凉粉和老担馄饨列在太平街街巷的小吃清单里。想吃些街边小份，可以从一凉一热两样挑。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6964d07e0000000022023822"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/changsha-taiping-old-street-795c3c61d837.webp",
+          "caption": "太平街入口牌楼",
+          "author": "維基小霸王",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%B9%B3%E8%A1%97_%E7%89%8C%E6%A5%BC.jpg"
+        },
+        {
+          "src": "./media/changsha-taiping-old-street-c4576757b4c5.webp",
+          "caption": "入夜后的太平街",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Taiping_Street_at_night,_Changsha.jpg"
+        }
+      ]
+    },
+    {
+      "id": "du-fu-river-pavilion",
+      "name": "杜甫江阁",
+      "district": "天心区",
+      "kind": "landmark",
+      "coords": [
+        112.96306,
+        28.18846
+      ],
+      "summary": "湘江东岸的仿唐纪念楼阁。白天在轩窗与飞檐之间看建筑细节，暮色渐深时可退到岸边，把江面和楼阁一起收入视线。",
+      "history": [
+        {
+          "heading": "杜甫的潭州岁月",
+          "text": "唐大历年间，杜甫辗转来到潭州，本想投奔任刺史的好友韦之晋，抵达时友人已去世。他起初寄居舟中，后来在湘江边租下一处住所，因屋宇临江，将它叫作江阁。晚年这段水上往来与岸边寓居的生活，是长沙修建杜甫江阁所纪念的往事。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        },
+        {
+          "heading": "当代楼阁的仿唐形制",
+          "text": "清代康熙年间已有人建议建阁纪念杜甫，直到二〇〇二年，长沙市才正式决定在湘江岸边兴建，二〇〇四年动工。主阁立于高台之上，四层飞檐逐层收进，是二十一世纪建成的仿唐楼阁。楼内设有杜甫纪念厅，以雕像、壁画和书法展示诗人的生平及后世纪念。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐大历年间",
+          "text": "杜甫寓居潭州，在湘江边租住的房屋被他称为江阁。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        },
+        {
+          "date": "清康熙年间",
+          "text": "当地已有以建阁纪念杜甫的倡议。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        },
+        {
+          "date": "2002年",
+          "text": "长沙市决定在湘江风光带兴建纪念楼阁。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        },
+        {
+          "date": "2004–2005年",
+          "text": "纪念楼阁动工并于次年建成，主阁采用仿唐高台楼阁形制。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从西湖桥一带看四层飞檐",
+          "text": "先到西湖路与湘江中路交会一带的滨江步道，退开取全景，再靠近看朱柱、格栅窗和云纹石栏。转身朝西，在江面上辨认近处的橘子洲和远处的岳麓山。",
+          "source": "https://zh.wikipedia.org/wiki/杜甫江阁"
+        },
+        {
+          "heading": "进阁先看杜甫纪念厅",
+          "text": "如当日可入阁，先找杜甫纪念厅，从中央塑像看到介绍生平的墙面。时间有限就看完纪念厅，出楼到江边换一个角度看高台与水岸。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        }
+      ],
+      "season": "日落前便于辨认飞檐层次和隔江山形。冬季滨江风大，可多带一层衣物。雨天看江景可选远离水边的上层步道。",
+      "food": [
+        {
+          "heading": "长沙口味虾",
+          "text": "想在江阁外吃顿正餐，可沿西湖路进城一侧找湘菜馆。长沙的口味虾以小龙虾和浓重香辣的汤料为特点，常用紫苏添香，适合几人分一盘。",
+          "source": "https://www.hunan.gov.cn/hnszf/jxxx/hxwh/cwd/201711/t20171111_4685446.html"
+        },
+        {
+          "heading": "紫苏桃子姜",
+          "text": "逛完江边想吃酸甜口，可以在城区小吃店留意这款凉食。脆桃与嫩姜一起调味，紫苏香气突出，桃季更容易遇到用鲜果做的版本。",
+          "source": "https://www.anan.gov.cn/anan/mrkpnew/202401/c2d0c59447e349d8bc9a7a6db21d41b1.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "杜甫江阁",
+          "url": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+        },
+        {
+          "label": "杜甫",
+          "url": "https://en.wikipedia.org/wiki/Du_Fu"
+        }
+      ],
+      "images": [
+        {
+          "article": "Du Fu River Pavilion",
+          "file": "Du Fu River Pavilion, Changsha 20230822.jpg",
+          "caption": "岸上所见的杜甫江阁主楼"
+        },
+        {
+          "article": "Du Fu River Pavilion",
+          "file": "Xiangjiang River and Du Fu Pavilion, Changsha, China.jpg",
+          "caption": "杜甫江阁与湘江东岸"
+        }
+      ],
+      "notes": [
+        {
+          "title": "长沙超全旅游攻略！第一次来长沙的赶快🐴",
+          "author": "我我我",
+          "likes": 186,
+          "takeaway": "作者把老城的南门口和杜甫江阁接在一起。想先吃点东西，可从南门口的街巷往湘江中路方向走，到江边再看楼阁。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68f215560000000003036bf2"
+        },
+        {
+          "title": "Changsha⊃♡长沙之旅✨杜甫江阁游记",
+          "author": "鹏城三娃奶爸",
+          "likes": null,
+          "takeaway": "转载照片从阁下仰拍，暖色灯光照亮匾额、斗拱和层层飞檐。想看清屋檐前后错落的层次，可在阁下侧面抬头看。",
+          "evidence": "repost",
+          "source": "https://www.yuanjinglvxing.com/sys-nd/282.html"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/changsha-du-fu-river-pavilion-bbf452dd342a.webp",
+          "caption": "岸上所见的杜甫江阁主楼",
+          "author": "JULIANISME",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Du_Fu_River_Pavilion,_Changsha_20230822.jpg"
+        },
+        {
+          "src": "./media/changsha-du-fu-river-pavilion-102e5daa8874.webp",
+          "caption": "杜甫江阁与湘江东岸",
+          "author": "凌晨疯子",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiangjiang_River_and_Du_Fu_Pavilion,_Changsha,_China.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kaifu-temple",
+      "name": "开福寺",
+      "district": "开福区",
+      "kind": "heritage",
+      "coords": [
+        112.97274,
+        28.22806
+      ],
+      "summary": "长沙城北源于五代马楚园林的佛寺。从山门走到大雄宝殿，再看钟鼓楼和碧浪湖，能读出寺院的布局。",
+      "history": [
+        {
+          "heading": "会春园里建寺",
+          "text": "五代十国时期，马殷在湖南建立楚国。九二七年，其子马希范将会春园的一部分施予保宁禅师，保宁由此创建开福寺。北宋时有擅长医术的僧人洪蕴在此修行，寺院后来形成十六景。南宋理学家张栻后来也曾撰文记述开福寺，给寺院的沿革留下了文字线索。",
+          "source": "https://en.wikipedia.org/wiki/Kaifu_Temple"
+        },
+        {
+          "heading": "几经重修的禅寺",
+          "text": "开福寺经历过元代兵毁、明初重建，清代又数次修葺。清光绪年间，寄禅、笠云与王闿运等人在此结社吟咏，使寺院也成了长沙文人的聚会处。一九八三年，开福寺列入汉族地区佛教全国重点寺院名单。上世纪九十年代，寺院陆续修建钟鼓楼并重修大殿。",
+          "source": "https://en.wikipedia.org/wiki/Kaifu_Temple"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "927年",
+          "text": "保宁禅师在获赠的会春园园地上建立开福寺。",
+          "source": "https://en.wikipedia.org/wiki/Kaifu_Temple"
+        },
+        {
+          "date": "明洪武年间",
+          "text": "寺院在元代兵毁后，由僧人彻堂主持重建。",
+          "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+        },
+        {
+          "date": "1886年",
+          "text": "寄禅、笠云与王闿运等僧俗人士在寺中组织碧湖诗社。",
+          "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+        },
+        {
+          "date": "1983年",
+          "text": "开福寺列入汉族地区佛教全国重点寺院名单。",
+          "source": "https://en.wikipedia.org/wiki/Kaifu_Temple"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从山门沿中轴看殿宇",
+          "text": "先在山门外认横匾上的“古开福寺”，看门前的石狮与石象。入内循中轴经过三圣殿，到大雄宝殿，再回望前后几重院落的对称关系。",
+          "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+        },
+        {
+          "heading": "看钟鼓楼，再往湖边走",
+          "text": "离开中轴后留意两侧钟鼓楼的相对位置，再找碧浪湖和回步桥。遇到礼佛或诵经，可沿院侧慢走，给殿门和中央通道留出空间。",
+          "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+        }
+      ],
+      "season": "春秋适合在院落间慢走，雨后石阶与桥面易滑。春节或香客较多的时段，在殿前停留宜选两侧。",
+      "food": [
+        {
+          "heading": "开福寺素面",
+          "text": "开福寺的清汤素面适合想吃清淡的人。若当天寺内有供应，可以先尝清汤，再依口味配酸菜，与长沙街头常见的肉丝米粉是两种吃法。",
+          "source": "https://www.younichuang.com/phone/spots/show_298.html"
+        },
+        {
+          "heading": "豆豉蒸排骨",
+          "text": "出寺想吃正餐，可在开福区的湘菜馆找浏阳蒸菜。豆豉和姜随排骨入蒸碗，肉汁留在碗底拌饭，适合和一碟清炒时蔬搭配。",
+          "source": "https://www.hunantoday.cn/news/xhn/202406/20068012.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "开福寺",
+          "url": "https://en.wikipedia.org/wiki/Kaifu_Temple"
+        },
+        {
+          "label": "开福寺的建筑与沿革",
+          "url": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Kaifu Temple",
+          "file": "KaiFuSi.JPG",
+          "caption": "挂有古开福寺横匾的山门"
+        },
+        {
+          "article": "Kaifu Temple",
+          "file": "Kai Fu Temple 1.jpg",
+          "caption": "开福寺鼓楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "真的很旺！开福寺2025最全攻略来啦！",
+          "author": "CC小包",
+          "likes": null,
+          "takeaway": "转载组图里，老树的枝叶遮住黄墙飞檐的一角，树下挂着红灯笼。想把屋檐和门前石狮一起拍进去，可以从门前退几步取景。",
+          "evidence": "repost",
+          "source": "https://www.yuanjinglvxing.com/sys-nd/282.html"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/changsha-kaifu-temple-1541a5bb143c.webp",
+          "caption": "挂有古开福寺横匾的山门",
+          "author": "The original uploader was FatCatHu at Chinese Wikipedia.",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:KaiFuSi.JPG"
+        },
+        {
+          "src": "./media/changsha-kaifu-temple-22eef78fd4b4.webp",
+          "caption": "开福寺鼓楼",
+          "author": "Huangdan2060",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Kai_Fu_Temple_1.jpg"
+        }
+      ]
+    }
+  ]
+}

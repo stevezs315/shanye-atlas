@@ -6,6 +6,7 @@
 
 - [全国旅行地图](https://stevezs315.github.io/shanye-atlas/)
 - [北京深度地图](https://stevezs315.github.io/shanye-atlas/beijing/)
+- [十城旅行地图入口](https://stevezs315.github.io/shanye-atlas/beijing/#city-atlases)
 
 站点采用静态发布。GitHub 仓库的 **Settings → Pages → Source** 选择 **GitHub Actions** 后，推送到 `main` 会发布 `dist/`，并为北京地图导出文件生成对应站点地址。
 
@@ -44,3 +45,11 @@
 北京地图默认使用倾斜的 3D 视角，可在工具栏切回 2D。触控板在地图上双指横滑可连续旋转 360°，双指捏合以指针为中心缩放。按住 Shift 拖动可控制方向和 3D 倾角。手机可双指转动或捏合，点击指南针可回到正北。普通竖向滑动仍可滚动页面。
 
 3D 建筑轮廓与底图沿用 OpenStreetMap 数据来源，选取主要景点附近的建筑做高度示意。可通过 `scripts/build-beijing-buildings.mjs` 从准备好的 OpenMapTiles z14 切片更新建筑数据。
+
+## 城市旅行地图
+
+由北京页的「城市旅行地图」进入南京、成都、西安、重庆、洛阳、武汉、广州、长沙、上海和杭州。每城可分享独立链接，景点链接在城市参数后加景点 ID，例如 `cities/?city=guangzhou#chen-clan-academy`。
+
+- `dist/cities/catalog.js` 保存城市配色、底图中心坐标和选城出处。`dist/cities/data/` 保存各城景点、百科名片、时间线、攻略、笔记及照片授权。
+- `scripts/build-city-basemaps.mjs` 以 OpenFreeMap 切片生成本地矢量底图和建筑轮廓。运行前需要 `@mapbox/vector-tile` 和 `pbf`。传入城市 ID 可只刷新一城。切片数据署名见各城市地图。
+- 各城市的「地图工具」可下载包含攻略链接的 KML 和 GeoJSON。图文攻略及小红书笔记可在页面内阅读。

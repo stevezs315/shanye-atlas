@@ -1,0 +1,1004 @@
+{
+  "id": "luoyang",
+  "name": "洛阳",
+  "english": "Luoyang",
+  "theme": "龙门石灰与牡丹紫",
+  "subtitle": "从伊河石窟到洛阳城门",
+  "intro": "洛阳横跨洛河，伊河从城南龙门穿过。北魏和唐代的造像留在石灰岩崖壁上，走进周王城广场、应天门和邙山，则能看到车马坑、宫门基址和墓室壁画。春日赶上牡丹花期，可以从城里的花园一路看到街边。",
+  "places": [
+    {
+      "id": "longmen-grottoes",
+      "name": "龙门石窟",
+      "district": "洛龙区",
+      "kind": "heritage",
+      "coords": [
+        112.46972,
+        34.55556
+      ],
+      "summary": "伊河穿过两面石灰岩崖壁。西岸能并看北魏洞窟与唐代卢舍那大像，东岸适合回望整面崖壁。",
+      "history": [
+        {
+          "heading": "北魏在伊阙开窟",
+          "text": "北魏孝文帝迁都洛阳前后，伊河西岸开始大规模开窟。古阳洞属于早期工程，主像两侧布有菩萨，壁上还留下大量造像题记，记录宗室和其他施主的供养。宣武帝随后主持营造宾阳三洞，宾阳中洞的主佛、胁侍与窟顶莲花，同属北魏皇家营造的重要遗存。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#History"
+        },
+        {
+          "heading": "奉先寺的唐代群雕",
+          "text": "唐高宗时营造奉先寺大像龛，武则天以皇后身份出资相助。高十七米有余的卢舍那佛居中，弟子、菩萨、天王和力士分列两侧。主佛面部圆润，神情安定，护卫造像却姿态强劲。九尊群像用不同的体量和神态，在同一面崖壁上排出鲜明的层次。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#Fengxian"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "5世纪末",
+          "text": "北魏迁都洛阳前后，龙门进入早期开窟阶段，古阳洞留有北魏造像和题记。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#History"
+        },
+        {
+          "date": "6世纪初",
+          "text": "北魏宣武帝主持开凿宾阳三洞，宾阳中洞成为这一时期的代表。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#Binyang"
+        },
+        {
+          "date": "7世纪后半叶",
+          "text": "唐高宗时期兴建奉先寺大像龛，武则天资助营造。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#Fengxian"
+        },
+        {
+          "date": "2000年",
+          "text": "龙门石窟列入联合国教科文组织《世界遗产名录》。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在西山对照两种造像",
+          "text": "先在宾阳中洞看主佛的衣褶和窟顶莲花，再到奉先寺比较卢舍那佛与天王、力士的姿态。奉先寺台阶较多，可先在崖下辨认整组造像的排布。",
+          "source": "https://en.wikipedia.org/wiki/Longmen_Grottoes#Grottoes"
+        },
+        {
+          "heading": "过伊河看整面崖壁",
+          "text": "西岸看完近处的石刻，再按现场动线过桥，到东岸回望奉先寺和上下层窟龛。想把注意力从石雕转到园林，可继续找白园，沿园内小径看白居易墓与诗碑。",
+          "source": "https://www.lmsk.cn/"
+        }
+      ],
+      "season": "春秋步行较舒适。西山临河步道和露天台阶日晒直接，盛夏可把近看崖壁的行程放在早些时候。雨后留意石阶湿滑。",
+      "food": [
+        {
+          "heading": "龙门羊肉汤",
+          "text": "龙门古街一带可找羊汤馆。先尝骨汤和羊肉本味，再按口味加葱花、辣椒，把饼丝分几次泡进汤里，能同时吃到饼的韧劲和吸汤后的软口。",
+          "source": "https://www.luoyangmudan.cn/t/837?ip=5"
+        },
+        {
+          "heading": "龙门古街的牡丹鲜花饼",
+          "text": "看完石窟可到古街挑一枚牡丹鲜花饼。常见做法是用牡丹花瓣做甜馅，外皮烤得起酥。买作伴手礼时可以先看配料表，分清花瓣馅和只做成牡丹形状的点心。",
+          "source": "https://m.thepaper.cn/newsDetail_forward_30519720"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "龙门石窟",
+          "url": "https://en.wikipedia.org/wiki/Longmen_Grottoes"
+        },
+        {
+          "label": "奉先寺",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A5%89%E5%85%88%E5%AF%BA"
+        }
+      ],
+      "images": [
+        {
+          "article": "Longmen Grottoes",
+          "file": "20250530 Longmen caves seen from the east.jpg",
+          "caption": "从伊河东岸远看龙门西山崖壁"
+        },
+        {
+          "article": "Longmen Grottoes",
+          "file": "20250530 Fengxian Si.jpg",
+          "caption": "奉先寺的卢舍那佛与两侧巨型造像"
+        },
+        {
+          "article": "Longmen Grottoes",
+          "file": "Ancient Buddhist Grottoes at Longmen- Lianhua (Lotus Flower) Grotto, Main Buddhist Statue, Northern Wei.jpg",
+          "caption": "北魏莲花洞的主佛石刻"
+        }
+      ],
+      "notes": [
+        {
+          "title": "龙门石窟（1910—1921老照片对照）",
+          "author": "L.s",
+          "likes": null,
+          "takeaway": "作者用旧照对照石窟，留意到造像的衣纹和菩萨面部曾经十分清晰。逛到残损窟龛时，可以用这两个细节作对照。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/anv9wvl0/"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/luoyang-longmen-grottoes-2d0161a50e4b.webp",
+          "caption": "奉先寺的卢舍那佛与两侧巨型造像",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20250530_Fengxian_Si.jpg"
+        },
+        {
+          "src": "./media/luoyang-longmen-grottoes-58347a41c4a4.webp",
+          "caption": "从伊河东岸远看龙门西山崖壁",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20250530_Longmen_caves_seen_from_the_east.jpg"
+        }
+      ]
+    },
+    {
+      "id": "white-horse-temple",
+      "name": "白马寺",
+      "district": "瀍河回族区",
+      "kind": "heritage",
+      "coords": [
+        112.59972,
+        34.72389
+      ],
+      "summary": "从石马夹峙的山门走进汉式院落，东边能看金代齐云塔，西边可比较印度、泰国和缅甸风格的佛殿。",
+      "history": [
+        {
+          "heading": "白马驮经与早期译经",
+          "text": "按寺院传统，东汉明帝于公元六十八年在洛阳都城外敕建白马寺。摄摩腾、竺法兰以白马载经入洛的故事，解释了寺名的由来。有关建寺的早期记载有限，传说之外，西晋译经僧竺法护曾在白马寺居住，留下了较为明确的僧人活动线索。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple#Early_history"
+        },
+        {
+          "heading": "金代砖塔与明清院落",
+          "text": "白马寺今天的主体院落多经明清重修，沿中轴分布着佛殿和庭院。寺院东南的齐云塔保存了更早的建筑线索。金代碑文记载，旧舍利塔在火灾中毁去，随后重建。现存塔身用砖砌成，十三层密檐向上逐渐收分，从院里就能看清方形塔身的轮廓。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple#Architecture"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "68年",
+          "text": "据寺院传统，东汉明帝在洛阳都城外建白马寺。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+        },
+        {
+          "date": "289—290年",
+          "text": "西晋译经僧竺法护在白马寺居住的活动见于记载。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple#Early_history"
+        },
+        {
+          "date": "1175年",
+          "text": "金大定十五年，旧塔火毁后重建的齐云塔留下纪年。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BD%90%E4%BA%91%E5%A1%94#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "2010年",
+          "text": "以桑奇佛塔为建筑参照的印度风格佛殿由印度总统普拉蒂巴·帕蒂尔主持揭幕。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple#Modern_history"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿中轴看汉式寺院",
+          "text": "从山门石马起步，沿天王殿、大佛殿和大雄殿一线看院落的先后关系。顺着台阶看各殿在中轴上的高低变化，遇到维护围挡就从旁边绕行。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A9%AC%E5%AF%BA"
+        },
+        {
+          "heading": "比较三种佛塔轮廓",
+          "text": "先向东到齐云塔院看方形密檐砖塔，再去寺院西侧看印度佛殿的圆形塔体和缅甸佛殿的金色尖塔。对照塔身平面和顶部轮廓，比只看外立面更容易认出区别。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+        }
+      ],
+      "season": "寺院的院落、塔院和异国佛殿之间多走露天路。春季牡丹文化节期间来访可给交通多留些时间，夏日可先看户外塔院，再走有树荫的传统院落。",
+      "food": [
+        {
+          "heading": "瀍河牛肉汤",
+          "text": "从白马寺往城区方向，可把瀍河的清真牛肉汤当作一餐。牛肉片用热汤浇透，再配饼丝或烧饼。初尝时可先喝几口汤，再决定要不要添辣椒。",
+          "source": "https://lywb.lyd.com.cn/images2/2/2024-02/08/A04/20240208A04_pdf.pdf"
+        },
+        {
+          "heading": "洛阳浆面条",
+          "text": "回城后可在小馆找这碗家常面。面条在发酵的绿豆浆水里煮，汤底微酸而稠，可配豆粒、芹菜或韭菜花。头一回吃，可以先尝酸浆的味道，再添辣椒。",
+          "source": "https://m.thepaper.cn/newsDetail_forward_27542031"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "白马寺",
+          "url": "https://en.wikipedia.org/wiki/White_Horse_Temple"
+        },
+        {
+          "label": "齐云塔",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BD%90%E4%BA%91%E5%A1%94"
+        }
+      ],
+      "images": [
+        {
+          "article": "White Horse Temple",
+          "file": "White Horse Temple 01.jpg",
+          "caption": "白马寺传统院落的山门"
+        },
+        {
+          "article": "齐云塔",
+          "file": "20251018 Qiyun Pagoda.jpg",
+          "caption": "齐云塔院内层层收分的金代砖塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍洛阳·亲子游",
+          "author": "可爱的张Cici",
+          "likes": null,
+          "takeaway": "带孩子从山门石马聊起白马驮经的传说，再比较中式院落和泰国、印度、缅甸风格的佛殿，把建筑差异变成一路可观察的线索。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/aog807o6/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/luoyang-white-horse-temple-a6d1e161c90a.webp",
+          "caption": "白马寺传统院落的山门",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:White_Horse_Temple_01.jpg"
+        },
+        {
+          "src": "./media/luoyang-white-horse-temple-31285debf279.webp",
+          "caption": "齐云塔院内层层收分的金代砖塔",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20251018_Qiyun_Pagoda.jpg"
+        }
+      ]
+    },
+    {
+      "id": "luoyang-museum",
+      "name": "洛阳博物馆",
+      "district": "洛龙区",
+      "kind": "museum",
+      "coords": [
+        112.4457,
+        34.64427
+      ],
+      "summary": "洛河南岸的方鼎形博物馆，馆藏从东汉石辟邪到唐代三彩黑釉马。文博路主馆自2026年10月19日起闭馆改造，复开日期以馆方公告为准。",
+      "history": [
+        {
+          "heading": "从周公庙的展览到文博路",
+          "text": "上世纪五十年代，洛阳大规模城市建设陆续发现文物。1957年周公庙举办建设成就展，一批本地出土器物在展后留下，后来移到关林。1958年洛阳博物馆在关林成立，1974年中州路馆开馆，2011年又迁入洛河南岸。文博路新馆以方鼎为外形，呼应周人定鼎洛邑的历史记忆。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        },
+        {
+          "heading": "一杯一马各有出土地点",
+          "text": "洛阳博物馆的藏品能把朝代和具体的出土地点联系起来。曹魏白玉杯出自涧西一座正始八年墓，杯身光素，靠玉质和线条见长。唐代三彩黑釉马出自龙门安菩夫妇合葬墓，通体以黑釉为主，鬃尾和四蹄见白。两件器物分别提示人们留意墓中所见的生前用器和专供陪葬的明器。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1958年5月1日",
+          "text": "洛阳博物馆在关林成立，早期陈列以本地出土文物为主。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        },
+        {
+          "date": "1974年5月1日",
+          "text": "中州路馆开馆，同步推出洛阳历史文物陈列。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        },
+        {
+          "date": "2011年4月16日",
+          "text": "洛河南岸文博路新馆正式开放，东汉石辟邪等馆藏迁入。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认主馆复开公告",
+          "text": "馆方公告自2026年10月19日起主馆全域暂停开放，预计改造约一年。出发前查馆方发布的复开日期。闭馆期间可在线翻阅馆方的河洛文明展与唐三彩馆介绍。",
+          "source": "https://www.lymuseum.cn/tzgg/13541.html"
+        },
+        {
+          "heading": "从五座都城读到一件器物",
+          "text": "复开后按当期展陈安排找河洛文明基本陈列，先从都城的年代和位置读起，再挑一件熟悉的石刻或三彩对照展签上的出土地。看黑釉马可沿颈背找到黑白交界，顺便观察釉色流动留下的边沿。",
+          "source": "https://www.lymuseum.cn/exhibition/"
+        }
+      ],
+      "season": "文博路主馆隔着道路就是隋唐城遗址植物园一带，四月赏牡丹的客流会集中到附近。花期安排和主馆复开分别查各自的公告。",
+      "food": [
+        {
+          "heading": "洛阳水席·牡丹燕菜",
+          "text": "到馆外的水席馆找这道开席热菜。细切的萝卜丝拌粉蒸好再入汤，吃的是丝的质地与高汤的鲜味。人少可先问是否单点。",
+          "source": "https://www.ihchina.cn/project_details/14669.html"
+        },
+        {
+          "heading": "聂泰路的洛阳涮牛肚",
+          "text": "文博路馆外的聂泰路餐饮点可找这道热小吃。薄切牛肚烫熟后蘸芝麻酱，带一点弹脆。若已经点了带汤的大菜，几串分尝就够。",
+          "source": "https://you.ctrip.com/food/luoyang198/140138306.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洛阳博物馆",
+          "url": "https://zh.wikipedia.org/wiki/洛阳博物馆"
+        },
+        {
+          "label": "Luoyang Museum",
+          "url": "https://en.wikipedia.org/wiki/Luoyang_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "洛阳博物馆",
+          "file": "Exterior, Luoyang Museum 20240929.jpg",
+          "caption": "文博路新馆的方鼎形主楼"
+        },
+        {
+          "article": "洛阳博物馆",
+          "file": "Stone Bixie. Eastern Han. Luoyang Museum.jpg",
+          "caption": "洛阳博物馆藏东汉石辟邪"
+        },
+        {
+          "article": "洛阳博物馆",
+          "file": "Tri-colored black-glazed pottery horse.jpg",
+          "caption": "安菩夫妇合葬墓出土的唐代三彩黑釉马"
+        }
+      ],
+      "notes": [
+        {
+          "title": "打卡半面佛！（洛阳博物馆）",
+          "author": "放逐之界",
+          "likes": null,
+          "takeaway": "作者去洛博专门看了半面佛。对龙门造像感兴趣，复开后可把这件作为核对当期展品清单的线索。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/anv9wvl0/"
+        },
+        {
+          "title": "📍洛阳｜洛阳博物馆冰箱贴真的很多",
+          "author": "Panny",
+          "likes": null,
+          "takeaway": "作者建议先看牵手女俑原件，再看同题材的冰箱贴，留意原件上两张带笑的脸。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a26xr47n/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/luoyang-luoyang-museum-3ba73c90ca5d.webp",
+          "caption": "文博路新馆的方鼎形主楼",
+          "author": "Tim Wu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Exterior,_Luoyang_Museum_20240929.jpg"
+        },
+        {
+          "src": "./media/luoyang-luoyang-museum-a3a40cd138e1.webp",
+          "caption": "洛阳博物馆藏东汉石辟邪",
+          "author": "Baomi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Stone_Bixie._Eastern_Han._Luoyang_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "luoyang-ancient-tombs-museum",
+      "name": "洛阳古墓博物馆",
+      "district": "老城区",
+      "kind": "museum",
+      "coords": [
+        112.40811,
+        34.73385
+      ],
+      "summary": "北邙山上的墓葬专题馆，能把迁复砖室、出土壁画和北魏宣武帝景陵放在一起看。",
+      "history": [
+        {
+          "heading": "墓室搬进了博物馆",
+          "text": "洛阳北郊邙山自古是墓葬集中地，古墓博物馆于1984年在此开建，1987年对外开放。历代典型墓葬展把河洛地区西汉至宋金的墓葬集中展示，其中有整座迁复的东汉墓室。墓门开在哪里、穹顶怎样起拱，比起单看陶俑和器皿，更能帮助人理解墓室空间如何安排。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        },
+        {
+          "heading": "从升仙图到仿木门楼",
+          "text": "西汉卜千秋墓的壁画以阴阳五行为线索，宋代墓砖则常借斗栱、假门和假窗模仿地上房屋。新安李村出土的宋墓把妇人启门的图像画进墓室，借一道半开的门引出门后的想象。北侧河南古代壁画馆建成于2011年，把出土壁画和彩绘砖集中展示，便于对照各时代题材。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1984年",
+          "text": "古墓博物馆在邙山启动建设，集中展示洛阳历代墓葬。",
+          "source": "https://en.wikipedia.org/wiki/Luoyang_Ancient_Tombs_Museum"
+        },
+        {
+          "date": "1987年4月",
+          "text": "博物馆建成开放，以古墓及其出土文物为专题。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        },
+        {
+          "date": "1993年",
+          "text": "馆方与中国社会科学院考古研究所联合对北魏景陵开展抢救性发掘。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        },
+        {
+          "date": "2011年11月",
+          "text": "馆区北侧的河南古代壁画馆建成。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看展区图，再进地下墓室",
+          "text": "按馆方导览先到“河洛遗冢”，选一座汉墓看甬道与墓顶，再到宋金部分找砖砌仿木斗栱和假门。墓道有台阶，留心脚下，想少走台阶可先看地面展区。",
+          "source": "https://www.gumumuseum.com/"
+        },
+        {
+          "heading": "壁画展与景陵分开看",
+          "text": "到“地府千秋”对照壁画的年代、画面原在墓室的位置，再往北魏帝王陵展区辨认景陵。景陵是宣武帝陵址，和馆内迁复的墓室有不同的出土与展示背景。",
+          "source": "https://www.gumumuseum.com/"
+        }
+      ],
+      "season": "地下墓室与室外温差明显，夏天也可带件薄外套。春季若顺看机场路上的国际牡丹园，邙山花期往往较城区晚，留意当年花情。",
+      "food": [
+        {
+          "heading": "老城驴肉汤配油旋",
+          "text": "从机场路回老城后，可以找驴肉汤馆。汤里有切好的驴肉，一边喝汤一边掰开酥脆的油旋，分几口蘸着吃，能尝出饼壳和汤的两种口感。",
+          "source": "https://m.thepaper.cn/baijiahao_26543439"
+        },
+        {
+          "heading": "豆腐汤配焦炸丸子",
+          "text": "回老城可找卖豆腐汤的早餐铺，点汤时加一点焦炸丸子。刚入汤时外壳还有脆劲，浸透后会软一些，也可另搭饼丝。",
+          "source": "https://www.thepaper.cn/newsDetail_forward_29339340"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洛阳古墓博物馆",
+          "url": "https://zh.wikipedia.org/wiki/洛阳古墓博物馆"
+        },
+        {
+          "label": "Luoyang Ancient Tombs Museum",
+          "url": "https://en.wikipedia.org/wiki/Luoyang_Ancient_Tombs_Museum"
+        },
+        {
+          "label": "北魏景陵",
+          "url": "https://zh.wikipedia.org/wiki/景陵_(北魏)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Luoyang Ancient Tombs Museum",
+          "file": "Entrance, Luoyang Museum of Ancient Tombs 20240929.jpg",
+          "caption": "邙山机场路上的洛阳古墓博物馆入口"
+        },
+        {
+          "article": "洛阳古墓博物馆",
+          "file": "洛阳古墓博物馆北魏风格建筑.jpg",
+          "caption": "馆区内的北魏风格馆舍"
+        },
+        {
+          "article": "Luoyang Ancient Tombs Museum",
+          "file": "Luoyang Tomb Museum Mural (10234433453).jpg",
+          "caption": "洛阳古墓博物馆的墓葬壁画展品"
+        }
+      ],
+      "notes": [
+        {
+          "title": "洛阳｜古墓博物馆",
+          "author": "一念白泽",
+          "likes": null,
+          "takeaway": "作者在图注里标出了景陵墓道上的盗洞，位置靠近主墓室入口。进展区时可以对照墓道和墓门的相对位置。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a82l0ze7/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/luoyang-luoyang-ancient-tombs-museum-16e060ef7dad.webp",
+          "caption": "邙山机场路上的洛阳古墓博物馆入口",
+          "author": "Tim Wu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Entrance,_Luoyang_Museum_of_Ancient_Tombs_20240929.jpg"
+        },
+        {
+          "src": "./media/luoyang-luoyang-ancient-tombs-museum-1666bd275cf8.webp",
+          "caption": "馆区内的北魏风格馆舍",
+          "author": "NAN LIU",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%9B%E9%98%B3%E5%8F%A4%E5%A2%93%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8C%97%E9%AD%8F%E9%A3%8E%E6%A0%BC%E5%BB%BA%E7%AD%91.jpg"
+        }
+      ]
+    },
+    {
+      "id": "yingtian-gate",
+      "name": "隋唐洛阳城应天门",
+      "district": "老城区",
+      "kind": "heritage",
+      "coords": [
+        112.45461,
+        34.677
+      ],
+      "summary": "从广场读宫城正门的尺度，再到复建门楼下看隋唐门址。",
+      "history": [
+        {
+          "heading": "宫城正门也是礼仪场所",
+          "text": "隋炀帝营建东都时，在宫城正南方修建了则天门。到了唐代，这座门既用来接见外来使节，也承载朝廷颁诏与举行典礼的活动。唐高宗曾在这里下诏释放百济国王扶余义慈，武则天也在此举行称帝大典。唐神龙元年，为避武则天名讳，门名改作应天门。",
+          "source": "https://en.wikipedia.org/wiki/Yingtian_Gate"
+        },
+        {
+          "heading": "遗址上方再现城门体量",
+          "text": "应天门从隋唐沿用到五代，北宋时期已毁。今天广场上所见的门楼，是郭黛姮参与设计的原址保护展示建筑。楼体和东西两侧层层外挑的阙楼帮助人理解宫门的规模与对称格局，出土遗迹则留在门楼下的馆内，两处合起来才能读懂这座门。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%87%89%E5%A4%A9%E9%96%80"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "605年",
+          "text": "隋大业元年随东都营建宫城南门，初名则天门。",
+          "source": "https://en.wikipedia.org/wiki/Yingtian_Gate"
+        },
+        {
+          "date": "705年",
+          "text": "唐神龙元年避武则天名讳，门名改为应天门。",
+          "source": "https://en.wikipedia.org/wiki/Yingtian_Gate"
+        },
+        {
+          "date": "北宋",
+          "text": "这座自隋代沿用至五代、北宋的宫城南门在北宋时期毁去。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%87%89%E5%A4%A9%E9%96%80"
+        },
+        {
+          "date": "2019年9月",
+          "text": "应天门遗址保护展示工程对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%87%89%E5%A4%A9%E9%96%80"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "退到南广场看完整门面",
+          "text": "先正对门楼，找中央门道与两翼阙楼的对称关系，再斜走到广场一侧，看阙楼如何分层外挑。正面能看整座宫门的宽度，绕到侧边更容易辨认前后两重楼体。",
+          "source": "https://www.ly.gov.cn/public-jc/2024/06-13/6103.html"
+        },
+        {
+          "heading": "进馆对照门址与复建",
+          "text": "从展陈里的宫城平面找到正南门，再到地下遗址辨认门道与阙楼基址。记住刚才在广场上看到的两翼，回看模型时更容易分清各部分的位置。",
+          "source": "https://www.ndrc.gov.cn/xwdt/ztzl/dyhgjwhgy/202010/t20201021_1301702_ext.html"
+        }
+      ],
+      "season": "春天花会期间广场更热闹。冬日晚间风凉，若想看夜景，适合把看门址和广场取景分开安排。",
+      "food": [
+        {
+          "heading": "周公路铜锅涮肉",
+          "text": "看过门楼可到南侧周公路吃饭。当地铜锅店有羊肉片、手擀面和芝麻酱蘸料，适合两三人坐下来分食。",
+          "source": "https://www.trip.com/restaurant/china/luoyang/detail/restaurant-18001504/"
+        },
+        {
+          "heading": "老城水席的连汤肉片",
+          "text": "从应天门向东进老城，可在水席馆单点这道汤菜。薄肉片吃着滑嫩，木耳和黄花菜增添口感，微酸的热汤适合配主食。",
+          "source": "https://m.thepaper.cn/baijiahao_12529773"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "应天门",
+          "url": "https://en.wikipedia.org/wiki/Yingtian_Gate"
+        },
+        {
+          "label": "隋唐洛阳城遗址",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9A%8B%E5%94%90%E6%B4%9B%E9%98%B3%E5%9F%8E%E9%81%97%E5%9D%80"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yingtian Gate",
+          "file": "20230124 Yingtian Gate.jpg",
+          "caption": "从南广场望向复建的应天门门楼与两翼阙楼"
+        },
+        {
+          "article": "Yingtian Gate",
+          "file": "20250530 Site of the east duolou of the Yingtian Gate.jpg",
+          "caption": "馆内保存的应天门东朵楼遗址"
+        }
+      ],
+      "notes": [
+        {
+          "title": "应天门天门降雪开启！赏雪时间收好",
+          "author": "隋唐洛阳城景区",
+          "likes": null,
+          "takeaway": "这则景区笔记把人工降雪的观赏点标在应天门二层平台，出发前可查当天是否安排。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/am9v7qlv/"
+        },
+        {
+          "title": "应天门别白天去，晚上才是重头戏",
+          "author": "魏哥带你玩",
+          "likes": null,
+          "takeaway": "作者拍夜景时从广场正前方略往左移，把两侧楼阙和中间的门楼一并收进画面。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ak834v8e/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/luoyang-yingtian-gate-6fe7e254657d.webp",
+          "caption": "从南广场望向复建的应天门门楼与两翼阙楼",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230124_Yingtian_Gate.jpg"
+        },
+        {
+          "src": "./media/luoyang-yingtian-gate-c74488f4450a.webp",
+          "caption": "馆内保存的应天门东朵楼遗址",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20250530_Site_of_the_east_duolou_of_the_Yingtian_Gate.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lijing-gate",
+      "name": "丽景门",
+      "district": "老城区",
+      "kind": "landmark",
+      "coords": [
+        112.46526,
+        34.68206
+      ],
+      "summary": "从丽景桥过护城河，在瓮城里看清层层门洞，再穿入洛阳老城西大街。",
+      "history": [
+        {
+          "heading": "河南府城的西门",
+          "text": "金元时期的洛阳城规模较小，以土筑墙。明洪武六年，陆龄主持重修河南府城，在旧土墙外加砌大青砖、开挖城壕，并设置四座城门。丽景门是明城的西门，与东面的建春门相对，南面和北面分别为长夏门与安喜门。今天从西大街向西走，仍能顺着老城街轴找到这道门户。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        },
+        {
+          "heading": "战乱中的城墙与旧址",
+          "text": "明末李自成攻克洛阳，城池受毁，清顺治年间再修城墙。抗战期间，为便于人群疏散，洛阳于一九三九年拆除城墙，改作环城道路；战后虽一度修复部分墙段，仍在后续城市建设中渐次消失。从明代包青砖的府城到近代的环城道路，西门所在的街口经历了由城防门户到城市街道的转变。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1373年",
+          "text": "明洪武年间重修河南府城，丽景门列为四座府城城门之一，位居西侧。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        },
+        {
+          "date": "1641年",
+          "text": "李自成攻克洛阳，河南府城遭到破坏。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        },
+        {
+          "date": "1645—1649年",
+          "text": "清顺治年间重修受损的洛阳城墙。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        },
+        {
+          "date": "1939年",
+          "text": "为便利抗战时期的疏散，老城拆除城墙，腾出的地带改作环城道路。",
+          "source": "https://zh.wikipedia.org/wiki/洛阳城"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从桥外辨认瓮城",
+          "text": "从九龙鼎向南到丽景桥。过桥前先看桥下护城河与两侧护栏，从外门进入瓮城后回望门洞，再转身找内门，便能看清桥、城门与围合院落的关系。",
+          "source": "https://www.thepaper.cn/newsDetail_forward_20257107"
+        },
+        {
+          "heading": "取一个能看见西大街的角度",
+          "text": "眼前城楼为二〇〇二年复建。想读懂门与街的关系，可在瓮城通过门洞望西大街，或在可登楼时沿石阶上去，从高处找街道轴线和两侧民居屋脊。",
+          "source": "https://luoyang.city/detail/s30"
+        }
+      ],
+      "season": "秋日斜光容易看清砖面与门洞的层次。想把城楼和通街的视线一起看清，留一段日落前的时间，入夜后再到西大街吃东西。",
+      "food": [
+        {
+          "heading": "西大街的不翻汤",
+          "text": "沿西大街找老城汤铺。绿豆糊摊成的小薄饼只烙一面，入汤后会渐渐变软，汤常带醋酸与胡椒的辛香，先尝汤再决定要不要加辣。",
+          "source": "https://app.dahecube.com/nweb/news/20230505/161528nf40e5039cb7.htm"
+        },
+        {
+          "heading": "牡丹银丝酥",
+          "text": "在西大街及周边小吃摊可以留意这种拉丝糖。细白的糖丝里常卷着碎花生和芝麻，有的还添牡丹花瓣。想尝糖丝的脆口，可以现买现吃。",
+          "source": "https://m.bjnews.com.cn/detail/1674782946169093.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "明清洛阳城",
+          "url": "https://zh.wikipedia.org/wiki/洛阳城#明清洛阳城"
+        },
+        {
+          "label": "丽景门旧址的文物保护记录",
+          "url": "https://zh.wikipedia.org/wiki/洛阳市文物保护单位"
+        }
+      ],
+      "images": [
+        {
+          "article": "洛阳城",
+          "file": "2016-04-16 Lijing Gate, Luoyang.jpg",
+          "caption": "从老城一侧望向丽景门城楼"
+        },
+        {
+          "article": "洛阳城",
+          "file": "The stone lion in front of the Lijing Gate,Luoyang.jpg",
+          "caption": "丽景门前的石狮"
+        }
+      ],
+      "notes": [
+        {
+          "title": "洛阳.丽景门🏮宝藏早市的烟火混搭早咖香气",
+          "author": "贾小妞不吃蘑菇和香菜",
+          "likes": null,
+          "takeaway": "早到丽景门时，作者逛的是附近承福门大街的早市，按旧路名金业路也能辨认这条街。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ak8x57oe/"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/luoyang-lijing-gate-601b523f3d15.webp",
+          "caption": "从老城一侧望向丽景门城楼",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2016-04-16_Lijing_Gate,_Luoyang.jpg"
+        },
+        {
+          "src": "./media/luoyang-lijing-gate-b8c6dcc9fe2e.webp",
+          "caption": "丽景门前的石狮",
+          "author": "Rongcan Lu",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_stone_lion_in_front_of_the_Lijing_Gate,Luoyang.jpg"
+        }
+      ]
+    },
+    {
+      "id": "guanlin",
+      "name": "关林",
+      "district": "洛龙区",
+      "kind": "heritage",
+      "coords": [
+        112.47722,
+        34.60861
+      ],
+      "summary": "穿过仪门和石狮甬道，沿明清祠庙的中轴走到古柏环绕的关冢。",
+      "history": [
+        {
+          "heading": "从关羽归葬传说到万历碑记",
+          "text": "东汉末年，关羽失荆州后被吴军杀害，其首级被送往洛阳。相传曹操以王侯礼安葬于今关林，具体葬地在存世早期史籍中缺少明确记载。庙内一五九六年立的《重修关王冢庙记》把城南这座墓冢称为关王大冢，可见至少到明代万历年间，这里已被当地视作关羽葬首之地。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "heading": "明代殿宇与清代庙会戏楼",
+          "text": "万历二十年重建后，今仪门、正殿和后寝宫等建筑相继落成，至万历末年，中轴线布局已基本形成。清康熙年间，墓冢获封大帝林，关林之名由此沿用。乾隆五十六年又增修庙前戏楼、牌坊等，戏台朝向庙门，庙会中有为酬神而演的戏，祠庙内外各有用途。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1592年",
+          "text": "明万历年间启动重建，乡民捐地、出资，陆续兴建祠庙各殿。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "date": "1666年",
+          "text": "清康熙年间建八角碑亭、立敕封碑，关冢获封大帝林。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "date": "1791年",
+          "text": "清乾隆年间大修殿宇，增建庙前千秋鉴戏楼和东西牌坊等。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "date": "1958年",
+          "text": "洛阳博物馆在关林庙成立，设历史文物和九项专题陈列。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在广场看戏楼与庙门",
+          "text": "从关林广场辨认朝北的千秋鉴戏楼，再回身看庙门。走到仪门时比一比门口的明代铸铁狮和大门外的白石狮，注意材质、体量以及门钉的差别。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "heading": "沿石狮甬道走到关冢",
+          "text": "过仪门沿甬道慢走，留意栏柱上蹲坐、回头或带幼狮的石雕。到了正殿找门上的三国故事木刻，再从后方殿宇辨认通往关冢的碑亭与石坊。",
+          "source": "https://zh.wikipedia.org/wiki/关林"
+        }
+      ],
+      "season": "春秋可把时间留给庭院里的石雕和碑刻。夏午先看无遮阴的庙前戏楼，再在古柏成荫的后院慢逛，遇祭祀活动依现场动线行走。",
+      "food": [
+        {
+          "heading": "关林街面的小碗牛肉汤",
+          "text": "走出庙院后可到关圣街与开元大道附近找汤馆。薄切牛肉浇热汤，配一份饼丝边泡边吃，想保留一点嚼劲就分几次下饼。",
+          "source": "https://hk.trip.com/restaurant/china/luoyang/detail/restaurant-20719655/"
+        },
+        {
+          "heading": "新安烫面角",
+          "text": "这道洛阳辖区新安县的面点可在城里餐馆找。开水和面，包馅成月牙形后上笼蒸，皮软韧。点一笼分吃，适合配一份汤。",
+          "source": "https://www.thepaper.cn/newsDetail_forward_24544563"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "关林",
+          "url": "https://zh.wikipedia.org/wiki/关林"
+        },
+        {
+          "label": "关羽生平与关公信仰",
+          "url": "https://en.wikipedia.org/wiki/Guan_Yu"
+        }
+      ],
+      "images": [
+        {
+          "article": "关林",
+          "file": "Main gate of Guanlin Temple.jpg",
+          "caption": "关林庙大门与门前白石狮"
+        },
+        {
+          "article": "关林",
+          "file": "Stone-lions passage 01.jpg",
+          "caption": "通往拜殿的石狮甬道，栏柱顶的小狮子姿态各异"
+        },
+        {
+          "article": "关林",
+          "file": "Tomb of Guanyu at Luoyang.JPG",
+          "caption": "关林祠庙之后的关冢"
+        }
+      ],
+      "notes": [
+        {
+          "title": "国保寻访03 关林 防踩坑注意事项攻略",
+          "author": "阳光猫猫",
+          "likes": null,
+          "takeaway": "作者实走后估算，关林主体参观约需一到两小时，并提到入口至检票处那一段手机信号偏弱。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/al3xl4p8/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/luoyang-guanlin-3e965ea09fe2.webp",
+          "caption": "关林庙大门与门前白石狮",
+          "author": "Baomi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Main_gate_of_Guanlin_Temple.jpg"
+        },
+        {
+          "src": "./media/luoyang-guanlin-45975018b2c0.webp",
+          "caption": "通往拜殿的石狮甬道，栏柱顶的小狮子姿态各异",
+          "author": "Baomi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Stone-lions_passage_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianzijialiu-museum",
+      "name": "洛阳周王城天子驾六博物馆",
+      "district": "西工区",
+      "kind": "museum",
+      "coords": [
+        112.4371,
+        34.6746
+      ],
+      "summary": "在周王城广场下，看东周车马坑原址，沿车辕痕迹辨认六匹马的位置。",
+      "history": [
+        {
+          "heading": "涧河两岸的东周王城",
+          "text": "周平王东迁后，东周王城位于洛河以北、涧河两岸。二十世纪五十年代，考古人员从今王城公园附近的汉代河南县城遗址入手，在其外围辨认出东周王城的范围。后来，王城东部发掘出大型墓葬与车马坑，为辨认王陵区的位置和理解都城布局提供了实物线索。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%91%A8%E7%8E%8B%E5%9F%8E"
+        },
+        {
+          "heading": "把考古现场留在广场下",
+          "text": "周王城广场发现东周墓葬和车马坑后，洛阳把展馆建在车马坑的原址上。馆名取自坑内六马驾一车的遗存，展陈也包括王城出土的铜鼎等器物。从广场的铜车马雕塑下到馆内，可以把地面展示的车马形象和地下保存的陪葬现场对照起来。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E9%98%B3%E5%91%A8%E7%8E%8B%E5%9F%8E%E5%A4%A9%E5%AD%90%E9%A9%BE%E5%85%AD%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "公元前770年",
+          "text": "周平王东迁洛邑，今洛阳东周王城由此进入东周都城史。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%91%A8%E7%8E%8B%E5%9F%8E"
+        },
+        {
+          "date": "20世纪50年代",
+          "text": "考古人员在小屯村发现汉代河南县城，继而在其外围辨认出东周王城遗址。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%91%A8%E7%8E%8B%E5%9F%8E"
+        },
+        {
+          "date": "2003年",
+          "text": "以车马坑原址保护展示为核心的专题馆建成。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E9%98%B3%E5%91%A8%E7%8E%8B%E5%9F%8E%E5%A4%A9%E5%AD%90%E9%A9%BE%E5%85%AD%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2013年3月",
+          "text": "洛阳东周王城遗址列入第七批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%91%A8%E7%8E%8B%E5%9F%8E"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先用王城图定位广场",
+          "text": "从馆内王城位置图找洛河、涧河和今日广场，再看车马坑与墓葬的位置关系。看礼器时可留意鼎、罍等器形的差别，进坑厅前先弄清车马是怎样进入丧葬礼仪的。",
+          "source": "https://archaeology.sxu.edu.cn/rcpy/yxsx/f9f60bf870f54e0bb716a916d40b4d64.htm"
+        },
+        {
+          "heading": "沿坑边找西排第二辆",
+          "text": "先沿坑的长边辨认两列车马，从北往南数西排第二辆。顺着车轮和车辕的痕迹找向前方，六具马骨在车辕两侧各排三具。",
+          "source": "https://www.mct.gov.cn/preview/special/3578/3597/201203/t20120330_235401.html"
+        }
+      ],
+      "season": "车马坑位于周王城广场地下，暑热和小雨时可以多留些时间看展。从明亮的广场下到展厅，先等眼睛适应光线再辨认坑内细节。",
+      "food": [
+        {
+          "heading": "西工小街锅贴",
+          "text": "出馆到周王城广场东侧的西工小街。锅贴好吃在面皮薄、底面煎得焦脆，刚端上来时先小口咬，里面的肉汁烫。",
+          "source": "https://paper.people.com.cn/rmrbhwb/pc/content/202508/02/content_30092619.html"
+        },
+        {
+          "heading": "桂花米酒汤圆",
+          "text": "西工小街的甜口选择。小糯米圆子在米酒里煮，再撒桂花，一碗可作饭后点心。介意酒酿可先问清汤底。",
+          "source": "https://m.thepaper.cn/newsDetail_forward_24831720"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洛阳周王城天子驾六博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B4%9B%E9%98%B3%E5%91%A8%E7%8E%8B%E5%9F%8E%E5%A4%A9%E5%AD%90%E9%A9%BE%E5%85%AD%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "东周王城",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%91%A8%E7%8E%8B%E5%9F%8E"
+        }
+      ],
+      "images": [
+        {
+          "article": "洛阳周王城天子驾六博物馆",
+          "file": "Eastern Zhou Royal Six-horse Chariot Burial, Luoyang 01.jpg",
+          "caption": "东周天子驾六车马坑内的六马随葬遗存"
+        },
+        {
+          "article": "洛阳周王城天子驾六博物馆",
+          "file": "20241215 Museum of Luoyang Eastern Zhou Royal Horse and Chariot Pits.jpg",
+          "caption": "周王城广场的天子驾六博物馆入口"
+        }
+      ],
+      "notes": [],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/luoyang-tianzijialiu-museum-14ea20ab0386.webp",
+          "caption": "东周天子驾六车马坑内的六马随葬遗存",
+          "author": "Gary Todd",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Eastern_Zhou_Royal_Six-horse_Chariot_Burial,_Luoyang_01.jpg"
+        },
+        {
+          "src": "./media/luoyang-tianzijialiu-museum-fa99f2f69e84.webp",
+          "caption": "周王城广场的天子驾六博物馆入口",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20241215_Museum_of_Luoyang_Eastern_Zhou_Royal_Horse_and_Chariot_Pits.jpg"
+        }
+      ]
+    }
+  ]
+}

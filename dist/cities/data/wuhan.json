@@ -1,0 +1,1042 @@
+{
+  "id": "wuhan",
+  "name": "武汉",
+  "english": "Wuhan",
+  "theme": "长江雾蓝与楚铜青",
+  "subtitle": "两江合流处，读武汉三镇",
+  "intro": "汉江在龟山北侧汇入长江，武昌、汉阳与汉口依水分立。武昌的蛇山楼阁与楚墓青铜隔着一城街巷，汉阳的晴川阁临着两江交汇处，汉口的钟楼、银行旧址和防汛纪念碑，则留下了开埠与治水的痕迹。",
+  "places": [
+    {
+      "id": "yellow-crane-tower",
+      "name": "黄鹤楼",
+      "district": "武昌区",
+      "kind": "heritage",
+      "coords": [
+        114.29705,
+        30.54708
+      ],
+      "summary": "蛇山顶的重檐楼阁，从崔颢笔下的烟波望向今日长江与大桥。",
+      "history": [
+        {
+          "heading": "黄鹄矶上的楼",
+          "text": "唐代《元和郡县图志》追记，孙权于公元223年筑夏口城，城西临江的黄鹄矶上因地势筑楼。到八世纪，崔颢在诗中写到隔江的汉阳树与江中的鹦鹉洲，把登临所见连成一片，也让黄鹤楼成为后世诗人反复题咏的地方。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "heading": "从临江旧址迁上蛇山",
+          "text": "明清两代楼阁屡经战火与火灾，旧址最后一座楼建于1868年，1884年又毁于火。1907年附近另建一楼，张之洞拟名奥略楼。1957年武汉长江大桥建成，武昌引桥占用了旧址。1981年武汉在约一公里外的蛇山峰岭启动重建，今天所见主楼于1985年落成。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "公元223年",
+          "text": "据唐代地志追记，孙权筑夏口城时，城西黄鹄矶上建楼。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "date": "8世纪",
+          "text": "崔颢写下《黄鹤楼》，汉阳树、鹦鹉洲和江上烟波随诗传开。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "date": "1884年",
+          "text": "1868年重建的清代黄鹤楼毁于火，是原址上最后一座楼。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "date": "1981—1985年",
+          "text": "在蛇山峰岭异地重建，现存主楼于1985年落成。",
+          "source": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "楼下看重檐，楼上认江岸",
+          "text": "先退到主楼前看逐层收分的屋檐，登楼后到朝江的一侧，从近处的武昌桥头沿桥面看到对岸龟山。江面起雾时，沿桥的钢梁往远处找，比直接找对岸楼群容易。",
+          "source": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml"
+        },
+        {
+          "heading": "留一段给白云阁和碑廊",
+          "text": "看完主楼，顺着园内山脊找白云阁与碑廊。读完崔颢写汉阳树和鹦鹉洲的两句，再回望楼阁和江岸，能把诗里的视线和实际地势对起来。",
+          "source": "https://www.wuchang.gov.cn/zjwc/wcly/you/zmjd/202005/t20200507_1241541.html"
+        }
+      ],
+      "season": "盛夏蛇山上坡段宜早走。秋冬遇到能见度好的日子，更容易从楼上看清长江两岸；雾重时可多留时间给近看的碑刻与屋檐。",
+      "food": [
+        {
+          "heading": "粮道街油饼包烧麦",
+          "text": "下蛇山到粮道街过早，可以试把糯米烧麦夹进现炸油饼的武汉吃法。外层松脆，里头是油润带胡椒香的糯米，一个当早餐就很扎实。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/mtbd/202501/t20250117_2519487.shtml"
+        },
+        {
+          "heading": "大成路枯豆丝",
+          "text": "下楼去大成路，可找牛杂铺做的枯豆丝。武汉豆丝是把豆米浆摊成薄片后切条，枯炒吃的是锅里煎出来的焦脆，想吃湿润一点，可以另点碗牛杂粉。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/mtbd/202510/t20251004_2656195.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "黄鹤楼",
+          "url": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "label": "黄鹤楼（中文）",
+          "url": "https://zh.wikipedia.org/wiki/黄鹤楼"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yellow Crane Tower",
+          "file": "Yellow Crane Tower 61426-Wuhan (49150471556).jpg",
+          "caption": "蛇山黄鹤楼主楼与逐层收分的黄瓦飞檐"
+        },
+        {
+          "article": "Yellow Crane Tower",
+          "file": "20231125 Wuhan Yangtze River Bridge seen from the Yellow Crane Tower.jpg",
+          "caption": "从黄鹤楼望向长江大桥和汉阳岸"
+        }
+      ],
+      "notes": [
+        {
+          "title": "替大家试过了武汉只适合玩三天。。。",
+          "author": "7分糖不加冰",
+          "likes": 801,
+          "takeaway": "作者在司门口黄鹤楼站 C 口附近拍了红墙与楼阁同框。想取景时，可以先沿红墙找角度，避开把主楼屋檐挡住的位置。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e1393000000001503e096"
+        },
+        {
+          "title": "（个人认为）武汉旅游必吃的三天18顿…",
+          "author": "一只XX",
+          "likes": 9769,
+          "takeaway": "作者把黄鹤楼附近的乡厨味道列为湖北家常菜一站，配图能看到大块莲藕和排骨同煨，也拍了番茄炒蛋。想在景区外坐下来吃正餐，可以参考这个搭配。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69bbb1a9000000002202a6fc"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/wuhan-yellow-crane-tower-8d2e3a17fe20.webp",
+          "caption": "蛇山黄鹤楼主楼与逐层收分的黄瓦飞檐",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yellow_Crane_Tower_61426-Wuhan_(49150471556).jpg"
+        },
+        {
+          "src": "./media/wuhan-yellow-crane-tower-e5e9d2ef4da8.webp",
+          "caption": "从黄鹤楼望向长江大桥和汉阳岸",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20231125_Wuhan_Yangtze_River_Bridge_seen_from_the_Yellow_Crane_Tower.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hubei-provincial-museum",
+      "name": "湖北省博物馆",
+      "district": "武昌区",
+      "kind": "museum",
+      "coords": [
+        114.36057,
+        30.562771
+      ],
+      "summary": "在东湖西岸，从曾侯乙编钟的三层钟架看到越王勾践剑上的鸟篆铭文。两件名器出自不同墓葬，展柜里各有一条线索可追。",
+      "history": [
+        {
+          "heading": "从筹备处到南馆",
+          "text": "湖北省博物馆的筹建始于1953年，1960年迁到东湖畔，1963年定下现名。馆藏以湖北各地考古发现为重要来源，既有盘龙城遗址出土的商代器物，也有楚墓里的漆木器和竹简。2021年在旧建筑群南侧建成新馆，曾侯乙与越王勾践剑分别设有专题陈列。",
+          "source": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum"
+        },
+        {
+          "heading": "一座墓室里的乐器组合",
+          "text": "随州擂鼓墩的曾侯乙墓大约形成于公元前433年前后，墓室分成四区。最大的中室安放着成组的青铜编钟，钟上铭文记录了曾、楚、周等地的音律对应关系。墓中还出土编磬、瑟和笙等乐器，留下了辨认战国早期贵族乐队编制的线索。",
+          "source": "https://en.wikipedia.org/wiki/Tomb_of_Marquis_Yi_of_Zeng"
+        },
+        {
+          "heading": "楚墓里的越王剑",
+          "text": "1965年，考古人员在湖北江陵望山一号楚墓发现一把仍插在漆木剑鞘里的青铜剑。剑身的深色菱形纹保存清晰，靠近剑格处还有两列鸟虫篆。研究者先读出王号和用途，随后通过两个较难辨认的字确认它属于越王勾践。",
+          "source": "https://en.wikipedia.org/wiki/Sword_of_Goujian"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1953年",
+          "text": "省博物馆开始筹建，成为收藏和研究湖北文物的省级机构。",
+          "source": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum"
+        },
+        {
+          "date": "1960年",
+          "text": "博物馆迁到东湖西岸的现址。",
+          "source": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum"
+        },
+        {
+          "date": "1963年",
+          "text": "筹备机构与省文物管理处合并，定名湖北省博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/湖北省博物馆"
+        },
+        {
+          "date": "1978年",
+          "text": "随县擂鼓墩曾侯乙墓正式发掘，编钟及成组礼乐器出土。",
+          "source": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum"
+        },
+        {
+          "date": "2021年12月",
+          "text": "三期扩建工程建成开放，博物馆增设南馆。",
+          "source": "https://zh.wikipedia.org/wiki/湖北省博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿钟架看钟的尺寸",
+          "text": "先在曾侯乙展厅看曲尺形钟架的全貌，再沿三层钟架找出上层小钟和下层大钟的大小差别。有空读铭文说明，留意钟面在不同位置受击时怎样发出两个音。",
+          "source": "https://www.hbww.org.cn/xwdt/p/6909.html"
+        },
+        {
+          "heading": "在剑格附近找鸟篆",
+          "text": "看越王勾践剑时，先辨剑身的菱形暗纹，再顺着刃身往剑柄看，铭文就在剑格附近。接着进《楚国八百年》展，留意漆木器的颜色和纹样，和刚看的青铜器对照。",
+          "source": "https://hbsbwg.cjyun.org/fzgh/p/9256.html"
+        }
+      ],
+      "season": "暑热或连雨时适合把时间留给室内展厅。若安排在暑假和节假日，出发前先查馆方公布的参观须知和展陈信息。",
+      "food": [
+        {
+          "heading": "芝麻酱热干面",
+          "text": "可在进馆前到武昌的街边早点铺吃一碗。碱面沥干后拌入芝麻酱，趁热把酱拨散到每根面上，再用酸豆角等配料解腻。",
+          "source": "https://www.wuhan.gov.cn/ztzl/25zt/whgzwh/index.shtml"
+        },
+        {
+          "heading": "三鲜豆皮",
+          "text": "这是馆外的武汉过早点心。蛋浆饼皮下面铺糯米和肉丁、香菇等咸馅，出锅切成方块，留意表皮的焦香和内层糯米的软黏。",
+          "source": "https://www.wuhan.gov.cn/ztzl/25zt/whgzwh/index.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "湖北省博物馆",
+          "url": "https://en.wikipedia.org/wiki/Hubei_Provincial_Museum"
+        },
+        {
+          "label": "曾侯乙墓",
+          "url": "https://en.wikipedia.org/wiki/Tomb_of_Marquis_Yi_of_Zeng"
+        },
+        {
+          "label": "越王勾践剑",
+          "url": "https://en.wikipedia.org/wiki/Sword_of_Goujian"
+        }
+      ],
+      "images": [
+        {
+          "article": "Bianzhong of Marquis Yi of Zeng",
+          "file": "20230208 Chime bells of Marquis Yi of Zeng.jpg",
+          "caption": "湖北省博物馆展出的曾侯乙编钟"
+        },
+        {
+          "article": "Hubei Provincial Museum",
+          "file": "湖北省博物馆的南馆大厅.jpg",
+          "caption": "湖北省博物馆南馆大厅"
+        },
+        {
+          "article": "Hubei Provincial Museum",
+          "file": "Hubei Provincial Museum, Wuhan (10154725164).jpg",
+          "caption": "湖北省博物馆东湖畔的建筑外观"
+        }
+      ],
+      "notes": [
+        {
+          "title": "武汉手绘三日游：深度探索，不容错过！",
+          "author": "没有名字",
+          "likes": 6565,
+          "takeaway": "手绘导览除了编钟和越王勾践剑，还标出了云梦睡虎地秦简。对早期文字感兴趣的话，可以记下这套秦简的名字，到馆前查展陈。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e042a000000001702aa5f"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/wuhan-hubei-provincial-museum-c0e155ac8925.webp",
+          "caption": "湖北省博物馆展出的曾侯乙编钟",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230208_Chime_bells_of_Marquis_Yi_of_Zeng.jpg"
+        },
+        {
+          "src": "./media/wuhan-hubei-provincial-museum-a77119ec6154.webp",
+          "caption": "湖北省博物馆南馆大厅",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E7%9A%84%E5%8D%97%E9%A6%86%E5%A4%A7%E5%8E%85.jpg"
+        }
+      ]
+    },
+    {
+      "id": "east-lake",
+      "name": "东湖",
+      "district": "武昌区、洪山区",
+      "kind": "nature",
+      "coords": [
+        114.4,
+        30.5583
+      ],
+      "summary": "在听涛走进柳荫和湖湾，再到湖中道看开阔水面。水面有三十余平方公里，挑一段慢走就能看见两种湖岸。",
+      "history": [
+        {
+          "heading": "西北岸的早期公园",
+          "text": "1929年，银行家周苍柏在东湖西北岸筹办海光农圃，次年向市民开放，让湖岸有了供公众游憩的园地。抗战初期，国民政府在武汉指挥抗战，蒋介石、宋美龄曾住在湖畔武汉大学的半山庐。听涛一带的公园和珞珈山的旧居，留下了两段不同的湖畔历史。",
+          "source": "https://zh.wikipedia.org/wiki/东湖_(武汉)"
+        },
+        {
+          "heading": "从湖面堤道到水下通道",
+          "text": "东湖的若干堤道跨过东部水面，把湖岸、垂钓点和沙滩连了起来。2012年，武汉开始修建湖底隧道，双向六车道的东湖隧道于2015年底通车，全长约10.6公里。车辆可以从水下通行，沿湖堤则仍能看清湖湾与岬角的变化。2017年底二期落成，湖岸慢行网继续延展。",
+          "source": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1930年",
+          "text": "周苍柏创办的海光农圃向市民开放，成为武昌东湖西北岸的早期公共游园。",
+          "source": "https://zh.wikipedia.org/wiki/东湖_(武汉)"
+        },
+        {
+          "date": "2015年底",
+          "text": "东湖隧道建成通车，穿湖道路延伸到水面之下。",
+          "source": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)"
+        },
+        {
+          "date": "2016年12月28日",
+          "text": "东湖绿道一期开放，包含湖中道、湖山道、磨山道和郊野道。",
+          "source": "https://zh.wikipedia.org/wiki/东湖_(武汉)"
+        },
+        {
+          "date": "2017年12月26日",
+          "text": "东湖绿道二期落成，绿道网络继续延展。",
+          "source": "https://zh.wikipedia.org/wiki/东湖_(武汉)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "步行读听涛的湖岸",
+          "text": "从长天楼沿水边走，经碧潭观鱼、濒湖画廊到行吟阁。先看池塘与开阔湖面在步道两侧怎样交替，再从连阁的堤上回望，湖湾的轮廓更清楚。",
+          "source": "https://www.whdonghu.gov.cn/xwzx_6309/dhyw/202403/t20240321_2375830.shtml"
+        },
+        {
+          "heading": "挑一段湖中道骑行",
+          "text": "从梨园一带的湖光序曲进入湖中道，向湖心归沐走，重点看堤两侧水面的开合。短游可在驿站折返，想接着看山和花园，再往磨山揽翠方向骑。",
+          "source": "https://www.whdonghu.gov.cn/xwzx_6309/tzgg_6311/201711/P020191212695821713813.pdf"
+        }
+      ],
+      "season": "春看磨山樱花，夏天留意湖湾荷花，秋日适合走堤看开阔水面，冬末可寻梅。花期会随冷暖变化，入园赏花前查景区当季花讯。",
+      "food": [
+        {
+          "heading": "湖畔餐馆的清蒸武昌鱼",
+          "text": "走完湖边，可在东湖周边的鄂菜馆点一份清蒸武昌鱼。鱼身扁阔，蒸法突出鲜甜，吃时留心细刺。武昌鱼是当地名菜，鱼的产地以店家说明为准。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202410/t20241001_2463210.shtml"
+        },
+        {
+          "heading": "铫子排骨煨藕汤",
+          "text": "离开绿道后到周边鄂菜馆点一盅，先喝带排骨香的汤，再尝煨到粉糯的藕块。几人分一锅，可以搭配蒸鱼一清一浓。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202408/t20240829_2447279.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "东湖（武汉）",
+          "url": "https://zh.wikipedia.org/wiki/东湖_(武汉)"
+        },
+        {
+          "label": "东湖英文条目",
+          "url": "https://en.wikipedia.org/wiki/East_Lake_(Wuhan)"
+        }
+      ],
+      "images": [
+        {
+          "article": "East Lake (Wuhan)",
+          "file": "Mount Mo and East Lake, Wuhan.jpg",
+          "caption": "磨山与东湖水面的远景"
+        },
+        {
+          "article": "East Lake (Wuhan)",
+          "file": "Donghu Lake at dusk.jpg",
+          "caption": "暮色中的武汉东湖"
+        }
+      ],
+      "notes": [
+        {
+          "title": "替大家试过了武汉只适合玩三天。。。",
+          "author": "7分糖不加冰",
+          "likes": 801,
+          "takeaway": "笔记把梨园东湖入口和磨山码头作为骑行的两端。第一次到东湖，可以用这两个地名定位，先选这一段绿道体验湖边骑行。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e1393000000001503e096"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/wuhan-east-lake-bc71c85700f9.webp",
+          "caption": "磨山与东湖水面的远景",
+          "author": "Zheng Zhou",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mount_Mo_and_East_Lake,_Wuhan.jpg"
+        },
+        {
+          "src": "./media/wuhan-east-lake-d05dcc91339d.webp",
+          "caption": "暮色中的武汉东湖",
+          "author": "そらみみ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Donghu_Lake_at_dusk.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wuhan-yangtze-river-bridge",
+      "name": "武汉长江大桥",
+      "district": "武昌区、汉阳区",
+      "kind": "landmark",
+      "coords": [
+        114.2882,
+        30.5497
+      ],
+      "summary": "蛇山与龟山之间的双层钢桁桥。上层车流与脚步相伴，下层列车把长江两岸接入同一条南北铁路。",
+      "history": [
+        {
+          "heading": "铁路线曾在江边断开",
+          "text": "京汉铁路在1906年全线通车，武汉至广州的铁路则在1936年开通，但两段铁路隔着长江，客货往来仍需借助渡运。建桥设想在二十世纪初已提出，1913年至1948年间先后进行四次勘察，受资金和战争影响，方案直到二十世纪五十年代才付诸实施。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        },
+        {
+          "heading": "一座桥上叠放两种交通",
+          "text": "1953年，武汉大桥工程局成立，承担大桥的设计与施工，苏联工程师随后参与技术协作。大桥于1955年动工，1957年10月通车，钢桁结构从汉阳龟山伸到武昌蛇山。上层设双向四车道，下层铺设双线铁路，京汉与粤汉铁路由此接通。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1913—1948年",
+          "text": "为确定跨江桥址，先后开展四次勘察。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        },
+        {
+          "date": "1953年4月1日",
+          "text": "武汉大桥工程局获准成立，负责大桥的设计与建设。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        },
+        {
+          "date": "1955年9月1日",
+          "text": "武汉长江大桥正式开工。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        },
+        {
+          "date": "1957年10月15日",
+          "text": "大桥开放通车，京汉、粤汉两条铁路实现跨江衔接。",
+          "source": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从武昌桥头走进钢桁架",
+          "text": "从蛇山西端的桥头接上上层人行道。过桥途中留意栏杆上的孔雀等雕花，听下层列车驶过时的声响，再沿桥向汉阳龟山方向走。",
+          "source": "https://www.wuhan.gov.cn/sy/whyw/202410/t20241015_2468836.shtml"
+        },
+        {
+          "heading": "换到岸边看清双层桥身",
+          "text": "若主要想看结构，可把停留时间留给武昌岸中华路城市阳台。从侧面看，桥墩、下层铁路线和上层公路的相对位置更清楚，远处龟山为桥身提供了尺度参照。",
+          "source": "https://www.wuhan.gov.cn/sy/whyw/202603/t20260315_2739956.shtml"
+        }
+      ],
+      "season": "春秋可挑风小、能见度好的傍晚上桥。盛夏桥面少遮阴，宜把长距离步行放到早晚。雾重时可改到岸边看近处桥墩和钢桁架。",
+      "food": [
+        {
+          "heading": "户部巷的鲜鱼糊汤粉",
+          "text": "从武昌桥头下桥后，可去户部巷找这种老派早点。小鲫鱼熬出的汤用米粉调稠，胡椒味鲜明，配一根炸油条蘸汤吃。",
+          "source": "https://3g.wuhan.gov.cn/sy/whyw/202510/t20251004_2656178.shtml"
+        },
+        {
+          "heading": "钟家村的祁万顺牛肉锅贴",
+          "text": "若从汉阳一侧下桥，可到钟家村找老字号祁万顺。这里的牛肉锅贴用水汽焖熟后再煎，底壳焦脆，咬开是带汁的牛肉馅。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202510/t20251005_2656258.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "武汉长江大桥",
+          "url": "https://en.wikipedia.org/wiki/Wuhan_Yangtze_River_Bridge"
+        },
+        {
+          "label": "长江上的桥梁与隧道",
+          "url": "https://en.wikipedia.org/wiki/Bridges_and_tunnels_across_the_Yangtze_River"
+        }
+      ],
+      "images": [
+        {
+          "article": "Wuhan Yangtze River Bridge",
+          "file": "Wuhan - First Bridge seen from a ferry - P1050115.JPG",
+          "caption": "从渡轮侧望武汉长江大桥，桥墩托起成列的钢桁架"
+        },
+        {
+          "article": "Wuhan Yangtze River Bridge",
+          "file": "Wuhan Yangtze River Bridge-1.jpg",
+          "caption": "武汉长江大桥的双层钢桁桥身"
+        }
+      ],
+      "notes": [
+        {
+          "title": "武汉手绘三日游：深度探索，不容错过！",
+          "author": "没有名字",
+          "likes": 6565,
+          "takeaway": "手绘图建议走到桥头再停下来拍照，顺着钢桁桥身望向江面，体会长江两岸的开阔。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e042a000000001702aa5f"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/wuhan-wuhan-yangtze-river-bridge-b29a86d3e9d0.webp",
+          "caption": "武汉长江大桥的双层钢桁桥身",
+          "author": "Fllee",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wuhan_Yangtze_River_Bridge-1.jpg"
+        },
+        {
+          "src": "./media/wuhan-wuhan-yangtze-river-bridge-2c99d4d3f30b.webp",
+          "caption": "从江上渡轮远望雾中的武汉长江大桥",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wuhan_-_First_Bridge_seen_from_a_ferry_-_P1050115.JPG"
+        }
+      ]
+    },
+    {
+      "id": "hankou-riverfront",
+      "name": "汉口江滩",
+      "district": "江岸区",
+      "kind": "nature",
+      "coords": [
+        114.29556,
+        30.5838
+      ],
+      "summary": "从沿江大道穿过防洪闸口，就能在滩地与堤岸之间散步。朝江面看货船和对岸天际线，回身是汉口开埠留下的沿江老楼。",
+      "history": [
+        {
+          "heading": "沿江堤岸曾连着五国租界",
+          "text": "汉口于1861年开埠，英国率先在长江边设立租界，1865年又修筑防洪江堤。十九世纪末，德、俄、法、日租界陆续沿岸相邻设立，形成一条延伸约3.6公里的滨江带。沿堤建筑以新古典主义风格居多，后来也出现了一些装饰艺术风格的楼房。",
+          "source": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        },
+        {
+          "heading": "江堤保留着1954年的水患记忆",
+          "text": "1954年雨季格外漫长，长江自六月下旬持续涨水，武汉水位一度达到29.73米。1969年，汉口江滩竖起石质纪念碑，记下武汉军民抗洪的经历。基座两侧刻有抗洪浮雕，碑上另刻《水调歌头·游泳》，诗中写到跨江大桥和上游筑坝的设想。",
+          "source": "https://en.wikipedia.org/wiki/1954_Yangtze_floods"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1861年",
+          "text": "汉口开埠，英国在长江岸边设立汉口第一处外国租界。",
+          "source": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        },
+        {
+          "date": "1865年",
+          "text": "英租界修筑防洪江堤，沿江街区出现近代堤岸。",
+          "source": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        },
+        {
+          "date": "1954年",
+          "text": "长江发生大洪水，武汉沿江防汛，成为后来修建纪念碑所纪念的事件。",
+          "source": "https://en.wikipedia.org/wiki/1954_Yangtze_floods"
+        },
+        {
+          "date": "1969年9月",
+          "text": "武汉防汛纪念碑在汉口江滩江堤上落成。",
+          "source": "https://zh.wikipedia.org/wiki/武汉防汛纪念碑"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从江汉门入园，沿江往下游走",
+          "text": "把江汉门作为上游起点，顺江向三阳门方向走。先上高处看防洪墙与沿江大道的位置，再沿较低的观江步道看船只和对岸。遇汛期按现场导向选走高处步道。",
+          "source": "https://swj.wuhan.gov.cn/tzdt/jcss/202007/t20200710_1399461.html"
+        },
+        {
+          "heading": "在防汛纪念碑看抢险浮雕",
+          "text": "走到纪念碑前先看朝江一面的碑身，再绕到两侧辨认抬运、抢险的人物场面。回看堤内外的高差，能理解2002年开放的一期江滩为什么保留了分层观景平台。",
+          "source": "https://swj.wuhan.gov.cn/tzdt/jcss/202211/t20221122_2100766.html"
+        }
+      ],
+      "season": "深秋可向长江二桥一带走，寻找泛白的芦苇与南荻，花期随年景变化。夏季涨水后，低处平台可能封闭，堤顶视野仍然开阔。",
+      "food": [
+        {
+          "heading": "山海关路的排骨藕汤",
+          "text": "走到江滩下游一带，可进山海关路找一碗瓦罐煨的排骨藕汤。煨汤用的藕偏粉糯，入口绵软，和炒藕片的清脆是两种口感。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202610/t20261008_2857351.shtml"
+        },
+        {
+          "heading": "胜利街的糊米酒",
+          "text": "走胜利街一带时，可在汉味早点铺找糊米酒。它是用酒酿做的稠甜羹，常配小糯米圆子，适合搭一份咸口早点。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202610/t20261008_2857351.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汉口外国租界",
+          "url": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        },
+        {
+          "label": "1954年长江洪水",
+          "url": "https://en.wikipedia.org/wiki/1954_Yangtze_floods"
+        },
+        {
+          "label": "武汉防汛纪念碑",
+          "url": "https://zh.wikipedia.org/wiki/武汉防汛纪念碑"
+        },
+        {
+          "label": "沿江大道",
+          "url": "https://zh.wikipedia.org/wiki/沿江大道_(武汉市)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Hankou",
+          "file": "汉口江滩 - Hankou River Beach Park - 2016.04 - panoramio (1).jpg",
+          "caption": "汉口江滩一期的分层步道、护坡和堤岸浮雕"
+        },
+        {
+          "article": "Hankou",
+          "file": "汉口江滩 - Hankou River Beach Park - 2016.04 - panoramio.jpg",
+          "caption": "汉口江滩沿江绿地与步行空间"
+        }
+      ],
+      "notes": [
+        {
+          "title": "武汉手绘三日游：深度探索，不容错过！",
+          "author": "没有名字",
+          "likes": 6565,
+          "takeaway": "手绘图把沿江散步留到日落前后，边走边看晚霞映在水面上，也能看到对岸天际线渐渐亮起。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e042a000000001702aa5f"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/wuhan-hankou-riverfront-8185e854df84.webp",
+          "caption": "汉口江滩一期的分层步道、护坡和堤岸浮雕",
+          "author": "Chen Huang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%8F%A3%E6%B1%9F%E6%BB%A9_-_Hankou_River_Beach_Park_-_2016.04_-_panoramio_(1).jpg"
+        },
+        {
+          "src": "./media/wuhan-hankou-riverfront-a53aeea766e6.webp",
+          "caption": "汉口江滩沿江绿地与步行空间",
+          "author": "Chen Huang",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%8F%A3%E6%B1%9F%E6%BB%A9_-_Hankou_River_Beach_Park_-_2016.04_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gude-temple",
+      "name": "古德寺",
+      "district": "江岸区",
+      "kind": "heritage",
+      "coords": [
+        114.302583,
+        30.620972
+      ],
+      "summary": "工农兵路上的汉口佛寺。穿过中式天王殿，眼前的圆通宝殿却是成列尖券和高低错落的塔群。",
+      "history": [
+        {
+          "heading": "从茅蓬到汉口丛林",
+          "text": "1877年，隆希和尚创建古德茅蓬，清末曾扩建。1911年武昌起义后，战事蔓延至汉口，昌宏率寺中僧众救护伤员，并收殓阵亡者。1914年，寺院改为丛林，黎元洪题写寺名。随后陆续兴建天王殿、斋堂和禅堂，小庵由此发展成汉口一处规模较大的佛寺。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "heading": "圆通宝殿与重归佛寺",
+          "text": "1921年，后来称为圆通宝殿的主殿动工。钢筋混凝土殿身托起九座塔，塔周还有莲花墩与诸天造像。寺院曾经关闭，1974年部分殿堂划给武汉照相机厂作车间。20世纪80年代产权归还佛教协会，寺院于1996年重新对外开放，2013年列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1877年",
+          "text": "隆希和尚创立古德茅蓬，为古德寺前身。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "date": "1911年",
+          "text": "辛亥革命期间，昌宏率僧众救护在汉口作战的起义军伤员。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "date": "1921年",
+          "text": "主殿及观音堂、云水堂动工。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "date": "1996年",
+          "text": "古德寺重新向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "date": "2013年",
+          "text": "古德寺入列第七批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/古德寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看天王殿，再退到广场看塔",
+          "text": "从工农兵路进入，先看天王殿的坡屋顶与飞檐，再站到圆通宝殿正前方稍远处，顺着中轴看居中的尖塔和两侧逐渐降低的塔群。",
+          "source": "https://www.wuhan.gov.cn/zjwh/whly/202506/t20250628_2602209.shtml"
+        },
+        {
+          "heading": "转到侧面看窗和柱",
+          "text": "沿宝殿外侧走一段，侧光下更容易看清一层柱廊、上层尖券窗和墙面花饰的深浅。堂内若遇诵经，在廊下放轻脚步，把观察重点留给外墙。",
+          "source": "https://www.wuhan.gov.cn/zjwh/whly/202506/t20250628_2602209.shtml"
+        }
+      ],
+      "season": "春秋在院中停留比较舒服。多云天光线均匀，适合看浅色殿墙上的花饰，晴天则可换到侧面看柱廊投下的影子。",
+      "food": [
+        {
+          "heading": "二七北路的热干面",
+          "text": "想在寺外吃一顿江岸过早，可去徐州新村一带的二七北路。趁热把芝麻酱与碱水面拌匀，配一碗蛋酒，就有当地街坊早餐的样子。",
+          "source": "https://whwb.cjn.cn/html/2025-04/02/content_48090_2023738.htm"
+        },
+        {
+          "heading": "为群社区的手工糍粑",
+          "text": "二七北路为群社区的早点铺有手工糍粑。酥脆的外壳下是还看得见米粒的糯米，趁热吃能尝到两种口感，适合买一小份和粉面搭着吃。",
+          "source": "https://whwb.cjn.cn/html/2025-04/02/content_48090_2023738.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "古德寺",
+          "url": "https://zh.wikipedia.org/wiki/古德寺"
+        },
+        {
+          "label": "武昌起义",
+          "url": "https://en.wikipedia.org/wiki/Wuchang_Uprising"
+        }
+      ],
+      "images": [
+        {
+          "article": "古德寺",
+          "file": "圆通宝殿 20240105.jpg",
+          "caption": "从西北侧看圆通宝殿的柱廊、券窗和群塔"
+        },
+        {
+          "article": "古德寺",
+          "file": "圆通殿北 20240105.jpg",
+          "caption": "从北侧看圆通殿的多层墙面与塔尖"
+        }
+      ],
+      "notes": [
+        {
+          "title": "替大家试过了武汉只适合玩三天。。。",
+          "author": "7分糖不加冰",
+          "likes": 801,
+          "takeaway": "笔记提醒来古德寺留意穿着。配图分别从树荫下和院内较开阔处看圆通宝殿，可对照侧墙的尖拱长窗与屋顶高低错落的塔饰。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e1393000000001503e096"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/wuhan-gude-temple-258f215fee03.webp",
+          "caption": "从西北侧看圆通宝殿的柱廊、券窗和群塔",
+          "author": "Uuongkinghe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E9%80%9A%E5%AE%9D%E6%AE%BF_20240105.jpg"
+        },
+        {
+          "src": "./media/wuhan-gude-temple-3bb46e085f74.webp",
+          "caption": "从北侧看圆通殿的多层墙面与塔尖",
+          "author": "Uuongkinghe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E9%80%9A%E6%AE%BF%E5%8C%97_20240105.jpg"
+        }
+      ]
+    },
+    {
+      "id": "qingchuan-pavilion",
+      "name": "晴川阁",
+      "district": "汉阳区",
+      "kind": "heritage",
+      "coords": [
+        114.27989,
+        30.55866
+      ],
+      "summary": "龟山东麓的临江楼阁，和武昌黄鹤楼隔江相望。园中还有祭禹的行宫和重建的铁门关。",
+      "history": [
+        {
+          "heading": "汉阳树与临江楼",
+          "text": "明嘉靖年间，汉阳知府范之箴在龟山东麓的禹功矶一带建晴川楼，借楼阁纪念大禹治水。楼名取自崔颢《黄鹤楼》写到汉阳树木的诗句。楼东临长江，北近汉水入江口，和武昌的黄鹤楼隔水相望。今日可见的楼阁是20世纪80年代复建的。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "heading": "禹稷行宫和古关",
+          "text": "晴川阁院内的禹稷行宫原称大禹庙，南宋绍兴年间已建庙祭禹，明天启年间改用今名，现存建筑始于清同治二年。行宫旁的铁门关另有一段城防历史。唐初汉阳筑起砖城之后，关口的军事地位逐渐下降，也成为商贸往来的通道。今天所见的关楼是后来复建的。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南宋绍兴年间",
+          "text": "大禹庙始建，成为汉阳祭祀大禹的场所。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "date": "1547—1549年",
+          "text": "范之箴任汉阳知府时修建晴川楼，借崔颢诗中的“晴川”命名。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "date": "1621—1627年",
+          "text": "明天启年间，大禹庙改名禹稷行宫。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "date": "1863年",
+          "text": "清同治二年修建今存的禹稷行宫建筑。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "date": "20世纪80年代",
+          "text": "晴川楼按旧貌复建，临江建筑群逐步恢复。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "date": "2013年",
+          "text": "禹稷行宫列入第七批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/晴川閣"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从铁门关读治水，再看行宫",
+          "text": "先在铁门关看大禹治水陈列，留意展陈怎样从传说讲到近现代治水。进院后看禹稷行宫和旁边禹碑亭，把展板上的祭禹传统和眼前的建筑对上。",
+          "source": "https://3g.wuhan.gov.cn/zjwh/whly/202603/t20260310_2737818.shtml"
+        },
+        {
+          "heading": "在临江一面认对岸地标",
+          "text": "走到晴川楼临江一侧，先找横过江面的武汉长江大桥，再看武昌岸的蛇山和黄鹤楼。回身沿回廊看晴川楼的重檐，会更清楚它如何贴着山脚、抬到江岸之上。",
+          "source": "https://www.hanyang.gov.cn/mlhy/fjms/202509/t20250923_2651436.shtml"
+        }
+      ],
+      "season": "冷空气过后视野通透，适合隔江辨认黄鹤楼和蛇山。春天可连逛龟山东麓一带的花木。临江比院里风大，早晚停留可带一件外套。",
+      "food": [
+        {
+          "heading": "西大街三鲜豆皮",
+          "text": "去钟家村西大街一带找汉阳的过早点。当地老店有以骨汤浸糯米的做法，外层煎到微焦，切开是笋丁、香菇和肉丁，适合趁热吃。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/mtbd/202412/t20241208_2495029.shtml"
+        },
+        {
+          "heading": "阳新路腰花面",
+          "text": "在老汉阳建桥街道的阳新路吃汤面，可以尝尝腰花。当地有把腰花、猪肝和瘦肉合煮的三合一，汤勾得略浓，适合想吃一碗热食的人。",
+          "source": "https://whwb.cjn.cn/html/2025-05/14/content_48090_2169394.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "晴川阁",
+          "url": "https://zh.wikipedia.org/wiki/晴川閣"
+        },
+        {
+          "label": "黄鹤楼",
+          "url": "https://en.wikipedia.org/wiki/Yellow_Crane_Tower"
+        },
+        {
+          "label": "大禹",
+          "url": "https://en.wikipedia.org/wiki/Yu_the_Great"
+        }
+      ],
+      "images": [
+        {
+          "article": "晴川閣",
+          "file": "晴川阁 20260920.jpg",
+          "caption": "晴川阁主体楼阁与翘起的重檐"
+        },
+        {
+          "article": "晴川閣",
+          "file": "Yuji Palace 2017.jpeg",
+          "caption": "晴川阁建筑群内的禹稷行宫门面"
+        },
+        {
+          "article": "晴川閣",
+          "file": "Qingchuan Pavilion, Hubei, China.jpg",
+          "caption": "从近处仰看晴川阁入口的门楼和飞檐"
+        }
+      ],
+      "notes": [
+        {
+          "title": "替大家试过了武汉只适合玩三天。。。",
+          "author": "7分糖不加冰",
+          "likes": 801,
+          "takeaway": "配图给出了正面仰看和从树间侧看晴川楼的两个角度。走近正面可以看匾额和彩绘，退到侧面更容易看清檐角的层次。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e1393000000001503e096"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/wuhan-qingchuan-pavilion-a6b69f6fffa5.webp",
+          "caption": "晴川阁主体楼阁与翘起的重檐",
+          "author": "Huangchinhsu",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%99%B4%E5%B7%9D%E9%98%81_20260920.jpg"
+        },
+        {
+          "src": "./media/wuhan-qingchuan-pavilion-af123d7358b7.webp",
+          "caption": "晴川阁建筑群内的禹稷行宫门面",
+          "author": "Wikimedia Commons",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yuji_Palace_2017.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "jianghan-road",
+      "name": "江汉路步行街",
+      "district": "江汉区、江岸区",
+      "kind": "district",
+      "coords": [
+        114.2862177,
+        30.5831728
+      ],
+      "summary": "从江汉关钟楼往里走，在商店招牌上方辨认老汉口的银行楼与百货立面。",
+      "history": [
+        {
+          "heading": "从码头土路到商埠街道",
+          "text": "江汉路南段原是从江边通往鄱阳街口的广利巷。1861年汉口开埠，土路拓成碎石路，改称太平路，后来逐步向花楼街延伸。北面后来修出的歆生路位于华界和租界之间，曾承担货物集散，两段路的来历都和码头商贸有关。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        },
+        {
+          "heading": "街道沿着租界边缘长出",
+          "text": "汉口开埠后，英租界沿江展开，今天江汉路所在一带曾是租界边缘。十九世纪六十年代，英方先着手修路划定地块，把街区切成斜向的小网格。新街的走向和华界旧街接近，当时如此安排，考虑的是通行和商贸往来。",
+          "source": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        },
+        {
+          "heading": "从一条金融街走到步行街",
+          "text": "1927年，汉口国民政府收回英租界，把太平路与歆生路统一管理，取南端江汉关的名字称江汉路。二十世纪前期形成的银行和百货建筑留下了各具特征的沿街立面。2000年街道完成步行化改造，商店、老银行楼与钟楼仍排在同一条街上。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1861年",
+          "text": "汉口开埠，临江的广利巷拓成碎石路并改名太平路。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        },
+        {
+          "date": "1927年",
+          "text": "太平路与歆生路统一管理，取江汉关之名定名江汉路。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        },
+        {
+          "date": "1950年5月1日",
+          "text": "接管原中国国货公司后，武汉市百货公司中心门市部在此成立。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        },
+        {
+          "date": "2000年9月22日",
+          "text": "经过改造的江汉路步行街正式开街。",
+          "source": "https://zh.wikipedia.org/wiki/江汉路"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从江汉关往中山大道认楼",
+          "text": "在沿江大道路口先抬头找江汉关钟面，再沿步行街往里走，到中山大道口看中行汉口分行对称的临街立面。站到街对面，能把门洞、窗框和现代店招一起看清。",
+          "source": "https://jrj.wuhan.gov.cn/ynzx_57/whhsh/202001/t20200117_887533.shtml"
+        },
+        {
+          "heading": "在汉口水塔转一个弯",
+          "text": "想看主街旁的市井一面，可在中山大道向前进五路走，先认出砖红色的汉口水塔，再转进水塔美食街。只想看建筑，可以从这个路口折回主街，继续向循礼门方向走。",
+          "source": "https://www.wuhan.gov.cn/ztzl/23zt/yxcsxzc/jhq/xwbd/202311/t20231110_2298826.shtml"
+        }
+      ],
+      "season": "想细看石柱和窗框，白天光线比夜间店招亮起后更合适。夏季可把露天步行放在早晚，节假日在人多的转角留出通行空间。",
+      "food": [
+        {
+          "heading": "水塔街糯米酥饺",
+          "text": "拐到前进五路，可以找金黄的油炸酥饺。外壳酥，里面是软糯的糯米，市面上常见裹豆粉或带芝麻香的甜口做法。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/mtbd/202505/t20250504_2576806.shtml"
+        },
+        {
+          "heading": "吉庆街老通城三鲜豆皮",
+          "text": "从主街拐往吉庆街一带，可以找老通城的三鲜豆皮。金黄外皮下铺着糯米、笋丁、香菇和肉丁，常切成方块，趁热吃能尝到边缘的焦香。",
+          "source": "https://sw.wuhan.gov.cn/xwdt/gzdt/202208/t20220822_2027140.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "江汉路",
+          "url": "https://zh.wikipedia.org/wiki/江汉路"
+        },
+        {
+          "label": "汉口租界",
+          "url": "https://en.wikipedia.org/wiki/Foreign_concessions_in_Hankou"
+        }
+      ],
+      "images": [
+        {
+          "article": "江汉路",
+          "file": "Hankou Jianghan Lu - P1050123.jpg",
+          "caption": "江汉路步行街的老楼与临街店面"
+        },
+        {
+          "article": "江汉路",
+          "file": "Jianghan Road by Night.jpg",
+          "caption": "2004年平安夜的江汉路步行街"
+        }
+      ],
+      "notes": [
+        {
+          "title": "替大家试过了武汉只适合玩三天。。。",
+          "author": "7分糖不加冰",
+          "likes": 801,
+          "takeaway": "作者在江汉路拍下江汉关钟楼的日景和夜景。白天的照片看得清钟楼轮廓，夜景里钟面和立面的灯光更突出。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a4e1393000000001503e096"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/wuhan-jianghan-road-107336c59af3.webp",
+          "caption": "江汉路步行街的老楼与临街店面",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hankou_Jianghan_Lu_-_P1050123.jpg"
+        },
+        {
+          "src": "./media/wuhan-jianghan-road-ab599ca3f282.webp",
+          "caption": "2004年平安夜的江汉路步行街",
+          "author": "User: (WT-shared) 严加华 at wts wikivoyage",
+          "license": "CC BY-SA 1.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jianghan_Road_by_Night.jpg"
+        }
+      ]
+    }
+  ]
+}

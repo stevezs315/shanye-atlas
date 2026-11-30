@@ -1,0 +1,981 @@
+{
+  "id": "chongqing",
+  "name": "重庆",
+  "english": "Chongqing",
+  "theme": "嘉陵江畔的铜橙与深蓝",
+  "subtitle": "沿江看灯，循坡读城",
+  "intro": "长江与嘉陵江夹出狭长的渝中半岛。洪崖洞的灯火沿崖落向江面，李子坝的单轨贴着江岸穿楼。磁器口的石板街连着老码头，南山的露台隔江望回城里，能看清桥梁、楼群和山坡怎样一层层展开。",
+  "places": [
+    {
+      "id": "hongyadong",
+      "name": "洪崖洞",
+      "district": "渝中区",
+      "kind": "landmark",
+      "coords": [
+        106.5753,
+        29.56507
+      ],
+      "summary": "嘉陵江南岸的仿古吊脚楼群。沧白路在楼顶一侧，嘉滨路在崖脚，隔江能看见铜橙色屋檐与千厮门大桥同框。",
+      "history": [
+        {
+          "heading": "崖洞、城门与江边民居",
+          "text": "洪崖洞的名字来自嘉陵江南岸的天然崖洞，古重庆的洪崖门曾设在这一带。泉水沿石壁跌落，形成旧巴渝十二景中的洪崖滴翠。二十世纪四十年代，水路贸易兴盛，居民沿崖坡搭起吊脚楼。江岸运输生意渐衰之后，一些老民居因失修成为危房。",
+          "source": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        },
+        {
+          "heading": "仿古街区怎样成为夜景地标",
+          "text": "1999年，渝中区确定按传统民俗风貌区改造洪崖洞。新街区借用巴渝吊脚楼的层叠形态，把商铺和公共空间嵌进嘉陵江岸的高差，2006年正式开放。2016年起，金色灯光勾出檐角和楼廊的短视频广为流传，江边看到的建筑全景逐渐成为重庆的代表性夜景。",
+          "source": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明初",
+          "text": "洪崖门所在的旧城防体系可追溯至十四世纪，崖洞与城门相邻。",
+          "source": "https://en.wikipedia.org/wiki/Hongya_Cave"
+        },
+        {
+          "date": "20世纪40年代",
+          "text": "水路贸易带来人口聚居，嘉陵江岸沿山搭起成片吊脚楼民居。",
+          "source": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        },
+        {
+          "date": "2006年9月29日",
+          "text": "以巴渝吊脚楼为样式的民俗风貌区正式开放。",
+          "source": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        },
+        {
+          "date": "2016年起",
+          "text": "夜景经短视频传播，亮灯的吊脚楼成为洪崖洞最常见的影像。",
+          "source": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在沧白路先看江岸高差",
+          "text": "从沧白路一侧到城市阳台，先认清嘉滨路在崖脚、千厮门大桥在身旁。想看建筑细节，再沿现场导向走到临江楼层，留意木色廊柱、挑出的屋檐，以及楼层随山势错开的关系。",
+          "source": "https://www.ccqctg.com/m/html/1356290314453135360/h5/content_1356290314453135360.html"
+        },
+        {
+          "heading": "留一站给江北嘴的远景",
+          "text": "想看完整立面，可到江北嘴江滩公园靠千厮门大桥的观景点回望。把桥塔、吊脚楼和江面放进同一个画面，视角比从崖脚仰拍舒展。",
+          "source": "https://cgj.cq.gov.cn/zwgk_173/zfxxgkml/mtkd/202103/t20210309_8976784.html"
+        }
+      ],
+      "season": "遇到晴朗傍晚，可在天光未完全退去时先看楼群与江面的层次。雨后挑有栏杆的开阔处看景，沿崖的湿台阶慢走。",
+      "food": [
+        {
+          "heading": "四楼市集的麻辣豆干",
+          "text": "想在景区里垫垫肚子，可以到四楼市集看看麻辣豆干。豆干比鲜豆腐扎实，能裹住辣椒和花椒的香味，选一小份就能尝到重庆小吃的麻辣。",
+          "source": "https://news.cqnews.net/1/detail/1066370383415160832/web/content_1066370383415160832.html"
+        },
+        {
+          "heading": "戴家巷的重庆火锅",
+          "text": "要坐下来吃一顿，可往毗邻洪崖洞的戴家巷一带找火锅店。毛肚、鸭肠是重庆火锅的传统菜品，点锅底时先和同桌商量辣度。",
+          "source": "https://www.cq.gov.cn/ywdt/jrcq/202609/t20260906_16037836.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洪崖洞民俗风貌区",
+          "url": "https://zh.wikipedia.org/wiki/洪崖洞民俗风貌区"
+        },
+        {
+          "label": "洪崖洞（英文条目）",
+          "url": "https://en.wikipedia.org/wiki/Hongya_Cave"
+        }
+      ],
+      "images": [
+        {
+          "article": "Hongya Cave",
+          "file": "202308 Hongya Cave at night from Qiansimen Bridge.jpg",
+          "caption": "从千厮门大桥望去，洪崖洞的楼廊和屋檐在夜色中亮起"
+        },
+        {
+          "article": "洪崖洞民俗风貌区",
+          "file": "Hongya Cave 20180520(2).jpg",
+          "caption": "白天近看洪崖洞层叠的楼廊与屋檐"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去重庆，不知道怎么玩看这篇就够了❗️",
+          "author": "瓶仔快起床",
+          "likes": 3167,
+          "takeaway": "作者推荐在千厮门大桥亮灯后看洪崖洞夜景，也提醒洪崖洞和桥上夜间人多。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68da852b000000000b010ad9"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/chongqing-hongyadong-9a6458abf0e4.webp",
+          "caption": "从千厮门大桥望去，洪崖洞的楼廊和屋檐在夜色中亮起",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:202308_Hongya_Cave_at_night_from_Qiansimen_Bridge.jpg"
+        },
+        {
+          "src": "./media/chongqing-hongyadong-7048a11259e4.webp",
+          "caption": "白天近看洪崖洞层叠的楼廊与屋檐",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hongya_Cave_20180520(2).jpg"
+        }
+      ]
+    },
+    {
+      "id": "jiefangbei",
+      "name": "解放碑",
+      "district": "渝中区",
+      "kind": "heritage",
+      "coords": [
+        106.57336,
+        29.5601
+      ],
+      "summary": "民族路、民权路与邹容路交会处的纪念碑。八角碑身和四面钟盘留在路口，高楼与步行街从周围展开。",
+      "history": [
+        {
+          "heading": "从精神堡垒到抗战胜利纪功碑",
+          "text": "这一带旧称督邮街，几条巷子相交处的小空地叫大什字。抗战期间，这里曾立起木构的精神堡垒，用来鼓舞民众坚持抗战。胜利后，国民政府在原址修建纪功碑，1946年奠基，次年落成。新碑采用钢筋混凝土，八角形碑身上设有钟盘。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        },
+        {
+          "heading": "改题碑名与两段历史",
+          "text": "1949年11月，中国人民解放军进入重庆主城。次年，西南军政委员会决定更改碑文，刘伯承题写人民解放纪念碑，简称解放碑。这座建筑见证了抗战胜利与重庆解放两段历史，2013年以两段沿革合用的名称列入第七批全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1946年10月31日",
+          "text": "抗战胜利纪功碑在精神堡垒原址奠基。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        },
+        {
+          "date": "1947年10月10日",
+          "text": "抗战胜利纪功碑在督邮街广场举行落成典礼。",
+          "source": "https://zh.wikipedia.org/wiki/抗战胜利纪功碑暨人民解放纪念碑"
+        },
+        {
+          "date": "1950年10月1日",
+          "text": "刘伯承题写的人民解放纪念碑正式公布，后来通称解放碑。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        },
+        {
+          "date": "1997年",
+          "text": "围绕纪念碑布局的解放碑购物广场建成。",
+          "source": "https://en.wikipedia.org/wiki/Jiefangbei_CBD"
+        },
+        {
+          "date": "2013年",
+          "text": "列入第七批全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "绕圆形基座读碑身",
+          "text": "先在路口找准碑身题字，再绕圆形基座走一圈，抬头看钟盘与八角塔身的转折。从街口退开几步，还能看清纪念碑在几条道路交会处的位置。",
+          "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+        },
+        {
+          "heading": "从广场转入八一路",
+          "text": "看完碑身，从主广场往八一路好吃街走，观察围绕纪念碑的大开间商场如何过渡到紧挨的小吃档口。傍晚可以从街口回望，把钟盘与商圈灯牌放在同一视野里。",
+          "source": "https://en.wikipedia.org/wiki/Jiefangbei_CBD"
+        }
+      ],
+      "season": "白天较容易辨清碑名与塔身转角，天黑后适合看钟塔与商圈灯光。节庆想细看碑身，可把纪念碑一站放在白天。",
+      "food": [
+        {
+          "heading": "八一路酸辣粉",
+          "text": "从碑前步行到八一好吃街，试一碗红薯酸辣粉。粉条带弹性，汤调出醋酸和辣油香，常见的花生碎与榨菜丁还能添一点脆口。",
+          "source": "https://cq.cri.cn/2018-08-07/1501923d-1f18-ecb9-a92a-f6702c92d194.html"
+        },
+        {
+          "heading": "山城小汤圆",
+          "text": "八一好吃街也有山城小汤圆，可留在辣味小吃之后。糯米皮煮得软糯，常见黑芝麻甜馅，点单时可看看是糖水还是带醪糟的做法。",
+          "source": "https://admin.cq.gov.cn/ywdt/jrcq/202602/t20260222_15446928.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "抗战胜利纪功碑暨人民解放纪念碑",
+          "url": "https://zh.wikipedia.org/wiki/抗战胜利纪功碑暨人民解放纪念碑"
+        },
+        {
+          "label": "解放碑中央商务区",
+          "url": "https://en.wikipedia.org/wiki/Jiefangbei_CBD"
+        }
+      ],
+      "images": [
+        {
+          "article": "Liberation Monument in Chongqing",
+          "file": "Jiefangbei night.jpg",
+          "caption": "商圈灯光中的解放碑钟塔"
+        },
+        {
+          "article": "Jiefangbei CBD",
+          "file": "Jiefangbei square in Chongqing in 1988.jpg",
+          "caption": "1988年的解放碑与广场街景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去重庆，不知道怎么玩看这篇就够了❗️",
+          "author": "瓶仔快起床",
+          "likes": 3167,
+          "takeaway": "作者把市中心的解放碑作为步行起点，碑前看完可顺路到八一好吃街吃小吃。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68da852b000000000b010ad9"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/chongqing-jiefangbei-ca1070374192.webp",
+          "caption": "商圈灯光中的解放碑钟塔",
+          "author": "Baycrest",
+          "license": "CC BY-SA 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jiefangbei_night.jpg"
+        },
+        {
+          "src": "./media/chongqing-jiefangbei-8dc10975f2ba.webp",
+          "caption": "1988年的解放碑与广场街景",
+          "author": "Jan Kranendonk (https://www.jankranendonk.nl)",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jiefangbei_square_in_Chongqing_in_1988.jpg"
+        }
+      ]
+    },
+    {
+      "id": "liziba",
+      "name": "李子坝站",
+      "district": "渝中区",
+      "kind": "landmark",
+      "coords": [
+        106.5339223,
+        29.5556616
+      ],
+      "summary": "嘉陵江边的2号线跨座式单轨站。可在李子坝正街看列车穿进楼身，再坐一站感受轨道如何贴着江岸与山坡转弯。",
+      "history": [
+        {
+          "heading": "车站与商住楼一起设计",
+          "text": "1998年，轨道交通2号线在李子坝规划设站，同一地块也已有建造十九层住宅楼的计划。双方决定合建，重庆大学叶天义带领团队反复修改图纸。车站嵌在楼体中段，上方安排住宅，轨道桥墩和建筑内壁之间留有间隙，以减少两套结构相互干扰。",
+          "source": "https://zh.wikipedia.org/wiki/李子坝站"
+        },
+        {
+          "heading": "从通勤站到江边观景点",
+          "text": "李子坝站随2号线一期于2005年6月载客运营。高架单轨穿过建筑的画面吸引越来越多人到站外观看，李子坝正街于2018年增设专门的观景平台，站厅也在同一年扩容。两项工程分别安排了拍摄停留的空间与乘客进出车站的通道。",
+          "source": "https://zh.wikipedia.org/wiki/李子坝站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1998年",
+          "text": "车站与商住楼着手联合设计，由叶天义带领团队拟定方案。",
+          "source": "https://zh.wikipedia.org/wiki/李子坝站"
+        },
+        {
+          "date": "2005年6月18日",
+          "text": "2号线一期正式载客运营，李子坝站成为嘉陵江岸的通勤站点。",
+          "source": "https://zh.wikipedia.org/wiki/重庆轨道交通"
+        },
+        {
+          "date": "2018年8月",
+          "text": "李子坝正街的单轨穿楼观景平台竣工开放。",
+          "source": "https://zh.wikipedia.org/wiki/李子坝站"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到江边平台看轨道接入楼身",
+          "text": "下车后顺着李子坝正街和观景平台的标识走，过街按现场导向。取景时稍微退后，把楼洞和洞外弯轨都留在画面里，等一趟车驶进或驶出，能看清列车的完整走向。",
+          "source": "https://zh.wikipedia.org/wiki/李子坝站"
+        },
+        {
+          "heading": "坐向牛角沱，看单轨贴江走",
+          "text": "看完外景可回站搭乘开往较场口方向的2号线，在下一站牛角沱下车。沿途留意行进方向左侧的嘉陵江，以及轨道在楼群和岸线之间的位置。",
+          "source": "https://en.wikipedia.org/wiki/Line_2_(Chongqing_Rail_Transit)"
+        }
+      ],
+      "season": "白天较容易看清楼洞和道梁。盛夏的江边观景平台较晒，选清晨或日斜时看车。雾厚时可把取景收窄到楼洞和轨道。",
+      "food": [
+        {
+          "heading": "李子坝梁山鸡",
+          "text": "在李子坝正街一带可找这一带出名的梁山鸡。鸡肉在麻辣红汤里煮入味，沙参、枸杞、当归带出药膳香，适合几人点一锅分着吃。",
+          "source": "https://m.12371.gov.cn/content/2025-04/11/content_488666.html"
+        },
+        {
+          "heading": "桂花园街巷的凉面凉粉",
+          "text": "想简单吃一点，可到桂花园路一带的居民街巷看看凉面、黄凉粉。凉面拌着吃，粉条状的黄凉粉入口更滑，点一份尝尝油辣子调出的香气。",
+          "source": "https://www.sohu.com/a/568095590_121117468"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "李子坝站",
+          "url": "https://zh.wikipedia.org/wiki/李子坝站"
+        },
+        {
+          "label": "重庆轨道交通2号线",
+          "url": "https://zh.wikipedia.org/wiki/重庆轨道交通2号线"
+        }
+      ],
+      "images": [
+        {
+          "article": "Liziba station",
+          "file": "A train of Chongqing Rail Transit Line 2 coming through a residential building at Liziba.jpg",
+          "caption": "2号线列车穿过李子坝站所在的商住楼"
+        },
+        {
+          "article": "李子坝站",
+          "file": "Westbound platform of Liziba Station (20180217190624).jpg",
+          "caption": "商住楼内李子坝站的西行站台"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去重庆，不知道怎么玩看这篇就够了❗️",
+          "author": "瓶仔快起床",
+          "likes": 3167,
+          "takeaway": "作者从轨道交通2号线李子坝站出站后下行，到观景平台看列车穿楼。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68da852b000000000b010ad9"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/chongqing-liziba-2f973776b72f.webp",
+          "caption": "2号线列车穿过李子坝站所在的商住楼",
+          "author": "Chen Hualin",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:A_train_of_Chongqing_Rail_Transit_Line_2_coming_through_a_residential_building_at_Liziba.jpg"
+        },
+        {
+          "src": "./media/chongqing-liziba-8dbaa4bba7ba.webp",
+          "caption": "商住楼内李子坝站的西行站台",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Westbound_platform_of_Liziba_Station_(20180217190624).jpg"
+        }
+      ]
+    },
+    {
+      "id": "yangtze-river-cableway",
+      "name": "长江索道",
+      "district": "渝中区／南岸区",
+      "kind": "landmark",
+      "coords": [
+        106.57915,
+        29.56064
+      ],
+      "summary": "从新华路登上车厢，越过长江去上新街。江心一段能看清楼群如何沿渝中半岛的坡面层层抬高。",
+      "history": [
+        {
+          "heading": "两座坡城之间的直线",
+          "text": "长江索道从渝中区新华路跨到南岸上新街，全长一千一百六十六米。它采用往复式客运设计，两只车厢分别从两岸出发，往返于两站之间。线路于一九八七年投运，在江面上建立了一条直接连接渝中半岛和南岸坡地的公共交通线。",
+          "source": "https://en.wikipedia.org/wiki/Yangtze_River_Cableway"
+        },
+        {
+          "heading": "从过江交通到城市文物",
+          "text": "在嘉陵江索道之后，重庆又把架空客运技术用到更宽的长江江面。长江索道由国内自行设计、安装和调试，除承载索从当时的西德进口，其余设备均由国内制造。二〇〇九年，两岸站点及线路所代表的运输遗产被列入重庆第二批市级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/長江索道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1986年3月",
+          "text": "长江客运索道开工，计划把新华路与龙门浩一带接起来。",
+          "source": "https://zh.wikipedia.org/wiki/長江索道"
+        },
+        {
+          "date": "1987年10月24日",
+          "text": "长江索道建成投运，成为重庆第二条跨江索道。",
+          "source": "https://zh.wikipedia.org/wiki/長江索道"
+        },
+        {
+          "date": "2009年12月15日",
+          "text": "列入第二批重庆市文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Yangtze_River_Cableway"
+        },
+        {
+          "date": "2018年",
+          "text": "长江索道获评国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/長江索道"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按下车后的去向选上车站",
+          "text": "地图标的是新华路北站。准备逛龙门浩老街，就从新华路过江，到南岸上新街下车。打算去解放碑，则从上新街乘往新华路，出站后留在渝中半岛。",
+          "source": "https://www.cqsuodao.com/"
+        },
+        {
+          "heading": "车厢里先看坡，再看江",
+          "text": "离站时看紧贴崖坡的街巷和建筑，到了江心再把视线转向东水门长江大桥一侧，可把桥面、江岸与渝中的高楼依次辨出来。到南站后可沿上新街走向龙门浩老街，在岸上回看刚跨过的江面。",
+          "source": "https://commons.wikimedia.org/wiki/Category:Yangtze_River_Cableway"
+        }
+      ],
+      "season": "能见度好的傍晚，天色尚亮时能辨出坡面和桥体，入夜后则能看见沿江灯光。低云或雨雾较重时，对岸轮廓会淡很多。",
+      "food": [
+        {
+          "heading": "上新街的牛杂面",
+          "text": "南站下车可沿上新街往涂山路一带找面馆。牛杂面比素小面多了牛肚等浇头，想突出牛杂口感可以先尝一口原汤，再按自己的口味加辣。",
+          "source": "https://www.cqna.gov.cn/bm/qcgj/zwgk_59968/fdzdgknr_59970/xzxk/bljg/202408/t20240805_13462059.html"
+        },
+        {
+          "heading": "南滨路的重庆火锅",
+          "text": "想在南岸坐下来吃晚饭，可把江边散步和南滨路火锅安排在一起。想尝牛油麻辣锅又有同伴吃得清淡，可以点鸳鸯锅，毛肚、鸭肠与蔬菜分锅涮。",
+          "source": "https://www.cqna.gov.cn/zjna/nbl/"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "长江索道",
+          "url": "https://zh.wikipedia.org/wiki/長江索道"
+        },
+        {
+          "label": "Yangtze River Cableway",
+          "url": "https://en.wikipedia.org/wiki/Yangtze_River_Cableway"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yangtze River Cableway",
+          "file": "Chongqing Changjiang Cableway.jpg",
+          "caption": "横越长江的索道车厢"
+        },
+        {
+          "article": "Yangtze River Cableway",
+          "file": "重庆市长江索道位于南岸区龙门浩的索道站.JPG",
+          "caption": "长江索道在南岸龙门浩的站房"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去重庆，不知道怎么玩看这篇就够了❗️",
+          "author": "瓶仔快起床",
+          "likes": 3167,
+          "takeaway": "作者把长江索道和南岸的龙门浩老街安排在同一段游览，方便把过江和逛老街接起来。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68da852b000000000b010ad9"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/chongqing-yangtze-river-cableway-b6f2f36830b7.webp",
+          "caption": "横越长江的索道车厢",
+          "author": "慕尼黑啤酒",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chongqing_Changjiang_Cableway.jpg"
+        },
+        {
+          "src": "./media/chongqing-yangtze-river-cableway-19ee2ca8e5e9.webp",
+          "caption": "长江索道在南岸龙门浩的站房",
+          "author": "Limingqimonkey",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG"
+        }
+      ]
+    },
+    {
+      "id": "ciqikou",
+      "name": "磁器口古镇",
+      "district": "沙坪坝区",
+      "kind": "heritage",
+      "coords": [
+        106.44626,
+        29.58351
+      ],
+      "summary": "嘉陵江边的老水陆码头。顺石板街在正街、横街与码头之间走一趟，能看出铺面和民居如何沿坡排开。",
+      "history": [
+        {
+          "heading": "嘉陵江西岸的水陆集市",
+          "text": "磁器口坐落在嘉陵江西岸，山地和溪流之间留出了通向码头的街巷。镇史一般上溯到北宋真宗时期。明代，这里已是水陆货物集散的商埠，货物既能沿江装船，也能由陆路转运。直到清末，码头与市集相连的格局仍支撑着古镇的商贸繁荣。",
+          "source": "https://en.wikipedia.org/wiki/Ciqikou,_Chongqing"
+        },
+        {
+          "heading": "瓷货与迁来的人",
+          "text": "此地旧称白岩场，后来也叫龙隐镇。清代周边陶瓷业兴盛，瓷器买卖给这个水运集镇留下了「瓷器口」的名字，后来写成「磁器口」。抗战时期，郭沫若、徐悲鸿、丰子恺等文化界人士在此聚居活动，码头市镇也由此成为认识沙磁文化的一处入口。",
+          "source": "https://zh.wikipedia.org/wiki/磁器口古镇"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "北宋真宗时期",
+          "text": "磁器口的建镇历史一般上溯至这一时期。",
+          "source": "https://en.wikipedia.org/wiki/Ciqikou,_Chongqing"
+        },
+        {
+          "date": "明代",
+          "text": "沿江集镇兴起为兼有水运和陆路转运的商埠。",
+          "source": "https://en.wikipedia.org/wiki/Ciqikou,_Chongqing"
+        },
+        {
+          "date": "清代",
+          "text": "龙隐镇附近陶瓷业兴盛，「瓷器口」一名逐渐通行。",
+          "source": "https://zh.wikipedia.org/wiki/磁器口古镇"
+        },
+        {
+          "date": "抗战时期",
+          "text": "徐悲鸿、丰子恺等人在镇上生活或活动，沙磁文化在此留下印记。",
+          "source": "https://zh.wikipedia.org/wiki/磁器口古镇"
+        },
+        {
+          "date": "2014年8月",
+          "text": "金蓉桥、钟家院等组成的磁器口古建筑群列入沙坪坝区文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/磁器口古镇"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从正街转进横街",
+          "text": "沿正街走过石板铺面，在横街往宝轮寺方向上坡。进巷时留意两旁檐口和门槛怎样随台阶起伏。想仔细看院落，就在镇内地图上找钟家院，看看沿街铺面与内院的空间差别。",
+          "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/cq/202409/t20240919_955331.htm"
+        },
+        {
+          "heading": "下到迎龙门看码头",
+          "text": "从镇内顺着往迎龙门的下坡路走向嘉陵江。到江边回头看门楼上方的屋顶，再沿岸辨清码头与街巷的高差，理解货物上岸后为什么要沿坡往镇里搬。",
+          "source": "https://jda.cq.gov.cn/web/article/web/content_1461428176682713088.html"
+        }
+      ],
+      "season": "想看石板路与铺面细节，选工作日上午或雨歇时段。雨后石阶较滑，可以顺坡慢走，少走短而陡的捷径。",
+      "food": [
+        {
+          "heading": "磁器口陈麻花",
+          "text": "正街可把麻花当作边走边吃的点心，先少量选原味或椒盐味，尝得出细长绞纹炸透后的酥脆。要带走可选小袋，和刚出锅的口感对照。",
+          "source": "https://jda.cq.gov.cn/web/article/web/content_1462768985577107456.html"
+        },
+        {
+          "heading": "古镇毛血旺",
+          "text": "这是古镇的传统菜之一，血旺和配菜同煮后裹上一层麻辣红汤。找堂食店坐下来配米饭吃，点单前可以问清血旺、毛肚等具体配料和辣度。",
+          "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/cq/202409/t20240919_955331.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "磁器口古镇",
+          "url": "https://zh.wikipedia.org/wiki/磁器口古镇"
+        },
+        {
+          "label": "Ciqikou, Chongqing",
+          "url": "https://en.wikipedia.org/wiki/Ciqikou,_Chongqing"
+        }
+      ],
+      "images": [
+        {
+          "article": "Ciqikou, Chongqing",
+          "file": "Street in the Old Town of Ciqikou.jpg",
+          "caption": "磁器口古镇街巷与两侧铺面"
+        },
+        {
+          "article": "磁器口古镇",
+          "file": "磁器口古镇-迎龙门.jpg",
+          "caption": "嘉陵江边的磁器口迎龙门"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去重庆，不知道怎么玩看这篇就够了❗️",
+          "author": "瓶仔快起床",
+          "likes": 3167,
+          "takeaway": "作者用前街和后街来区分古镇游览区域，点名宝轮寺、重庆记忆博物馆和1959大剧院。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/68da852b000000000b010ad9"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/chongqing-ciqikou-1486dda7b6d7.webp",
+          "caption": "磁器口古镇街巷与两侧铺面",
+          "author": "Willi Weasel",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Street_in_the_Old_Town_of_Ciqikou.jpg"
+        },
+        {
+          "src": "./media/chongqing-ciqikou-0b434d76660c.webp",
+          "caption": "嘉陵江边的磁器口迎龙门",
+          "author": "Xiumuzidiao",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87-%E8%BF%8E%E9%BE%99%E9%97%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "three-gorges-museum",
+      "name": "重庆中国三峡博物馆",
+      "district": "渝中区",
+      "kind": "museum",
+      "coords": [
+        106.54663,
+        29.56487
+      ],
+      "summary": "从三峡库区抢救出的文物、巴渝古物和抗战重庆的影像，都能在人民广场西侧这座馆里找到线索。",
+      "history": [
+        {
+          "heading": "从西南博物院到人民广场",
+          "text": "博物馆的源头是1951年成立的西南博物院，1955年更名为重庆市博物馆。2000年，国务院办公厅批准成立重庆中国三峡博物馆。人民路新馆于2005年开放，馆门与重庆市人民大礼堂隔广场相对，两座建筑之间保留了一条开阔的步行轴线。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        },
+        {
+          "heading": "蓄水前抢救出的地方史",
+          "text": "三峡工程蓄水前，为保存将没入水下的遗址信息，库区进行了大规模抢救性考古，三峡博物馆承担了部分出土文物的收藏。忠县邓家沱出土的汉代石阙也在馆藏之列。它原是立在建筑或墓地前的石构标志，让人从构件本身认识巴渝的汉代雕刻。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1951年",
+          "text": "馆的前身西南博物院成立。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        },
+        {
+          "date": "1955年6月",
+          "text": "西南博物院更名为重庆市博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        },
+        {
+          "date": "2000年9月",
+          "text": "国务院办公厅批准成立重庆中国三峡博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        },
+        {
+          "date": "2005年6月18日",
+          "text": "人民路新馆正式开放，与市人民大礼堂隔广场相望。",
+          "source": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从《壮丽三峡》认地名",
+          "text": "先看峡谷地形，再找「历史长卷」里大溪文化的展品，留意展签上的出土地和年代。把展品放回巫山及附近江段的位置看，更容易把库区考古与三峡地理连起来。",
+          "source": "https://www.3gmuseum.cn/web/article/1430008514442502144/web/content_1430008514442502144.html"
+        },
+        {
+          "heading": "接着看《抗战岁月》里的城市",
+          "text": "接着可转到《抗战岁月》，找一九三九年重庆“五四”大轰炸留下的弹片，结合捐赠者来信读这件文物。出馆后回到人民广场中央，看大礼堂与馆舍怎样分据广场两端。",
+          "source": "https://www.3gmuseum.cn/web/article/web/content_1458186904088215552.html"
+        }
+      ],
+      "season": "雨雾或暑热时可把时间留给展厅。天气清朗时，从人民广场中轴回望，较容易看清博物馆台阶与对面大礼堂的相对位置。",
+      "food": [
+        {
+          "heading": "上清寺一带的豌杂面",
+          "text": "午饭可到人民路、上清寺一带找街面面馆，豌杂面的浇头一般是煮软的豌豆和杂酱。点干溜时趁热从碗底拌开，让酱和豌豆黏在面上。",
+          "source": "https://www.cq.gov.cn/ywdt/jrcq/202210/t20221013_11182901.html"
+        },
+        {
+          "heading": "人民路周边的重庆抄手",
+          "text": "参观后想吃得轻一点，可以在馆外的街巷找清汤抄手。重庆抄手常用薄皮包肉馅，偏爱重口可点红油抄手，先试一口再把碗底调味拌匀。",
+          "source": "https://scjgj.cq.gov.cn/bkzs/xfts/202509/t20250917_15014394.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "重庆中国三峡博物馆",
+          "url": "https://zh.wikipedia.org/wiki/重庆中国三峡博物馆"
+        },
+        {
+          "label": "Three Gorges Museum",
+          "url": "https://en.wikipedia.org/wiki/Three_Gorges_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "Three Gorges Museum",
+          "file": "Chongqing Zhongguo Sanxia Bowuguan 2014.04.21 11-11-06.jpg",
+          "caption": "重庆中国三峡博物馆面向人民广场的馆舍"
+        },
+        {
+          "article": "Three Gorges Museum",
+          "file": "Three Gorges gallery display in the Three Gorges Museum.JPG",
+          "caption": "馆内三峡主题陈列一角"
+        }
+      ],
+      "notes": [
+        {
+          "title": "博物馆集章爱好者狂喜，46 个免费盖‼️",
+          "author": "彭同学",
+          "likes": null,
+          "takeaway": "作者把参观的乐趣放在集章上，分享了当时馆内免费盖章的体验。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/anv3zdw3/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/chongqing-three-gorges-museum-dfff547da633.webp",
+          "caption": "重庆中国三峡博物馆面向人民广场的馆舍",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chongqing_Zhongguo_Sanxia_Bowuguan_2014.04.21_11-11-06.jpg"
+        },
+        {
+          "src": "./media/chongqing-three-gorges-museum-996a5e9c8882.webp",
+          "caption": "馆内三峡主题陈列一角",
+          "author": "Jpbowen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Three_Gorges_gallery_display_in_the_Three_Gorges_Museum.JPG"
+        }
+      ]
+    },
+    {
+      "id": "eling-park",
+      "name": "鹅岭公园",
+      "district": "渝中区",
+      "kind": "nature",
+      "coords": [
+        106.53068,
+        29.55193
+      ],
+      "summary": "礼园旧址坐在渝中半岛的山脊上。池边有石绳桥和战时公使馆旧址，往高处走，可从瞰胜楼一带辨认山脊两侧的长江与嘉陵江。",
+      "history": [
+        {
+          "heading": "半岛山脊上的礼园",
+          "text": "清末，重庆商会首任会长李耀庭一家在佛图关以东的狭窄山岭上营建私家花园，称礼园，也叫宜园。鹅岭因山身狭长陡峭、形似鹅颈而得名。李家后人将园子捐出后，西南军区司令部曾在此办公，重庆市于一九五八年修整园地，改为市民可以游览的鹅岭公园。",
+          "source": "https://zh.wikipedia.org/wiki/重庆市历史名园列表"
+        },
+        {
+          "heading": "山园里的战时公使馆",
+          "text": "重庆成为战时首都后，多国外交机构入驻。澳大利亚公使馆原拟设在长江南岸，往返市区须渡江，汽油又紧缺，于一九四二年租下李家花园的一处砖木别墅。旧馆的平面呈凹字形，房间沿中轴对称布置，后来随同盟国驻渝外交机构旧址群列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/澳大利亚公使馆旧址"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1909–1911年",
+          "text": "李耀庭一家在佛图关东侧营建私家花园礼园。",
+          "source": "https://zh.wikipedia.org/wiki/重庆市历史名园列表"
+        },
+        {
+          "date": "1942年10月",
+          "text": "澳大利亚公使馆租用李家花园的别墅作为馆舍。",
+          "source": "https://zh.wikipedia.org/wiki/澳大利亚公使馆旧址"
+        },
+        {
+          "date": "1958年",
+          "text": "礼园经整修改为公共园林，定名鹅岭公园。",
+          "source": "https://en.wikipedia.org/wiki/Eling_Park"
+        },
+        {
+          "date": "2013年",
+          "text": "园内的澳大利亚公使馆旧址随同盟国驻渝外交机构旧址群列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/澳大利亚公使馆旧址"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿池边读礼园",
+          "text": "地图标在园内鹅项山庄。从鹅岭正街进园，先找榕湖边的石绳桥，再循指示走到飞阁和澳大利亚公使馆旧址，比较中式飞檐与砖木别墅的外立面。",
+          "source": "https://app.cqrb.cn/news/2022-02-12/1189934_pc.html"
+        },
+        {
+          "heading": "到瞰胜楼辨认两条江",
+          "text": "接着往山脊高处走到瞰胜楼。先看北侧贴着山脚的嘉陵江，再转向南侧找长江和菜园坝大桥。能见度好时，沿江岸追一段，看道路和桥面各落在哪层坡上。",
+          "source": "https://app.cqrb.cn/news/2022-02-12/1189934_pc.html"
+        }
+      ],
+      "season": "想看园林可选春秋白天。若主要为看两江，挑能见度好的傍晚，先看清山脊和江岸再等入夜。雨后走石桥和斜坡时留心湿滑。",
+      "food": [
+        {
+          "heading": "鹅岭正街的咸油茶",
+          "text": "园外鹅岭正街一带可找重庆油茶。热米糊上撒炸馓子、葱花和辣椒，先舀一口尝米香，再把馓子拌进糊里，趁脆吃。",
+          "source": "https://www.12371.gov.cn/h5/article/1438702453448138752/h5/content_1438702453448138752.html"
+        },
+        {
+          "heading": "两路口重庆小面",
+          "text": "出园后到两路口街巷找面馆。想尝调味本身就点素小面，碱面拌油辣子和花椒；想吃得扎实些，选带豌豆和肉臊的豌杂面。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "鹅岭公园",
+          "url": "https://en.wikipedia.org/wiki/Eling_Park"
+        },
+        {
+          "label": "重庆市历史名园列表",
+          "url": "https://zh.wikipedia.org/wiki/重庆市历史名园列表"
+        },
+        {
+          "label": "澳大利亚公使馆旧址",
+          "url": "https://zh.wikipedia.org/wiki/澳大利亚公使馆旧址"
+        }
+      ],
+      "images": [
+        {
+          "article": "Eling Park",
+          "file": "鹅岭两江亭 - panoramio.jpg",
+          "caption": "鹅岭山脊上的瞰胜楼，又称两江亭"
+        },
+        {
+          "article": "Eling Park",
+          "file": "Panorama of Chongqing from tower in Eling park.jpg",
+          "caption": "从鹅岭公园塔楼俯瞰重庆城区"
+        },
+        {
+          "article": "Eling Park",
+          "file": "鹅岭抗战遗址 飞阁 20190525 162116 A.jpg",
+          "caption": "鹅岭公园内的飞阁旧址"
+        }
+      ],
+      "notes": [
+        {
+          "title": "重庆旅游！来鹅岭公园！（打卡路线）",
+          "author": "叽里咕噜",
+          "likes": 5602,
+          "takeaway": "从鹅项山庄走到莲池与绳桥，再经桐轩石室登瞰胜楼。作者推荐在绳桥拍照，在瞰胜楼俯瞰山城。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/69a0517a000000001a022946"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/chongqing-eling-park-80ce28699cdc.webp",
+          "caption": "鹅岭山脊上的瞰胜楼，又称两江亭",
+          "author": "somaliayaswan",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%B9%85%E5%B2%AD%E4%B8%A4%E6%B1%9F%E4%BA%AD_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/chongqing-eling-park-6a78806324db.webp",
+          "caption": "从鹅岭公园塔楼俯瞰重庆城区",
+          "author": "Hugo LUC",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Panorama_of_Chongqing_from_tower_in_Eling_park.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nanshan-yikeshu",
+      "name": "南山一棵树观景台",
+      "district": "南岸区",
+      "kind": "landmark",
+      "coords": [
+        106.59888,
+        29.54794
+      ],
+      "summary": "真武山半山腰的开阔露台正对渝中半岛。天色稍暗时，长江还是一条深蓝的弯，桥灯和顺坡铺开的楼影已能一层层分辨。",
+      "history": [
+        {
+          "heading": "为一株黄桷树留下的位置",
+          "text": "一棵树观景台设在南山半山腰，隔着长江面向渝中。建造时，场地原有的一株老黄桷树被保留下来，观景台便以它命名。黄桷树在重庆也叫黄葛树，是重庆市树。最初的露天观景台于一九九七年建成，从南岸高处能把长江弯道和渝中的楼群收进同一幅景里。",
+          "source": "https://en.wikipedia.org/wiki/Single_Tree_Vista"
+        },
+        {
+          "heading": "从露台扩展到观景阁",
+          "text": "观景台开放数年后，园内增建了多层观景阁，塔身约二十八米。露台给人一整幅开阔的江景，观景阁则提供不同高度的视线，可以比较江岸与楼群怎样相互遮挡。这里逐渐成为观赏渝中天际线和两江夜色的去处，也曾接待到访重庆的国家领导人。",
+          "source": "https://en.wikipedia.org/wiki/Single_Tree_Vista"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1959年",
+          "text": "南山上的汪家花园和范家花园合并成立南山公园，成为这一带公共园林的早期基础。",
+          "source": "https://zh.wikipedia.org/wiki/重庆市历史名园列表"
+        },
+        {
+          "date": "1997年",
+          "text": "一棵树露天观景台建成，原有黄桷树在建设中得到保留。",
+          "source": "https://en.wikipedia.org/wiki/Single_Tree_Vista"
+        },
+        {
+          "date": "2002–2003年",
+          "text": "观景阁加入园区，沿江天际线有了多层观景空间。南岸区资料记为二〇〇二年，英文维基百科记为二〇〇三年。",
+          "source": "https://en.wikipedia.org/wiki/Single_Tree_Vista"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "趁天光还在认半岛",
+          "text": "导航选龙黄公路的一棵树观景园。到露台后，先看近处的南岸坡地，再把视线移过长江，顺着对岸楼群找朝天门方向。入夜前，江弯和渝中半岛的轮廓更容易认。",
+          "source": "https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15363050.html"
+        },
+        {
+          "heading": "等桥灯亮起再看同一处",
+          "text": "记住露台上同一个视角，天暗后再看桥灯、沿江道路和半山楼群怎样分层。想拍出江面留白，可用广角把近岸坡地带进画面；回程若要叫车，先记下龙黄公路的上车点。",
+          "source": "https://cgj.cq.gov.cn/cgyw/zqzm/yjsp/202506/t20250617_14718197.html"
+        }
+      ],
+      "season": "上山前先看江对岸的楼顶是否清楚。晴朗傍晚适合看天色转蓝，秋冬有低云或江雾时，半岛尖端和远桥可能同时隐去。",
+      "food": [
+        {
+          "heading": "南山泉水鸡",
+          "text": "在南山餐馆点一锅泉水鸡，鸡块带骨，麻辣味浓，适合几人分吃。想试当地常见的一鸡三吃，可以问店家能否另做鸡杂和鸡血旺。",
+          "source": "https://www.cq.gov.cn/wzzx/hdjl_fyrll/202309/t20230927_12712292.html"
+        },
+        {
+          "heading": "黄葛古道豆花饭",
+          "text": "想吃简单些，可到附近黄葛古道一带找豆花饭。豆花配米饭和蘸碟，先尝一口原味，再按自己能吃的辣度蘸红油。",
+          "source": "https://epaper.cqrb.cn/kjb/2023-06/06/07/cqkjb2023060607.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南山一棵树观景台",
+          "url": "https://en.wikipedia.org/wiki/Single_Tree_Vista"
+        },
+        {
+          "label": "重庆南山公园",
+          "url": "https://en.wikipedia.org/wiki/South_Mountain_Park_(Chongqing)"
+        },
+        {
+          "label": "南岸区",
+          "url": "https://en.wikipedia.org/wiki/Nan%27an,_Chongqing"
+        }
+      ],
+      "images": [
+        {
+          "article": "Single Tree Vista",
+          "file": "SkylineOfChongqing.jpg",
+          "caption": "从重庆南山远望长江与渝中半岛的天际线"
+        },
+        {
+          "article": "Single Tree Vista",
+          "file": "A night view of Yuzhong peninsula,Chongqing.JPG",
+          "caption": "渝中半岛沿江展开的灯火，摄于二〇〇七年"
+        }
+      ],
+      "notes": [],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/chongqing-nanshan-yikeshu-ff5fe77e916d.webp",
+          "caption": "从重庆南山远望长江与渝中半岛的天际线",
+          "author": "Oliver Ren",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:SkylineOfChongqing.jpg"
+        },
+        {
+          "src": "./media/chongqing-nanshan-yikeshu-92f234984d56.webp",
+          "caption": "渝中半岛沿江展开的灯火，摄于二〇〇七年",
+          "author": "Chen Hualin",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:A_night_view_of_Yuzhong_peninsula,Chongqing.JPG"
+        }
+      ]
+    }
+  ]
+}

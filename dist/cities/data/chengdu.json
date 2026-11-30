@@ -1,0 +1,909 @@
+{
+  "id": "chengdu",
+  "name": "成都",
+  "english": "Chengdu",
+  "theme": "bamboo",
+  "subtitle": "从竹林茶馆走到岷江山口",
+  "intro": "从金沙摸底河畔的青铜时代走到三国祠庙，再到杜甫笔下的浣花溪。市区适合留给茶馆和小巷，向西到都江堰与青城山，则能看见岷江水系与山林如何塑造了成都平原。",
+  "places": [
+    {
+      "id": "wuhou-shrine",
+      "name": "武侯祠",
+      "district": "武侯区",
+      "kind": "heritage",
+      "coords": [
+        104.047028,
+        30.648306
+      ],
+      "summary": "同一片院落里，有蜀汉昭烈帝刘备的陵寝，也有诸葛亮和群臣的祠堂。带着三国人物关系图来，能在建筑次序中找到对应。",
+      "history": [
+        {
+          "heading": "惠陵与祠庙",
+          "text": "刘备于公元223年去世后归葬成都，惠陵与祭祀昭烈帝的庙逐渐成为这里的核心。诸葛亮去世于234年。今天武侯祠的名字主要纪念他，但整组建筑同时保留了祭祀刘备及蜀汉群臣的空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        },
+        {
+          "heading": "合祀留下的格局",
+          "text": "明代蜀王把武侯祠与汉昭烈庙合在同一片院落，清康熙年间重建形成现存主体。可沿中轴从刘备殿走到诸葛亮殿，再折向惠陵，比较帝王陵寝和臣子祠堂的尺度。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "223年",
+          "text": "刘备去世，归葬成都惠陵。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        },
+        {
+          "date": "明初",
+          "text": "祭祀诸葛亮与刘备的空间合于一处。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        },
+        {
+          "date": "1672年",
+          "text": "清康熙年间重建祠庙主体。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        },
+        {
+          "date": "1984年",
+          "text": "成都武侯祠博物馆成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先读人物，再看庭院",
+          "text": "在刘备殿前看文臣武将廊的排列，进诸葛亮殿时留意碑刻和塑像各自讲了什么。祠堂的人物关系比依次拍门匾更容易记住。"
+        },
+        {
+          "heading": "把陵园留到后面",
+          "text": "从惠陵一带看院墙、柏树与陵墓地形。逛完再接锦里，能把纪念空间和商业街区分开体验。"
+        }
+      ],
+      "season": "春秋走院落舒服。雨后红墙和竹叶颜色饱满，遇地面潮湿就放慢脚步。",
+      "food": [
+        {
+          "heading": "锦里的咸甜小吃",
+          "text": "观完祠庙在锦里挑一两样小份。三大炮是糯米甜食，糖油果子外层较脆，适合分着尝。"
+        },
+        {
+          "heading": "武侯祠大街吃顿正餐",
+          "text": "想要整顿川菜，可以点麻婆豆腐或一份回锅肉，再加清淡时蔬；对花椒麻感敏感可先问口味。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "成都武侯祠",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E6%AD%A6%E4%BE%AF%E7%A5%A0"
+        },
+        {
+          "label": "诸葛亮",
+          "url": "https://en.wikipedia.org/wiki/Zhuge_Liang"
+        }
+      ],
+      "images": [
+        {
+          "article": "成都武侯祠",
+          "file": "武侯祠.jpg",
+          "caption": "武侯祠的殿堂与庭院"
+        },
+        {
+          "article": "成都武侯祠",
+          "file": "Circular mound - Wuhou Shrine - Chengdu, China - DSC05502.jpg",
+          "caption": "惠陵的封土与林木"
+        }
+      ],
+      "notes": [
+        {
+          "title": "好 恐怖…朋友做的成都攻略震撼到我了",
+          "author": "蛋小神💤",
+          "likes": 4676,
+          "takeaway": "把锦里和武侯祠连着走，先选想看的三国纪念空间，再决定是否在商业街停留。想接成都社区生活，可以把玉林西路留作之后的散步选项。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a86be690000000035015942"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/chengdu-wuhou-shrine-0ab0cf518bce.webp",
+          "caption": "武侯祠入口与青瓦屋顶",
+          "author": "Shizhao",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%AD%A6%E4%BE%AF%E7%A5%A0.jpg"
+        },
+        {
+          "src": "./media/chengdu-wuhou-shrine-92c0054bd905.webp",
+          "caption": "武侯祠院内建筑实景",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:35911-Chengdu_(49067699918).jpg"
+        }
+      ]
+    },
+    {
+      "id": "du-fu-cottage",
+      "name": "杜甫草堂",
+      "district": "青羊区",
+      "kind": "museum",
+      "coords": [
+        104.02611,
+        30.66278
+      ],
+      "summary": "在浣花溪畔把杜甫的成都生活和后来人为纪念他建起的园林读在一起。",
+      "history": [
+        {
+          "heading": "诗人的成都岁月",
+          "text": "安史之乱期间杜甫辗转入蜀，在朋友帮助下于浣花溪畔建起草屋。成都生活让他暂时离开奔波，也写下《茅屋为秋风所破歌》等作品。诗中记下的不只是住所，还有风雨、邻里与战乱中的家庭。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        },
+        {
+          "heading": "后来人怎样建起草堂",
+          "text": "早期居所没有完整保存。后世依记忆建园设祠，明清两次重要重修奠定今天的主要格局。园内复建的茅屋、纪念性厅堂和诗歌陈列呈现的是不同年代对杜甫的理解。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "759年",
+          "text": "杜甫入成都避乱。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        },
+        {
+          "date": "760年",
+          "text": "在浣花溪畔建成草屋。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        },
+        {
+          "date": "16世纪初与1811年",
+          "text": "今日园林纪念建筑在明代兴建，清代又大规模重修。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        },
+        {
+          "date": "1961年",
+          "text": "杜甫草堂被列为全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从展厅找一首读过的诗",
+          "text": "先看杜甫迁徙与寓居年表，再读一首写到眼前景物的诗。沿花径走到茅屋时便能把诗里的屋舍和溪流对应起来。"
+        },
+        {
+          "heading": "留半段散步给浣花溪",
+          "text": "在工部祠与茅屋之间留意水面、竹林和借景；出园若想继续走，可接到浣花溪公园散步。"
+        }
+      ],
+      "season": "春天看花木，秋季看竹影和落叶。细雨时更适合慢走园中廊道，晴天适合顺游浣花溪。",
+      "food": [
+        {
+          "heading": "青羊一带的甜水面",
+          "text": "粗面拌甜辣红油，咀嚼感明显。想同时试成都凉味，可以和钟水饺各点小份。"
+        },
+        {
+          "heading": "川式凉菜配主食",
+          "text": "想从重油正餐换口味，可选凉拌鸡片或拌菜配一碗米饭。红油与花椒可以让店家按口味调整。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "杜甫草堂",
+          "url": "https://en.wikipedia.org/wiki/Du_Fu_Thatched_Cottage"
+        },
+        {
+          "label": "杜甫",
+          "url": "https://en.wikipedia.org/wiki/Du_Fu"
+        }
+      ],
+      "images": [
+        {
+          "article": "Du Fu Thatched Cottage",
+          "file": "Gongbu Shrine - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04919.jpg",
+          "caption": "杜甫草堂工部祠"
+        },
+        {
+          "article": "Du Fu Thatched Cottage",
+          "file": "Cottage - Du Fu Thatched Cottage - Chengdu, Sichuan, China - DSC04953.jpg",
+          "caption": "园中用于展示的复建茅屋"
+        }
+      ],
+      "notes": [
+        {
+          "title": "好 恐怖…朋友做的成都攻略震撼到我了",
+          "author": "蛋小神💤",
+          "likes": 4676,
+          "takeaway": "从草堂出来可以衔接浣花溪公园。前半程留给诗歌与庭院，后半程把步子放慢，沿水边或树荫走一段。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a86be690000000035015942"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/chengdu-du-fu-cottage-8650d789d490.webp",
+          "caption": "杜甫草堂园林建筑",
+          "author": "User:唐戈",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Du_Fu_cao_tang.jpg"
+        },
+        {
+          "src": "./media/chengdu-du-fu-cottage-0748dc694f08.webp",
+          "caption": "杜甫草堂复建茅屋",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cottage_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04953.jpg"
+        }
+      ]
+    },
+    {
+      "id": "panda-base",
+      "name": "成都大熊猫繁育研究基地",
+      "district": "成华区",
+      "kind": "nature",
+      "coords": [
+        104.14194,
+        30.73861
+      ],
+      "summary": "在竹林间观察大熊猫和小熊猫，也能读懂繁育、科普与栖息地保护的关系。",
+      "history": [
+        {
+          "heading": "从救护开始",
+          "text": "基地创立于1987年，以六只从野外救护的大熊猫为早期种群。科研人员在饲养、繁育与幼崽护理上积累了经验，基地后来也承担小熊猫保护和环境教育。",
+          "source": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        },
+        {
+          "heading": "圈养保护和自然栖息地",
+          "text": "园内模拟竹林栖息环境供观察和研究。圈养繁育、公众教育和保护野外栖息地各承担不同工作。把基地作为理解保护过程的入口，会比把熊猫只当拍照对象获得更多。",
+          "source": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1987年",
+          "text": "成都大熊猫繁育研究基地创立。",
+          "source": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        },
+        {
+          "date": "2008年",
+          "text": "条目记录，基地累计已有124只大熊猫出生。",
+          "source": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        },
+        {
+          "date": "2013年",
+          "text": "与央视网合作筹建大熊猫直播项目 iPanda。",
+          "source": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先选一片区域",
+          "text": "场地较大，先看当日导览和开放区域，把最想看的大熊猫或小熊猫放在前面。遇热门圈舍人多，可以走到相邻区域再折回。"
+        },
+        {
+          "heading": "安静观察行为",
+          "text": "停下来辨认取食、树上休息和巡游，用长焦或手机变焦留距离。展板可以补充饲料、育幼和野外保护的背景。"
+        }
+      ],
+      "season": "天气较凉的清晨通常更舒适。动物活动受天气和园区安排影响，以当日导览与现场情况为准。",
+      "food": [
+        {
+          "heading": "先补一份成都早餐",
+          "text": "从城里出发可先吃小份红油抄手或担担面。要早点赶到园区，简单一碗面比专程排队轻松。"
+        },
+        {
+          "heading": "回城尝家常豆花",
+          "text": "把正餐留到返回成华街区后，豆花配蘸水和米饭，或点一份家常川菜同吃。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "成都大熊猫繁育研究基地",
+          "url": "https://en.wikipedia.org/wiki/Chengdu_Research_Base_of_Giant_Panda_Breeding"
+        },
+        {
+          "label": "大熊猫",
+          "url": "https://en.wikipedia.org/wiki/Giant_panda"
+        }
+      ],
+      "images": [
+        {
+          "article": "Chengdu Research Base of Giant Panda Breeding",
+          "file": "Panda eating bamboo in Panda Base.jpg",
+          "caption": "基地里的大熊猫正在吃竹子"
+        },
+        {
+          "article": "Chengdu Research Base of Giant Panda Breeding",
+          "file": "Giant Panda at Chengdu Panda Base.jpg",
+          "caption": "成都熊猫基地里的大熊猫"
+        }
+      ],
+      "notes": [
+        {
+          "title": "好 恐怖…朋友做的成都攻略震撼到我了",
+          "author": "蛋小神💤",
+          "likes": 4676,
+          "takeaway": "博主把熊猫基地和成都自然博物馆安排在同一条东城线路。想先看动物、后看自然展品，可按两个场馆各自的参观节奏挑组合。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a86be690000000035015942"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/chengdu-panda-base-a92fa91d06bc.webp",
+          "caption": "成都大熊猫繁育研究基地的大熊猫取食竹子",
+          "author": "Hyjk2000",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chengdu_pandas_eating.jpg"
+        },
+        {
+          "src": "./media/chengdu-panda-base-f9635b68a913.webp",
+          "caption": "成都大熊猫繁育研究基地入口",
+          "author": "Kreisverkehrsampel",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chengdu_Research_Base_Eingang.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jinsha-site",
+      "name": "金沙遗址博物馆",
+      "district": "青羊区",
+      "kind": "museum",
+      "coords": [
+        104.012602,
+        30.681183
+      ],
+      "summary": "从考古遗址与太阳神鸟金饰读古蜀。馆方公告全馆暂停开放至2027年4月30日，现阶段可看官方数字展与其他场馆的金沙展品。",
+      "history": [
+        {
+          "heading": "摸底河边的发现",
+          "text": "2001年，金沙村施工发现古蜀遗存，后续考古发现了祭祀、居住和墓葬遗迹。大量玉器、象牙、金器和青铜器为认识成都平原商周时期的社会和信仰提供了新的材料。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        },
+        {
+          "heading": "从三星堆到金沙怎样理解",
+          "text": "金沙与三星堆共享部分器物类型与祭祀线索，地点、年代和出土组合却各有区别。馆内最有辨识度的太阳神鸟金饰用镂空的光芒和四只飞鸟组成环形图案，体现了金器加工的精巧。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "商代晚期至西周",
+          "text": "金沙成为成都平原重要的古蜀遗址。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        },
+        {
+          "date": "2001年",
+          "text": "金沙遗址被发现，系统发掘陆续展开。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        },
+        {
+          "date": "2007年",
+          "text": "金沙遗址博物馆对公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "闭馆期间换一种看法",
+          "text": "馆方公告综合提升期间全馆暂停开放至2027年4月30日。可先看官方云观展，或查询成都博物馆、四川博物院等场馆当期的金沙展品。出门前以各馆通知为准。",
+          "source": "https://jinshasitemuseum.hicdac.cn/info/4708"
+        },
+        {
+          "heading": "恢复开放后先遗迹、再文物",
+          "text": "重开后可按新导览先在遗迹区看地层与材料堆积，再找太阳神鸟金饰、玉器和铜器。需要了解古蜀社会时，把材质、纹样与出土位置一起看。",
+          "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+        }
+      ],
+      "season": "当前为闭馆改造期，恢复开放以馆方公告为准。数字展不受天气影响。",
+      "food": [
+        {
+          "heading": "金沙片区的家常川菜",
+          "text": "看展后在馆外社区找蹄花或宫保鸡丁，搭配炒时蔬；看的是一顿本地家常饭的节奏。"
+        },
+        {
+          "heading": "顺路吃一碗肥肠粉",
+          "text": "喜欢浓汤可选肥肠粉，以红薯粉和汤为主。对内脏接受度低时，换成抄手或清汤面即可。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "金沙遗址",
+          "url": "https://en.wikipedia.org/wiki/Jinsha_site"
+        },
+        {
+          "label": "太阳神鸟金饰",
+          "url": "https://en.wikipedia.org/wiki/Golden_Sun_Bird"
+        }
+      ],
+      "images": [
+        {
+          "article": "Jinsha site",
+          "file": "2014 Jinsha Site Museum.jpg",
+          "caption": "金沙遗址博物馆的建筑"
+        },
+        {
+          "article": "Golden Sun Bird",
+          "file": "20250515 Sun and immortal birds gold ornament in the Jinsha Site Museum.jpg",
+          "caption": "太阳神鸟金饰"
+        }
+      ],
+      "notes": [],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/chengdu-jinsha-site-283451201cb1.webp",
+          "caption": "金沙遗址博物馆展示区",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%B2%99%E9%81%97%E5%9D%80_Jinsha_Site_2018.jpg"
+        },
+        {
+          "src": "./media/chengdu-jinsha-site-e7f1a0b3280e.webp",
+          "caption": "金沙遗址出土的太阳神鸟金饰",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20250515_Sun_and_immortal_birds_gold_ornament_in_the_Jinsha_Site_Museum.jpg"
+        }
+      ]
+    },
+    {
+      "id": "kuanzhai-alleys",
+      "name": "宽窄巷子",
+      "district": "青羊区",
+      "kind": "district",
+      "coords": [
+        104.04918,
+        30.66734
+      ],
+      "summary": "沿宽、窄、井三条平行街巷，看清代少城的街巷尺度和成都旧院落改作商铺后的样子。",
+      "history": [
+        {
+          "heading": "从少城到驻防城",
+          "text": "成都的少城有更早的城址历史。清代在旧址上兴建驻防满城，胡同和院落用于八旗驻防及家属生活。宽窄巷子一带延续了少城的街巷肌理。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        },
+        {
+          "heading": "院落如何进入现代旅游",
+          "text": "民国以后城墙逐渐拆除，街巷继续有人居住。21世纪的保护性改造修整多处院落，引入餐饮与文旅经营。边走边比较街宽、砖墙和院门，比只看招牌更能发现历史线索。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清代康熙后期",
+          "text": "成都少城旧址上兴建八旗驻防城。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        },
+        {
+          "date": "1912年以后",
+          "text": "少城城墙逐步被拆除。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        },
+        {
+          "date": "2007—2008年",
+          "text": "宽巷子、窄巷子、井巷子及院落开展改造。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "三条巷子分别走一段",
+          "text": "宽巷看街面和门楼，窄巷留意相邻院落的开口与空间尺度，井巷可看较长的墙面与小展陈。穿过横向联络口，容易比较三条街各自的氛围。"
+        },
+        {
+          "heading": "从主街走到少城街区",
+          "text": "走完商业核心后可以接周边小街。把灰砖、木门、院落入口放在一起看，会比只沿人群逛更有收获。"
+        }
+      ],
+      "season": "工作日早些走，更容易观察门窗和墙面。想体验夜间街景可以饭后短逛。",
+      "food": [
+        {
+          "heading": "小份钟水饺",
+          "text": "少量点一份甜辣红油钟水饺，和口味较淡的冰粉一起尝。沿街店铺多，先看菜单再择一家。"
+        },
+        {
+          "heading": "院子里点盖碗茶",
+          "text": "想坐一下可以找面向开敞院子的茶座。刮茶盖、闻茶香，本身就是观察成都饮茶习惯的方式。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "成都少城",
+          "url": "https://zh.wikipedia.org/wiki/%E6%88%90%E9%83%BD%E5%B0%91%E5%9F%8E"
+        },
+        {
+          "label": "宽窄巷子",
+          "url": "https://zh.wikipedia.org/wiki/%E5%AE%BD%E7%AA%84%E5%B7%B7%E5%AD%90"
+        }
+      ],
+      "images": [
+        {
+          "article": "宽窄巷子",
+          "file": "Kuanzhaixiangzi Alleys, 201907, 01.jpg",
+          "caption": "宽窄巷子入口"
+        },
+        {
+          "article": "宽窄巷子",
+          "file": "Kuanzhaixiangzi Alleys, 201907, 02.jpg",
+          "caption": "宽窄巷子街巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "好 恐怖…朋友做的成都攻略震撼到我了",
+          "author": "蛋小神💤",
+          "likes": 4676,
+          "takeaway": "逛完宽窄巷子，可以接着走到奎星楼街。前一段看修整后的院落和巷道，后一段留给小馆和街边饮食。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a86be690000000035015942"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/chengdu-kuanzhai-alleys-369fb0d0ac8b.webp",
+          "caption": "宽窄巷子的街景",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Street_scene_-_Kuanzhai_Alleys_-_Chengdu,_China_-_DSC05311.jpg"
+        },
+        {
+          "src": "./media/chengdu-kuanzhai-alleys-850a303a63da.webp",
+          "caption": "宽巷子的入口门楼",
+          "author": "Jimmyshjj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Kuanzhaixiangzi_Alleys,_201907,_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "peoples-park",
+      "name": "人民公园",
+      "district": "青羊区",
+      "kind": "nature",
+      "coords": [
+        104.0549,
+        30.6595
+      ],
+      "summary": "茶馆、湖岸和纪念碑同在一座城市公园里，可以一边看成都的休闲日常，一边读近代历史。",
+      "history": [
+        {
+          "heading": "少城公园的起点",
+          "text": "今人民公园于1911年创设，原名少城公园。它是在近代城墙与旧式驻防生活逐渐转变时出现的城市公园，为散步、聚会和饮茶提供了公共空间。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        },
+        {
+          "heading": "保路运动与茶馆生活",
+          "text": "辛亥秋保路死事纪念碑记住的是四川保路运动中死难的人。相距不远的茶馆、湖岸与树荫则是居民的日常活动空间。两部分一起看，会看到同一座公园怎样同时承载纪念与普通生活。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1911年",
+          "text": "少城公园创设，同年四川保路运动发生。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        },
+        {
+          "date": "1913—1914年",
+          "text": "辛亥秋保路死事纪念碑建成。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        },
+        {
+          "date": "1950年",
+          "text": "少城公园改称人民公园。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从纪念碑走向湖边",
+          "text": "先看碑身文字、铁路装饰和四周的陈列，再沿湖挑一段步道。路程不用很长，适合和中心城区一起走。"
+        },
+        {
+          "heading": "留时间在茶馆坐一坐",
+          "text": "鹤鸣茶社一带有盖碗茶、竹椅和待客的长嘴茶壶。选择空桌坐一会，比经过拍照更能体会这里的节奏。"
+        }
+      ],
+      "season": "春秋适合沿湖漫步。夏季优先选有树荫的座位，清早可看到市民晨练。",
+      "food": [
+        {
+          "heading": "盖碗花茶",
+          "text": "点一碗茉莉花茶，慢慢闻香和续水。若茶座提供小吃，可以搭一份花生或瓜子。"
+        },
+        {
+          "heading": "少城周边吃地道小份",
+          "text": "公园外可找甜水面或夫妻肺片。前者甜辣、后者麻香，适合与同行者分吃。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "成都人民公园",
+          "url": "https://en.wikipedia.org/wiki/People%27s_Park_%28Chengdu%29"
+        },
+        {
+          "label": "保路运动",
+          "url": "https://en.wikipedia.org/wiki/Railway_Protection_Movement"
+        }
+      ],
+      "images": [
+        {
+          "article": "People's Park (Chengdu)",
+          "file": "20250519 成都市人民公园鹤鸣桥.jpg",
+          "caption": "人民公园鹤鸣桥"
+        },
+        {
+          "article": "People's Park (Chengdu)",
+          "file": "Teahouse in Peoples Park - Chengdu, China - DSC05353.jpg",
+          "caption": "人民公园茶馆的座席"
+        }
+      ],
+      "notes": [
+        {
+          "title": "国内适合女生第一次solotrip的城市❷",
+          "author": "是谁在逃🛴",
+          "likes": 769,
+          "takeaway": "博主把人民公园当作独自旅行时可以坐下休息的地方，提到盖碗茶、竹椅、下棋和聊天的当地人。坐够了再去奎星楼街吃饭，比连续打卡更能体会成都的节奏。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a5640080000000007021777"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/chengdu-peoples-park-c9bd814f4e55.webp",
+          "caption": "成都人民公园内的鹤鸣茶社",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%88%90%E9%83%BD%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD-%E9%B9%A4%E9%B8%A3.jpg"
+        },
+        {
+          "src": "./media/chengdu-peoples-park-5858adfd3dc2.webp",
+          "caption": "人民公园保路运动纪念碑",
+          "author": "Daderot",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Martyrs_of_the_Railway_Protection_Movement_-_Chengdu,_China_-_DSC05329.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dujiangyan",
+      "name": "都江堰水利工程",
+      "district": "都江堰市",
+      "kind": "heritage",
+      "coords": [
+        103.60528,
+        31.00167
+      ],
+      "summary": "鱼嘴分水、飞沙堰泄洪排沙、宝瓶口控制进水。站在岷江边，能逐件看清古人如何借地形治水。",
+      "history": [
+        {
+          "heading": "岷江出山口的工程",
+          "text": "秦蜀郡守李冰主持的工程约始于公元前256年。它利用岷江出山口的地形，把部分江水引向平原用于灌溉，同时让洪水和泥沙获得排出通道。",
+          "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+        },
+        {
+          "heading": "三处构件如何配合",
+          "text": "鱼嘴把水分入内、外两江，飞沙堰在流量增大时能把水和泥沙分回外江，宝瓶口从狭窄通道控制进入灌区的水量。工程经历后世疏浚和增修，至今仍承担水利功能。",
+          "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "约公元前256年",
+          "text": "李冰主持开凿与建设都江堰。",
+          "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+        },
+        {
+          "date": "唐宋之间",
+          "text": "灌区与渠系扩展，工程逐步形成维护制度。",
+          "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+        },
+        {
+          "date": "2000年",
+          "text": "都江堰与青城山共同列入《世界遗产名录》。",
+          "source": "https://en.wikipedia.org/wiki/Dujiangyan"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用三个构件组织路线",
+          "text": "可先看宝瓶口与离堆，再沿内江走到飞沙堰和鱼嘴。找一张景区水系图，把上下游方向和两个江道先认清。"
+        },
+        {
+          "heading": "换一个高处观察分流",
+          "text": "如果体力允许，可沿山侧道路去较高处回看江心分水的位置。桥上看水势，岸上看断面，能获得不同角度。"
+        }
+      ],
+      "season": "春秋适合长时间户外走读。夏季江水景观有变化，遇暴雨或水情变化，以当日游览安排为准。",
+      "food": [
+        {
+          "heading": "古城里的葱葱卷",
+          "text": "到灌县古城可试薄皮包住萝卜丝等馅料的葱葱卷，在水边走累时当一口轻食。"
+        },
+        {
+          "heading": "都江堰午饭吃家常菜",
+          "text": "可以在市区点一份豆花或腊肉，再加青菜配饭。若去青城山，先在市区补给更从容。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "都江堰",
+          "url": "https://en.wikipedia.org/wiki/Dujiangyan"
+        },
+        {
+          "label": "青城山",
+          "url": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        }
+      ],
+      "images": [
+        {
+          "article": "Dujiangyan",
+          "file": "都江堰·分水鱼嘴.jpg",
+          "caption": "都江堰鱼嘴分水处"
+        },
+        {
+          "article": "Dujiangyan",
+          "file": "Erwang Temple - 2024.jpg",
+          "caption": "都江堰景区二王庙"
+        }
+      ],
+      "notes": [
+        {
+          "title": "都江堰🆓游玩攻略",
+          "author": "凛不宁",
+          "likes": 1065,
+          "takeaway": "若主要想逛灌县古城和拍南桥夜色，可在选车时优先查离堆公园站，它更靠近古城步行入口。这段城边散步可和白天参观水利工程分别安排。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a7861ca000000003301b759"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/chengdu-dujiangyan-06a701350486.webp",
+          "caption": "都江堰鱼嘴分水堤",
+          "author": "Colin W",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_%22Fish_Mouth%22_Dujiangyan_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/chengdu-dujiangyan-b8af5fe5e9a2.webp",
+          "caption": "岷江与都江堰水利工程",
+          "author": "星星",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg"
+        }
+      ]
+    },
+    {
+      "id": "mount-qingcheng",
+      "name": "青城山前山",
+      "district": "都江堰市",
+      "kind": "nature",
+      "coords": [
+        103.5577829,
+        30.910499
+      ],
+      "summary": "山林和道观是同一条参观主线。前山适合看天师洞、上清宫等；更喜欢溪谷徒步可另选后山。",
+      "history": [
+        {
+          "heading": "早期道教的山中空间",
+          "text": "青城山是早期道教活动的重要地点。传统叙述把东汉张道陵在蜀地传道和这里联系在一起。林木、山道、洞穴与道观为修行提供了环境，也留下可行走阅读的宗教地理。",
+          "source": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        },
+        {
+          "heading": "边走边读宫观",
+          "text": "前山的建筑顺山势布置，有殿堂、洞院，也有连起各处的石阶。天师洞与上清宫所处位置和朝向不同，可以比较山门之后院落怎样用树、石和高差划出空间。",
+          "source": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "东汉",
+          "text": "张道陵在蜀地传道，青城山与早期道教传统相联系。",
+          "source": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        },
+        {
+          "date": "清代",
+          "text": "许多山中道观经历重修，留下今日可辨认的宫观格局。",
+          "source": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        },
+        {
+          "date": "2000年",
+          "text": "青城山与都江堰共同列入《世界遗产名录》。",
+          "source": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "前山先定一个转折点",
+          "text": "以天师洞或上清宫为主要目标，根据脚力安排上下山方式。想看多座宫观，留出停下来读题刻和观察殿前景观的时间。"
+        },
+        {
+          "heading": "看清前山与后山入口",
+          "text": "前山主看道观，后山偏向溪谷和山林步道。定位时把前山入口写清，穿防滑鞋，遇湿滑台阶或大雨可以改短程。"
+        }
+      ],
+      "season": "春秋较适合徒步。夏日林荫多，雨后台阶湿滑；冬季雾气浓时视野会缩短。",
+      "food": [
+        {
+          "heading": "山脚喝一杯青城茶",
+          "text": "短程往返可在下山后喝杯本地绿茶。山脚饮食选择通常比上山途中集中。"
+        },
+        {
+          "heading": "用青城腊肉配清淡蔬菜",
+          "text": "想吃一顿附近家常饭，可以选腊肉、山野菜和豆花；徒步前先准备水和少量便携食物。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青城山",
+          "url": "https://en.wikipedia.org/wiki/Mount_Qingcheng"
+        },
+        {
+          "label": "道教",
+          "url": "https://en.wikipedia.org/wiki/Taoism"
+        }
+      ],
+      "images": [
+        {
+          "article": "Mount Qingcheng",
+          "file": "青城山 青城天下幽 Mount Qingcheng 2017.jpg",
+          "caption": "青城山前山山门"
+        },
+        {
+          "article": "Mount Qingcheng",
+          "file": "Main altar before Shangqing Temple on Qingchengshan, in Chengdu, Sichuan.jpg",
+          "caption": "青城山上清宫前的祭坛"
+        }
+      ],
+      "notes": [
+        {
+          "title": "好 恐怖…朋友做的成都攻略震撼到我了",
+          "author": "蛋小神💤",
+          "likes": 4676,
+          "takeaway": "这篇路线把青城山与都江堰放在同一片西郊目的地。想看前山的道观，给台阶多的山路单留半天，并参考作者准备防滑鞋和晴雨两用伞的做法。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/explore/6a86be690000000035015942"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/chengdu-mount-qingcheng-32aaa5c78290.webp",
+          "caption": "青城山上清宫三清大殿",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1%E4%B8%8A%E6%B8%85%E5%AE%AB-%E4%B8%89%E6%B8%85%E5%A4%A7%E6%AE%BF_01.jpg"
+        },
+        {
+          "src": "./media/chengdu-mount-qingcheng-90e8295c4228.webp",
+          "caption": "青城山林木与建筑",
+          "author": "Charlie fong",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1.jpg"
+        }
+      ]
+    }
+  ]
+}

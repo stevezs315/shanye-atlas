@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="山野中国城市旅行地图。沿 3D 地图探索景点，阅读历史名片、旅行攻略、小红书笔记与实景相册。">
+  <meta name="theme-color" content="#263a32">
+  <title>城市旅行地图 · 山野中国</title>
+  <link rel="icon" href="../beijing/media/seal.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./cities.css">
+  <script type="module" src="./cities.js"></script>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap header-row">
+      <a class="brand" href="../">山野中国</a>
+      <nav aria-label="主导航"><a href="../beijing/">北京地图</a><a href="../beijing/#city-atlases">全部城市</a></nav>
+      <label class="city-select"><span class="sr-only">切换城市</span><select id="cities"></select></label>
+    </div>
+  </header>
+  <main>
+    <section class="hero wrap" aria-labelledby="city-name">
+      <div class="hero-copy">
+        <p id="motif" class="eyebrow"></p>
+        <h1 id="city-name">城市旅行地图</h1>
+        <p id="subtitle" class="subtitle"></p>
+        <p id="intro"></p>
+        <a class="primary" href="#explore">探索景点</a>
+      </div>
+      <figure id="city-cover" class="cover" hidden></figure>
+    </section>
+    <section class="wrap explorer" id="explore" aria-labelledby="explore-title">
+      <header class="section-head">
+        <div><h2 id="explore-title">景点分布</h2><p>点选地图或列表，打开攻略。</p></div>
+        <button class="text-button" id="map-tools" type="button">地图工具</button>
+      </header>
+      <div class="filters" id="filters" role="group" aria-label="按景点类型筛选"></div>
+      <div class="explorer-grid">
+        <section class="map-card" aria-label="景点地图">
+          <div class="map-bar">
+            <span class="map-caption" id="map-caption">景点地图</span>
+            <div class="map-switches">
+              <div class="segmented" role="group" aria-label="地图范围"><button type="button" data-scope="all" aria-pressed="true">全部</button><button type="button" data-scope="urban" aria-pressed="false">市区</button></div>
+              <div class="segmented" role="group" aria-label="地图视角"><button type="button" data-mode="flat" aria-pressed="false">2D</button><button type="button" data-mode="tilted" aria-pressed="true">3D</button></div>
+            </div>
+          </div>
+          <div id="map" class="map-viewport" role="region" tabindex="0" aria-label="拖动浏览景点地图" aria-describedby="map-help">
+            <svg id="map-plane" class="map-plane" aria-hidden="true"></svg>
+            <svg id="map-buildings" class="map-buildings" aria-hidden="true"><path class="building-side"/><path class="building-roof"/></svg>
+            <div id="pins" class="pins"></div>
+            <div class="map-buttons">
+              <button type="button" id="north" aria-label="回到正北" title="回到正北"><span>▲</span></button>
+              <button type="button" data-zoom="in" aria-label="放大地图" title="放大地图">+</button>
+              <button type="button" data-zoom="out" aria-label="缩小地图" title="缩小地图">−</button>
+              <button type="button" data-zoom="reset" aria-label="复位地图" title="复位地图">↺</button>
+            </div>
+            <output id="map-scale" class="map-scale" aria-label="地图比例尺"></output>
+          </div>
+          <footer class="map-footer"><span id="map-help">双指捏合缩放 · 横滑或双指转动旋转</span><span><a href="https://openfreemap.org/" target="_blank" rel="noopener">OpenFreeMap</a> · <a href="https://openmaptiles.org/" target="_blank" rel="noopener">OpenMapTiles</a> · <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap</a></span></footer>
+        </section>
+        <aside class="list-card" aria-labelledby="list-title">
+          <div class="list-top"><h3 id="list-title">景点列表</h3><output id="count"></output></div>
+          <label class="search"><span class="sr-only">搜索景点</span><input id="search" type="search" placeholder="搜索景点、街区…" autocomplete="off"></label>
+          <div class="place-list" id="places" aria-live="polite"></div>
+        </aside>
+      </div>
+      <p id="load-feedback" role="status" hidden></p>
+      <noscript>启用 JavaScript 后可浏览交互地图与景点攻略。</noscript>
+    </section>
+    <section id="highlights" class="wrap city-highlights" aria-labelledby="highlights-title" hidden>
+      <h2 id="highlights-title">看图选景点</h2><div id="highlight-tiles"></div>
+    </section>
+  </main>
+  <footer class="site-footer"><div class="wrap"><a class="brand" href="../">山野中国</a><a href="../beijing/#city-atlases">返回城市地图</a><span>图片来源及授权见各景点的相册。</span></div></footer>
+  <dialog id="guide" class="guide" aria-labelledby="guide-title">
+    <div class="guide-bar">
+      <div class="guide-tools"><span id="guide-city"></span><span><button type="button" data-expand>全屏阅读</button><button type="button" data-close="guide" aria-label="关闭攻略">×</button></span></div>
+      <nav id="guide-toc" aria-label="攻略目录"></nav>
+    </div>
+    <div id="guide-content"></div>
+  </dialog>
+  <dialog id="viewer" class="viewer" aria-label="景点大图">
+    <div class="viewer-bar"><output id="image-count"></output><button type="button" data-close="viewer" aria-label="关闭图片">×</button></div>
+    <figure><img id="large-image" alt=""><figcaption id="image-credit"></figcaption></figure>
+    <div class="viewer-controls"><button type="button" data-image-step="-1">上一张</button><button type="button" data-image-step="1">下一张</button></div>
+  </dialog>
+  <dialog id="tools" class="tools" aria-labelledby="tools-title">
+    <div class="viewer-bar"><h2 id="tools-title">地图工具</h2><button type="button" data-close="tools" aria-label="关闭地图工具">×</button></div>
+    <div class="tools-content">
+      <p>点位采用 WGS84 坐标。KML 可导入 Google My Maps，GeoJSON 可用于支持该格式的地图工具。</p>
+      <div class="action-row"><button type="button" data-export="kml">下载 KML</button><button type="button" data-export="geojson">下载 GeoJSON</button></div>
+      <p>地图上的分数是站内编辑评分，满分 5 分，参考景观与文化、游览体验和到访便利程度。</p>
+      <p>地图可拖动。触控板横滑旋转、捏合缩放。按 Shift 拖动可调整朝向和倾角。键盘可用方向键移动，+ 和 − 缩放。</p>
+    </div>
+  </dialog>
+</body>
+</html>
