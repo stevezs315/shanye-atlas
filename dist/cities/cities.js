@@ -156,9 +156,9 @@ function openGuide(id,trigger) {
       <div class="action-row">${external(amap,'高德地图','text-button')}${external(google,'Google Maps','text-button')}<button type="button" id="copy-guide">复制攻略链接</button></div>
       ${section('history','景点名片',historyCard(place))}
       ${section('visit','怎么玩',`${blocks(place.visit,'visit-steps')}<div class="season"><h4>什么时候去</h4><p>${html(place.season)}</p></div>`)}
-      ${section('travel-notes','小红书旅行笔记',travelNotes(place.notes))}
       ${section('food','附近吃什么',blocks(place.food,'food-grid'))}
       ${cover?section('photos','实景相册',photosSection(state.images)):''}
+      ${section('travel-notes','小红书笔记参考',travelNotes(place.notes))}
       ${section('sources','维基百科来源',`<p class="source-note">历史名片译写自维基百科。词条作者见修订记录，译写文本采用 ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')} 授权。</p><ul class="source-links">${place.wiki.map(ref=>`<li>${external(ref.url,ref.label)}</li>`).join('')}</ul>`)}
       ${section('nearby','顺路景点',`<div class="action-row">${nearbyPlaces(place).map(other=>`<button type="button" data-open="${other.id}">${html(other.name)}</button>`).join('')}</div>`)}
     </div></article>`;
