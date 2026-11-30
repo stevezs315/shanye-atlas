@@ -1,0 +1,1062 @@
+{
+  "id": "xiamen",
+  "name": "厦门",
+  "english": "Xiamen",
+  "theme": "鹭岛花砖与海蓝",
+  "subtitle": "沿着骑楼、红砖和海岸读厦门",
+  "intro": "鹭江两岸留下了商埠的骑楼与别墅。往万石山看植物，回海边读炮台和旧渔村，再过海到集美，从教室和龙舟池看见华侨办学留下的日常。",
+  "places": [
+    {
+      "id": "gulangyu",
+      "name": "鼓浪屿",
+      "district": "思明区",
+      "kind": "heritage",
+      "coords": [
+        118.0625,
+        24.4475
+      ],
+      "wiki": [
+        {
+          "label": "鼓浪屿",
+          "url": "https://en.wikipedia.org/wiki/Gulangyu"
+        }
+      ],
+      "images": [
+        {
+          "article": "Gulangyu",
+          "file": "2018年的鼓浪屿.jpg",
+          "caption": "隔鹭江看鼓浪屿的层叠屋顶与山丘"
+        },
+        {
+          "article": "Gulangyu",
+          "file": "Hai Tian Tang Gou Mansion, 2019-09-26 36.jpg",
+          "caption": "海天堂构的屋面与洋楼立面"
+        },
+        {
+          "article": "Gulangyu",
+          "file": "Sunlight Rock 2.jpg",
+          "caption": "日光岩及岛上的高低地势"
+        },
+        {
+          "article": "Gulangyu",
+          "file": "Bagua Mansion, Kulangsu, 2019-09-26 19.jpg",
+          "caption": "八卦楼的圆顶与建筑立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "厦门旅行可能会遇到的情况（自存）",
+          "author": "趁你旅行时ot",
+          "likes": 4282,
+          "takeaway": "作者从三丘田码头步行进入岛上生活区，再经龙头路走向菽庄花园和日光岩。第一次上岛可先确认售票页面显示的到达码头，再按自己想看的是旧巷还是海边选择方向。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a64a75f000000000f00980f",
+          "noteId": "6a64a75f000000000f00980f"
+        },
+        {
+          "title": "手绘厦门攻略｜本地人旅游手绘攻略，拿去不谢",
+          "author": "澳美画符",
+          "likes": 2395,
+          "takeaway": "手绘路线把日光岩和菽庄花园排在同一段，也提醒上岛前确认船票。喜欢山顶视野多留时间给日光岩，想慢看园林可把更多时间留给临海的菽庄花园。",
+          "evidence": "preview",
+          "source": "https://www.xiaohongshu.com/discovery/item/69eb5610000000003503a763",
+          "noteId": "69eb5610000000003503a763"
+        }
+      ],
+      "summary": "乘船过鹭江，看领事馆、侨商住宅与山海花园怎样挤进一座可以步行逛的小岛。",
+      "history": [
+        {
+          "heading": "从通商口岸到国际社区",
+          "text": "《南京条约》签订后，厦门成为通商口岸，外国居民陆续迁往鼓浪屿。岛上的居民先自行组织管理，清政府于1902年批准相关章程，随后由工部局管理公共租界。今日散落在坡地上的领事馆旧址、学校、教堂和住宅，记录了一个海港社区从零散居住到公共设施逐步成形的过程。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        },
+        {
+          "heading": "华侨住宅与花园",
+          "text": "岛上的建筑由不同人群共同营造。华侨住宅常把西式立面、柱廊和本地屋顶放在一起，海天堂构便适合从院门、屋檐和窗框分别看。临海的菽庄花园把海景纳进园林空间，钢琴博物馆也设在园内。由巷道到花园，可以顺着建筑用途读懂侨居者在岛上的日常。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1842年",
+          "text": "《南京条约》签订，厦门成为通商口岸，鼓浪屿的跨国社区逐步形成。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        },
+        {
+          "date": "1902年",
+          "text": "清政府批准鼓浪屿公共租界章程，岛上的公共管理制度开始成形。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        },
+        {
+          "date": "2003年",
+          "text": "原鼓浪屿区并入思明区，成为厦门岛对岸的一个街道。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        },
+        {
+          "date": "2017年",
+          "text": "鼓浪屿以历史国际社区的名义列入联合国教科文组织世界遗产。",
+          "source": "https://en.wikipedia.org/wiki/Gulangyu"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在巷里看住宅细部",
+          "text": "订船前核对具体出发和抵达码头。登岛后由龙头路离开主街，往福建路一带找海天堂构。走缓坡时抬头对比屋檐和窗套，顺路看同一条巷里相邻房子的花砖、门楣和柱式。",
+          "source": "https://whc.unesco.org/en/list/1541/"
+        },
+        {
+          "heading": "花园与日光岩择一停久些",
+          "text": "想看借海造景，可去菽庄花园，留意转过围墙后水面怎样打开。想读清坡地布局，可按开放指引走日光岩，俯视岛屋屋脊如何随地势起伏。登岩后也能辨认厦门岛的岸线。"
+        }
+      ],
+      "season": "秋季海风凉爽，适合长距离步行。盛夏将爬坡安排到光线柔和时段，遇大风和强降雨先核对轮渡当日公告。",
+      "food": [
+        {
+          "heading": "龙头路鱼丸汤",
+          "text": "在码头与主街之间找一碗清汤鱼丸。鱼糜做成的丸子口感弹，带馅的版本咬开略烫。适合上岛先垫肚子，继续走坡路时不必提着零食。"
+        },
+        {
+          "heading": "馅饼与闽南茶",
+          "text": "豆沙馅饼的重点是薄酥皮和细软豆馅。想买来和同行者分吃，出店后找处能坐的地方配温热乌龙茶，能慢慢比较甜豆馅和咸馅的差别。"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/xiamen-gulangyu-8b1ea2b26e89.webp",
+          "caption": "鼓浪屿 · Sunlight Rock 2",
+          "author": "H2v5o68z",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sunlight_Rock_2.jpg"
+        },
+        {
+          "src": "./media/xiamen-gulangyu-1e73573688aa.webp",
+          "caption": "鼓浪屿 · Hai Tian Tang Gou Mansion, 2019-09-26 36",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hai_Tian_Tang_Gou_Mansion,_2019-09-26_36.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nanputuo-temple",
+      "name": "南普陀寺",
+      "district": "思明区",
+      "kind": "heritage",
+      "coords": [
+        118.09161,
+        24.4431
+      ],
+      "wiki": [
+        {
+          "label": "南普陀寺",
+          "url": "https://zh.wikipedia.org/wiki/南普陀寺"
+        }
+      ],
+      "images": [
+        {
+          "article": "南普陀寺",
+          "file": "South Putuo Temple 07235-Xiamen (48814044816).jpg",
+          "caption": "五老峰下的南普陀寺院落"
+        },
+        {
+          "article": "南普陀寺",
+          "file": "南普陀寺萬壽塔.jpg",
+          "caption": "南普陀寺万寿塔与寺前空间"
+        },
+        {
+          "article": "南普陀寺",
+          "file": "Tianwangdian.jpg",
+          "caption": "南普陀寺天王殿与闽南屋瓦"
+        }
+      ],
+      "notes": [
+        {
+          "title": "手绘厦门攻略｜本地人旅游手绘攻略，拿去不谢",
+          "author": "澳美画符",
+          "likes": 2395,
+          "takeaway": "图中把厦大外观、南普陀寺和顶澳仔一带安排在同一片步行区域。只想轻松走一段的话，可以先逛寺前，再沿思明南路看周边街巷。",
+          "evidence": "preview",
+          "source": "https://www.xiaohongshu.com/discovery/item/69eb5610000000003503a763",
+          "noteId": "69eb5610000000003503a763"
+        }
+      ],
+      "summary": "从莲池走到五老峰下，辨认一座闽南寺院的院落层次、观音信仰与近代办学史。",
+      "history": [
+        {
+          "heading": "寺名与观音道场",
+          "text": "南普陀的前身可追到唐末泗洲寺，曾称无尽岩和普照寺。寺院在宋元明清间几度改建，明代迁至现址一带。清初施琅捐资重修，增建供奉观音的殿阁。因寺址在浙江普陀山以南，南普陀之名同时说明了它的地理位置和信仰联系。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        },
+        {
+          "heading": "沿山布置的院落",
+          "text": "寺院背靠五老峰，沿中轴由寺前水池走向天王殿、大雄宝殿、大悲殿和更深处的藏经阁。殿堂外还安排了钟鼓楼、佛学院教舍等空间。民国时期改行十方丛林制度，随后开办闽南佛学院，太虚和弘一等人在此留下了近代僧才教育的足迹。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐末",
+          "text": "早期寺院始建，相传名为泗洲寺。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        },
+        {
+          "date": "明代",
+          "text": "寺院重建并迁至今址一带，改称普照寺。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        },
+        {
+          "date": "1684年前后",
+          "text": "施琅捐资扩建，观音道场的地位增强，逐渐以南普陀寺之名流传。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        },
+        {
+          "date": "1925年",
+          "text": "闽南佛学院创办，寺院增添近代佛教教育功能。",
+          "source": "https://zh.wikipedia.org/wiki/南普陀寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从莲池走一遍中轴",
+          "text": "先在莲池边回看五老峰和殿脊的高低关系，再由天王殿进入。留意大雄宝殿与大悲殿的体量和屋顶变化。殿内请按现场指引参观，给礼佛者让出前方通道。"
+        },
+        {
+          "heading": "从山脚读地形",
+          "text": "若五老峰步道开放且路面干燥，可走到允许停留的高处回望院落，看看山坡和台阶如何抬高寺院后部。时间短时从莲池旁的侧面就能比较各殿层次。"
+        }
+      ],
+      "season": "春秋温和的上午适合静走寺院。暑天爬坡前留意湿热，雨后改走殿前和莲池一带更从容。",
+      "food": [
+        {
+          "heading": "南普陀素饼",
+          "text": "素饼可作为走寺院前后的一口便点，豆沙等甜馅配酥皮。打算留作伴手礼时，按现场包装看口味和保质信息。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/83284991461b4a5eaa7e27ec27868f0d"
+        },
+        {
+          "heading": "寺前素食与清茶",
+          "text": "想延续走寺院的节奏，可在确认营业的素食处点时蔬、豆腐和茶。素食馆在寺院与周边有不同安排，想吃正餐可以先查寺方当日信息。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/83284991461b4a5eaa7e27ec27868f0d"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/xiamen-nanputuo-temple-8ce139203533.webp",
+          "caption": "南普陀寺 · Southern Putuo Monastery, Xiamen (Amoy), Fukien province Wellcome L0055717",
+          "author": "John Thomson",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Southern_Putuo_Monastery,_Xiamen_(Amoy),_Fukien_province_Wellcome_L0055717.jpg"
+        },
+        {
+          "src": "./media/xiamen-nanputuo-temple-021c7ca7b4e7.webp",
+          "caption": "南普陀寺 · 南普陀寺萬壽塔",
+          "author": "寺人孟子",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%99%AE%E9%99%80%E5%AF%BA%E8%90%AC%E5%A3%BD%E5%A1%94.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xiamen-university",
+      "name": "厦门大学思明校区",
+      "district": "思明区",
+      "kind": "landmark",
+      "coords": [
+        118.093153,
+        24.438259
+      ],
+      "wiki": [
+        {
+          "label": "厦门大学",
+          "url": "https://en.wikipedia.org/wiki/Xiamen_University"
+        },
+        {
+          "label": "厦门大学校史",
+          "url": "https://zh.wikipedia.org/wiki/厦门大学"
+        },
+        {
+          "label": "集美学村和厦门大学早期建筑",
+          "url": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xiamen University",
+          "file": "Panoramatic view of xiamen university at sunset.jpg",
+          "caption": "日落时的思明校区校园全景"
+        },
+        {
+          "article": "厦门大学",
+          "file": "Jiannan Auditorium of XMU.JPG",
+          "caption": "建南大会堂的立面与屋顶"
+        },
+        {
+          "article": "厦门大学",
+          "file": "廈門大學校園俯瞰圖.jpg",
+          "caption": "思明校区与周围山海的关系"
+        }
+      ],
+      "notes": [
+        {
+          "title": "手绘厦门攻略｜本地人旅游手绘攻略，拿去不谢",
+          "author": "澳美画符",
+          "likes": 2395,
+          "takeaway": "作者的手绘攻略把厦大列为外观打卡，在拍照页特别标示白城校门。只准备看校门的人可以顺带规划白城海岸，想进校园再事先查校方开放安排。",
+          "evidence": "preview",
+          "source": "https://www.xiaohongshu.com/discovery/item/69eb5610000000003503a763",
+          "noteId": "69eb5610000000003503a763"
+        }
+      ],
+      "summary": "看见芙蓉湖、建南大会堂和旧校舍以后，再把校园与它所面向的山海连在一起。",
+      "history": [
+        {
+          "heading": "侨商办大学",
+          "text": "陈嘉庚以在南洋经商所得筹办大学，1921年学校借集美学校举行开学仪式，初设师范、商学两部。办学经费经历压力后，学校于1937年由私立改为国立。抗战期间迁往闽西长汀续办，战后迁回厦门，校园的沿海位置也使它与战时闽西形成两段不同的办学记忆。",
+          "source": "https://zh.wikipedia.org/wiki/厦门大学"
+        },
+        {
+          "heading": "校舍跟着地形铺开",
+          "text": "思明校区在厦门岛南部山海之间。陈嘉庚主持的一批早期校舍以近代学校的使用需求组织教室、宿舍和礼堂，又把闽南屋顶等地方构件纳入建筑。它们与集美学村的早期建筑一起受文物保护。沿校园走时，可以比较水平展开的楼身怎样承托屋顶、庭院和台阶。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1921年",
+          "text": "陈嘉庚创办私立厦门大学，在集美学校举行开学仪式。",
+          "source": "https://zh.wikipedia.org/wiki/厦门大学"
+        },
+        {
+          "date": "1937年",
+          "text": "私立厦门大学改为国立厦门大学。抗战期间学校迁往长汀。",
+          "source": "https://zh.wikipedia.org/wiki/厦门大学"
+        },
+        {
+          "date": "1946年",
+          "text": "厦门大学迁回厦门办学，展开第二段思明校园时期。",
+          "source": "https://en.wikipedia.org/wiki/Xiamen_University"
+        },
+        {
+          "date": "2006年",
+          "text": "厦大早期建筑与集美学村建筑一并列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走芙蓉湖，再找建南大会堂",
+          "text": "关注学校公开参观安排，入校后把芙蓉湖作为方位参照。湖边先读近水校园景观，再往建南大会堂一带看台阶、屋檐和礼堂的对称立面，逐渐走高后回望低处。"
+        },
+        {
+          "heading": "兼看嘉庚校舍的楼身和屋顶",
+          "text": "开放区域内挑一座旧校舍，留意立面下部是否用券拱或列柱，上部如何接入宽出挑的屋顶。教学楼的出入以校园公告为准。没约上校园时，可搭配南普陀寺与演武路附近的公共海岸空间。"
+        }
+      ],
+      "season": "春秋适合在湖边和台阶停留。有课时段注意教学秩序，遇开学、毕业和校内活动先确认访客入校安排。",
+      "food": [
+        {
+          "heading": "厦大周边的沙茶面",
+          "text": "正餐可到 校园 外的思明南路或大学路找沙茶面，按喜好选豆腐、鱼丸或海鲜。沙茶汤有咸香和油脂感，配青菜更适合继续步行。",
+          "source": "https://www.fjtb.gov.cn/food/201308/t20130808_4566606.htm"
+        },
+        {
+          "heading": "大学路的面线糊",
+          "text": "校园外的老街早餐可选软滑面线糊，搭配海蛎或猪血按个人口味选择。想尝传统吃法可以配一小段油条，临吃再放进去。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/xiamen-xiamen-university-b3027796f5b5.webp",
+          "caption": "厦门大学思明校区 · Swimming pool xmu",
+          "author": "Cangkai Wang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Swimming_pool_xmu.jpg"
+        },
+        {
+          "src": "./media/xiamen-xiamen-university-4be2968db8bd.webp",
+          "caption": "厦门大学思明校区 · 廈門大學校園俯瞰圖",
+          "author": "葉又嘉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%BB%88%E9%96%80%E5%A4%A7%E5%AD%B8%E6%A0%A1%E5%9C%92%E4%BF%AF%E7%9E%B0%E5%9C%96.jpg"
+        }
+      ]
+    },
+    {
+      "id": "botanical-garden",
+      "name": "厦门市园林植物园",
+      "district": "思明区",
+      "kind": "nature",
+      "coords": [
+        118.0917,
+        24.455
+      ],
+      "wiki": [
+        {
+          "label": "厦门市园林植物园",
+          "url": "https://zh.wikipedia.org/wiki/厦门市园林植物园"
+        },
+        {
+          "label": "厦门植物园及收藏",
+          "url": "https://en.wikipedia.org/wiki/Xiamen_Botanical_Gardens"
+        }
+      ],
+      "images": [
+        {
+          "article": "厦门市园林植物园",
+          "file": "Cactii at Botanical Garden, Xiamen.jpg",
+          "caption": "多肉植物区的仙人掌形态"
+        },
+        {
+          "article": "厦门市园林植物园",
+          "file": "Photo taken in the \"Rainforest\" area of Xiamen Botanical Garden, depicting artificially sprayed mist across water.jpg",
+          "caption": "雨林区水面上方的人工雾气"
+        },
+        {
+          "article": "厦门市园林植物园",
+          "file": "2018年的万石湖.jpg",
+          "caption": "植物园万石湖和周围植被"
+        }
+      ],
+      "notes": [
+        {
+          "title": "厦门旅行可能会遇到的情况（自存）",
+          "author": "趁你旅行时ot",
+          "likes": 4282,
+          "takeaway": "作者将多肉区和雨林区作为植物园的两个主要停留点，从西门进更便于串联。两区一干一湿，拍照和行走的光线差异很大，喷雾以园方当日安排为准。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a64a75f000000000f00980f",
+          "noteId": "6a64a75f000000000f00980f"
+        },
+        {
+          "title": "1月29日厦门现状！攻略没做别轻易出发……🥹🥹",
+          "author": "风味厦门",
+          "likes": null,
+          "takeaway": "笔记建议从西门进入，把停留重点放在雨林区一带。园内步行路线较大，可到现场再决定是否乘接驳车。想拍喷雾，先看当天的园方公告。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/avvopd9p/",
+          "noteId": "697af616000000000b00993d"
+        }
+      ],
+      "summary": "万石湖边先认地形，再在雨林与多肉区对照植物如何应对截然不同的水分。",
+      "history": [
+        {
+          "heading": "在万石山建植物园",
+          "text": "厦门在1960年依万石山地形创建园林植物园，因此也有万石植物园的俗称。山石、坡地、湖泊和寺庙保留在园区内，植物收藏随高差逐步布置。这个历史使它既有城市公园的步行空间，也有用于引种、保存和观察的专类园。",
+          "source": "https://en.wikipedia.org/wiki/Xiamen_Botanical_Gardens"
+        },
+        {
+          "heading": "从专类园到保育",
+          "text": "园区设置雨林、裸子植物、棕榈、药用植物以及仙人掌、多肉植物等不同主题。研究设施还包括标本馆、植物相关实验室和三角梅资源保存体系。游园时从同一区的不同叶型开始比较，能看出园区如何把植物保育、分类和城市休闲放进同一片山地。",
+          "source": "https://en.wikipedia.org/wiki/Xiamen_Botanical_Gardens"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1960年",
+          "text": "厦门市园林植物园创办，逐步形成以万石山为依托的收藏空间。",
+          "source": "https://en.wikipedia.org/wiki/Xiamen_Botanical_Gardens"
+        },
+        {
+          "date": "1984年",
+          "text": "南洋杉草坪区域栽下一株樟树，成为有明确年代的园中树木。",
+          "source": "https://en.wikipedia.org/wiki/Xiamen_Botanical_Gardens"
+        },
+        {
+          "date": "2022年7月",
+          "text": "靠近曾厝垵的植物园南门及观景扶梯开放。",
+          "source": "https://zh.wikipedia.org/wiki/厦门市园林植物园"
+        },
+        {
+          "date": "2024年",
+          "text": "园区获评国家5A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/厦门市园林植物园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先把雨林和多肉摆在一起看",
+          "text": "两片专类园可选作主要停留点。雨林先看树冠下的附生植物和藤本，转入多肉区后比较叶片、表皮和刺，体会两类环境的水分差异。喷雾受设施和天气影响，按园方现场公告。",
+          "source": "https://www.xiamenbg.cn/Home/specialDetail?newsId=41&typeId=5"
+        },
+        {
+          "heading": "万石湖与山坡按体力取舍",
+          "text": "想少走台阶，从西门方向把湖边和南洋杉草坪作为主线。想看地形再向半山观景平台走一段，辨认山石、寺院和林冠的高低关系。上下山需要留出返程时间。"
+        }
+      ],
+      "season": "春秋适合在不同专类园步行。夏季避开无遮挡的午后山路，多肉区和雨林区的湿滑程度差异大，雨后优先选缓坡。",
+      "food": [
+        {
+          "heading": "西门外的海蛎煎",
+          "text": "逛完可回中山公园、虎园路一带找热炒小吃。海蛎煎用海蛎和薯粉成饼，边缘微脆、内里软嫩，通常趁出锅吃。",
+          "source": "https://www.fjtb.gov.cn/food/201308/t20130808_4566606.htm"
+        },
+        {
+          "heading": "南门方向找花生汤",
+          "text": "从南门下山后可到曾厝垵街区补一碗花生汤。久煮的花生应当软糯，撒糖或加蛋可按口味调整。准备走山路时也可先带好饮水。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/a634f3024bde409cbfcbcee9cda674a6"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/xiamen-botanical-garden-46ffc7f55cc4.webp",
+          "caption": "厦门市园林植物园 · The view from the \"Banshan viewing platform\" inside Xiamen Botanical Garden, looking out over Wanshilian Temple",
+          "author": "Metacladistics",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_view_from_the_%22Banshan_viewing_platform%22_inside_Xiamen_Botanical_Garden,_looking_out_over_Wanshilian_Temple.jpg"
+        },
+        {
+          "src": "./media/xiamen-botanical-garden-7acb26164345.webp",
+          "caption": "厦门植物园多肉植物区的仙人掌",
+          "author": "Slyronit",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cactii_at_Botanical_Garden,_Xiamen.jpg"
+        }
+      ]
+    },
+    {
+      "id": "zengcuoan",
+      "name": "曾厝垵",
+      "district": "思明区",
+      "kind": "district",
+      "coords": [
+        118.12047,
+        24.42915
+      ],
+      "wiki": [
+        {
+          "label": "曾厝垵飞机场",
+          "url": "https://zh.wikipedia.org/wiki/曾厝垵飞机场"
+        },
+        {
+          "label": "滨海街道",
+          "url": "https://zh.wikipedia.org/wiki/滨海街道_(厦门市)"
+        },
+        {
+          "label": "厦港街道",
+          "url": "https://zh.wikipedia.org/wiki/厦港街道"
+        }
+      ],
+      "images": [
+        {
+          "article": "滨海街道 (厦门市)",
+          "file": "Zeng Cuo'an-20191215.jpg",
+          "caption": "曾厝垵文创村的街巷风貌"
+        },
+        {
+          "article": "滨海街道 (厦门市)",
+          "file": "曾厝垵牌坊内侧.jpg",
+          "caption": "曾厝垵牌坊内侧与环岛路入口"
+        },
+        {
+          "article": "滨海街道 (厦门市)",
+          "file": "曾厝垵海滩 - Zengcuo‘an Beach - 2015.01 - panoramio.jpg",
+          "caption": "曾厝垵附近的沙滩与海岸"
+        },
+        {
+          "article": "滨海街道 (厦门市)",
+          "file": "曾氏宗祠091404.jpg",
+          "caption": "曾厝垵曾氏宗祠的立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "国内适合女生第一次solotrip的城市❷",
+          "author": "是谁在逃🛴",
+          "likes": 771,
+          "takeaway": "作者推荐从黄厝顺环岛路走到曾厝垵，把时间选在清晨或傍晚。可沿棕榈树和海岸慢慢走，抵达牌坊再决定是否转入街巷找小吃。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a5640080000000007021777",
+          "noteId": "6a5640080000000007021777"
+        }
+      ],
+      "summary": "由牌坊走进旧村，再从支巷绕回环岛路。用社区、宗祠和海岸理解小渔村的变化。",
+      "history": [
+        {
+          "heading": "海湾里的机场往事",
+          "text": "曾厝垵处在厦门岛南段滨海街道。上世纪二三十年代，今天环岛路音乐广场一带曾建有曾厝垵海军机场，是厦门最早的官办机场。海边除跑道、机库和修理设施，还修了供水上飞机使用的下水设施。这段短暂历史说明南岸海湾曾承担航空活动。",
+          "source": "https://zh.wikipedia.org/wiki/曾厝垵飞机场"
+        },
+        {
+          "heading": "从村落到滨海社区",
+          "text": "曾厝垵原由村级组织管理。1996年，厦港街道部分居委会和曾厝垵、黄厝两个村析出，设立滨海街道。如今曾厝垵是滨海街道下的社区，附近同时可见宗祠、日常住家、海岸步道以及沿巷经营的店铺。穿过主街后向里走，仍能辨认住宅街巷和滨海通道的关系。",
+          "source": "https://zh.wikipedia.org/wiki/厦港街道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1929年",
+          "text": "厦门海军航空处成立，在曾厝垵兴建机场和水上飞机下水设施。",
+          "source": "https://zh.wikipedia.org/wiki/曾厝垵飞机场"
+        },
+        {
+          "date": "1930年",
+          "text": "旧机场工程完工，海岸上的机库、维修和航空设施投入使用。",
+          "source": "https://zh.wikipedia.org/wiki/曾厝垵飞机场"
+        },
+        {
+          "date": "1938年",
+          "text": "曾厝垵飞机场废弃，结束不到十年的航空用途。",
+          "source": "https://zh.wikipedia.org/wiki/曾厝垵飞机场"
+        },
+        {
+          "date": "1996年",
+          "text": "曾厝垵与黄厝等地一并划入新设的滨海街道。",
+          "source": "https://zh.wikipedia.org/wiki/厦港街道"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从牌坊进村，再拐一条侧巷",
+          "text": "以环岛路一侧的牌坊定位，顺主巷走一小段后转去内街，找仍在日常使用的宗祠外观和低矮住宅。看燕尾脊、石门框与店铺之间的尺度变化，经过住宅门前放轻脚步。"
+        },
+        {
+          "heading": "离开商铺到海边读位置",
+          "text": "逛完后按行人过街设施回到环岛路海侧。沿海岸向音乐广场方向走，可以用旧机场范围作为历史参照。今日能看到的是现代滨海公共空间，别把任何路段直接认作原来的跑道。"
+        }
+      ],
+      "season": "春秋适合把巷道与海岸接起来。盛夏白天可先到有遮阴的内街，傍晚再走海边。潮湿或有大风时，留在稳固步道。",
+      "food": [
+        {
+          "heading": "曾厝垵街口的海蛎煎",
+          "text": "找能看到下锅过程的摊档，挑现煎的一份。常见做法是薯粉裹海蛎，煎至边缘定型后加蛋，趁热更好分辨鲜味和焦香。",
+          "source": "https://www.fjtb.gov.cn/food/201308/t20130808_4566606.htm"
+        },
+        {
+          "heading": "遇到土笋冻先点小份",
+          "text": "土笋冻是闽南海产凝冻，名称里的土笋指海生虫。初次尝试可请店家说明蘸料，选少量配蒜蓉和醋。海产和调味配料按自身饮食需求辨认。",
+          "source": "https://www.fjtb.gov.cn/food/201308/t20130808_4566606.htm"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/xiamen-zengcuoan-bb03fe680402.webp",
+          "caption": "曾厝垵文创村的街巷风貌",
+          "author": "Shwangtianyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zeng_Cuo'an-20191215.jpg"
+        },
+        {
+          "src": "./media/xiamen-zengcuoan-f6b92cf1cb7e.webp",
+          "caption": "曾厝垵牌坊内侧的街巷入口",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%9B%BE%E5%8E%9D%E5%9E%B5%E7%89%8C%E5%9D%8A%E5%86%85%E4%BE%A7.jpg"
+        }
+      ]
+    },
+    {
+      "id": "zhongshan-road",
+      "name": "中山路步行街",
+      "district": "思明区",
+      "kind": "district",
+      "coords": [
+        118.079002,
+        24.456902
+      ],
+      "wiki": [
+        {
+          "label": "中山路",
+          "url": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        }
+      ],
+      "images": [
+        {
+          "article": "中山路 (厦门)",
+          "file": "Zhongshan Rd., Xiamen.jpg",
+          "caption": "中山路两侧的骑楼街面"
+        },
+        {
+          "article": "中山路 (厦门)",
+          "file": "Xiamen Zhongshan Road Pedestrian Street.jpg",
+          "caption": "中山路商业街的骑楼廊道与街景"
+        },
+        {
+          "article": "中山路 (厦门)",
+          "file": "Xiamen Zhonghua Cinema.jpg",
+          "caption": "老城中华电影院的街道立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "手绘厦门攻略｜本地人旅游手绘攻略，拿去不谢",
+          "author": "澳美画符",
+          "likes": 2395,
+          "takeaway": "手绘图把第八市场和中山路放在同一段老城步行路线。可以先到市场吃海蛎煎或沙茶面，再走回骑楼一带看街景，正餐和散步离得近。",
+          "evidence": "preview",
+          "source": "https://www.xiaohongshu.com/discovery/item/69eb5610000000003503a763",
+          "noteId": "69eb5610000000003503a763"
+        },
+        {
+          "title": "在厦门幸福路吃到了超级好吃的沙茶面🍜",
+          "author": "无敌爆爆龙",
+          "likes": 1152,
+          "takeaway": "从中山路走向幸福路一带可找沙茶面。作者最先注意到店里的沙茶酱香味，适合想从汤底判断一家面店口味的人参考。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a0676b00000000035039ec3",
+          "noteId": "6a0676b00000000035039ec3"
+        }
+      ],
+      "summary": "从鹭江一端往老城走，沿骑楼底下躲雨遮阳，也从路口抬头看百年商街的立面。",
+      "history": [
+        {
+          "heading": "一条新商路如何长成",
+          "text": "中山路在上世纪二十年代建设，西段1928年开工、1929年竣工，以孙中山命名。它东西连接鹭江道与旧城内侧，跨过思明南路后通向公园南路一带。商铺借着人流和码头经营，骑楼把二层建筑延伸到街面上方，在闽南日晒和骤雨里为行人保留遮蔽。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        },
+        {
+          "heading": "从车路变成步行街",
+          "text": "这条街经历过几次改名和扩展。原中山路与中华路整合后延长，街铺仍保有零售和餐饮功能。2000年代开始分时试行步行街，先西段后东段进入全日步行阶段。旧城中山路历史风貌街区划定保护范围，老街的骑楼立面和支巷因此可以和新商业一起观察。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1925年",
+          "text": "中山路开始建设，成为联络鹭江与内城的一条东西向商街。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        },
+        {
+          "date": "1929年",
+          "text": "西段建成，并以中山路命名。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        },
+        {
+          "date": "1979年",
+          "text": "恢复中山路旧名，中华路一并划入。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        },
+        {
+          "date": "2006—2010年",
+          "text": "先后实施西段和东段全日步行，街区进入以步行为主的阶段。",
+          "source": "https://zh.wikipedia.org/wiki/中山路_(厦门)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "自鹭江道往思明南路看骑楼",
+          "text": "从靠渡口一端进入，先走廊下，到交叉路口再横向回望。把注意力从招牌移到二层，找出廊柱、拱窗、女儿墙和转角建筑。下雨时也能理解廊道如何维持商街行走。"
+        },
+        {
+          "heading": "从百货街拐去支巷",
+          "text": "在主街看完立面后挑一两条横街继续走。若想看生活市场，可往开元路与第八市场方向折返。若对老电影感兴趣，可留意中华电影院街面。转弯多时把主街作为返回参照。"
+        }
+      ],
+      "season": "雨天适合借骑楼参观，但花砖和石板可能滑。节日夜间灯光适合看整条街的长度，想细看上层细部可以选早些到。",
+      "food": [
+        {
+          "heading": "黄则和花生汤",
+          "text": "老字号早年沿鹭江道和中山路挑担售卖，后来迁入中山路22号。花生久煮至入口软烂，甜汤能配咸口点心，留出胃口再往第八市场逛。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/a634f3024bde409cbfcbcee9cda674a6"
+        },
+        {
+          "heading": "开元路与第八市场找烧肉粽",
+          "text": "到中山路附近的老市场找热粽，可问裹料里的香菇、肉和蛋黄。食用时常配甜辣酱或花生酱，第一次可以分开蘸，先尝糯米与卤肉本味。",
+          "source": "https://www.fjtb.gov.cn/food/201308/t20130808_4566606.htm"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/xiamen-zhongshan-road-76471cd2afc6.webp",
+          "caption": "厦门中山路步行街与两侧骑楼",
+          "author": "Caiguanhao",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhongshan_Rd.,_Xiamen.jpg"
+        },
+        {
+          "src": "./media/xiamen-zhongshan-road-61a9161bf92b.webp",
+          "caption": "厦门中山路的步行街面",
+          "author": "HualinXMN",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiamen_Zhongshan_Road_Pedestrian_Street.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hulishan-fort",
+      "name": "胡里山炮台",
+      "district": "思明区",
+      "kind": "heritage",
+      "coords": [
+        118.10156286,
+        24.43157136
+      ],
+      "wiki": [
+        {
+          "label": "胡里山炮台",
+          "url": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        }
+      ],
+      "images": [
+        {
+          "article": "胡里山炮台",
+          "file": "Hulishan Fort, 2019-09-27 01.jpg",
+          "caption": "胡里山炮台的外墙与出入口"
+        },
+        {
+          "article": "胡里山炮台",
+          "file": "Hulishan Fort Krupp artillery 01 20170728.jpg",
+          "caption": "东炮台保存的克虏伯海岸炮"
+        },
+        {
+          "article": "胡里山炮台",
+          "file": "胡里山炮台西營房.jpg",
+          "caption": "胡里山炮台西营房"
+        }
+      ],
+      "notes": [
+        {
+          "title": "为什么去厦门旅游之前没有刷到这篇🥹🥹",
+          "author": "禾",
+          "likes": 3044,
+          "takeaway": "作者把炮台留给想了解历史的人。图集中既有炮位与题字，也列出「厦门胡里山炮台」官方账号。想专门看海防遗迹，可以先核对参观信息，再为炮位和营房留出时间。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a320486000000001700b1c0",
+          "noteId": "6a320486000000001700b1c0"
+        }
+      ],
+      "summary": "沿石墙走到海岬转角，透过东炮与取景视线，看清厦门港口防御如何借助地形。",
+      "history": [
+        {
+          "heading": "旧石壁与洋务炮台",
+          "text": "胡里山在明代已有炮防。第一次鸦片战争前，清军在白石头到沙坡尾一带筑石墙、列火炮，相关设施在战事中遭毁。今天能见的炮台建于清末洋务运动时期，1894年动工、1896年完工。它延续了岛南的海防位置，但工事和装备属于这一轮新建。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        },
+        {
+          "heading": "一座半埋的海岸工事",
+          "text": "现存炮台由战坪、兵营与后山组成，战坪面向海上航道，后部以地形和墙体包裹人员及弹药空间。清末曾装两门德国克虏伯制造的280毫米海岸炮，今存东炮。看炮身铭号和炮位朝向，可以理解海岸炮的尺寸与海岬、防护墙和外海之间的联系。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1841年",
+          "text": "白石头至沙坡尾一带修建长列石壁炮台，后在鸦片战争中被毁。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        },
+        {
+          "date": "1894—1896年",
+          "text": "现存胡里山炮台开工并完工，配置近代火炮。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        },
+        {
+          "date": "1958年",
+          "text": "两门280毫米主炮中的西炮被拆，东炮留存。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        },
+        {
+          "date": "1996年",
+          "text": "胡里山炮台列入第四批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/胡里山炮台"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "由营房走向东炮台",
+          "text": "先进有展陈的区域了解兵营和炮台分工，再在允许停留的地方看东炮。用铭牌认出280毫米口径，从侧面找炮管、炮架与防护墙的关系，能看清它作为岸防装备的尺度。"
+        },
+        {
+          "heading": "沿战坪辨认出海方向",
+          "text": "从安全的临海观景位置向外看，留意海岬为什么方便覆盖航道。再回身看后山坡度和营房位置，理解前段观察射界、后段保护人员物资的布局。"
+        }
+      ],
+      "season": "天气清朗时视野较好。海岬风大，雨后石阶易滑，遇强风或雷雨按管理方要求避开临海墙顶。",
+      "food": [
+        {
+          "heading": "白城与大学路之间的鱼丸汤",
+          "text": "炮台走完可回白城周边或大学路找清汤鱼丸。想吃轻一些，搭青菜和米饭即可，口感鲜弹的鱼丸适合作为继续海滨步行前的短暂停留。"
+        },
+        {
+          "heading": "环岛路周边的姜母鸭",
+          "text": "若在沿海街区找正餐，可两三人分吃用老姜和麻油慢煲的姜母鸭。姜片和鸭肉香气浓，配白饭可尝到锅底油香。留意街区位置与当日营业。"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/xiamen-hulishan-fort-1ac2d5ecd10c.webp",
+          "caption": "胡里山炮台的克虏伯海岸炮",
+          "author": "Tyg728",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hulishan_Fort_Krupp_artillery_01_20170728.jpg"
+        },
+        {
+          "src": "./media/xiamen-hulishan-fort-56c3cf45b268.webp",
+          "caption": "胡里山炮台的西炮台",
+          "author": "寺人孟子",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%83%A1%E9%87%8C%E5%B1%B1%E7%82%AE%E5%8F%B0%E8%A5%BF%E7%82%AE%E5%8F%B0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jimei-school-village",
+      "name": "集美学村·鳌园",
+      "district": "集美区",
+      "kind": "heritage",
+      "coords": [
+        118.10222194,
+        24.56777806
+      ],
+      "wiki": [
+        {
+          "label": "集美学村",
+          "url": "https://zh.wikipedia.org/wiki/集美学村"
+        },
+        {
+          "label": "集美学村和厦门大学早期建筑",
+          "url": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        },
+        {
+          "label": "陈嘉庚墓",
+          "url": "https://zh.wikipedia.org/wiki/陈嘉庚墓"
+        }
+      ],
+      "images": [
+        {
+          "article": "集美学村",
+          "file": "Jimei School Village 20250717.jpg",
+          "caption": "集美学村的嘉庚建筑风貌"
+        },
+        {
+          "article": "集美学村",
+          "file": "厦门市集美区龙舟池 - 1.jpg",
+          "caption": "龙舟池水面与沿岸建筑"
+        },
+        {
+          "article": "陈嘉庚墓",
+          "file": "鳌园斜全览.jpg",
+          "caption": "由海侧俯看鳌园的石构建筑与岸线"
+        },
+        {
+          "article": "集美学村和厦门大学早期建筑",
+          "file": "南薰楼夜景.JPG",
+          "caption": "南薰楼屋檐和入夜后亮起的立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "厦门旅行可能会遇到的情况（自存）",
+          "author": "趁你旅行时ot",
+          "likes": 4282,
+          "takeaway": "作者走集美时从石鼓路进入大社，再到鳌园、龙舟池和十里长堤。时间有限的话，可由大社的巷子走到鳌园和池边，把旧社区、纪念空间和校园建筑接在一起。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a64a75f000000000f00980f",
+          "noteId": "6a64a75f000000000f00980f"
+        },
+        {
+          "title": "手绘厦门攻略｜本地人旅游手绘攻略，拿去不谢",
+          "author": "澳美画符",
+          "likes": 2395,
+          "takeaway": "手绘攻略将龙舟池和十里长堤连起来。可先绕龙舟池看嘉庚建筑的倒影，再朝堤岸走，从水边到开阔海面的视角变化很清楚。",
+          "evidence": "preview",
+          "source": "https://www.xiaohongshu.com/discovery/item/69eb5610000000003503a763",
+          "noteId": "69eb5610000000003503a763"
+        },
+        {
+          "title": "J人出品｜厦门集美city walk懒人攻略",
+          "author": "孜孜iShare",
+          "likes": null,
+          "takeaway": "想把学村老建筑和海边走在一起，可以从石鼓路进大社，再到嘉庚公园和龙舟池。作者把十里长堤留在这一段的末尾，可继续看跨海轨道和海湾。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/awm44vp4/",
+          "noteId": "697ac43e000000001a034145"
+        }
+      ],
+      "summary": "从龙舟池的倒影读嘉庚屋顶，再往海边走到鳌园，看石刻与海岸如何组成一处纪念空间。",
+      "history": [
+        {
+          "heading": "海边学校从一座小学起步",
+          "text": "1913年陈嘉庚回乡，在集美大社填塘造地，创办集美小学并兴建早期校舍。学校随后扩展到女子教育、师范、水产、商业等方向，并设置图书馆和医院等机构。沿岸逐步长成的学村，保留了学校和社区在同一片半岛共同发展的空间痕迹。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        },
+        {
+          "heading": "从校园进到鳌园",
+          "text": "嘉庚建筑常在教学楼的成排窗洞上方安置富有闽南特征的层叠屋顶。龙舟池的开敞水面让这些屋顶看得更完整。半岛另一端的鳌园内有陈嘉庚墓，和学村的校园建筑相比，石雕、围墙和临海步道更适合用来理解个人纪念与地方营造。",
+          "source": "https://zh.wikipedia.org/wiki/陈嘉庚墓"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1913年",
+          "text": "陈嘉庚在集美家乡建校舍并办小学，集美学村开始成形。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村"
+        },
+        {
+          "date": "1920—1950年代",
+          "text": "陈嘉庚持续主持兴建集美、厦大早期校舍，形成嘉庚建筑群。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        },
+        {
+          "date": "1988年",
+          "text": "鳌园内的陈嘉庚墓列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/陈嘉庚墓"
+        },
+        {
+          "date": "2006年",
+          "text": "集美学村与厦门大学早期建筑共同入选全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/集美学村和厦门大学早期建筑"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从龙舟池外岸读南薰楼",
+          "text": "沿池边公共步道缓走，选能看全楼身的位置停一会。先分辨层层屋檐与楼身，再移到斜侧看倒影。校门或内部区域按学校开放范围参观。"
+        },
+        {
+          "heading": "顺海岸走到鳌园",
+          "text": "从龙舟池转往鳌园、嘉庚公园方向。到鳌园先看面海位置，再沿参观动线读石刻线条和题材。时间少时选其一细看，愿意走旧巷可再去大社一带。"
+        }
+      ],
+      "season": "秋季海风和坡地步行比较舒适。端午前后龙舟活动可能改变池边流线，要看当年活动公告。想看整座楼的倒影，选风较小的时候。",
+      "food": [
+        {
+          "heading": "石鼓路的厦门薄饼",
+          "text": "石鼓路一带靠近学校和社区，可试用薄面皮卷包菜、胡萝卜等时蔬的闽南薄饼。有些会加花生碎，适合走完池边后现包现吃。"
+        },
+        {
+          "heading": "集美大社的小店喝甜汤",
+          "text": "从大社旧巷回公共步行街，可找花生汤或芋圆甜汤短坐。花生汤能尝煮到绵软的豆粒，芋圆则以弹糯为主。份量可以和同伴分。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/a634f3024bde409cbfcbcee9cda674a6"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/xiamen-jimei-school-village-0c5ce9409f3f.webp",
+          "caption": "集美学村的嘉庚建筑风貌",
+          "author": "水餃喵",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jimei_School_Village_20250717.jpg"
+        },
+        {
+          "src": "./media/xiamen-jimei-school-village-2a6d88a9cdad.webp",
+          "caption": "集美学村龙舟池与沿岸建筑",
+          "author": "周流劲火",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8E%A6%E9%97%A8%E5%B8%82%E9%9B%86%E7%BE%8E%E5%8C%BA%E9%BE%99%E8%88%9F%E6%B1%A0_-_1.jpg"
+        }
+      ]
+    }
+  ]
+}

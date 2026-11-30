@@ -1,0 +1,970 @@
+{
+  "id": "harbin",
+  "name": "哈尔滨",
+  "english": "Harbin",
+  "theme": "松花江冰蓝与穹顶铜绿",
+  "subtitle": "沿着松花江，在旧城与冰雪之间换一条路",
+  "intro": "想读懂哈尔滨，可以从道里的铁路时代商街走到老道外的圈楼，再换到松花江北岸看河岛、冰雪与现代建筑。冬季的冰城和夏天的江风是两种体验，地图把南岸步行、北岸观景和季节限定项目分别放在各自的位置。",
+  "places": [
+    {
+      "id": "saint-sophia-cathedral",
+      "name": "圣索菲亚教堂",
+      "district": "道里区",
+      "kind": "heritage",
+      "coords": [
+        126.621522,
+        45.768094
+      ],
+      "summary": "从红砖墙、铜绿穹顶和层层收起的体量，看铁路时代的东正教建筑如何成为今天的建筑艺术馆。",
+      "history": [
+        {
+          "heading": "随铁路而来的木教堂",
+          "text": "二十世纪初，中东铁路把哈尔滨和东北亚多座城市连在一起，也带来俄国驻军、商人和侨民。1907年最早的圣索菲亚教堂为随军礼拜而建，主体用木材。随后又在木墙之外砌砖。今天广场上的红砖建筑来自更晚的一轮重建。",
+          "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        },
+        {
+          "heading": "从拜占庭式穹顶到城市展馆",
+          "text": "1923年起，建筑师奥斯科尔科夫设计的新教堂逐步取代旧建筑，1932年完工。大穹顶和较小的附属穹顶使高低体量有了层次。教堂停止宗教活动后曾被周围建筑遮蔽，1997年整修并辟建广场，内部改作介绍哈尔滨建筑的展馆。",
+          "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1907年",
+          "text": "初建随军木结构教堂。",
+          "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        },
+        {
+          "date": "1923—1932年",
+          "text": "扩建和重建形成现存主体。",
+          "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        },
+        {
+          "date": "1997年",
+          "text": "整修，并设为哈尔滨建筑艺术馆。",
+          "source": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿广场看建筑的四面",
+          "text": "先退到广场边缘看主穹顶与小穹顶的组合，再沿侧面读砖拱、窗洞和基座。近看砖墙与屋顶的颜色，能分清暖红和铜绿在轮廓里的作用。"
+        },
+        {
+          "heading": "进馆前先看当日安排",
+          "text": "若建筑艺术馆对外开放，可把城市旧照和眼前街道对照着看。只想拍外景时，可选广场两侧绕行，日间或入夜各看一种质感。"
+        }
+      ],
+      "season": "冬天雪地衬托砖红，广场风口冷，适合分段走。春秋晴天更利于观察砖石的细部。",
+      "food": [
+        {
+          "heading": "透笼街一带的早餐",
+          "text": "教堂附近的道里菜市场一带适合找现做早点。锅烙或馅饼当主食，配豆浆或一碗热粥，入冬尤其舒服。"
+        },
+        {
+          "heading": "从广场转去吃俄式红菜汤",
+          "text": "想坐下来吃一顿，可到周边街区找俄式红菜汤和列巴。汤通常带酸甜，面包适合蘸着吃。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "圣索菲亚教堂",
+          "url": "https://en.wikipedia.org/wiki/Saint_Sophia_Cathedral%2C_Harbin"
+        },
+        {
+          "label": "圣索菲亚教堂史料",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9C%A3%E7%B4%A2%E8%8F%B2%E4%BA%9A%E6%95%99%E5%A0%82_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        }
+      ],
+      "images": [
+        {
+          "article": "Saint Sophia Cathedral, Harbin",
+          "file": "Saint Sophia Cathedral Harbin.JPG",
+          "caption": "圣索菲亚教堂的铜绿穹顶与红砖外立面"
+        },
+        {
+          "article": "Saint Sophia Cathedral, Harbin",
+          "file": "中国-哈尔滨圣·索菲亚教堂-内一瞥.jpg",
+          "caption": "教堂内部的拱顶与墙面细部"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨夏天才是东北避暑天花板❗️不废腿攻略",
+          "author": "鹿屿山河",
+          "likes": 2100,
+          "takeaway": "作者以教堂外部为主，认为白天和亮灯后都值得拍。想看红砖与穹顶的真实颜色，可先在自然光下绕广场观察，傍晚再拍亮灯后的建筑轮廓。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68824ba4000000002400ce30"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/harbin-saint-sophia-cathedral-2b54d086d4d8.webp",
+          "caption": "圣索菲亚教堂的铜绿穹顶与红砖外立面",
+          "author": "Tlrmq",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Saint_Sophia_Cathedral_Harbin.JPG"
+        },
+        {
+          "src": "./media/harbin-saint-sophia-cathedral-42ca390c3a44.webp",
+          "caption": "教堂内部的拱顶与墙面细部",
+          "author": "Neal dong2012",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD-%E5%93%88%E5%B0%94%E6%BB%A8%E5%9C%A3%C2%B7%E7%B4%A2%E8%8F%B2%E4%BA%9A%E6%95%99%E5%A0%82-%E5%86%85%E4%B8%80%E7%9E%A5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "central-street",
+      "name": "中央大街",
+      "district": "道里区",
+      "kind": "district",
+      "coords": [
+        126.612784,
+        45.772689
+      ],
+      "summary": "从脚下的面包石一路看向屋顶，比较旅馆、洋行和商店为哈尔滨留下的不同立面。",
+      "history": [
+        {
+          "heading": "铁路工地旁形成的商业街",
+          "text": "中央大街可追溯到1898年中东铁路建设时期，原称中国大街。随着哈尔滨成为铁路枢纽，沿街逐渐聚集零售商、旅馆和餐馆，经营者具有不同的地域背景。二十世纪二十年代铺设的石块留在行走动线里，地方上常称为面包石。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        },
+        {
+          "heading": "沿街是一座露天建筑展",
+          "text": "马迭尔宾馆、松浦洋行等建筑在形体和装饰上各有特点。洋行转角处能看见厚重的巴洛克装饰，旅馆和其他商店则留下新艺术运动等线索。保护和步行化后，这些经营中的建筑与历史街道继续共存。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1898年",
+          "text": "道路在中东铁路建设期间形成。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        },
+        {
+          "date": "1928年",
+          "text": "中国大街正式改称中央大街。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        },
+        {
+          "date": "1986年",
+          "text": "哈尔滨将中央大街列为保护建筑街路。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        },
+        {
+          "date": "1997年",
+          "text": "步行街开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在门牌号间挑两处细看",
+          "text": "先在中央大街89号看马迭尔宾馆的临街构图，再到120号附近辨认松浦洋行的转角、屋檐和窗饰。抬头看上两层，比只看店面容易分出年代和风格。"
+        },
+        {
+          "heading": "把延伸段留给松花江",
+          "text": "由南往北会接到防洪纪念塔与江边。遇节假日人多，把建筑观察放在上午，吃饭和夜景留给更靠近江岸的一段。"
+        }
+      ],
+      "season": "四季可走。冬季注意面包石结冰，夏末与初秋白天适合看建筑，傍晚适合接到江边。",
+      "food": [
+        {
+          "heading": "马迭尔冰棍",
+          "text": "在马迭尔附近挑原味奶香冰棍即可。冬季可以边走边尝，手冷时也能把冷饮留给回到温暖室内后。"
+        },
+        {
+          "heading": "热汤配列巴",
+          "text": "俄式餐馆可用红菜汤和面包做简单一餐，想吃更扎实的组合则加焖罐牛肉或土豆菜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中央大街",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%A4%AE%E5%A4%A7%E8%A1%97"
+        },
+        {
+          "label": "Central Street",
+          "url": "https://en.wikipedia.org/wiki/Central_Street_%28Harbin%29"
+        }
+      ],
+      "images": [
+        {
+          "article": "Central Street (Harbin)",
+          "file": "201907 Harbin Central Street 01.jpg",
+          "caption": "中央大街上的历史街景"
+        },
+        {
+          "article": "中央大街",
+          "file": "Central Street 26960-Harbin (44864943825).jpg",
+          "caption": "中央大街步行街的另一段"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨夏天才是东北避暑天花板❗️不废腿攻略",
+          "author": "鹿屿山河",
+          "likes": 2100,
+          "takeaway": "作者把中央大街的俄式街景和红专街早市连在一起。早餐想赶在游人集中前，可先走早市，也可去路对面的经纬十道街早市，再回主街慢慢看建筑。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68824ba4000000002400ce30"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/harbin-central-street-4515fe1f10f2.webp",
+          "caption": "中央大街上的历史街景",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:201907_Harbin_Central_Street_01.jpg"
+        },
+        {
+          "src": "./media/harbin-central-street-87b40ecd0d28.webp",
+          "caption": "中央大街步行街的另一段",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Central_Street_26960-Harbin_(44864943825).jpg"
+        }
+      ]
+    },
+    {
+      "id": "flood-control-monument",
+      "name": "防洪纪念塔与斯大林公园",
+      "district": "道里区",
+      "kind": "landmark",
+      "coords": [
+        126.6113243,
+        45.778685
+      ],
+      "summary": "从中央大街北口走到江堤，沿着塔身水位标记回看哈尔滨如何应对松花江洪水。",
+      "history": [
+        {
+          "heading": "从1957年抗洪开始",
+          "text": "1957年松花江洪水威胁城区，民众与抢险人员在堤上加固防线。防洪纪念塔随后在江边修建。关于选址曾有多种方案，最后建筑正面朝中央大街，圆柱、半圆形围廊和江堤共同组成城市通向江水的门户。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        },
+        {
+          "heading": "一座塔记录三次水位",
+          "text": "塔顶人物塑像和塔身浮雕记录的是集体抗洪的场景，环廊和两端石壁在不同角度补充了叙事。塔基水池的不同高程对应1932年、1957年洪水，此后又为1998年洪水加入水位标志。辨认数字能把抽象的洪灾换成可见的高度。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1957年",
+          "text": "哈尔滨抗击松花江特大洪水。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        },
+        {
+          "date": "1958年",
+          "text": "纪念塔建成，1960年举行落成仪式。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        },
+        {
+          "date": "1995年",
+          "text": "列为哈尔滨市文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        },
+        {
+          "date": "1998年洪水后",
+          "text": "纪念塔加注新一次洪水水位标志。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从塔基读到环廊",
+          "text": "先在临街一侧看碑名和塔顶群像，再绕到两侧读浮雕、石壁和水位线。站在江堤回头，可看到塔与中央大街的轴线是怎样对齐的。"
+        },
+        {
+          "heading": "顺滨江步道慢走一段",
+          "text": "沿斯大林公园的林荫道选一段往返，朝江心看沙洲、桥和对岸。冬季只走开放管理的岸上道路或指定活动区，以当天公告为准。"
+        }
+      ],
+      "season": "夏秋适合在林荫下看江。冰封天的江风更冷，傍晚拍光影要预留回到室内的时间。",
+      "food": [
+        {
+          "heading": "北端找一口热汤",
+          "text": "江边走完可顺中央大街北端转进一条横街，找馄饨或清汤饺子。热汤比站在风口边吃零食更适合冷天。"
+        },
+        {
+          "heading": "江岸一带的东北炖菜",
+          "text": "多人可点一份白菜酸菜、豆腐或肉菜同炖的热菜，加米饭或花卷。餐饮主要在公园外街区。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "防洪胜利纪念塔",
+          "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E5%8B%9D%E5%88%A9%E7%B4%80%E5%BF%B5%E5%A1%94"
+        },
+        {
+          "label": "斯大林公园",
+          "url": "https://ru.wikipedia.org/wiki/%D0%9F%D0%B0%D1%80%D0%BA_%D0%B8%D0%BC%D0%B5%D0%BD%D0%B8_%D0%A1%D1%82%D0%B0%D0%BB%D0%B8%D0%BD%D0%B0"
+        }
+      ],
+      "images": [
+        {
+          "article": "Harbin Flood Control Victory Memorial Tower",
+          "file": "哈尔滨市人民防洪胜利纪念塔.jpg",
+          "caption": "防洪胜利纪念塔及周围的广场"
+        },
+        {
+          "article": "哈爾濱市人民防洪勝利紀念塔",
+          "file": "哈尔滨防洪纪念塔 20220610-1.jpg",
+          "caption": "松花江岸边的防洪纪念塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨夏天才是东北避暑天花板❗️不废腿攻略",
+          "author": "鹿屿山河",
+          "likes": 2100,
+          "takeaway": "作者将防洪纪念塔、斯大林公园和滨洲铁路桥列为中央大街沿线看点。顺着步行街走到江边，可以从纪念塔转入公园，再沿岸看铁路桥。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68824ba4000000002400ce30"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/harbin-flood-control-monument-3f4152ee9a2a.webp",
+          "caption": "防洪胜利纪念塔及周围的广场",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82%E4%BA%BA%E6%B0%91%E9%98%B2%E6%B4%AA%E8%83%9C%E5%88%A9%E7%BA%AA%E5%BF%B5%E5%A1%94.jpg"
+        },
+        {
+          "src": "./media/harbin-flood-control-monument-d3ea242526b1.webp",
+          "caption": "松花江岸边的防洪纪念塔",
+          "author": "Hehua",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%93%88%E5%B0%94%E6%BB%A8%E9%98%B2%E6%B4%AA%E7%BA%AA%E5%BF%B5%E5%A1%94_20220610-1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "sun-island",
+      "name": "太阳岛",
+      "district": "松北区",
+      "kind": "nature",
+      "coords": [
+        126.59,
+        45.791
+      ],
+      "summary": "一座松花江河岛兼有林地、水面和雪雕。夏天可循水散步，冬季可按雪博会开放安排看雪雕。",
+      "history": [
+        {
+          "heading": "从侨民避暑到城市公园",
+          "text": "太阳岛处在松花江新旧城区之间，河道和沙洲给了它开阔的视野与丰富的湿地景观。二十世纪初铁路带来的侨民曾在此修建别墅、避暑和野餐。后来成立的风景区，把江岛上的林地、园林和城市居民休闲纳入同一个空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        },
+        {
+          "heading": "雪雕如何改变岛上的冬天",
+          "text": "早期岛上活动偏重夏季，20世纪80年代末开始出现群众雪雕比赛，渐渐发展为冬季雪博会。大型雪雕重在观察白色雪体的体量和刻痕，和西边冰雪大世界依靠透明冰块及灯光制造的景观不同。温暖季节回到同一座岛，又能看到湖面与林带。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B%E5%9B%BD%E9%99%85%E9%9B%AA%E9%9B%95%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E4%BC%9A"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1964年",
+          "text": "太阳岛风景区正式成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        },
+        {
+          "date": "1988—1989年冬",
+          "text": "岛上举行第一届群众雪雕比赛。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B%E5%9B%BD%E9%99%85%E9%9B%AA%E9%9B%95%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E4%BC%9A"
+        },
+        {
+          "date": "1989年",
+          "text": "太阳岛被命名为省级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        },
+        {
+          "date": "2003—2005年",
+          "text": "进行生态与景区综合整治。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "暖季选水面与林地",
+          "text": "以太阳门为起点，挑一段通往太阳湖或水阁云天的园路，在树荫与水边交替走。岛上距离容易低估，想只看一个片区可先设返程节点。"
+        },
+        {
+          "heading": "冬天把雪雕单独安排",
+          "text": "雪博会开放时先看近处的雕刻纹理，再退到雪地边缘看作品与树线的比例。过江可依当天交通选地铁，索道和轮渡以运行公告为准。"
+        }
+      ],
+      "season": "夏季看绿荫湿地，秋季看林色，冬季雪雕以当届筹建和开闭园安排为准。",
+      "food": [
+        {
+          "heading": "岛上短暂停留",
+          "text": "在园内有营业点时可买热饮或轻食。走湿地路线前自备水，避免为找正餐走回入口。"
+        },
+        {
+          "heading": "过江后选东北家常菜",
+          "text": "如果准备在南岸续逛，回道里再吃饺子、炖豆腐或小份锅包肉。给两项活动之间留一顿室内热饭比较从容。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "太阳岛",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B_%28%E5%93%88%E5%B0%94%E6%BB%A8%29"
+        },
+        {
+          "label": "太阳岛雪博会",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%AA%E9%98%B3%E5%B2%9B%E5%9B%BD%E9%99%85%E9%9B%AA%E9%9B%95%E8%89%BA%E6%9C%AF%E5%8D%9A%E8%A7%88%E4%BC%9A"
+        }
+      ],
+      "images": [
+        {
+          "article": "太阳岛 (哈尔滨)",
+          "file": "Harbin Sun Island Waterfall 02.jpg",
+          "caption": "太阳岛园林水景"
+        },
+        {
+          "article": "太阳岛国际雪雕艺术博览会",
+          "file": "2011 Harbin Sun Island International Snow Sculpture EXPO 05.JPG",
+          "caption": "太阳岛雪博会的往届雪雕作品"
+        },
+        {
+          "article": "太阳岛国际雪雕艺术博览会",
+          "file": "太阳岛避雨长廊.jpg",
+          "caption": "太阳岛风景区的长廊"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨夏天才是东北避暑天花板❗️不废腿攻略",
+          "author": "鹿屿山河",
+          "likes": 2100,
+          "takeaway": "作者把太阳岛作为夏日自然散步点，特别提到天鹅与鹿苑，并建议乘地铁二号线到太阳岛站。对动物感兴趣，可以优先留意这些区域当日的开放情况。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68824ba4000000002400ce30"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/harbin-sun-island-21368f26d96e.webp",
+          "caption": "太阳岛园林水景",
+          "author": "Caliva",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Harbin_Sun_Island_Waterfall_02.jpg"
+        },
+        {
+          "src": "./media/harbin-sun-island-39660e6f41a4.webp",
+          "caption": "太阳岛雪博会的往届雪雕作品",
+          "author": "Caliva",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2011_Harbin_Sun_Island_International_Snow_Sculpture_EXPO_05.JPG"
+        }
+      ]
+    },
+    {
+      "id": "ice-and-snow-world",
+      "name": "哈尔滨冰雪大世界",
+      "district": "松北区",
+      "kind": "landmark",
+      "coords": [
+        126.55626,
+        45.77837
+      ],
+      "summary": "看冰块从白天的透明结构变成夜间发光的城景，留一件真正想玩的冰雪项目即可。",
+      "history": [
+        {
+          "heading": "从冰灯扩大到冰建园",
+          "text": "哈尔滨的冬季节庆早已有冰灯、雪雕和冰建筑。1999年末为迎接新世纪，这些做法被扩大到江心沙滩的整片园区，随后又逐步迁往江北场地。松花江冬季冰层给城市带来材料，建造时间仍受气温和结冰条件约束。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        },
+        {
+          "heading": "一座每年重新建起的园区",
+          "text": "冰建筑需要按结构堆砌和打磨冰块，同时预留灯光、游览和休息空间。白天容易看清接缝和雕刻，天暗后则能看见灯光如何穿过不同厚度的冰。大型冰滑梯、摩天轮和室内冰雪项目有不同的排队与开放安排。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1963年",
+          "text": "哈尔滨冰灯游园传统在兆麟公园等场地起步。",
+          "source": "https://en.wikipedia.org/wiki/Harbin_International_Ice_and_Snow_Sculpture_Festival"
+        },
+        {
+          "date": "1999年末",
+          "text": "首届冰雪大世界建于松花江江心沙滩。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        },
+        {
+          "date": "2001年",
+          "text": "第三届项目迁至太阳岛上坞区，之后在太阳岛西区定址。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        },
+        {
+          "date": "2015—2016年冬",
+          "text": "第十七届场地面积约80万平方米。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在天亮时读冰砖结构",
+          "text": "入园后找一个较大的冰建，近看块与块的衔接，远看塔楼或拱门和步道的关系。入夜再回同一角度，能比较自然光与彩灯下的体量。"
+        },
+        {
+          "heading": "在观景与热门项目之间做取舍",
+          "text": "滑梯或摩天轮若是主要目的，先核对当届预约、排队和身高等规则。优先游一片室外冰建，再找室内点回暖，避开在风口持续等候。"
+        }
+      ],
+      "season": "室外冰建为冬季项目，依气温、采冰及当届公告开闭。出行前确认室外园与室内常设项目的区别。",
+      "food": [
+        {
+          "heading": "入园前吃一顿热餐",
+          "text": "可在有餐饮的商圈先吃热面、饺子或酸菜炖肉。等候和步行的时间较长，吃完再决定进园节奏。"
+        },
+        {
+          "heading": "回暖点找一杯热饮",
+          "text": "有营业时可在园区室内餐饮点喝热水或热饮。出发携带可拧紧的保温杯更方便，是否能带入园以当届要求为准。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "哈尔滨冰雪大世界",
+          "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%86%B0%E9%9B%AA%E5%A4%A7%E4%B8%96%E7%95%8C"
+        },
+        {
+          "label": "哈尔滨国际冰雪节",
+          "url": "https://en.wikipedia.org/wiki/Harbin_International_Ice_and_Snow_Sculpture_Festival"
+        }
+      ],
+      "images": [
+        {
+          "article": "哈尔滨冰雪大世界",
+          "file": "Harbin Grand Icy World 2014-02 01.jpg",
+          "caption": "哈尔滨冰雪大世界的往届冰建景观"
+        },
+        {
+          "article": "Harbin International Ice and Snow Sculpture Festival",
+          "file": "Harbin Grand Icy World 2014-02 03.jpg",
+          "caption": "往届冰雪大世界的冰雕建筑"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨冰雪大世界｜不做攻略 = 花钱找罪受",
+          "author": "青橙",
+          "likes": null,
+          "takeaway": "这份经验建议入园后先确认大滑梯的预约方式和核销时间。摩天轮的候场区在户外，园内可以穿插去暖屋休息，天黑后再回到冰雕区拍亮灯的画面。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a8w0p4dn/"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/harbin-ice-and-snow-world-e97437357c22.webp",
+          "caption": "哈尔滨冰雪大世界的往届冰建景观",
+          "author": "Tomskyhaha",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Icy_World_2014-02_01.jpg"
+        },
+        {
+          "src": "./media/harbin-ice-and-snow-world-33a9eccfd4d9.webp",
+          "caption": "哈尔滨冰雪大世界 · Ice Snow World",
+          "author": "Photo by Lin Yang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ice_Snow_World.jpg"
+        }
+      ]
+    },
+    {
+      "id": "chinese-baroque-quarter",
+      "name": "中华巴洛克历史街区",
+      "district": "道外区",
+      "kind": "district",
+      "coords": [
+        126.636306,
+        45.7825
+      ],
+      "summary": "走老道外的靖宇街与南、北四道街，读懂外面是欧式街立面，里面是中式院落的建筑。",
+      "history": [
+        {
+          "heading": "傅家甸商民留下的街面",
+          "text": "二十世纪上半叶，旧称傅家甸的老道外聚集了中国居民和工商经营者。临街店面吸收了巴洛克建筑常用的曲线与折线，门窗和山花里却能见到蝙蝠、牡丹、如意等本土纹样。这些修饰让生意门脸既跟得上城市潮流，又表达了经营者自己的愿望。",
+          "source": "https://en.wikipedia.org/wiki/Chinese_Baroque_Street"
+        },
+        {
+          "heading": "进了院子就换了空间秩序",
+          "text": "沿街入口内常接有天井、回廊和楼梯，几面楼围在一起，哈尔滨人称之为圈楼。这个布局让店铺、居住和交通在一处院落里共存。2007年哈尔滨启动保护更新，街区后来陆续恢复向公众开放，保留下部分旧门脸和院落空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82#中华巴洛克"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20世纪上半叶",
+          "text": "傅家甸的华商沿街修建新式店铺和院落。",
+          "source": "https://en.wikipedia.org/wiki/Chinese_Baroque_Street"
+        },
+        {
+          "date": "2007年",
+          "text": "哈尔滨启动中华巴洛克建筑保护更新。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82#中华巴洛克"
+        },
+        {
+          "date": "2014年",
+          "text": "保护整修后的街区作为旅游区开放。",
+          "source": "https://en.wikipedia.org/wiki/Chinese_Baroque_Street"
+        },
+        {
+          "date": "2023年",
+          "text": "中华巴洛克街区地铁站启用。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E5%B7%B4%E6%B4%9B%E5%85%8B%E8%A1%97%E5%8C%BA%E7%AB%99"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从靖宇街比两栋立面",
+          "text": "在十字路口退到能看见上两层的地方，比较檐口、窗楣和转角。如果看见铜钱或蝙蝠形装饰，记下它嵌在欧式立面的哪一段。"
+        },
+        {
+          "heading": "走进允许进入的圈楼",
+          "text": "从对外开放的门洞去看天井，抬头找外廊或天桥，再回到街面观察门脸。部分院落用于生活或经营，沿开放标识游览。"
+        }
+      ],
+      "season": "冬季街巷两侧的砖墙可挡住一部分江风。春秋光线柔和，适合拍门楣、廊柱和院内的明暗变化。",
+      "food": [
+        {
+          "heading": "张包铺的排骨包与老街砂锅",
+          "text": "街区可从老字号张包铺一带找咸食，或选热砂锅配米饭。包子可先少量尝，和同行人分着点更容易比较口味。",
+          "source": "https://hrbcredit.harbin.gov.cn/creditMess.do?conId=f00f163be2b74360a0c81c9515d39bc3&conType=&method=showDetailHtml"
+        },
+        {
+          "heading": "老鼎丰的糕点",
+          "text": "老道外有老鼎丰等老字号。想带回去吃，可以选一小份酥皮糕点或当季点心，口感比在街口边走边尝更容易分辨。",
+          "source": "https://www.hlj.gov.cn/hlj/zmjd/202412/c00_31795658.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中华巴洛克街区",
+          "url": "https://en.wikipedia.org/wiki/Chinese_Baroque_Street"
+        },
+        {
+          "label": "哈尔滨的中华巴洛克",
+          "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E5%B0%94%E6%BB%A8%E5%B8%82#%E4%B8%AD%E5%8D%8E%E5%B7%B4%E6%B4%9B%E5%85%8B"
+        },
+        {
+          "label": "中华巴洛克街区站",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%AD%E5%8D%8E%E5%B7%B4%E6%B4%9B%E5%85%8B%E8%A1%97%E5%8C%BA%E7%AB%99"
+        }
+      ],
+      "images": [
+        {
+          "article": "Chinese Baroque Street",
+          "file": "Chinese Baroque Street Harbin.jpg",
+          "caption": "哈尔滨中华巴洛克历史街区沿街建筑"
+        },
+        {
+          "article": "Chinese Baroque Street",
+          "file": "5 Estrellas-185.jpg",
+          "caption": "中华巴洛克街区大泥冰酒吧的老建筑外立面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨夏天才是东北避暑天花板❗️不废腿攻略",
+          "author": "鹿屿山河",
+          "likes": 2100,
+          "takeaway": "作者选了街角斑马线附近拍街景，由三号线中华巴洛克街区站到达。从路边退一点，可以把街角转折和两面老建筑立面同时收进画面。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/68824ba4000000002400ce30"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/harbin-chinese-baroque-quarter-bf46f8708347.webp",
+          "caption": "哈尔滨中华巴洛克历史街区沿街建筑",
+          "author": "Mmuayy13",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Chinese_Baroque_Street_Harbin.jpg"
+        },
+        {
+          "src": "./media/harbin-chinese-baroque-quarter-c1bad432213f.webp",
+          "caption": "中华巴洛克街区大泥冰酒吧的老建筑外立面",
+          "author": "Jimmy Rivera",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:5_Estrellas-185.jpg"
+        }
+      ]
+    },
+    {
+      "id": "siberian-tiger-park",
+      "name": "东北虎林园",
+      "district": "松北区",
+      "kind": "nature",
+      "coords": [
+        126.596389,
+        45.813331
+      ],
+      "summary": "在松花江北岸观察东北虎，同时了解迁地繁育、近自然饲养与野外栖息地保护的联系。",
+      "history": [
+        {
+          "heading": "北岸虎园与东北繁育网络",
+          "text": "中国东北在20世纪80年代建立东北虎迁地繁育基地。哈尔滨的东北虎林园设在松花江北岸、太阳岛附近，1996年向公众开放。从早期繁育工作到今天能乘车观察的园区，这里一直以东北虎为主要展示对象。",
+          "source": "https://en.wikipedia.org/wiki/Siberian_tiger"
+        },
+        {
+          "heading": "怎样理解散放区里的观察",
+          "text": "近自然的植被、水系和开阔地使游客能在车内留意虎的巡行、伏卧与休息。这里的动物依然生活在管理设施之内。野外种群能否恢复，则取决于栖息地的连续性、猎物和长期保护。把两种环境一起理解，能看清动物园和保护区承担的不同工作。",
+          "source": "https://en.wikipedia.org/wiki/Siberian_tiger"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1986年",
+          "text": "中国建立东北虎人工繁育基地，为哈尔滨虎园的繁育工作提供背景。",
+          "source": "https://en.wikipedia.org/wiki/Siberian_tiger"
+        },
+        {
+          "date": "1996年",
+          "text": "哈尔滨东北虎林园正式对外开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E8%99%8E%E6%9E%97%E5%9C%92"
+        },
+        {
+          "date": "2016年",
+          "text": "同期的野外保护调查截至此年在中国东北监测到至少27只野生东北虎，并有繁殖记录。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E8%99%8E"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "想看散放先了解车路线",
+          "text": "入园后按现场安排进入观光车，车内观察老虎的行走、卧姿与对车辆的反应，不喧哗或投喂。若前排经常停留，把注意力放到远处林线，有时反而更容易看全。"
+        },
+        {
+          "heading": "把科普与短暂停留排在后面",
+          "text": "下车后可选开放的科普区或步行区域，结合展板了解从东北虎个体到野外种群的保护工作。动物活动随季节和饲养安排而变，适合耐心看几处。"
+        }
+      ],
+      "season": "冬季树叶少，视野开阔，车站外较冷。夏季遮阴更多，想观察活动可尽量选天气凉爽时。",
+      "food": [
+        {
+          "heading": "北岸社区吃一碗东北面",
+          "text": "将正餐放在参观前后，可在松北较集中餐饮区选打卤面、热汤面或饺子。园区内外各有不同步行距离，先看返程线路。"
+        },
+        {
+          "heading": "同行者分尝一锅炖菜",
+          "text": "想吃酸菜白肉或小鸡炖蘑菇，可以在回城前后找家常菜馆。炖菜通常分量足，搭小份米饭即可。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "东北虎林园",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%B1%E5%8C%97%E8%99%8E%E6%9E%97%E5%9C%92"
+        },
+        {
+          "label": "Siberian Tiger Park",
+          "url": "https://en.wikipedia.org/wiki/Siberian_Tiger_Park"
+        },
+        {
+          "label": "东北虎",
+          "url": "https://en.wikipedia.org/wiki/Siberian_tiger"
+        },
+        {
+          "label": "东北虎在中国的野外调查",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%9C%E5%8C%97%E8%99%8E"
+        }
+      ],
+      "images": [
+        {
+          "article": "Siberian Tiger Park",
+          "file": "201907 Siberian Tiger Park 01.jpg",
+          "caption": "哈尔滨东北虎林园实景"
+        },
+        {
+          "article": "Siberian Tiger Park",
+          "file": "Siberian Tiger Park, Haerbin 哈爾濱東北虎園 - panoramio (2).jpg",
+          "caption": "东北虎林园内实景"
+        },
+        {
+          "article": "Siberian Tiger Park",
+          "file": "201907 Siberian Tiger Park 17.jpg",
+          "caption": "哈尔滨东北虎林园实景"
+        },
+        {
+          "article": "Siberian Tiger Park",
+          "file": "201907 Siberian Tiger Park 83.jpg",
+          "caption": "东北虎林园实景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨｜东北第③站之虎林园猛兽贴贴",
+          "author": "冰淇淋不冰",
+          "likes": null,
+          "takeaway": "作者早上到园时等车的人相对少，乘车看完活动区后，又走了一段步行区看虎。想观察幼虎的可以下车后问工作人员展区位置。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a70qv2ql/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/harbin-siberian-tiger-park-8bacab995fff.webp",
+          "caption": "哈尔滨东北虎林园实景",
+          "author": "Jonashtand",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:201907_Siberian_Tiger_Park_01.jpg"
+        },
+        {
+          "src": "./media/harbin-siberian-tiger-park-77ccfb13f515.webp",
+          "caption": "东北虎林园内实景",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Siberian_Tiger_Park,_Harbin_%E5%93%88%E7%88%BE%E6%BF%B1%E6%9D%B1%E5%8C%97%E8%99%8E%E5%9C%92_-_panoramio_(2).jpg"
+        }
+      ]
+    },
+    {
+      "id": "harbin-grand-theatre",
+      "name": "哈尔滨大剧院",
+      "district": "松北区",
+      "kind": "landmark",
+      "coords": [
+        126.57865,
+        45.8071
+      ],
+      "summary": "在文化中心岛上看铝板曲线怎样接住湿地地形，有演出时再把外部漫步与室内观演连起来。",
+      "history": [
+        {
+          "heading": "在湿地边建一座剧场",
+          "text": "哈尔滨大剧院建于松花江北岸文化中心岛，由马岩松带领的MAD建筑事务所设计。主建筑用连续的白色铝板曲面包住大小两个剧场，与江滩、浅坡的轮廓相呼应。从桥、广场与建筑脚下看，屋顶的高低变化会跟着人的移动不断改变。",
+          "source": "https://en.wikipedia.org/wiki/Harbin_Grand_Theatre"
+        },
+        {
+          "heading": "室外白色曲面与室内木质纹理",
+          "text": "大剧院在2015年启用。外部的金属表面反射天空和冰雪颜色，内部则用木质表面、玻璃与天光组织大厅及观众席。大小剧场服务不同规模的演出。看完外立面再了解剧院内部的材料，会发现这里的形体和音乐功能各有一套尺度。",
+          "source": "https://en.wikipedia.org/wiki/Harbin_Grand_Theatre"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2011年",
+          "text": "大剧院项目开工。",
+          "source": "https://en.wikipedia.org/wiki/Harbin_Grand_Theatre"
+        },
+        {
+          "date": "2015年",
+          "text": "大剧院建成并投入使用。",
+          "source": "https://en.wikipedia.org/wiki/Harbin_Grand_Theatre"
+        },
+        {
+          "date": "2016年",
+          "text": "项目获 ArchDaily 年度建筑奖文化类奖项。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%A4%A7%E5%8A%87%E9%99%A2"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从广场看整座建筑",
+          "text": "从文化中心岛广场找两个相距较远的取景点，一处看全貌，另一处靠近观察白色铝板与玻璃之间的接缝。外围步道是否开放以现场提示为准。"
+        },
+        {
+          "heading": "观演前把回程安排好",
+          "text": "若安排演出，提前核对剧场、入口与返程交通，留时间看入场后的木质空间。只有外观拍摄时，可在傍晚较早抵达，避开闭合区域。"
+        }
+      ],
+      "season": "晴天能看清金属曲面，阴雪天建筑容易与背景融为一体。冬季岛上开敞，适合短时间外拍后回室内。",
+      "food": [
+        {
+          "heading": "看演出前把正餐放在商圈",
+          "text": "可在松北商圈先吃一餐东北蒸饺、热汤或小份炖菜，再往文化中心岛走。剧院周边的餐饮选择受时段影响。"
+        },
+        {
+          "heading": "回市区再找俄式烘焙",
+          "text": "若跨江回道里，可把列巴、奶油糕点和热茶留作演后小吃。夜间先确认回程和店铺当日营业。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "哈尔滨大剧院",
+          "url": "https://en.wikipedia.org/wiki/Harbin_Grand_Theatre"
+        },
+        {
+          "label": "哈尔滨大剧院建设沿革",
+          "url": "https://zh.wikipedia.org/wiki/%E5%93%88%E7%88%BE%E6%BF%B1%E5%A4%A7%E5%8A%87%E9%99%A2"
+        }
+      ],
+      "images": [
+        {
+          "article": "Harbin Grand Theatre",
+          "file": "Harbin Grand Theatre Pano 201609.jpg",
+          "caption": "哈尔滨大剧院及其广场全景"
+        },
+        {
+          "article": "Harbin Grand Theatre",
+          "file": "Harbin Grand Theatre 1.jpg",
+          "caption": "哈尔滨大剧院的白色曲面与玻璃外墙"
+        },
+        {
+          "article": "Harbin Grand Theatre",
+          "file": "哈尔滨大剧院 落日从乌云中出现的一瞬.jpg",
+          "caption": "落日下的哈尔滨大剧院"
+        },
+        {
+          "article": "Harbin Grand Theatre",
+          "file": "Harbin Grand Theatre 5.jpg",
+          "caption": "哈尔滨大剧院实景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "哈尔滨大剧院 室内",
+          "author": "瀚聪｜建筑空间影像",
+          "likes": null,
+          "takeaway": "摄影师从室内仰拍木质曲面，把深色开口、浅色外壳与细密木纹放在同一画面。若公共门厅开放，沿不同角度抬头看，容易看清木饰面怎样顺着曲线延伸。",
+          "evidence": "repost",
+          "source": "https://intotravelchina.com/attractions/harbin_attraction/harbin-grand-theatre.html"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/harbin-harbin-grand-theatre-ad5940215353.webp",
+          "caption": "哈尔滨大剧院及其广场全景",
+          "author": "Jeremy Thompson from Los Angeles, California",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Theatre_Pano_201609.jpg"
+        },
+        {
+          "src": "./media/harbin-harbin-grand-theatre-ec8c95617447.webp",
+          "caption": "哈尔滨大剧院的白色曲面与玻璃外墙",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Harbin_Grand_Theatre_1.jpg"
+        }
+      ]
+    }
+  ]
+}

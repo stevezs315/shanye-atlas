@@ -1,0 +1,1026 @@
+{
+  "id": "shenzhen",
+  "name": "深圳",
+  "english": "Shenzhen",
+  "theme": "海湾青绿与玻璃天际线",
+  "subtitle": "沿深圳湾看潮汐，从莲花山看城市",
+  "intro": "深圳湾北岸是潮滩和滨海绿道，向东到福田，莲花山顶正对市民中心与玻璃楼群。南头古城留着旧县城的城门和会馆，华侨城的厂房与主题公园记录了特区的产业和游乐生活。城市东缘的梧桐山，往山上走还能看见盐田港。",
+  "places": [
+    {
+      "id": "lianhuashan-park",
+      "name": "莲花山公园",
+      "district": "福田区",
+      "kind": "nature",
+      "coords": [
+        114.05426,
+        22.555966
+      ],
+      "summary": "从风筝草坪登上莲花山，在铜像广场望向市民中心，福田的玻璃楼群从树冠后铺开。",
+      "history": [
+        {
+          "heading": "从村落山名到城市公园",
+          "text": "福田高楼出现以前，岗厦人称这里为花果山，上梅林人称莲花梁，深圳镇到沙头一带则称大和岭。莲花山这个名字在上世纪三十年代的地图上已有记录。二十世纪九十年代，这座小山连同周边绿地被辟为城市公园，香港回归前夕开园。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        },
+        {
+          "heading": "山顶铜像与福田中轴",
+          "text": "深圳市在二十世纪九十年代决定为邓小平立像，项目选在莲花山主峰，铜像于2000年11月揭幕。六米高的铜像面朝南方，山顶广场位于福田中心区中轴线的北端。站到广场南侧，视线沿林地落向市民中心，能看出山体怎样成为新城布局的一部分。",
+          "source": "https://en.wikipedia.org/wiki/Lianhuashan_Park"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1992年",
+          "text": "莲花山及周边绿地开始筹建城市公园。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        },
+        {
+          "date": "1997年6月",
+          "text": "莲花山公园在香港回归前夕向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        },
+        {
+          "date": "2000年11月",
+          "text": "主峰广场上的邓小平铜像揭幕。",
+          "source": "https://en.wikipedia.org/wiki/Lianhuashan_Park"
+        },
+        {
+          "date": "2022年7月",
+          "text": "莲花山邓小平铜像列入广东省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从少年宫走到风筝草坪",
+          "text": "在少年宫站下车，认准红荔路一侧的莲花山公园南门。先到山脚风筝草坪，再沿园内指示上山。想少走台阶就选坡道，带小孩也可只在草坪和山脚走一圈。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        },
+        {
+          "heading": "到南侧栏杆找中轴线",
+          "text": "登上广场先看邓小平铜像，随后走到南侧栏杆，从近处树冠一路辨认市民中心的大屋顶和福田楼群。能见度好时，再向西南找深圳湾。",
+          "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        }
+      ],
+      "season": "秋冬适合趁天气晴朗时登顶，园里还能看异木棉或落羽杉。暑热天可走树荫多的坡道，把开阔草坪留给早晨或傍晚。",
+      "food": [
+        {
+          "heading": "深业上城的广府点心",
+          "text": "从公园东侧出来，可到皇岗路深业上城吃虾饺、烧卖或蒸排骨。几笼分着吃，再配一壶茶，位置在园外商场。",
+          "source": "https://www.gzr.com.cn/product/guangzhoujiujia/2078.html"
+        },
+        {
+          "heading": "中心书城的粤式肠粉",
+          "text": "想坐下来吃正餐，可在深业上城找客家菜馆。酿豆腐在豆腐里填入肉馅，再煎或焖，豆腐吸汁，常配米饭吃。",
+          "source": "https://www.openrice.com.cn/zh-cn/shenzhen/restaurants?chainId=10006827"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "莲花山（深圳）",
+          "url": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+        },
+        {
+          "label": "莲花山公园",
+          "url": "https://en.wikipedia.org/wiki/Lianhuashan_Park"
+        }
+      ],
+      "images": [
+        {
+          "article": "Lianhuashan Park",
+          "file": "Lianhuashan Garden.jpg",
+          "caption": "莲花山公园的绿地与远处的福田中心区楼群"
+        },
+        {
+          "article": "Lianhuashan Park",
+          "file": "2011 深圳 莲花山顶－邓小平头像 - panoramio.jpg",
+          "caption": "莲花山顶邓小平铜像近景"
+        },
+        {
+          "article": "Lianhuashan Park",
+          "file": "Civic Center, Shenzhen Lianhuashan Park (2018.9) Night (cropped).jpg",
+          "caption": "从莲花山俯瞰深圳市民中心和福田中轴线夜景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "深圳莲花山公园｜带老人不累懒人路线✨",
+          "author": "💕YOYO在深圳",
+          "likes": 2095,
+          "takeaway": "作者带长辈从南门经风筝草坪上山，选择台阶较少的坡路，再沿金桂路、紫檀路往莲花北站方向下山。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a373b0500000000220140af"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/shenzhen-lianhuashan-park-9613029ff491.webp",
+          "caption": "莲花山公园的绿地与远处的福田中心区楼群",
+          "author": "jo.sau from London/Vilnius, UK/Lithuania",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lianhuashan_Garden.jpg"
+        },
+        {
+          "src": "./media/shenzhen-lianhuashan-park-505b9ab5784c.webp",
+          "caption": "莲花山顶邓小平铜像近景",
+          "author": "张元柏",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-museum-history-folk-culture",
+      "name": "深圳博物馆历史民俗馆",
+      "district": "福田区",
+      "kind": "museum",
+      "coords": [
+        114.056811,
+        22.54645
+      ],
+      "summary": "到市民中心东翼，从考古出土物看到复原的传统街市，在广府、客家与海洋民俗里认识高楼出现以前的深圳。",
+      "history": [
+        {
+          "heading": "从同心路开馆到市民中心东翼",
+          "text": "深圳博物馆创立于1981年，最初的馆舍设在同心路，是特区初期兴建的八大文化设施之一，1988年正式开馆。2008年12月，市民中心东翼的历史民俗馆开放，地方史和传统民俗有了专门的展馆。同心路旧馆后来以古代艺术为主题重新开放。",
+          "source": "https://zh.wikipedia.org/wiki/深圳博物馆"
+        },
+        {
+          "heading": "考古、民俗与特区建设同堂",
+          "text": "历史民俗馆的展陈从古代深圳的考古发现讲起，转到鸦片战争前夕至1949年的近代社会，以实物、照片与复原场景呈现市井生活。广府、客家与海洋习俗在民俗展厅并列，开馆时设于三楼的改革开放史展回顾了1978年以后特区建设的头三十年。",
+          "source": "https://zh.wikipedia.org/wiki/深圳博物馆#历史民俗馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1981年",
+          "text": "深圳博物馆创立，着手建立深圳市属综合博物馆。",
+          "source": "https://en.wikipedia.org/wiki/Shenzhen_Museum"
+        },
+        {
+          "date": "1988年11月",
+          "text": "同心路原馆建成开放，后成为古代艺术馆。",
+          "source": "https://zh.wikipedia.org/wiki/深圳博物馆"
+        },
+        {
+          "date": "2008年12月25日",
+          "text": "深圳博物馆历史民俗馆在市民中心东翼开馆。",
+          "source": "https://zh.wikipedia.org/wiki/深圳博物馆"
+        },
+        {
+          "date": "2012年",
+          "text": "深圳博物馆获核定为第二批国家一级博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/深圳博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到市民中心东翼的金田路馆",
+          "text": "地图里搜索金田路馆（历史民俗），认准市民中心A区。到二楼可先走古代深圳、再看近代深圳，留意古代展里的海防和移民线索，以及近代展的老照片和生活场景。",
+          "source": "https://www.shenzhenmuseum.com/exhibitiondetail?clazzName=CmsExhibition&resId=1c131aeac07542cfb10de015a5a94e08&type=1"
+        },
+        {
+          "heading": "在二楼民俗展里看村落和沿海生活",
+          "text": "接着进同层的深圳民俗文化展，先比较广府祠堂和客家围屋，再到海洋习俗部分看天后祭祀场景，留意过去出海和归航的人怎样祈福与还愿。",
+          "source": "https://cdn1.shenzhenmuseum.com/userfiles/uploadFile/20230427170621.pdf"
+        },
+        {
+          "heading": "到福中路184号接着看改革开放史",
+          "text": "金田路馆原设在三楼的改革开放史展自2026年6月1日起闭展改造。想接着看这段历史，可前往福中路184号的深圳改革开放展览馆，出发前查《大潮起珠江》的展讯。",
+          "source": "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=087391b6b943465cb63ec99134e4c1b5&type=2"
+        }
+      ],
+      "season": "盛夏和阵雨天可以把主要停留时间放在室内，逛完等雨歇再到市民广场看大屋顶。节假日前可查看馆方的展厅和参观安排。",
+      "food": [
+        {
+          "heading": "客家盐焗鸡",
+          "text": "看完客家民俗，出馆后可在福田找客家菜馆尝盐焗鸡。传统做法用热盐焗出咸香，福田有一项盐焗鸡烹饪技艺列入区级非遗。",
+          "source": "https://www.szft.gov.cn/bmxx/qwqfb/zcfg/zfwj/content/post_12411527.html"
+        },
+        {
+          "heading": "沙井蚝",
+          "text": "沙井蚝产自宝安，是理解深圳海洋民俗的一道食材。想接着尝，可在福田的粤菜馆问当季有没有沙井蚝，或另到沙井寻脆炸蚝。",
+          "source": "https://www.szdag.gov.cn/dawh/tqssn/content/post_933381.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "深圳博物馆",
+          "url": "https://zh.wikipedia.org/wiki/深圳博物馆"
+        },
+        {
+          "label": "深圳博物馆英文条目",
+          "url": "https://en.wikipedia.org/wiki/Shenzhen_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shenzhen Museum",
+          "file": "Building of Shenzhen Museum1.jpg",
+          "caption": "市民中心东翼的深圳博物馆历史民俗馆外观"
+        },
+        {
+          "article": "深圳博物馆",
+          "file": "SZ 深圳博物館 Shenzhen Museum lobby hall interior transparent ceiling Aug-2010.jpg",
+          "caption": "历史民俗馆大堂的玻璃顶和通高中庭"
+        },
+        {
+          "article": "Shenzhen Museum",
+          "file": "SZ 深圳博物館 Shenzhen Museum 深圳民俗展廳 Folk Cuture Exhibition Hall female woman villager in cotton clothing Sept 2017 IX1 hat.jpg",
+          "caption": "深圳民俗展厅里的传统棉布服饰与头饰陈列"
+        },
+        {
+          "article": "深圳博物馆",
+          "file": "SZ 福田 Futian 深圳博物館 Shenzhen Museum 近代深圳展廳 Modern Exhibition Hall January 2018 SSG 28.jpg",
+          "caption": "历史民俗馆的近代深圳展厅"
+        }
+      ],
+      "notes": [
+        {
+          "title": "盖章打卡丨深圳博物馆（历史民俗馆）",
+          "author": "一只蜗牛",
+          "likes": 280,
+          "takeaway": "作者把楼层看点分得很清楚：一楼看动物标本，二楼看民俗和古近代史，三楼接着看改革开放。想集章可先到一楼服务台询问，二楼展厅入口多，沿指示牌走更顺。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/696a18c5000000000c037170"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shenzhen-shenzhen-museum-history-folk-culture-8f77ccfff647.webp",
+          "caption": "市民中心东翼的深圳博物馆历史民俗馆外观",
+          "author": "Huangdan2060",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Building_of_Shenzhen_Museum1.jpg"
+        },
+        {
+          "src": "./media/shenzhen-shenzhen-museum-history-folk-culture-bee0ff8e06fb.webp",
+          "caption": "历史民俗馆大堂的玻璃顶和通高中庭",
+          "author": "Luafuohue",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_lobby_hall_interior_transparent_ceiling_Aug-2010.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shenzhen-bay-park",
+      "name": "深圳湾公园",
+      "district": "南山区、福田区",
+      "kind": "nature",
+      "coords": [
+        113.9879591,
+        22.524592
+      ],
+      "summary": "沿深圳湾北岸铺开的海滨绿道，东段看红树林与潮间带，西段望后海楼群和深圳湾大桥。",
+      "history": [
+        {
+          "heading": "滨海大道为红树林绕行",
+          "text": "深圳湾北岸原有大片潮间带。修筑滨海大道时，为保存原有红树林，规划中的道路向北移了约两百米，已经填出的部分路基转作海滨生态公园。红树林海滨生态公园于一九九九年奠基，次年十二月向公众开放，随后并入深圳湾公园。",
+          "source": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park#History"
+        },
+        {
+          "heading": "滨海步道与大运火炬",
+          "text": "二〇〇六年，深圳启动滨海休闲带建设，将散布在岸线上的观景点串成步行和骑行空间。二〇一一年夏季大运会举办前，休闲带与较早开放的红树林公园组成完整的深圳湾公园，大运会火炬传递成为这里首场大型活动，二十六米高的火炬塔留在了岸边。",
+          "source": "https://zh.wikipedia.org/wiki/深圳灣公園"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1999年",
+          "text": "利用填海路基改造的红树林海滨生态公园奠基。",
+          "source": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park#History"
+        },
+        {
+          "date": "2000年12月",
+          "text": "红树林海滨生态公园正式对公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park#History"
+        },
+        {
+          "date": "2006年",
+          "text": "深圳湾滨海休闲带启动建设，沿岸布置主题园和慢行步道。",
+          "source": "https://zh.wikipedia.org/wiki/深圳灣公園"
+        },
+        {
+          "date": "2011年8月",
+          "text": "滨海休闲带竣工，深圳湾公园整体开放，并迎来深圳大运会火炬传递。",
+          "source": "https://zh.wikipedia.org/wiki/深圳灣公園"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "东段沿潮线找水鸟",
+          "text": "从地铁深圳湾公园站到海边，朝红树林海滨生态公园方向走。出发前查潮汐，退潮时站在步道上用望远镜看滩涂上的水鸟觅食，留在岸上并保持距离。",
+          "source": "https://www.forestry.gov.cn/c/www/dfdt/653719.jhtml"
+        },
+        {
+          "heading": "西段挑一处看湾景",
+          "text": "想看开阔水面，可单独走日出剧场一段。顺着滨海步道往婚庆广场与观海栈桥方向走，到栈桥把视线转向深圳湾大桥。若主要想拍城市楼群，可以改走大沙河入海口一带。",
+          "source": "https://www.sz.gov.cn/szzt2010/gysz/csgy/content/post_10826612.html"
+        }
+      ],
+      "season": "秋冬是候鸟迁来和越冬的时段，低潮裸露的泥滩适合看它们觅食。夏天无遮阴的岸线较晒，清晨或傍晚更适合散步。",
+      "food": [
+        {
+          "heading": "后海海岸城的蒜蓉蒸蚝",
+          "text": "走完西段可到后海海岸城找粤式海鲜，蒜蓉蒸蚝是当地餐馆可见的做法。深圳传统蚝乡在宝安沙井，点餐时可问当日蚝的产地。",
+          "source": "https://th.openrice.com/zh-cn/shenzhen/r-%E8%A7%82%E8%9A%9D%E6%B5%B7%E9%B2%9C-%E5%90%8E%E6%B5%B7-%E7%B2%A4%E8%8F%9C-%E5%B9%BF%E4%B8%9C-%E6%B5%B7%E9%B2%9C-r6087361"
+        },
+        {
+          "heading": "深圳湾万象城的港式简餐",
+          "text": "想找一顿轻便的正餐，可到公园陆侧的后海商圈，在深圳湾万象城选港式鲜茄猪扒饭，配一杯咖啡与奶茶调成的鸳鸯。",
+          "source": "https://www.openrice.com.cn/zh-cn/shenzhen/restaurants?geo=22.5171713106783%2C113.938160880677&sortBy=Distance&withinDistance=0.5"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "深圳湾公园",
+          "url": "https://zh.wikipedia.org/wiki/深圳灣公園"
+        },
+        {
+          "label": "Shenzhen Bay Park",
+          "url": "https://en.wikipedia.org/wiki/Shenzhen_Bay_Park"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shenzhen Bay Park",
+          "file": "Shenzhen Bay Park Sunrise Theatre 20210904.jpg",
+          "caption": "从日出剧场越过深圳湾水面远眺平安金融中心"
+        },
+        {
+          "article": "Shenzhen Bay Park",
+          "file": "南山 深圳湾公园岸边的湿地.jpg",
+          "caption": "深圳湾公园南山段岸边的湿地"
+        },
+        {
+          "article": "Shenzhen Bay Park",
+          "file": "Skyline of Shenzhen.jpg",
+          "caption": "2015年从深圳湾公园拍摄的深圳天际线"
+        }
+      ],
+      "notes": [
+        {
+          "title": "深圳3天2晚旅游全攻略！本地人教你怎么玩✅",
+          "author": "周末研究所-深圳",
+          "likes": 2650,
+          "takeaway": "作者在图卡上把红树林和跨海大桥列为滨海绿廊的两处看点，推荐沿岸散步时留意水鸟。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/68d7f497000000001201e447"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/shenzhen-shenzhen-bay-park-606a6fa8c38c.webp",
+          "caption": "从日出剧场越过深圳湾水面远眺平安金融中心",
+          "author": "歪歪",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shenzhen_Bay_Park_Sunrise_Theatre_20210904.jpg"
+        },
+        {
+          "src": "./media/shenzhen-shenzhen-bay-park-b4e0ad2a6f85.webp",
+          "caption": "深圳湾公园南山段岸边的湿地",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%B1%B1_%E6%B7%B1%E5%9C%B3%E6%B9%BE%E5%85%AC%E5%9B%AD%E5%B2%B8%E8%BE%B9%E7%9A%84%E6%B9%BF%E5%9C%B0.jpg"
+        }
+      ]
+    },
+    {
+      "id": "oct-loft",
+      "name": "华侨城创意文化园",
+      "district": "南山区",
+      "kind": "district",
+      "coords": [
+        113.98818,
+        22.54162
+      ],
+      "summary": "沿恩平街在南北两个旧厂区间走一圈，看仓库、厂房和街巷怎样被用作展场、设计工作室和演出空间。",
+      "history": [
+        {
+          "heading": "东部工业区留下的厂房",
+          "text": "创意文化园的前身是改革开放初期兴建的华侨城东部工业区。随着产业转型，原有厂房陆续空置。华侨城集团于2004年启动改造，在既有建筑基础上发展新的创意街区。旧厂房保留下来的尺度和排列方式，至今仍能帮助访客辨认这一带原本的工业用途。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        },
+        {
+          "heading": "先开放南区，再改造北区",
+          "text": "南区于2006年正式开放，北区的改造在2011年完成。园区逐渐汇集当代艺术展馆、书店、设计和建筑事务所，露天市集和餐饮也进入厂区街巷。园区占地约十五万平方米，逛园时可以在两区之间走一段，看看相似的工业建筑怎样容纳展览、工作和日常休息。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "改革开放初期",
+          "text": "华侨城东部工业区兴建，留下后来改作创意园的厂房和仓库。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        },
+        {
+          "date": "2004年",
+          "text": "华侨城集团启动旧厂房改造项目，保留原有建筑并引入创意产业。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        },
+        {
+          "date": "2006年",
+          "text": "南区正式开业，旧厂房开始以文化创意空间的身份对外迎客。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        },
+        {
+          "date": "2011年",
+          "text": "北区改造完成，创意文化园由南区扩展为南北两区。",
+          "source": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看南区仓库的跨度",
+          "text": "从侨城东站一侧接入恩平街，先找南区F2栋OCAT。看旧仓库的大开间如何容纳展览，再绕到相邻厂房的巷子里比较门窗和外墙。想进展厅，可先核对当天展讯。",
+          "source": "https://drc.sz.gov.cn/ywb/szfj/whys/content/post_8857778.html"
+        },
+        {
+          "heading": "沿恩平街走向北区",
+          "text": "到文昌街一侧找北区B10，看旧厂房改为展览和演出空间后保留的建筑体量。想看当代艺术，可以先查展览是在南区F2还是北区B10。",
+          "source": "https://www.trueart.com/news/661786.html"
+        }
+      ],
+      "season": "凉爽天气适合在两区之间慢逛。盛夏可把街巷留到傍晚，遇阵雨则挑当天有展览的室内空间停留。",
+      "food": [
+        {
+          "heading": "旧天堂书店的咖啡",
+          "text": "逛到北区，可以到旧天堂书店喝杯咖啡。书架上有外文书和黑胶唱片，想在两场展览之间歇脚，可以边坐边翻书。",
+          "source": "https://www.szns.gov.cn/mlns/fxns/lyns/content/post_12595048.html"
+        },
+        {
+          "heading": "华侨城美食街的潮汕砂锅粥",
+          "text": "正餐可以去园外的华侨城美食街。潮汕砂锅粥适合几人合点一锅，可搭卤味或青菜。这是潮汕菜在深圳的常见吃法。",
+          "source": "https://www.szns.gov.cn/english/travel/dining/content/post_9576867.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "华侨城创意园",
+          "url": "https://zh.wikipedia.org/wiki/華僑城創意園"
+        },
+        {
+          "label": "华侨城",
+          "url": "https://zh.wikipedia.org/wiki/華僑城"
+        }
+      ],
+      "images": [
+        {
+          "article": "華僑城創意園",
+          "file": "OCT LOFT, SHENZHEN (19).jpg",
+          "caption": "创意园内由工业厂房改造而来的建筑"
+        },
+        {
+          "article": "華僑城創意園",
+          "file": "OCT LOFT, SHENZHEN (47).jpg",
+          "caption": "绿植点缀的创意园砖铺街巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "这里就是深圳Citywalk的天花板之一 🚶",
+          "author": "pp",
+          "likes": 3383,
+          "takeaway": "作者把南区和北区都走了一遍。南区可看原厂房里工业构件和绿植的搭配，附近餐厅较多；穿到北区，可以逛较安静的展厅和各类小店，把咖啡休息放在最后。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69fc5396000000002202a2e3"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/shenzhen-oct-loft-a0eabcbcfa2e.webp",
+          "caption": "创意园内由工业厂房改造而来的建筑",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:OCT_LOFT,_SHENZHEN_(19).jpg"
+        },
+        {
+          "src": "./media/shenzhen-oct-loft-313eb386b4c5.webp",
+          "caption": "绿植点缀的创意园砖铺街巷",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:OCT_LOFT,_SHENZHEN_(47).jpg"
+        }
+      ]
+    },
+    {
+      "id": "nantou-ancient-city",
+      "name": "南头古城",
+      "district": "南山区",
+      "kind": "heritage",
+      "coords": [
+        113.916456,
+        22.546307
+      ],
+      "summary": "旧新安县治藏在南山街巷里。从刻有「宁南」的南城门进城，可沿十字主街看古城垣、清代会馆和改造后的城市街区。",
+      "history": [
+        {
+          "heading": "珠江口的郡治与海防城",
+          "text": "东晋咸和六年，南头一带设东官郡和宝安县治。古城面向前海湾，位置关系到珠江口航路。明洪武二十七年，朝廷在此修筑东莞守御千户所城，今天的南城门与城墙遗迹承续了这次筑城。明万历初年，新安县又在南头设治。",
+          "source": "https://en.wikipedia.org/wiki/Nantou_(historic_town)#History"
+        },
+        {
+          "heading": "从县城到十字街区",
+          "text": "九广铁路带动南头以东的深圳墟发展，宝安县治于一九五三年迁出南头。特区建设后，古城里陆续增建密集民居，老城墙与清末、民国到近代的建筑混杂在同一片街区。二〇一九年启动保护改造，保留了相交的东西街和南北街，次年先开放南北街示范段。",
+          "source": "https://zh.wikipedia.org/wiki/南頭古城"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "331年",
+          "text": "东晋设东官郡，南头一带同时为东官郡治与宝安县治。",
+          "source": "https://zh.wikipedia.org/wiki/南頭古城"
+        },
+        {
+          "date": "1394年",
+          "text": "明代筑东莞守御千户所城，奠定今天所见古城遗址的范围。",
+          "source": "https://en.wikipedia.org/wiki/Nantou_(historic_town)#History"
+        },
+        {
+          "date": "1573年",
+          "text": "明代从东莞县析设新安县，新安县治设在南头城。",
+          "source": "https://zh.wikipedia.org/wiki/南頭古城"
+        },
+        {
+          "date": "2020年8月",
+          "text": "保护改造后，南北街示范段开街，沿线纳入展览、餐饮和文创空间。",
+          "source": "https://zh.wikipedia.org/wiki/南頭古城"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南城门读「宁南」",
+          "text": "由深南大道一侧从牌坊走向南城门，抬头找拱券上小篆阴刻的「宁南」石额，再看门前遗址一带的城垣。若古城博物馆开放，可在入城前先进去看老县城的沿革。",
+          "source": "https://www.nantoucity.com/index.php/building.html"
+        },
+        {
+          "heading": "从东莞会馆走到东街宗祠",
+          "text": "沿中山南街看东莞会馆，辨认「宝安公所」石匾。到十字路口转入中山东街，找信国公文氏祠，比较会馆和宗祠两类建筑的门面及各自用途。",
+          "source": "https://www.nantoucity.com/index.php/building.html"
+        }
+      ],
+      "season": "秋冬天气较凉爽，适合从南城门步行到北段。赶上夏季阵雨，可先看展馆或找街边小店歇脚，雨后穿巷留意湿滑路面。",
+      "food": [
+        {
+          "heading": "正街的潮汕粿条汤",
+          "text": "古城正街可找潮汕粉面，薄滑的米粿条配清汤，常与牛肉丸同点。这是粤东风味，适合作为游城中途的简餐。",
+          "source": "https://www.nantoucity.com/newsCompany/117.html"
+        },
+        {
+          "heading": "中山南街的广式糖水",
+          "text": "逛到中山南街，可找广式糖水铺歇脚。桃胶羹偏滑润，想吃更有嚼劲的，可以选加芋圆的糖水。",
+          "source": "https://www.sznews.com/news/content/2023-05/29/content_30247858.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南头古城",
+          "url": "https://zh.wikipedia.org/wiki/南頭古城"
+        },
+        {
+          "label": "Nantou (historic town)",
+          "url": "https://en.wikipedia.org/wiki/Nantou_(historic_town)"
+        },
+        {
+          "label": "东莞会馆",
+          "url": "https://zh.wikipedia.org/wiki/东莞会馆"
+        }
+      ],
+      "images": [
+        {
+          "article": "Nantou (historic town)",
+          "file": "南头古城南门2022.jpg",
+          "caption": "2022年的南城门，券洞上方有「宁南」石额"
+        },
+        {
+          "article": "Nantou (historic town)",
+          "file": "20210124-南头城北城墙.jpg",
+          "caption": "毗邻中山公园的南头古城北城墙遗迹"
+        },
+        {
+          "article": "Nantou (historic town)",
+          "file": "Dongguan Guild Hall, Nantou Ancient City, Shenzhen - 东莞会馆 (2026) - img 03.jpg",
+          "caption": "南头古城内清代东莞会馆的建筑细部"
+        }
+      ],
+      "notes": [
+        {
+          "title": "深圳3天2晚旅游全攻略！本地人教你怎么玩✅",
+          "author": "周末研究所-深圳",
+          "likes": 2650,
+          "takeaway": "笔记图卡把广府建筑和旧县衙列为看点，另用照片标出了题有「南头古城」的牌坊。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/68d7f497000000001201e447"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shenzhen-nantou-ancient-city-851f40654aa5.webp",
+          "caption": "2022年的南城门，券洞上方有「宁南」石额",
+          "author": "Iswzo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%A4%B4%E5%8F%A4%E5%9F%8E%E5%8D%97%E9%97%A82022.jpg"
+        },
+        {
+          "src": "./media/shenzhen-nantou-ancient-city-1e9a60f23566.webp",
+          "caption": "毗邻中山公园的南头古城北城墙遗迹",
+          "author": "BMSBridge",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20210124-%E5%8D%97%E5%A4%B4%E5%9F%8E%E5%8C%97%E5%9F%8E%E5%A2%99.jpg"
+        }
+      ]
+    },
+    {
+      "id": "window-of-the-world",
+      "name": "世界之窗",
+      "district": "南山区",
+      "kind": "landmark",
+      "coords": [
+        113.9697556,
+        22.5375139
+      ],
+      "summary": "从深南大道的玻璃金字塔走进世界广场，沿各洲分区看铁塔、吴哥窟与吉萨金字塔的缩尺复制。",
+      "history": [
+        {
+          "heading": "把海外地标搬进华侨城",
+          "text": "世界之窗沿用了同在华侨城的锦绣中华以复制景观呈现地理与文化的做法，在出境旅游尚不普及的年代，把取材范围扩展到世界各地。园区于1991年动工，埃菲尔铁塔复制景区先行建成。1994年开园时，从入口向内便能以铁塔作为辨认游览方向的地标。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "heading": "从看模型到进入场景",
+          "text": "园区早期以观赏建筑复制品为主，后来在大峡谷和尼亚加拉瀑布的复制景观中加入水上游乐。2000年开放的室内滑雪场借用阿尔卑斯山的主题，把雪地活动引入深圳的主题乐园。同样是再现异地风景，游客能在世界广场远看铁塔，也能在部分场景里参与游乐。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1991年7月",
+          "text": "世界之窗工程动工，沿用华侨城既有的微缩主题公园构想。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "date": "1994年6月18日",
+          "text": "园区开幕，按世界地域展示多洲地标的复制景观。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "date": "2000年7月",
+          "text": "以阿尔卑斯山为主题的室内滑雪场开放。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "date": "2007年",
+          "text": "世界之窗获评国家5A级旅游景区。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从广场找准铁塔方向",
+          "text": "出世界之窗站先看入口附近的玻璃金字塔。入园从世界广场看108米高的铁塔复制品，站远一点便能把塔身和广场同框。",
+          "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "heading": "沿各洲分区挑三处看",
+          "text": "可依次挑亚洲的吴哥窟、非洲的吉萨金字塔、欧洲的凯旋门。分别留意层层收起的塔群、金字塔的几何轮廓和凯旋门的拱洞比例。想加室内滑雪，可先查看当天运营安排。",
+          "source": "https://zh.wikipedia.org/wiki/世界之窗_(深圳)"
+        }
+      ],
+      "season": "露天模型区多，暑热时可把广场和各洲分区安排在早晚。雨天室外拍摄和游乐安排宜随现场公告调整。",
+      "food": [
+        {
+          "heading": "石洲中路的武汉热干面",
+          "text": "出园到白石洲石洲中路找湖北小吃。热干面趁热拌匀，配萝卜干添脆口，也可配一碗粉藕汤。",
+          "source": "https://www.sznews.com/news/content/2023-03/17/content_30124921.htm"
+        },
+        {
+          "heading": "白石洲一街的潮州五果汤",
+          "text": "潮式甜汤的配料随店而异，可留意姜薯、莲子、薏米的不同口感。在白石洲一街找这类糖水，适合游园后坐下来歇脚。",
+          "source": "https://www.sznews.com/news/content/2023-03/17/content_30124921.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "世界之窗",
+          "url": "https://en.wikipedia.org/wiki/Window_of_the_World"
+        },
+        {
+          "label": "世界之窗的各洲景区",
+          "url": "https://zh.wikipedia.org/wiki/世界之窗_(深圳)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Window of the World",
+          "file": "WINDOWS OF THE WORLD SHENZHEN (13).jpg",
+          "caption": "世界之窗入口广场与一侧的玻璃金字塔"
+        },
+        {
+          "article": "Window of the World",
+          "file": "WINDOWS OF THE WORLD SHENZHEN (36).jpg",
+          "caption": "从空中俯瞰世界之窗园区"
+        },
+        {
+          "article": "Window of the World",
+          "file": "Eiffel Tower at Window of the World, Shenzhen 077.jpg",
+          "caption": "世界广场的埃菲尔铁塔缩尺复制品"
+        }
+      ],
+      "notes": [
+        {
+          "title": "深圳世界之窗总攻略，好玩好看不费腿（新年版",
+          "author": "是心妈呀",
+          "likes": null,
+          "takeaway": "作者把孩子能玩的项目单独列出来，提到旋转木马、小火车和缆车的身高要求各不相同。带娃可以先按身高挑两三个项目，再按当天演出场次决定要不要留到亮灯。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a0vnx830/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/shenzhen-window-of-the-world-c06be54661c5.webp",
+          "caption": "世界之窗入口广场与一侧的玻璃金字塔",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:WINDOWS_OF_THE_WORLD_SHENZHEN_(13).jpg"
+        },
+        {
+          "src": "./media/shenzhen-window-of-the-world-39ec6490a3ea.webp",
+          "caption": "从空中俯瞰世界之窗园区",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:WINDOWS_OF_THE_WORLD_SHENZHEN_(36).jpg"
+        }
+      ]
+    },
+    {
+      "id": "oct-harbour",
+      "name": "欢乐海岸",
+      "district": "南山区",
+      "kind": "district",
+      "coords": [
+        113.984667,
+        22.528472
+      ],
+      "summary": "从曲水湾的小桥走向心湖，沿途从低层水巷转入开阔湖景，可以近看创意展示中心和滨水商业建筑。",
+      "history": [
+        {
+          "heading": "填海地上的人工湖与水道",
+          "text": "欢乐海岸原称OCT Bay，由华侨城集团在滨海大道北侧的深圳湾填海地带开发，项目规模约一点二五平方公里，2011年对公众开放。规划以人工湖和串联街区的水道组织空间，在湖边布置商场和酒店，在支流两旁安排低层餐饮建筑，形成开阔湖面与窄水巷两种步行体验。",
+          "source": "https://en.wikipedia.org/wiki/OCT_Harbour"
+        },
+        {
+          "heading": "从大运会接待到时装周秀场",
+          "text": "一期试业正值深圳大运会，部分设施参与城市观光和餐饮接待。2015年首届深圳时装周在这里开幕，次年仍在临水的椰林沙滩设场。2016年深圳地铁九号线开通，深圳湾公园站把这个活动场地和周边滨海空间接入轨道交通。",
+          "source": "https://zh.wikipedia.org/wiki/歡樂海岸"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2011年8月",
+          "text": "欢乐海岸一期试业，部分项目配合深圳大运会提供接待。",
+          "source": "https://zh.wikipedia.org/wiki/歡樂海岸"
+        },
+        {
+          "date": "2015年3月19日",
+          "text": "首届深圳时装周在欢乐海岸开幕，滨水街区迎来时装发布活动。",
+          "source": "https://zh.wikipedia.org/wiki/歡樂海岸"
+        },
+        {
+          "date": "2016年10月28日",
+          "text": "地铁九号线深圳湾公园站开通，为欢乐海岸增加轨道交通连接。",
+          "source": "https://zh.wikipedia.org/wiki/深圳湾公园站"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿曲水湾看灰砖与小桥",
+          "text": "由深圳湾公园站往滨海大道北侧的欢乐海岸方向走，穿过广场进入曲水湾。沿窄水道走到小桥上，留意两三层高的灰砖铺面怎样顺着水道转弯。",
+          "source": "https://www.szns.gov.cn/english/travel/dining/content/post_9576867.html"
+        },
+        {
+          "heading": "绕到心湖看另一种岸线",
+          "text": "走出曲水湾，沿开阔的心湖步道找创意展示中心，再回看片区里低层街铺和大型商场在水边次第展开。傍晚可以等一等湖面倒影。",
+          "source": "https://www.laguardalow.com/zh-hans/oct-bay-master-plan/"
+        }
+      ],
+      "season": "秋冬晴天逛水街较舒适。夏季午后日晒或阵雨时，可先在购物中心停留，等太阳低一些再走心湖一带。",
+      "food": [
+        {
+          "heading": "曲水湾的潮汕牛肉火锅",
+          "text": "曲水湾一带可找潮汕牛肉火锅。几人合点时，可以挑两种部位分别下锅，尝瘦肉与带筋部位的口感，再配一碟沙茶酱。",
+          "source": "https://gs.ctrip.com/html5/you/foods/Shenzhen26/21390003.html"
+        },
+        {
+          "heading": "欢乐海岸购物中心的北京烤鸭",
+          "text": "想在室内吃一顿合餐，可到欢乐海岸购物中心找北京烤鸭。烤鸭片上桌后，先尝薄脆的鸭皮，再用薄饼卷鸭肉和配菜。",
+          "source": "https://www.cathaypacific.com/content/dam/focal-point/cx/am-partner/dining/diningcity/20260109-Merchant-Onboarding_batch-1.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "欢乐海岸",
+          "url": "https://en.wikipedia.org/wiki/OCT_Harbour"
+        },
+        {
+          "label": "欢乐海岸历史",
+          "url": "https://zh.wikipedia.org/wiki/歡樂海岸"
+        },
+        {
+          "label": "深圳湾公园站",
+          "url": "https://zh.wikipedia.org/wiki/深圳湾公园站"
+        }
+      ],
+      "images": [
+        {
+          "article": "OCT Harbour",
+          "file": "OCT HARBOUR, SHENZHEN (5).jpg",
+          "caption": "欢乐海岸曲水湾沿水道布置的步道"
+        },
+        {
+          "article": "OCT Harbour",
+          "file": "OCT 创意展示中心 OCT Creative Exhibition Center - panoramio.jpg",
+          "caption": "欢乐海岸的OCT创意展示中心"
+        },
+        {
+          "article": "OCT Harbour",
+          "file": "欢乐海岸 (正门) huan le hai an - panoramio.jpg",
+          "caption": "欢乐海岸正门及入口标识"
+        }
+      ],
+      "notes": [
+        {
+          "title": "12月亲子游｜深圳汪汪队乐园&世界之窗🌍",
+          "author": "小鱼丸儿🐟",
+          "likes": null,
+          "takeaway": "作者带娃去了欢乐海岸的尼克 Playtime，觉得场地虽不大，但主题互动集中，低龄孩子尤其能玩得投入。想把水岸散步和室内活动放在一起，可先确认乐园当日营业。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/avvo5g5p/"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/shenzhen-oct-harbour-b42d12988bc6.webp",
+          "caption": "欢乐海岸曲水湾沿水道布置的步道",
+          "author": "Dinkun Chen",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:OCT_HARBOUR,_SHENZHEN_(5).jpg"
+        },
+        {
+          "src": "./media/shenzhen-oct-harbour-e3df0c746f7d.webp",
+          "caption": "欢乐海岸的OCT创意展示中心",
+          "author": "wanghongliu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:OCT_%E5%88%9B%E6%84%8F%E5%B1%95%E7%A4%BA%E4%B8%AD%E5%BF%83_OCT_Creative_Exhibition_Center_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wutong-mountain",
+      "name": "梧桐山",
+      "district": "罗湖区、盐田区、龙岗区",
+      "kind": "nature",
+      "coords": [
+        114.2146672,
+        22.582268
+      ],
+      "summary": "从山脚溪谷走上深圳最高峰，顺着小梧桐、豆腐头和大梧桐的山脊看林冠、城区与盐田港。",
+      "history": [
+        {
+          "heading": "新安旧景里的山与云",
+          "text": "梧桐山自西向东升起，小梧桐、豆腐头和大梧桐在山脊相连。旧时新安八景里有梧岭天池，2004年深圳又把梧桐烟云列入新八景。海拔943.7米的大梧桐是深圳最高峰，峰头云雾变化很快，天气晴朗时可以从山上远眺城区与大鹏湾。",
+          "source": "https://en.wikipedia.org/wiki/Wutong_Mountain"
+        },
+        {
+          "heading": "从林地保护到国家级风景名胜区",
+          "text": "梧桐山周边森林自1980年起受到保护，1989年建立国家森林公园，2009年梧桐山升为国家级风景名胜区。从山脚到山脊，季雨林逐渐过渡到常绿阔叶林和矮林、灌丛。游客沿登山道上行，可以直接观察海拔变化怎样影响林冠高度。",
+          "source": "https://en.wikipedia.org/wiki/Wutong_Mountain"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1989年",
+          "text": "梧桐山建立国家森林公园。",
+          "source": "https://zh.wikipedia.org/wiki/梧桐山国家森林公园"
+        },
+        {
+          "date": "1993年5月",
+          "text": "广东省将梧桐山列为省级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/梧桐山"
+        },
+        {
+          "date": "1999年9月",
+          "text": "广东省批准景区总体规划，对规划范围实施封山育林和生态保护。",
+          "source": "https://zh.wikipedia.org/wiki/梧桐山"
+        },
+        {
+          "date": "2009年12月",
+          "text": "国务院公布梧桐山为国家级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/梧桐山国家森林公园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "北门沿公路到凤凰台",
+          "text": "从北门牌坊走梧桐山北路，想少走陡阶可沿盘山公路到凤凰台。体力允许再向万花屏、杜鹃谷走一段，并预留原路下山的时间。",
+          "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11198156.html"
+        },
+        {
+          "heading": "看涧水或登顶，按路况选择",
+          "text": "泰山涧步道开放时，可从北门入谷沿溪看石潭与叠泉。打算登上大梧桐，预留足够下撤时间。可循景区指示从北路接好汉坡，上到峰顶先朝东南辨认盐田港。",
+          "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/dgwy/content/post_10841220.html"
+        }
+      ],
+      "season": "春季小梧桐杜鹃谷可遇毛棉杜鹃，花期随天气起伏。峰顶视野受云雾影响，雨后石阶易滑，宜查看景区步道公告再选线路。",
+      "food": [
+        {
+          "heading": "山脚客家酿豆腐",
+          "text": "北麓梧桐山村的客家菜馆可寻这道家常菜。豆腐酿入肉馅，常先煎后焖，外皮带焦香，适合下山配米饭。",
+          "source": "https://www.sznews.com/news/content/mb/2022-03/23/content_25015459.htm"
+        },
+        {
+          "heading": "梧桐山村的盐焗鸡",
+          "text": "在山脚吃饭时也可找客家盐焗鸡，尝鸡皮的咸香与鸡肉本味。同行人多可以和酿豆腐一起分着吃。",
+          "source": "https://www.sznews.com/news/content/mb/2022-03/23/content_25015459.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "梧桐山",
+          "url": "https://en.wikipedia.org/wiki/Wutong_Mountain"
+        },
+        {
+          "label": "梧桐山地理与登山线路",
+          "url": "https://zh.wikipedia.org/wiki/梧桐山"
+        }
+      ],
+      "images": [
+        {
+          "article": "Wutong Mountain",
+          "file": "Shenzhen TV Tower with Wu Tong mountain in background.jpg",
+          "caption": "梧桐山山脊和小梧桐的深圳电视塔"
+        },
+        {
+          "article": "Wutong Mountain",
+          "file": "Yantian District seen from Wutong Mountain.jpg",
+          "caption": "从梧桐山俯瞰盐田城区与海湾"
+        },
+        {
+          "article": "Wutong Mountain",
+          "file": "Taishan Stream.jpg",
+          "caption": "梧桐山泰山涧登山步道"
+        }
+      ],
+      "notes": [
+        {
+          "title": "深圳·梧桐山 | 六条路线登顶攻略",
+          "author": "取伙旅行 Not a trip",
+          "likes": null,
+          "takeaway": "这份路线对照把梧桐山北路的盘山公路、泰山涧的林荫水景和凌云道的密集陡阶分别讲清楚。选线路可以先看徒步强度和想看的景观，再查步道开放情况。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a5r88gdx/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/shenzhen-wutong-mountain-8223d7473bc1.webp",
+          "caption": "梧桐山山脊和小梧桐的深圳电视塔",
+          "author": "Wu.tong",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shenzhen_TV_Tower_with_Wu_Tong_mountain_in_background.jpg"
+        },
+        {
+          "src": "./media/shenzhen-wutong-mountain-c8b1dd4f2f96.webp",
+          "caption": "从梧桐山俯瞰盐田城区与海湾",
+          "author": "Mx. Granger",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yantian_District_seen_from_Wutong_Mountain.jpg"
+        }
+      ]
+    }
+  ]
+}

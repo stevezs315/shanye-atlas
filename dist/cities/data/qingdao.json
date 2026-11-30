@@ -1,0 +1,1019 @@
+{
+  "id": "qingdao",
+  "name": "青岛",
+  "english": "Qingdao",
+  "theme": "红瓦坡屋与海雾蓝",
+  "subtitle": "从老城屋脊到浮山湾",
+  "intro": "从栈桥回望，青岛湾后的红瓦沿山坡层层叠起。信号山下留着旧官邸，登州路上有百年啤酒厂。沿海向东，八大关的林荫街通向沙滩，再往前是浮山湾的红色钢雕和小麦岛的草坡礁岸。",
+  "places": [
+    {
+      "id": "zhanqiao",
+      "name": "栈桥",
+      "district": "市南区",
+      "kind": "landmark",
+      "coords": [
+        120.31495,
+        36.0595944
+      ],
+      "summary": "中山路尽头的长桥伸进青岛湾，海上的回澜阁和身后的老城同在一条视线上。",
+      "history": [
+        {
+          "heading": "清军的铁码头",
+          "text": "清末章高元率兵驻防青岛，栈桥作为军事设施开始修筑，早期文献把它叫作“铁码头”。德租时期桥身继续延长，透空桥仍用木质桥面。浅水泊位适合小艇，重型物资装卸受限。1904年深水大港启用后，栈桥逐渐失去了主要港口码头的地位。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5"
+        },
+        {
+          "heading": "桥头添了回澜阁",
+          "text": "1931年，青岛市政府为适应旅游需要，启动栈桥重建工程。改建在桥南端增设半圆形防波堤，堤内新建回澜阁。刘铨法、孙旭春设计的楼阁以八角平面和两层飞檐临海，四周设圆柱，阁内有螺旋楼梯。1933年工程竣工，这座阁后来成为青岛啤酒商标上的图案。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BE%9C%E9%98%81"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1890年代初",
+          "text": "章高元驻防后兴建军用码头，栈桥由此起步。早期工程的具体完工年份有不同记载。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5"
+        },
+        {
+          "date": "1904年",
+          "text": "深水大港投入使用，栈桥的主要运输功能逐渐转移。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5"
+        },
+        {
+          "date": "1931–1933年",
+          "text": "栈桥扩修改建，桥南增设半圆形防波堤和回澜阁。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BE%9C%E9%98%81"
+        },
+        {
+          "date": "2006年12月",
+          "text": "栈桥及回澜阁列入山东省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BE%9C%E9%98%81"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿太平路看桥的侧影",
+          "text": "从中山路南端到太平路，先沿岸走几步，找一个能同时看到桥身和八角阁的侧面。桥身、半圆防波堤和楼阁从这个角度容易分辨，近处的石堤也能与伸向海中的桥段形成对照。"
+        },
+        {
+          "heading": "从桥北端看向小青岛",
+          "text": "2026年10月13日起，回澜阁及周边在修缮期间封闭，桥上可走范围以现场为准。遇到围挡，可回太平路岸边远看回澜阁，再把视线移向东南侧，找小青岛的白色灯塔。",
+          "source": "https://www.qingdao.gov.cn/ywdt/zwyw/202610/t20261006_10746545.shtml"
+        }
+      ],
+      "season": "冬季常有海鸥在桥边活动，岸上就能观赏。海风大时从太平路看桥，雨后留意湿滑的桥面。",
+      "food": [
+        {
+          "heading": "中山路香酥鸡",
+          "text": "离开桥头沿中山路往北，可到春和楼尝香酥鸡。本地雏鸡经腌、蒸再炸，外皮脆、肉仍嫩，是老街上的鲁菜选择。",
+          "source": "https://www.qingdao.gov.cn/ywdt/bmdt/202601/t20260109_10439939.shtml"
+        },
+        {
+          "heading": "劈柴院三鲜锅贴",
+          "text": "中山路北段的劈柴院是老城小吃街，想少点几道菜，可以找一份三鲜锅贴。煎出的脆底和有汁的馅心是两种口感，点单时可先问当天的馅料。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%8A%88%E6%9F%B4%E9%99%A2"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青岛栈桥",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5"
+        },
+        {
+          "label": "回澜阁",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9B%9E%E6%BE%9C%E9%98%81"
+        },
+        {
+          "label": "Zhanqiao Pier",
+          "url": "https://en.wikipedia.org/wiki/Zhanqiao_Pier"
+        }
+      ],
+      "images": [
+        {
+          "article": "Zhanqiao Pier",
+          "file": "Zhanqiao pier with Little Qingdao Isle.jpg",
+          "caption": "从青岛湾岸边望栈桥与小青岛，回澜阁位于桥南端"
+        },
+        {
+          "article": "青岛栈桥",
+          "file": "青岛栈桥 Ehemalige Landungsbrücke Qingdao.jpg",
+          "caption": "海面上的栈桥和两层八角回澜阁"
+        },
+        {
+          "article": "Zhanqiao Pier",
+          "file": "青岛栈桥三十年代02.jpg",
+          "caption": "20世纪30年代的栈桥，桥头已建回澜阁"
+        }
+      ],
+      "notes": [
+        {
+          "title": "路过青岛栈桥一定一定记得去吃的！！！！！",
+          "author": "iam蛋挞挞",
+          "likes": 3901,
+          "takeaway": "作者在青岛站和栈桥附近的船奇渔港点了多种海鲜馅蒸饺，还试了现炒香辣蟹拌面。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a266d5e000000001c025a7c"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/qingdao-zhanqiao-667cfc9e2603.webp",
+          "caption": "栈桥 · 青岛栈桥 Ehemalige Landungsbrücke Qingdao",
+          "author": "StefanTsingtauer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E6%A0%88%E6%A1%A5_Ehemalige_Landungsbr%C3%BCcke_Qingdao.jpg"
+        },
+        {
+          "src": "./media/qingdao-zhanqiao-532d07921537.webp",
+          "caption": "栈桥 · 青岛太平路第二次日据时期",
+          "author": "Unknown authorUnknown author",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%A4%AA%E5%B9%B3%E8%B7%AF%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%97%A5%E6%8D%AE%E6%97%B6%E6%9C%9F.jpg"
+        }
+      ]
+    },
+    {
+      "id": "badaguan",
+      "name": "八大关",
+      "district": "市南区",
+      "kind": "district",
+      "coords": [
+        120.348261,
+        36.049881
+      ],
+      "summary": "从太平山南麓的林荫路走到太平湾，同一段街区里能看不同式样的别墅、院墙和海边礁石。",
+      "history": [
+        {
+          "heading": "先修成一条临海道路",
+          "text": "1929年，青岛开始规划建设“荣成路东特别规定建筑地”，山海关路是最早建成的道路。这条路约在1931年得名，东西向贴着太平湾，西起汇泉路，东到黄海路，行道树主要是法国梧桐。南侧是第二海水浴场，北侧陆续建起别墅。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "heading": "街巷和庭院一同受保护",
+          "text": "八大关位于汇泉角和太平角之间，因最初八条街道以古代关隘命名而得名。如今十条道路纵横交错，各有不同的行道树，沿路可见多种风格的别墅。2001年，近现代建筑群列入全国重点文物保护单位，从林荫路转入小巷，仍能看出房屋退进各自院落的格局。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%85%B3"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1929年",
+          "text": "开始规划建设荣成路东的特别建筑区，八大关街区由此发展。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "date": "约1931年",
+          "text": "最先建成的临海道路以山海关命名，西接汇泉路，东到黄海路。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "date": "1943年",
+          "text": "山海关路9号别墅建成，后来用作美国总领事署别墅。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BE%8E%E5%9B%BD%E6%80%BB%E9%A2%86%E4%BA%8B%E7%BD%B2%E5%88%AB%E5%A2%85"
+        },
+        {
+          "date": "2001年",
+          "text": "青岛八大关近代建筑群纳入全国重点文物保护范围。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%85%B3"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从韶关路走进林荫街",
+          "text": "由香港西路拐进韶关路，再沿正阳关路横向走一段。韶关路看碧桃，正阳关路认紫薇。换街时留意各家围墙、窗形和屋顶坡度的变化，从人行道上就能比较。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%85%B3"
+        },
+        {
+          "heading": "沿山海关路走到花石楼",
+          "text": "下到山海关路后向黄海路方向走，一侧是第二海水浴场，另一侧可按门牌辨认老别墅。到海岬看花石楼临海的石砌外墙和塔楼，再回看太平湾的弧线。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        }
+      ],
+      "season": "春天走韶关路看碧桃，夏天看正阳关路的紫薇。秋天适合赏街树变色，色期随每年气温而变。",
+      "food": [
+        {
+          "heading": "大虾烧白菜",
+          "text": "逛完在市南区找青岛家常菜馆，点大虾烧白菜。白菜吸收虾汤后清甜，适合和一碗米饭同吃。",
+          "source": "https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202512/t20251222_10415836.shtml"
+        },
+        {
+          "heading": "石花菜凉粉",
+          "text": "夏天从林荫路走到海边后，可在市南区的青岛菜馆找这道冷盘。石花菜熬出的凉粉凉滑清爽，常用醋和蒜调味。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B8%82"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "八大关",
+          "url": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%85%B3"
+        },
+        {
+          "label": "山海关路",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "label": "青岛八大关近代建筑列表",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%BF%91%E4%BB%A3%E5%BB%BA%E7%AD%91%E5%88%97%E8%A1%A8"
+        }
+      ],
+      "images": [
+        {
+          "article": "八大关",
+          "file": "青岛八大关花石楼.jpg",
+          "caption": "八大关花石楼的石砌外墙和圆形塔楼"
+        },
+        {
+          "article": "八大关",
+          "file": "青岛八大观街景.jpg",
+          "caption": "八大关街景，行道树掩映着别墅区的街道"
+        },
+        {
+          "article": "八大关",
+          "file": "青岛临淮关路 2009-06-07.jpg",
+          "caption": "临淮关路的林荫街景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "青岛根本不像xhs上说的那样。。",
+          "author": "小可布朗尼",
+          "likes": 2157,
+          "takeaway": "作者建议挑凉快的时段逛别墅街，花开时沿韶关路、居庸关路慢走，顺便看沿街老建筑。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a842f4e0000000022012884"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/qingdao-badaguan-afd8dce9a32d.webp",
+          "caption": "八大关花石楼的石砌外墙和圆形塔楼",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E5%85%B3%E8%8A%B1%E7%9F%B3%E6%A5%BC.jpg"
+        },
+        {
+          "src": "./media/qingdao-badaguan-28b79bfaf470.webp",
+          "caption": "八大关街景，行道树掩映着别墅区的街道",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E8%A7%82%E8%A1%97%E6%99%AF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xiaoyushan",
+      "name": "小鱼山",
+      "district": "市南区",
+      "kind": "nature",
+      "coords": [
+        120.33132,
+        36.05872
+      ],
+      "summary": "在览潮阁旁看汇泉湾的沙滩弯成一道弧，再转身看鱼山路红瓦老屋沿坡铺开。",
+      "history": [
+        {
+          "heading": "讲堂旧址上的山头公园",
+          "text": "1934年，小鱼山山顶建起名为湛山精舍的两层佛学讲堂。到20世纪80年代初，青岛开始把这座山头辟为古典园林风格的公园，以亭、阁、台和曲廊组织游览空间。沿路可留意门墙间带小鱼纹样的绿色瓦饰，山名由此进入园林建筑的细部。",
+          "source": "https://en.wikipedia.org/wiki/Xiao_Yu_Hill"
+        },
+        {
+          "heading": "山脚留有名人故居",
+          "text": "小鱼山下是鱼山路、福山路一带的老街。从2012年入选中国历史文化名街的小鱼山文化名人街范围看，受关注的除了山顶公园，还有延伸至大学路、莱阳路及支巷的历史街区。三十多处文化名人故居分布在这一带，与山顶览潮阁构成读老城的两种视角。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%B1%BC%E5%B1%B1_(%E9%9D%92%E5%B2%9B)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1934年",
+          "text": "山顶建成两层湛山精舍，用作佛学讲堂。",
+          "source": "https://en.wikipedia.org/wiki/Xiao_Yu_Hill"
+        },
+        {
+          "date": "20世纪80年代初",
+          "text": "山头公园启动建设，亭台廊阁顺山势布置。",
+          "source": "https://en.wikipedia.org/wiki/Xiao_Yu_Hill"
+        },
+        {
+          "date": "2012年",
+          "text": "包括鱼山路、福山路等街巷的小鱼山文化名人街，入选第四届中国历史文化名街名单。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%B1%BC%E5%B1%B1_(%E9%9D%92%E5%B2%9B)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "上山先看汇泉湾",
+          "text": "从鱼山路往福山支路走，循公园坡道上山。到览潮阁所在的平台先朝东南看，脚下是第一海水浴场，顺着沙岸的弧线可看到汇泉角。阁内若有开放，再上楼换一个视角。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520364.shtml"
+        },
+        {
+          "heading": "找曲廊壁画，再看红瓦",
+          "text": "绕览潮阁到东侧曲廊看《八仙过海》《蒲松龄宇宙》瓷板壁画，再转到另一侧看老城坡屋顶。下山可沿鱼山路往大学路走，从街面看老宅和院落。",
+          "source": "https://shandong-chorography.org/database/b2/section/44/article/60/"
+        }
+      ],
+      "season": "晴朗时能看清汇泉湾的弧形岸线和老城屋顶的层次。遇到海雾，可把时间留给山顶曲廊的壁画以及山脚街巷。",
+      "food": [
+        {
+          "heading": "鲅鱼水饺",
+          "text": "下山后在市南老城找海鲜水饺馆，先尝一份鲅鱼馅。剁细的鱼馅软嫩，趁热咬开能尝到鲜汁。",
+          "source": "https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202512/t20251222_10415836.shtml"
+        },
+        {
+          "heading": "芸豆蛤蜊面",
+          "text": "想吃汤面，可在老城的胶东口味面馆找芸豆蛤蜊面。蛤蜊给面汤提鲜，煮软的芸豆让一碗面多一点绵糯口感。",
+          "source": "https://finance.qingdaonews.com/wap/2025-09/30/content_23692259.htm"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "小鱼山（青岛）",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B0%8F%E9%B1%BC%E5%B1%B1_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "label": "Xiao Yu Hill",
+          "url": "https://en.wikipedia.org/wiki/Xiao_Yu_Hill"
+        }
+      ],
+      "images": [
+        {
+          "article": "Xiao Yu Hill",
+          "file": "20240729 View around Xiaoyushan, Qingdao.jpg",
+          "caption": "2024年从小鱼山一带拍摄的青岛海滨与老城景观"
+        },
+        {
+          "article": "Xiao Yu Hill",
+          "file": "小鱼山公园——览潮阁.jpg",
+          "caption": "小鱼山山顶三层八角的览潮阁"
+        },
+        {
+          "article": "Xiao Yu Hill",
+          "file": "小鱼山公园——碧波亭.jpg",
+          "caption": "小鱼山公园的六角碧波亭"
+        }
+      ],
+      "notes": [
+        {
+          "title": "青岛根本不像xhs上说的那样。。",
+          "author": "小可布朗尼",
+          "likes": 2157,
+          "takeaway": "作者把小鱼山接在大学路一带的步行里。山脚老建筑密集，可以沿街慢慢走到登山口。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a842f4e0000000022012884"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/qingdao-xiaoyushan-f5482b53aea5.webp",
+          "caption": "2024年从小鱼山一带拍摄的青岛海滨与老城景观",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240729_View_around_Xiaoyushan,_Qingdao.jpg"
+        },
+        {
+          "src": "./media/qingdao-xiaoyushan-0ed099fcecc6.webp",
+          "caption": "小鱼山山顶三层八角的览潮阁",
+          "author": "Sprt98",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E9%B1%BC%E5%B1%B1%E5%85%AC%E5%9B%AD%E2%80%94%E2%80%94%E8%A7%88%E6%BD%AE%E9%98%81.jpg"
+        }
+      ]
+    },
+    {
+      "id": "signal-hill",
+      "name": "信号山",
+      "district": "市南区",
+      "kind": "landmark",
+      "coords": [
+        120.32667,
+        36.06611
+      ],
+      "summary": "龙山路上方的三座红顶蘑菇楼，是辨认青岛老城的醒目标记。登高可沿瓦屋坡面望向青岛湾。",
+      "history": [
+        {
+          "heading": "从大石头山到信号山",
+          "text": "这座九十八米高的山原名龙山，民间也叫大石头山。德租时期曾以德国舰队司令之名叫作迪德里希斯山，同时使用信号山一名，日占时又称神尾山。一九二二年中国政府接收青岛，沿用至今的中文地名在那次接收后确定。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        },
+        {
+          "heading": "山顶有了三座红楼",
+          "text": "一九八四年，信号山开始改建为山头公园，后来在顶部建起三座红色蘑菇楼。一九八九年，六层旋转观景楼建成。山顶视野容得下市区与海面，朝近处能看清依坡而建的老街屋顶，视线越过成片屋瓦，便是外侧开阔的海湾。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "德国租借时期",
+          "text": "龙山以迪德里希斯命名，同时又称信号山。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        },
+        {
+          "date": "1922年",
+          "text": "中国政府接收青岛，接收后定名信号山。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        },
+        {
+          "date": "1984年",
+          "text": "信号山启动山头公园建设。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        },
+        {
+          "date": "1989年",
+          "text": "六层旋转观景楼建成。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿龙山路找登山口",
+          "text": "从龙山路往公园门走，先看沿坡转折的街道和挡土墙。入园后按步道指示向红顶楼走，雨后留意石阶上的湿叶。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%BE%99%E5%B1%B1%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        },
+        {
+          "heading": "先在室外认清老城方向",
+          "text": "到踏浪观景台先找南侧迎宾馆的折线屋顶，再把视线移向远处的青岛湾。想看更高角度，再根据现场安排决定是否登旋转观景楼。",
+          "source": "https://www.qingdaonews.com/app/content/2026-05/06/content_23732510.htm"
+        }
+      ],
+      "season": "晴朗或冷空气过后，瓦顶到海湾的远近层次更清楚。遇海雾可以改看近处屋檐和坡巷。冬季风吹到山顶时体感偏冷。",
+      "food": [
+        {
+          "heading": "大学路咖啡",
+          "text": "下山后到大学路或黄县路的巷子里找一间小咖啡馆，想顺便休息就选有座位的院落店。咖啡是这片老城街巷的休闲选择。",
+          "source": "https://www.guanhai.com.cn/p/382064.html"
+        },
+        {
+          "heading": "海鲜卤面",
+          "text": "想吃热主食，可以去老城小馆找海鲜卤面。吃惯了清汤面的话，点单时可先问当天用什么海鲜做卤。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%B8%82"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "信号山",
+          "url": "https://zh.wikipedia.org/wiki/%E4%BF%A1%E5%8F%B7%E5%B1%B1"
+        },
+        {
+          "label": "Xinhao Hill",
+          "url": "https://en.wikipedia.org/wiki/Xinhao_Hill"
+        },
+        {
+          "label": "龙山路",
+          "url": "https://zh.wikipedia.org/wiki/%E9%BE%99%E5%B1%B1%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+        }
+      ],
+      "images": [
+        {
+          "article": "信号山",
+          "file": "青岛信号山海上视角.jpg",
+          "caption": "从青岛湾回望信号山与老城坡屋"
+        },
+        {
+          "article": "信号山",
+          "file": "青岛信号山公园——旋转观景楼.jpg",
+          "caption": "信号山公园的红顶旋转观景楼"
+        },
+        {
+          "article": "信号山",
+          "file": "青岛信号山公园——踏浪观景台.jpg",
+          "caption": "山腰步道旁的踏浪观景台"
+        }
+      ],
+      "notes": [
+        {
+          "title": "真不是意大利，朋友都以为我出国了！！！",
+          "author": "Zoe",
+          "likes": null,
+          "takeaway": "作者在信号山步道上拍到晚霞下的老城，从台阶上能把近处红瓦和远处楼群一起拍进画面。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69183f31000000000401674b"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/qingdao-signal-hill-03059d804f05.webp",
+          "caption": "从青岛湾回望信号山与老城坡屋",
+          "author": "StefanTsingtauer",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%BF%A1%E5%8F%B7%E5%B1%B1%E6%B5%B7%E4%B8%8A%E8%A7%86%E8%A7%92.jpg"
+        },
+        {
+          "src": "./media/qingdao-signal-hill-cba10e98209d.webp",
+          "caption": "信号山公园的红顶旋转观景楼",
+          "author": "Sprt98",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%85%AC%E5%9B%AD%E2%80%94%E2%80%94%E6%97%8B%E8%BD%AC%E8%A7%82%E6%99%AF%E6%A5%BC.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tsingtao-beer-museum",
+      "name": "青岛啤酒博物馆",
+      "district": "市北区",
+      "kind": "museum",
+      "coords": [
+        120.34198,
+        36.07897
+      ],
+      "summary": "走进登州路的红砖老厂，从糖化设备、发酵池和旧包装看青岛啤酒怎样从工厂走到市民餐桌。",
+      "history": [
+        {
+          "heading": "登州路的啤酒厂起点",
+          "text": "一九〇三年，德国和英国商人合资设立日尔曼啤酒公司青岛股份公司，即青岛啤酒厂的前身。厂址在当时的穆勒上尉街，也就是今天的登州路。厂门西侧布置综合办公空间，东侧是酿造办公和生产车间，两边的红色建筑见证了早期厂区的分工。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "在厂房里讲百年酿造",
+          "text": "青啤公司于二〇〇二年着手筹建博物馆，次年在建厂百年当天把展馆向公众开放。厂区初创时使用的设备、设施和德国式厂房随之成为展览的一部分。二〇〇六年，青岛啤酒厂早期建筑列入第六批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1903年8月15日",
+          "text": "日尔曼啤酒公司青岛股份公司创立，开办青岛啤酒厂的前身。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2002年",
+          "text": "青啤公司开始规划建设博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2003年8月15日",
+          "text": "啤酒厂建厂百年当天，青岛啤酒博物馆开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2006年",
+          "text": "青岛啤酒厂早期建筑列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看厂门两边的红砖楼",
+          "text": "在登州路认出原厂门，从街面观察两侧近似的红砖立面、花岗岩墙脚和坡屋顶，再进历史展区对照老照片里办公与酿造空间的位置。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "顺着生产工序看设备",
+          "text": "从糖化设备读到老发酵池，分清麦芽怎样变成麦汁、麦汁怎样经发酵变成啤酒，有余裕再看过滤和包装展示。想体验品饮可先查看现场安排。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqbwzg/202009/t20200910_520368.shtml"
+        }
+      ],
+      "season": "雨天适合把时间留给室内设备和历史展。夏天逛完馆到登州路吃晚饭，可给饭点客流留点余量。",
+      "food": [
+        {
+          "heading": "登州路现打鲜啤",
+          "text": "出馆后可以在登州路啤酒街找鲜啤屋，城里也有把现打啤酒装进袋中外带的习惯。想喝酒可小杯尝鲜，配一盘辣炒蛤蜊。",
+          "source": "https://www.qingdao.gov.cn/zwgk/xxgk/whly/gkml/gzxx/202512/t20251222_10415836.shtml"
+        },
+        {
+          "heading": "台东烤炉包",
+          "text": "去台东方向逛小吃街时，可留意烤炉包这一类带馅面点，适合给逛完展后的下一顿先垫垫肚子。",
+          "source": "https://epaper.qingdaonews.com/qdzb/resfile/2025-03-14/A08/qdzb-20250314-A08.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青岛啤酒博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "label": "青岛啤酒",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92"
+        }
+      ],
+      "images": [
+        {
+          "article": "青岛啤酒博物馆",
+          "file": "青岛啤酒厂早期建筑.jpg",
+          "caption": "青岛啤酒厂留存的红砖建筑"
+        },
+        {
+          "article": "青岛啤酒博物馆",
+          "file": "Tsingtau Germania-Brauerei (1911).jpg",
+          "caption": "日尔曼啤酒公司青岛厂房的历史影像"
+        },
+        {
+          "article": "青岛啤酒博物馆",
+          "file": "Forms in Green Historic Brewery Tank, Tsingtao Beer Museum SML2Qingdao SML.20121009.7D.08785 (8194248705).jpg",
+          "caption": "馆内陈列的绿色旧酿造罐"
+        }
+      ],
+      "notes": [
+        {
+          "title": "关于青岛啤酒博物馆",
+          "author": "王大福大贵",
+          "likes": null,
+          "takeaway": "作者把参观分成历史展和厂房展。想看生产线，可以多留些时间给展示酿造工序的厂房。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/an500437/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/qingdao-tsingtao-beer-museum-096818830c12.webp",
+          "caption": "青岛啤酒厂留存的红砖建筑",
+          "author": "Zhou Guanhuai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8E%82%E6%97%A9%E6%9C%9F%E5%BB%BA%E7%AD%91.jpg"
+        },
+        {
+          "src": "./media/qingdao-tsingtao-beer-museum-f66b3ddf0e8d.webp",
+          "caption": "日尔曼啤酒公司青岛厂房的历史影像",
+          "author": "Unlisted author.",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tsingtau_Germania-Brauerei_(1911).jpg"
+        }
+      ]
+    },
+    {
+      "id": "may-fourth-square",
+      "name": "五四广场",
+      "district": "市南区",
+      "kind": "landmark",
+      "coords": [
+        120.3801889,
+        36.0612139
+      ],
+      "summary": "从市政大楼前的草坪走向浮山湾，在海边看红色钢雕“五月的风”。广场的名字来自一场因山东主权问题而起的抗争。",
+      "history": [
+        {
+          "heading": "一座广场纪念的山东问题",
+          "text": "第一次世界大战后，巴黎和会上围绕山东的交涉未能让中国收回德国在胶州湾一带攫取的权益。1919年5月4日，北京学生走上街头抗议，运动随后扩展到其他城市。几十年后，青岛用这场运动为浮山湾畔的新广场命名，把城市主权的历史带回海边。",
+          "source": "https://en.wikipedia.org/wiki/May_Fourth_Square#History_of_May_Fourth_Square"
+        },
+        {
+          "heading": "填海之后，市政轴线延伸到湾边",
+          "text": "青岛东部商务区在20世纪90年代兴起，五四广场随之建在市政府大楼与浮山湾之间。东海西路把广场分为南北两半，北半面向市政大楼，南半建在1994年填出的土地上。呈螺旋状上升的红色雕塑“五月的风”立在南侧，为这条向海的轴线定下了醒目的终点。",
+          "source": "https://zh.wikipedia.org/wiki/五四广场"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1919年5月4日",
+          "text": "北京学生因巴黎和会的山东问题举行示威，后来广场以这场运动命名。",
+          "source": "https://en.wikipedia.org/wiki/May_Fourth_Movement"
+        },
+        {
+          "date": "1994年",
+          "text": "填海形成了后来广场南半部所用的陆地。",
+          "source": "https://zh.wikipedia.org/wiki/五四广场"
+        },
+        {
+          "date": "1997年",
+          "text": "青岛在东部新城区将这座滨海广场命名为五四广场。",
+          "source": "https://en.wikipedia.org/wiki/May_Fourth_Square#History_of_May_Fourth_Square"
+        },
+        {
+          "date": "2008年",
+          "text": "广场外的浮山湾水域成为北京夏季奥运会帆船赛场。",
+          "source": "https://zh.wikipedia.org/wiki/五四广场"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从草坪走到红色钢雕",
+          "text": "由东海西路北侧的草坪起步，沿指定过街通道走进南区。到观海迎月台先绕看一圈，近处能看清螺旋钢构的层次，退到海边再回望雕塑和市政大楼的相对位置。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520360.shtml"
+        },
+        {
+          "heading": "沿浮山湾岸线往东",
+          "text": "从雕塑旁接上海滨步道，沿湾往奥帆中心一侧走，途中回看红雕塑如何落在新城区楼群之间。想拍湾面就留到入暮，光线尚未完全暗下时，水面和建筑轮廓都容易辨认。",
+          "source": "https://zh.wikipedia.org/wiki/五四广场"
+        }
+      ],
+      "season": "春末和初秋适合走完整段湾岸。夏季碰上海雾，可以先看雕塑和北侧草坪，等湾面对岸轮廓显出来再沿海走。冬季海边无遮挡，停留拍照时带防风外套。",
+      "food": [
+        {
+          "heading": "云霄路的辣炒蛤蜊",
+          "text": "从广场回到内陆，可去云霄路、闽江路一带的餐饮街找一桌青岛家常海鲜。辣炒蛤蜊适合与主食一起点，吃不了辣可先问店家能否改成清淡做法。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyctsms/202009/t20200910_518469.shtml"
+        },
+        {
+          "heading": "葱烧海参",
+          "text": "想在广场附近坐下吃一餐鲁菜，可到香港中路或云霄路一带找葱烧海参。海参软弹，葱段和烧汁味道浓，适合配米饭。",
+          "source": "https://zh.wikipedia.org/wiki/青岛市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "五四广场",
+          "url": "https://zh.wikipedia.org/wiki/五四广场"
+        },
+        {
+          "label": "五四运动",
+          "url": "https://en.wikipedia.org/wiki/May_Fourth_Movement"
+        }
+      ],
+      "images": [
+        {
+          "article": "May Fourth Square",
+          "file": "20151212 May Wind.jpg",
+          "caption": "浮山湾畔的红色螺旋钢雕《五月的风》"
+        },
+        {
+          "article": "May Fourth Square",
+          "file": "51361-Qingdao May Fourth Square.jpg",
+          "caption": "五四广场周边的新城区建筑"
+        },
+        {
+          "article": "May Fourth Square",
+          "file": "May Fourth Square Twilight.jpg",
+          "caption": "2009年黄昏的五四广场"
+        }
+      ],
+      "notes": [
+        {
+          "title": "青岛根本不像xhs上说的那样。。",
+          "author": "小可布朗尼",
+          "likes": 2157,
+          "takeaway": "作者把红色雕塑《五月的风》作为广场的辨认点，建议和奥帆中心连着看，入夜留意湾岸灯光。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a842f4e0000000022012884"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/qingdao-may-fourth-square-cce57ea9088a.webp",
+          "caption": "五四广场 · 51367-Qingdao (xiquinhosilva) - Flickr",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:51367-Qingdao_(xiquinhosilva)_-_Flickr.jpg"
+        },
+        {
+          "src": "./media/qingdao-may-fourth-square-97840dd48ab9.webp",
+          "caption": "五四广场 · May Wind",
+          "author": "Bbulussi",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:May_Wind.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xiaomai-island",
+      "name": "小麦岛",
+      "district": "崂山区",
+      "kind": "nature",
+      "coords": [
+        120.425417,
+        36.053694
+      ],
+      "summary": "从麦岛路跨桥上岛，在低矮草坡和礁石海岸之间换着看海。晴朗时向西能望见城区楼群，南面则是开阔的海面。",
+      "history": [
+        {
+          "heading": "城边的一座基岩岛",
+          "text": "《青岛市海岛列表》把小麦岛列为全市六座人工陆连岛之一，表中记为“麦岛”，面积约零点一六平方公里，最高点约海拔三十一米。青岛的这些岛屿以基岩为底，小麦岛的地势也很容易辨认，从连向陆地的一侧登上缓坡，很快就能看到岛边的岩岸。",
+          "source": "https://zh.wikipedia.org/wiki/青岛市海岛列表"
+        },
+        {
+          "heading": "陆岸上延续的麦岛地名",
+          "text": "小麦岛北侧的陆岸上，大麦岛、徐家麦岛和王家麦岛几个地名至今都保留在社区名称中。2017年3月，崂山区从中韩街道南部划设金家岭街道，这些社区均列在其辖区内。到小麦岛看海时，从麦岛路的路牌到沿岸社区的名字，都能遇见这组地名。",
+          "source": "https://zh.wikipedia.org/wiki/金家岭街道"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1956年1月",
+          "text": "陆岸的大麦岛、徐家麦岛和王家麦岛等村从市南区划入崂山郊区，见证了这段海岸的区划变迁。",
+          "source": "https://zh.wikipedia.org/wiki/崂山郊区#概况"
+        },
+        {
+          "date": "1990—1991年",
+          "text": "青岛市科学技术委员会组织对全市69座海岛进行概查，小麦岛纳入这一海岛调查范围。",
+          "source": "https://zh.wikipedia.org/wiki/青岛市海岛列表#概述"
+        },
+        {
+          "date": "2017年12月10日",
+          "text": "麦岛路北端路口的地铁麦岛站随2号线开通，为前往麦岛海岸增添了一个交通入口。",
+          "source": "https://zh.wikipedia.org/wiki/麦岛站"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从麦岛路过桥，先看岛与陆岸",
+          "text": "沿麦岛路往海边走，经2023年建成的新桥登岛。桥上视线低，能看清岛坡和两侧水面，留到上岛后的开阔处再回头拍桥。风浪明显时留意现场的通行提示。",
+          "source": "https://www.qingdao.gov.cn/zwgk/xxgk/gaj/xxgkml_551/gzxx/202312/t20231229_7751532.shtml"
+        },
+        {
+          "heading": "沿环岛路看礁岩，再上草坡",
+          "text": "岛上的环岛路建于2018年启动的生态修复一期。上岛先沿低处步道看岩岸和浪线，再走上草坡，把海平面和西侧城市轮廓收进同一片视野。礁面见浪或湿滑时，留在步道上。",
+          "source": "https://www.qingdaonews.com/app/content/2020-10/16/content_22395773.htm"
+        },
+        {
+          "heading": "认一认海洋站的位置",
+          "text": "走到南侧靠海的公共步道时，可留意临海的观测站一带。小麦岛是新中国第一座海洋波浪观测站的站址，1953年建站初期靠测波杆和罗盘配合目测记录。",
+          "source": "https://hyda.nmdis.org.cn/c/2018-09-12/42686.shtml"
+        }
+      ],
+      "season": "初夏草坡绿，海雾来时适合走低处的环岛路看近景。秋季能见度好的傍晚可从西侧看落日。岛上坡顶和桥面都迎风，太阳落下前后适合加一件防风层。",
+      "food": [
+        {
+          "heading": "麦岛农贸市场的时令海鲜",
+          "text": "过桥返回陆岸后，可到海口路一带的麦岛农贸市场看摊上当天的蛤蜊、鱼虾。想吃现做的海鲜，先问附近店家能否加工以及怎样收费。",
+          "source": "https://epaper.qingdaonews.com/qdrb/html/2026-09/28/content_144597_3879690.htm"
+        },
+        {
+          "heading": "东海东路的海鲜锅贴",
+          "text": "从入岛桥回到东海东路，陆侧的青岛菜馆可以找虾仁锅贴。锅贴底面煎脆，鲜虾馅有咬劲，一人吃可配一个清淡小菜。",
+          "source": "https://you.ctrip.com/food/qingdao5/150007027.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青岛市海岛列表·麦岛",
+          "url": "https://zh.wikipedia.org/wiki/青岛市海岛列表#列表"
+        },
+        {
+          "label": "青岛·崂山区景点小麦岛公园",
+          "url": "https://en.wikipedia.org/wiki/Qingdao#Laoshan_district"
+        },
+        {
+          "label": "金家岭街道·大麦岛社区",
+          "url": "https://zh.wikipedia.org/wiki/金家岭街道#行政区划"
+        }
+      ],
+      "images": [
+        {
+          "article": "Qingdao",
+          "file": "Looking toward downtown Qingdao - panoramio.jpg",
+          "caption": "2014年从小麦岛朝青岛城区方向望去的海岸景色"
+        },
+        {
+          "article": "Qingdao",
+          "file": "Ocean monitoring station - panoramio.jpg",
+          "caption": "2014年小麦岛南侧的海洋监测站"
+        },
+        {
+          "article": "Qingdao",
+          "file": "Little Mai Dao sign and fishing boats - panoramio.jpg",
+          "caption": "2014年小麦岛入口一带的路牌和渔船"
+        }
+      ],
+      "notes": [
+        {
+          "title": "真不是意大利，朋友都以为我出国了！！！",
+          "author": "Zoe",
+          "likes": null,
+          "takeaway": "作者的两张岛上照片分别以草坡两侧的树和礁岸边的独树取景。沿步道换个角度，草地与海面的比例就会不同。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69183f31000000000401674b"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/qingdao-xiaomai-island-144cb1a93a84.webp",
+          "caption": "2014年从小麦岛朝青岛城区方向望去的海岸景色",
+          "author": "Roddy Pfeiffer",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Looking_toward_downtown_Qingdao_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/qingdao-xiaomai-island-fdf0ed47d407.webp",
+          "caption": "2014年小麦岛南侧的海洋监测站",
+          "author": "Roddy Pfeiffer",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ocean_monitoring_station_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "german-governor-residence-museum",
+      "name": "青岛德国总督楼旧址博物馆",
+      "district": "市南区",
+      "kind": "museum",
+      "coords": [
+        120.32791,
+        36.06469
+      ],
+      "summary": "龙山路二十六号的迎宾馆依山面海。到庭院看城堡式屋顶与石墙，进楼再看住宅原有的室内陈设。",
+      "history": [
+        {
+          "heading": "建在信号山南麓的住宅",
+          "text": "德国建筑师维尔纳·拉查洛维奇设计了这座胶澳总督官邸，主体于一九〇七年基本完工，花房和凉台等附属工程次年收尾。四层主楼以粗砌花岗岩墙体配上起伏的坡顶，融合威廉时代的建筑特征和德国青年派手法，几面立面的轮廓各有变化。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        },
+        {
+          "heading": "官邸后来成为迎宾馆",
+          "text": "建筑最初用作德租时期胶澳总督住处，日军占领青岛后曾被用作守备军司令官邸。一九三四年改作迎宾馆，日军再次占领期间一度作国际俱乐部。一九四五年以后恢复迎宾馆用途，接待过外国贵宾，一九九九年正式向公众开放参观。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1907年",
+          "text": "胶澳总督官邸主体基本完工。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        },
+        {
+          "date": "1934年",
+          "text": "原官邸正式改作迎宾馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        },
+        {
+          "date": "1945年",
+          "text": "日本投降后，建筑恢复迎宾馆用途。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        },
+        {
+          "date": "1999年5月1日",
+          "text": "青岛市将迎宾馆旧址正式向游客开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从龙山路找迎宾馆",
+          "text": "按龙山路二十六号找馆址。走到楼前留出一点距离，先看花岗岩墙面的粗细，再沿着门廊和角部塔楼往上看屋顶的高低变化。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqtsjz/202009/t20200910_522365.shtml"
+        },
+        {
+          "heading": "进屋找原有陈设",
+          "text": "按现场开放动线看大厅和卧室，对照展签辨认三角钢琴、落地钟一类陈设。回到庭院换一个角度，可再看两侧屋脊怎样接到同一座主楼上。",
+          "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqtsjz/202009/t20200910_522365.shtml"
+        }
+      ],
+      "season": "晴天适合细看屋顶和花岗岩在日照里的色差。遇雨可把时间留给室内木作与陈设，庭院坡道湿时放慢脚步。",
+      "food": [
+        {
+          "heading": "春和楼三鲜蒸饺",
+          "text": "想坐下吃一顿旧城风味，可以往中山路找春和楼，点一笼三鲜蒸饺，再搭一道胶东海鲜或鲁菜热菜。",
+          "source": "https://www.qingdao.gov.cn/ywdt/qsdt/202601/t20260123_10479467.shtml"
+        },
+        {
+          "heading": "熏鲅鱼",
+          "text": "想多试一种胶东鱼味，可以在老城鲁菜馆问有没有熏鲅鱼。它常按片装盘作冷菜，适合和热菜分着吃。",
+          "source": "https://epaper.qingdaonews.com/qdwb/resfile/2025-09-30/A02/A02.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "胶澳总督官邸",
+          "url": "https://zh.wikipedia.org/wiki/%E8%83%B6%E6%BE%B3%E6%80%BB%E7%9D%A3%E5%AE%98%E9%82%B8"
+        },
+        {
+          "label": "青岛德国建筑",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%BE%B7%E5%9B%BD%E5%BB%BA%E7%AD%91"
+        }
+      ],
+      "images": [
+        {
+          "article": "胶澳总督官邸",
+          "file": "青岛德国总督楼南面.jpg",
+          "caption": "迎宾馆南立面的石墙、坡屋顶和塔楼"
+        },
+        {
+          "article": "胶澳总督官邸",
+          "file": "青岛总督官邸内部.jpg",
+          "caption": "胶澳总督官邸保留的室内大厅"
+        },
+        {
+          "article": "胶澳总督官邸",
+          "file": "Dienstwohnung des Gouverneurs in Tsingtau. Diederichsberg mit Signalstation Kiautschou.jpg",
+          "caption": "老明信片上的总督官邸与信号山"
+        }
+      ],
+      "notes": [],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/qingdao-german-governor-residence-museum-9f6fb746be7c.webp",
+          "caption": "青岛德国总督楼旧址博物馆 · Qingdao 02",
+          "author": "Brücke-Osteuropa",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Qingdao_02.JPG"
+        },
+        {
+          "src": "./media/qingdao-german-governor-residence-museum-26a9bbc9609a.webp",
+          "caption": "青岛德国总督楼旧址博物馆 · Tsingtau Gouverneur Wohnhaus ca 1900",
+          "author": "uploaded by--Immanuel Giel 10:36, 5 June 2007 (UTC)",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouverneur_Wohnhaus_ca_1900.jpg"
+        }
+      ]
+    }
+  ]
+}

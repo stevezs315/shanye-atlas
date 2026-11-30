@@ -6,7 +6,7 @@
 
 - [全国旅行地图](https://stevezs315.github.io/shanye-atlas/)
 - [北京深度地图](https://stevezs315.github.io/shanye-atlas/beijing/)
-- [十城旅行地图入口](https://stevezs315.github.io/shanye-atlas/beijing/#city-atlases)
+- [二十城旅行地图入口](https://stevezs315.github.io/shanye-atlas/beijing/#city-atlases)
 
 站点采用静态发布。GitHub 仓库的 **Settings → Pages → Source** 选择 **GitHub Actions** 后，推送到 `main` 会发布 `dist/`，并为北京地图导出文件生成对应站点地址。
 
@@ -48,7 +48,7 @@
 
 ## 城市旅行地图
 
-由北京页的「城市旅行地图」进入南京、成都、西安、重庆、洛阳、武汉、广州、长沙、上海和杭州。每城可分享独立链接，景点链接在城市参数后加景点 ID，例如 `cities/?city=guangzhou#chen-clan-academy`。
+由北京页的「城市旅行地图」进入南京、成都、西安、重庆、洛阳、武汉、广州、长沙、上海、杭州、苏州、厦门、青岛、深圳、天津、哈尔滨、昆明、大理、丽江和三亚。每城可分享独立链接，景点链接在城市参数后加景点 ID，例如 `cities/?city=guangzhou#chen-clan-academy`。
 
 - `dist/cities/catalog.js` 保存城市配色、底图中心坐标和选城出处。`dist/cities/data/` 保存各城景点、百科名片、时间线、攻略、笔记及照片授权。
 - `scripts/build-city-basemaps.mjs` 以 OpenFreeMap 切片生成本地矢量底图和建筑轮廓。运行前需要 `@mapbox/vector-tile` 和 `pbf`。传入城市 ID 可只刷新一城。切片数据署名见各城市地图。

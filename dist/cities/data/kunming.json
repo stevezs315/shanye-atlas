@@ -1,0 +1,1101 @@
+{
+  "id": "kunming",
+  "name": "昆明",
+  "english": "Kunming",
+  "theme": "滇池水蓝与春城花影",
+  "subtitle": "从翠湖堤柳到斗南花市",
+  "intro": "翠湖的柳堤、讲武堂的黄墙和金碧路的双坊，留着昆明老城的轮廓。滇池北岸的海埂可隔水望西山，到了罗汉崖又能俯看湖面。官渡的石塔与省博物馆的古滇青铜各有一段湖畔历史，呈贡斗南花市则能看见云南鲜花是怎样分拣、打包，发往各地的。",
+  "places": [
+    {
+      "id": "green-lake-park",
+      "name": "翠湖公园",
+      "district": "五华区",
+      "kind": "nature",
+      "coords": [
+        102.7022778,
+        25.0504194
+      ],
+      "summary": "两道老堤从柳岸穿过湖心，把亭台、荷池和观鸟的水面连在一起。",
+      "history": [
+        {
+          "heading": "从滇池湖湾到城中水面",
+          "text": "古时滇池水位较高，今天的翠湖一带还是城外浅湾。湖水渐退后，湾边开出了菜地、稻田和莲池，留下了菜海子、荷花池这些旧称。明洪武十五年，昆明在五华山、圆通山一带筑起城墙，把湖湾纳入城中加以整治，湖边一度屯田驻军。东北侧九股泉水汇成的九龙池，也给这一带留下了另一个名字。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "heading": "湖心亭与两道堤",
+          "text": "清康熙年间，云南巡抚王继文先引盘龙江水补湖，随后在湖心建亭。后来湖心岛经捐资扩建，周边陆续添了桥梁、亭台。道光年间阮元修阮堤，民国初年唐继尧又筑起东西向的唐堤，今天过桥上堤的游览格局由此成形。二十世纪中期几次清淤又造出西南岛，九曲桥把岛和环湖道路接了起来。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1382年",
+          "text": "明初昆明修筑城墙，将翠湖湾纳入城内并改造为人工湖。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "date": "1834年",
+          "text": "云贵总督阮元主持修筑阮堤。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "date": "1917年",
+          "text": "唐继尧主持修筑东西走向的唐堤，两道堤共同划分湖面。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "date": "1918年",
+          "text": "九龙池畔的昆明首座自来水厂正式送水，早期城市供水依靠这里的泉眼。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走到湖心",
+          "text": "从南门沿阮堤走到海心亭，再拐上东西向的唐堤。走到桥面回望，堤、桥和亭怎样把湖水分成几片，一眼就能看清。",
+          "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "heading": "在九龙池找泉水留下的痕迹",
+          "text": "从湖心向东北侧的九龙池走，先找泉池，再看旁边自来水历史博物馆所在的园地。想多看一面湖景，可绕到西南岛，在九曲桥上回看湖堤。",
+          "source": "https://www.yndaily.com/html/2025/yunxinwen_0925/138117.html"
+        }
+      ],
+      "season": "夏天可沿堤看荷花，冬季常有红嘴鸥从北方飞来。观鸟时留在岸上，顺着水面看鸥群起落。",
+      "food": [
+        {
+          "heading": "圆西路豆花米线",
+          "text": "从翠湖北侧往云大周边走，可到圆西路找一碗豆花米线。嫩豆花盖在米线上，拌进油辣椒和咸鲜调料，吃得到豆香和米香。",
+          "source": "https://www.yndaily.com/html/2025/yunxinwen_0925/138117.html"
+        },
+        {
+          "heading": "文林街云南咖啡",
+          "text": "湖外的文林街有不少小咖啡馆。想尝云南产区的味道，可以问问当天是否有普洱日晒豆，点一杯手冲，入口有时会尝到类似茶的回甘。",
+          "source": "https://news.ifeng.com/c/8yMy9dW0ELa"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "翠湖（昆明）",
+          "url": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+        },
+        {
+          "label": "Green Lake (Kunming)",
+          "url": "https://en.wikipedia.org/wiki/Green_Lake_(Kunming)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Green Lake (Kunming)",
+          "file": "Cuihu panorama.jpg",
+          "caption": "翠湖宽幅全景"
+        },
+        {
+          "article": "Green Lake (Kunming)",
+          "file": "Fish Watching Pavilion (48591923062).jpg",
+          "caption": "翠湖岸边的观鱼建筑"
+        },
+        {
+          "article": "Green Lake (Kunming)",
+          "file": "Bamboo forest of Cuihu Park, Kunming (20240214125109).jpg",
+          "caption": "翠湖公园内的竹林"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明1日逛吃小路线！步行友好/翠湖6️⃣店",
+          "author": "菲比popo",
+          "likes": 2368,
+          "takeaway": "作者把翠湖附近的烧烤小店、纸布石和橡皮书店串成一条步行路线。走完湖边想换个节奏，可以逛书店和文创，再往云南大学一带找吃饭的地方。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a087746000000003601ab38",
+          "noteId": "6a087746000000003601ab38"
+        },
+        {
+          "title": "如果昆明只去一个地方，我选择相信汪曾祺…",
+          "author": "走路不导航",
+          "likes": null,
+          "takeaway": "园内可穿过观鱼楼再走唐堤，停一停看湖面树影。从西门出来，想吃米线可以往仓园巷、钱局街一带走。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/aqk2w3wp/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/kunming-green-lake-park-5aabf170b203.webp",
+          "caption": "翠湖宽幅全景",
+          "author": "RoyalCathayan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cuihu_panorama.jpg"
+        },
+        {
+          "src": "./media/kunming-green-lake-park-7b04c95d9123.webp",
+          "caption": "翠湖岸边的观鱼建筑",
+          "author": "David Stanley from Nanaimo, Canada",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Fish_Watching_Pavilion_(48591923062).jpg"
+        }
+      ]
+    },
+    {
+      "id": "yunnan-military-academy",
+      "name": "云南陆军讲武堂旧址",
+      "district": "五华区",
+      "kind": "heritage",
+      "coords": [
+        102.69915,
+        25.05085
+      ],
+      "summary": "翠湖西岸的黄色校舍围出一方操场，拱门、走廊和阅操楼还保留着近代军校的格局。",
+      "history": [
+        {
+          "heading": "清末新军的学校",
+          "text": "清末为编练新式陆军、加强边防，云南在原有陆军武备学堂和陆军小学的基础上筹设讲武堂，校址选在翠湖西岸的承华圃。学校于一九〇九年创办，早期分步兵、骑兵、炮兵和工兵四科。李根源曾主持校务，朱德、叶剑英都是这所学校的毕业生。",
+          "source": "https://zh.wikipedia.org/wiki/云南陆军讲武堂"
+        },
+        {
+          "heading": "校舍围出一方操场",
+          "text": "今天保留下来的主要是北部教学区。四座两层校舍围出方形内操场，各楼经转角通廊相连，院子四角各有拱门供人出入。南北两楼原作学员宿舍，南楼中央有阅操楼，东楼处理校务，西楼用来上课，大礼堂另设在院外西北侧。原来位于教学区南面的大操场和教官宿舍已经消失。",
+          "source": "https://zh.wikipedia.org/wiki/云南陆军讲武堂#建筑"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1909年",
+          "text": "讲武堂在翠湖西岸承华圃创办并开学。",
+          "source": "https://en.wikipedia.org/wiki/Yunnan_Military_Academy"
+        },
+        {
+          "date": "1912年",
+          "text": "校名改为云南陆军讲武学校。",
+          "source": "https://zh.wikipedia.org/wiki/云南陆军讲武堂"
+        },
+        {
+          "date": "1917—1918年",
+          "text": "现存的走马转角楼式四合院主体建成。",
+          "source": "https://zh.wikipedia.org/wiki/云南陆军讲武堂#建筑"
+        },
+        {
+          "date": "1988年",
+          "text": "讲武堂旧址被列入第三批全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Yunnan"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进院先找阅操楼",
+          "text": "从翠湖西路看院落的黄色立面。若内操场开放，进院先找南楼中央凸出的阅操楼，再沿四边校舍辨认角上的拱门和回廊。",
+          "source": "https://www.yunnanmilitaryacademymuseum.com/"
+        },
+        {
+          "heading": "沿着一位校友读展",
+          "text": "如果校史展开放，可循朱德在此求学、留校任教的经历翻看展板，再到院中对照当年的教室和宿舍。展厅范围以馆方公告为准。",
+          "source": "https://en.wikipedia.org/wiki/Yunnan_Military_Academy"
+        }
+      ],
+      "season": "四季都适合读展。晴天可在庭院看各楼的立面和拱券，雨天可把时间多留给展厅。",
+      "food": [
+        {
+          "heading": "文林街小锅米线",
+          "text": "从馆外沿钱局街往文林街走，可以找现煮的小锅米线。肉末、酸腌菜和米线逐碗入锅，汤里有酸菜的酸香，怕辣可点单时交代。",
+          "source": "https://www.sohu.com/a/619565534_121123794"
+        },
+        {
+          "heading": "文林街豆面汤圆",
+          "text": "当地小吃馆也有豆面汤圆，熟糯米团外滚豆面，有的还会淋糖浆。吃完咸口米线分一碗尝尝，豆粉干香，团心软糯。",
+          "source": "https://www.sohu.com/a/619565534_121123794"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "云南陆军讲武堂",
+          "url": "https://zh.wikipedia.org/wiki/云南陆军讲武堂"
+        },
+        {
+          "label": "Yunnan Military Academy",
+          "url": "https://en.wikipedia.org/wiki/Yunnan_Military_Academy"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yunnan Military Academy",
+          "file": "Yunnan Military Academy - Kunming, Yunnan - DSC01795.JPG",
+          "caption": "翠湖西路的云南陆军讲武堂旧址"
+        },
+        {
+          "article": "Yunnan Military Academy",
+          "file": "講武堂內部全景.JPG",
+          "caption": "从内操场看围合的两层校舍"
+        },
+        {
+          "article": "Yunnan Military Academy",
+          "file": "云南陆军讲武堂-朱德半身像 2024-01-26.jpg",
+          "caption": "讲武堂旧址内的朱德半身像"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "笔记的老城图集把陆军讲武堂和翠湖、黄公东街连在同一段。看完讲武堂的黄色外墙，可以顺路去黄公东街走一段，在窄巷里对比另一类老城建筑。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "昆明｜翠湖及周边人文半日游citywalk路线",
+          "author": "雪3飞who",
+          "likes": null,
+          "takeaway": "从翠湖西门出来，隔路便能看到讲武堂。拍黄色立面时可从街对面取景，路中央有花时还能借花带作前景。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/an5lmomp/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/kunming-yunnan-military-academy-e566aeb06121.webp",
+          "caption": "翠湖西路的云南陆军讲武堂旧址",
+          "author": "Daderot",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yunnan_Military_Academy_-_Kunming,_Yunnan_-_DSC01795.JPG"
+        },
+        {
+          "src": "./media/kunming-yunnan-military-academy-5cd8911acfa4.webp",
+          "caption": "从内操场看围合的两层校舍",
+          "author": "Fan112",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%AC%9B%E6%AD%A6%E5%A0%82%E5%85%A7%E9%83%A8%E5%85%A8%E6%99%AF.JPG"
+        }
+      ]
+    },
+    {
+      "id": "yunnan-provincial-museum",
+      "name": "云南省博物馆",
+      "district": "官渡区",
+      "kind": "museum",
+      "coords": [
+        102.7522,
+        24.9522111
+      ],
+      "summary": "广福路新馆以古滇青铜器和南诏、大理国佛教艺术见长。顺着常设展从史前走到近现代，能把滇池周边的遗址放到云南全省的历史里看。",
+      "history": [
+        {
+          "heading": "从圆通山陈列室到广福路新馆",
+          "text": "云南省于1951年批准成立省博物馆筹备委员会，1959年博物馆正式成立。早期陈列分布在圆通山、圆通寺东侧等多处，1965年迁入五华区五一路新馆舍。2006年，省政府决定在官渡区宝象河左岸建设新馆，广福路馆舍于2015年5月18日开放。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#历史"
+        },
+        {
+          "heading": "从滇池南岸墓葬读古滇",
+          "text": "省博曾在晋宁石寨山和江川李家山等地开展考古发掘。石寨山位于滇池南岸，墓葬出土器物成为馆内古滇青铜陈列的重要来源。如今，青铜时代只是新馆常设展的一段，前接史前云南，后面还有东汉至魏晋、唐宋佛教艺术和元明清时期的展陈。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1951年",
+          "text": "云南省人民政府批准成立省博物馆筹备委员会。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#历史"
+        },
+        {
+          "date": "1959年",
+          "text": "云南省博物馆正式成立。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#历史"
+        },
+        {
+          "date": "1965年",
+          "text": "陈列室由此前分布的馆舍迁入五华区五一路。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#历史"
+        },
+        {
+          "date": "2015年5月18日",
+          "text": "官渡区广福路新馆正式对公众开放。",
+          "source": "https://en.wikipedia.org/wiki/Yunnan_Provincial_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看古滇青铜展的器盖和器足",
+          "text": "进馆先找“文明之光”。若牛虎铜案和四牛鎏金骑士铜贮贝器正在陈列，分别看牛背怎样形成案面、贮贝器盖上的人物和牲畜，再读展签对照李家山与石寨山两个出土地。",
+          "source": "https://www.ynxc.gov.cn/html/2026/whxdjjlb_0518/3033969.html"
+        },
+        {
+          "heading": "再到“妙香佛国”看大理国造像",
+          "text": "从青铜展转去唐宋展厅，先读南诏、大理国的年代与地域说明。若展出银鎏金镶珠金翅鸟，可从正面看冠羽、翅膀与尾羽的处理，再对照同厅佛教造像的材质与题记。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#展厅"
+        },
+        {
+          "heading": "离馆时从广福路一侧回看新馆",
+          "text": "在馆前退到可以看见整体轮廓的位置，比较紧凑的平面体量和外立面的纵向切面。前者借鉴云南传统民居“一颗印”，后者取意石林的风化地貌。",
+          "source": "https://zh.wikipedia.org/wiki/云南省博物馆#建筑"
+        }
+      ],
+      "season": "展览以室内为主，适合留给阴雨或暴晒的半天。想专看某件馆藏，出发前先看馆方的展览与借展公告。",
+      "food": [
+        {
+          "heading": "馆外的官渡炒饵块",
+          "text": "出馆可到附近官渡古镇找小吃。饵块是用米制成的片状食材，炒过后边缘微焦、中心有嚼劲，适合当一顿简餐。",
+          "source": "https://m.kunming.cn/news/c/2023-01-26/13656550.shtml"
+        },
+        {
+          "heading": "玫瑰木瓜水",
+          "text": "官渡古镇小吃店可留意这款昆明甜饮。这里的“木瓜水”是清透的冻状甜品，加玫瑰糖水吃，适合配一份咸口饵块。",
+          "source": "https://m.kunming.cn/news/c/2023-01-26/13656550.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "云南省博物馆",
+          "url": "https://zh.wikipedia.org/wiki/云南省博物馆"
+        },
+        {
+          "label": "Yunnan Provincial Museum",
+          "url": "https://en.wikipedia.org/wiki/Yunnan_Provincial_Museum"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yunnan Provincial Museum",
+          "file": "The new Yunnan Provincial Museum.jpg",
+          "caption": "广福路云南省博物馆新馆外观"
+        },
+        {
+          "article": "云南省博物馆",
+          "file": "云南省博物馆-“妙香佛国：唐宋时期的云南”展厅 2025-09-17.jpg",
+          "caption": "馆内展示唐宋时期云南的“妙香佛国”展厅"
+        },
+        {
+          "article": "云南省博物馆",
+          "file": "云南省博物馆-大鹏金翅鸟 2025-09-17.jpg",
+          "caption": "云南省博物馆所展大鹏金翅鸟"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "笔记把云南省博物馆当作集中了解云南历史的一站，建议先走二、三楼再回到一楼。可以先挑一段感兴趣的历史，再选一两件展品近看器物的材质与制作细节。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "云南省博物馆，值得N刷的9件镇馆之宝‼️",
+          "author": "Seekwow",
+          "likes": null,
+          "takeaway": "可先到文明之光展厅看古滇贮贝器的器盖，再转去妙香佛国展厅。若大理国金阿嵯耶观音立像在展，留意金身和银背光的搭配。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a502m393/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/kunming-yunnan-provincial-museum-5de64e35aa69.webp",
+          "caption": "广福路云南省博物馆新馆外观",
+          "author": "Zhangmoon618",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_new_Yunnan_Provincial_Museum.jpg"
+        },
+        {
+          "src": "./media/kunming-yunnan-provincial-museum-6c1038c3986d.webp",
+          "caption": "馆内展示唐宋时期云南的“妙香佛国”展厅",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86-%E2%80%9C%E5%A6%99%E9%A6%99%E4%BD%9B%E5%9B%BD%EF%BC%9A%E5%94%90%E5%AE%8B%E6%97%B6%E6%9C%9F%E7%9A%84%E4%BA%91%E5%8D%97%E2%80%9D%E5%B1%95%E5%8E%85_2025-09-17.jpg"
+        }
+      ]
+    },
+    {
+      "id": "guandu-old-town",
+      "name": "官渡古镇",
+      "district": "官渡区",
+      "kind": "heritage",
+      "coords": [
+        102.753306,
+        24.957889
+      ],
+      "summary": "古时滇池边的渡口，今天可沿街巷看妙湛寺、金刚塔和土主庙。在塔前广场比较石塔与砖塔，再拐进老街吃一张官渡粑粑。",
+      "history": [
+        {
+          "heading": "从蜗洞到官渡",
+          "text": "古镇在宝象河下游，旧称蜗洞，原是旧滇池东岸一片凸起的丘地。相传，南诏时期凤迦异在此设渡口，官绅经常往来，官渡之名由此而来。后来聚落发展出寺、庙、阁等多种公共建筑，今天仍可借六寺、八庙和七阁的旧称辨认各处遗迹。",
+          "source": "https://zh.wikipedia.org/wiki/官渡古镇"
+        },
+        {
+          "heading": "水患迁寺，石塔留在街心",
+          "text": "妙湛寺元代初建，原寺落成后遭水淹倒塌，1325年迁到现址。明代山门内建起密檐砖塔，门外中轴线上修了砂石砌成的金刚塔，方形塔座的四面均开券门，因而又叫穿心塔。石塔后来成为古镇广场的中心，周围分布着妙湛寺、土主庙和三圣宫。1996年，金刚塔列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/妙湛寺金刚塔"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南诏时期",
+          "text": "相传凤迦异在当时的蜗洞设渡口，此地后来得名官渡。",
+          "source": "https://zh.wikipedia.org/wiki/官渡古镇"
+        },
+        {
+          "date": "1325年",
+          "text": "早期寺院受水患毁坏后，妙湛寺迁至现址。",
+          "source": "https://zh.wikipedia.org/wiki/妙湛寺"
+        },
+        {
+          "date": "1457—1458年",
+          "text": "妙湛寺山门外的金刚塔动工，并于次年年底完成。",
+          "source": "https://zh.wikipedia.org/wiki/妙湛寺金刚塔#历史沿革"
+        },
+        {
+          "date": "2001—2003年",
+          "text": "古镇开展并完成一期修复重建工程。",
+          "source": "https://zh.wikipedia.org/wiki/官渡古镇"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从牌坊走到金刚塔广场",
+          "text": "穿过古镇牌坊找金刚塔广场，绕塔座看四面贯通的券门，再抬头看台座上的一座主塔和四座角塔。面向北侧的妙湛寺，把寺内密檐砖塔的轮廓与广场上的砂石塔作对照。",
+          "source": "https://zh.wikipedia.org/wiki/妙湛寺金刚塔"
+        },
+        {
+          "heading": "由广场折向三圣宫与土主庙",
+          "text": "广场东面是三圣宫，南面是土主庙。顺路读门额和介绍牌，再回到街巷找魁星阁。把佛寺、道观、土主信俗和文运崇祀的几处遗迹连起来，便能读懂街巷为何以塔前广场为中心。",
+          "source": "https://zh.wikipedia.org/wiki/官渡古镇"
+        }
+      ],
+      "season": "春秋适合在广场和巷子里慢走。遇节假日想认真看塔身细节，可把广场放在游览开头，吃饭时再转进小吃街。",
+      "food": [
+        {
+          "heading": "官渡粑粑",
+          "text": "古镇面饼，出炉时饼皮松软而有嚼头。初尝可以选白糖胡麻或苏子馅，喜欢花香再试玫瑰豆沙。",
+          "source": "https://m.thepaper.cn/newsDetail_forward_24797631"
+        },
+        {
+          "heading": "官渡小锅米线",
+          "text": "可在古镇小吃店吃现煮的一碗。米线下小铜锅，配肉末、酸腌菜和豌豆尖，想尝清楚汤底可请店家少放油辣椒。",
+          "source": "https://laos.kunming.cn/c/2025-07-29/13964952.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "官渡古镇",
+          "url": "https://zh.wikipedia.org/wiki/官渡古镇"
+        },
+        {
+          "label": "妙湛寺",
+          "url": "https://zh.wikipedia.org/wiki/妙湛寺"
+        },
+        {
+          "label": "妙湛寺金刚塔",
+          "url": "https://zh.wikipedia.org/wiki/妙湛寺金刚塔"
+        }
+      ],
+      "images": [
+        {
+          "article": "官渡古镇",
+          "file": "官渡古镇牌坊.jpg",
+          "caption": "官渡古镇入口牌坊"
+        },
+        {
+          "article": "妙湛寺金刚塔",
+          "file": "妙湛寺金刚塔 2025-09-17 22.jpg",
+          "caption": "广场上妙湛寺金刚塔的北面"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "路线图把省博和官渡古镇串起来，并特意标出古镇的古塔与古寺。走进主街后可以把注意力放在这些旧建筑，给塔身和寺前空间留些停留时间。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "昆明，高德扫街榜热度No1竟然是这里",
+          "author": "夏宇秋云",
+          "likes": null,
+          "takeaway": "先绕金刚塔看基座四道券门如何十字贯通，再往北到妙湛寺，比较寺前一旧一新的东西双塔。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/akov986e/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/kunming-guandu-old-town-5f2214d1ed76.webp",
+          "caption": "官渡古镇入口牌坊",
+          "author": "Iswzo",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%AE%98%E6%B8%A1%E5%8F%A4%E9%95%87%E7%89%8C%E5%9D%8A.jpg"
+        },
+        {
+          "src": "./media/kunming-guandu-old-town-bbac9323972b.webp",
+          "caption": "广场上妙湛寺金刚塔的北面",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A6%99%E6%B9%9B%E5%AF%BA%E9%87%91%E5%88%9A%E5%A1%94_2025-09-17_22.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dianchi-haigeng-park",
+      "name": "滇池海埂公园",
+      "district": "西山区",
+      "kind": "nature",
+      "coords": [
+        102.659261,
+        24.962852
+      ],
+      "summary": "滇池北岸的一段狭长滨水公园，沿湖走能望见西山轮廓，入冬后常有红嘴鸥贴水飞过。",
+      "history": [
+        {
+          "heading": "海埂把滇池分成两片",
+          "text": "滇池是由地壳断裂下陷形成的高原淡水湖，湖面海拔约一千八百八十六米。北部经长期泥沙淤积形成狭长的海埂，隔开北边较小的草海和南边宽阔的外海。海埂公园沿这道湖埂的一段展开，站在南侧岸边，眼前铺开的水面就是滇池的主体湖区。",
+          "source": "https://zh.wikipedia.org/wiki/滇池#地理"
+        },
+        {
+          "heading": "两片湖水有了各自的去路",
+          "text": "二十世纪七十年代以来，沿湖城市和农业发展带来的污染加剧了滇池的富营养化。西园隧洞于一九九六年建成，北面的草海有了单独的排水通道，从此与外海成为两个独立湖区。二〇一八年，滇池水质首次在全年评价中达到Ⅳ类。",
+          "source": "https://zh.wikipedia.org/wiki/滇池"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "约3万年前",
+          "text": "滇池经今晋宁与玉溪交界一带流入红河，后来地势变化，改入金沙江水系。",
+          "source": "https://zh.wikipedia.org/wiki/滇池#历史"
+        },
+        {
+          "date": "1988年",
+          "text": "昆明滇池风景名胜区列入第二批国家重点风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/国家级风景名胜区"
+        },
+        {
+          "date": "1996年",
+          "text": "西园隧洞建成，草海经隧洞单独排水，草海与外海分成独立湖区。",
+          "source": "https://zh.wikipedia.org/wiki/滇池#地理"
+        },
+        {
+          "date": "2018年",
+          "text": "滇池首次在全年水质评价中达到Ⅳ类。",
+          "source": "https://zh.wikipedia.org/wiki/滇池#现状"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从滇池路到湖边看西山",
+          "text": "导航到滇池路上的海埂公园，从草坪一带走到临湖步道。向西找当地人称作“睡美人”的山脊线，沿岸走一段，可比较树荫下与开阔湖边的视野。",
+          "source": "https://www.kunming.cn/news/c/2022-10-26/13617226.shtml"
+        },
+        {
+          "heading": "沿岸向东走到东码头",
+          "text": "按现场步道指示沿湖向东，在可通行的路段走到海埂东码头一带看沙滩与栈道。冬天可在岸边等鸥群飞过，乘船则以码头当日公告为准。",
+          "source": "https://kunming.cn/news/c/2026-11-29/14089779.shtml"
+        }
+      ],
+      "season": "秋末至次年初春是红嘴鸥越冬时段，具体来去随年份与天气变化。湖边有风，冬日看鸥宜带挡风外套。",
+      "food": [
+        {
+          "heading": "环湖东路一带的干椒牛肝菌",
+          "text": "从公园出来，沿前兴路与环湖东路交叉口一带找滇味馆。干辣椒炒牛肝菌带焦香，菌子厚实，适合配白饭，供应随时令变化。",
+          "source": "https://anbohui.net/upload/ueditor/file/20230629/6382364421144559988453915.pdf"
+        },
+        {
+          "heading": "海菜芋头",
+          "text": "海埂一带的滇菜馆有这道家常搭配。海菜是淡水里生长的食材，茎叶口感滑嫩，和煮得绵软的芋头一同吃，滋味清鲜。",
+          "source": "https://you.ctrip.com/food/29/16579214.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "滇池地理与沿革",
+          "url": "https://zh.wikipedia.org/wiki/滇池#地理"
+        },
+        {
+          "label": "Dian Lake",
+          "url": "https://en.wikipedia.org/wiki/Dian_Lake"
+        }
+      ],
+      "images": [
+        {
+          "article": "Dian Lake",
+          "file": "昆明滇池海埂公园 02.jpg",
+          "caption": "从海埂公园望向滇池水面与远岸城区"
+        },
+        {
+          "article": "Dian Lake",
+          "file": "海埂公园 Hai Geng Gong Yuan - panoramio.jpg",
+          "caption": "海埂公园的临湖石阶、树荫与远处山脊"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "作者特意提到海埂一带正对开阔湖面，建议把湖岸步行留到晴天清晨。想避开常见拍照点的拥挤，可选公园内较开阔的一段停下看对岸山线。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "一篇讲清昆明西山和滇池游玩！（含日落观鸥）",
+          "author": "阿琪旅行日志",
+          "likes": null,
+          "takeaway": "海埂大坝和海埂公园是两个落点，步行有一段距离。若当天索道运行且想从公园搭乘，可把公园西门设为导航点。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/awmvneqp/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/kunming-dianchi-haigeng-park-798d06532c9f.webp",
+          "caption": "从海埂公园望向滇池水面与远岸城区",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E6%BB%87%E6%B1%A0%E6%B5%B7%E5%9F%82%E5%85%AC%E5%9B%AD_02.jpg"
+        },
+        {
+          "src": "./media/kunming-dianchi-haigeng-park-7335e4327eb3.webp",
+          "caption": "海埂公园的临湖石阶、树荫与远处山脊",
+          "author": "wanghongliu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%9F%82%E5%85%AC%E5%9B%AD_Hai_Geng_Gong_Yuan_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xishan-dragon-gate",
+      "name": "西山龙门",
+      "district": "西山区",
+      "kind": "heritage",
+      "coords": [
+        102.6390194,
+        24.9521694
+      ],
+      "summary": "罗汉崖上有明清两代凿出的道教石窟，窄石道把旧石室、慈云洞和达天阁串在一起，越过龙门便是俯瞰滇池的开阔视野。",
+      "history": [
+        {
+          "heading": "从旧石室到慈云洞",
+          "text": "西山龙门始凿于明代嘉靖年间，最早的旧石室开在罗汉崖上，平面呈长方形。洞壁留有诗刻和八方功德碑记，洞口上缘还有取意于黄帝传说的凤凰御书浮雕。清乾隆年间，工匠继续在崖上开凿慈云洞，洞内仍有一尊石雕送子观音。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "heading": "达天阁刻在山体里",
+          "text": "达天阁由门坊和窟室组成，窟里的魁星、文昌帝君和关圣三尊像直接从崖壁原岩凿出。门坊紧贴绝壁，所在位置比滇池湖面高约四百米，穿过门洞便能体会石窟与湖面的落差。明清陆续形成的这组石窟于一九九三年列入云南省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明嘉靖年间",
+          "text": "罗汉崖开始开凿石窟，旧石室是最早的一处。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "date": "清乾隆年间",
+          "text": "崖壁上增凿慈云洞，窟内安置石雕送子观音。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "date": "1961年",
+          "text": "西山龙门石窟公布为昆明市级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "date": "1993年",
+          "text": "龙门石窟列入第四批云南省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿崖壁认出三处窟室",
+          "text": "按现场导向走石阶，旧石室先找洞口上缘的凤凰，慈云洞看送子观音，到达天阁再辨认窟内三尊原岩造像。狭窄石阶尽量随人流通过。",
+          "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "heading": "走到较宽处再看滇池",
+          "text": "拍龙门门坊时把岩壁一同纳入画面，再到较宽的停留处看湖面和东岸。若想坐索道上下山或跨湖，先看当日公示，再决定如何返程。"
+        }
+      ],
+      "season": "雨后石阶易滑。想看湖岸轮廓，可挑视野好的晴天，山腰风大时备一件薄外套。",
+      "food": [
+        {
+          "heading": "茶马花街的豌豆粉",
+          "text": "下山到西山脚下的茶马花街找一碗凉拌豌豆粉，豆粉切条后拌上辣油和酸味调料，适合走完石阶后当小吃。",
+          "source": "https://zixun.kunming.cn/c/9370383.shtml"
+        },
+        {
+          "heading": "茶马花街的调糕藕粉",
+          "text": "同在山脚可找这碗甜点。米糕蒸好后拌进冲调的藕粉，能一口吃到米糕的松软和藕粉的滑润。",
+          "source": "https://zixun.kunming.cn/c/9370383.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "龙门石窟（昆明）",
+          "url": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+        },
+        {
+          "label": "西山（昆明）",
+          "url": "https://zh.wikipedia.org/wiki/西山_(昆明)"
+        }
+      ],
+      "images": [
+        {
+          "article": "龙门石窟 (昆明)",
+          "file": "绝壁上的西山龙门 - panoramio.jpg",
+          "caption": "罗汉崖绝壁上的龙门建筑"
+        },
+        {
+          "article": "龙门石窟 (昆明)",
+          "file": "昆明西山龙门.jpg",
+          "caption": "西山龙门石窟的旧石室"
+        },
+        {
+          "article": "龙门石窟 (昆明)",
+          "file": "龙门远眺滇池岸边 - panoramio.jpg",
+          "caption": "从龙门崖边俯瞰滇池与远岸"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "作者提到走到龙门一带要穿抓地的运动鞋，周末比平日拥挤。若想步行上山、乘索道下山，可以把索道开放状态和末班安排提前查好。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "plog🍀 | 昆明西山攻略⛰️",
+          "author": "🌿汐🍀",
+          "likes": null,
+          "takeaway": "龙门石窟一段石阶窄陡，适合穿防滑的鞋。打算多走一段山路，可以先在山脚茶马花街备水和食物。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/amokkgkz/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/kunming-xishan-dragon-gate-a423d1924d13.webp",
+          "caption": "罗汉崖绝壁上的龙门建筑",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%BB%9D%E5%A3%81%E4%B8%8A%E7%9A%84%E8%A5%BF%E5%B1%B1%E9%BE%99%E9%97%A8_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/kunming-xishan-dragon-gate-a87fc34df89d.webp",
+          "caption": "西山龙门石窟的旧石室",
+          "author": "hellomatt",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E8%A5%BF%E5%B1%B1%E9%BE%99%E9%97%A8.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jinma-biji-archways",
+      "name": "金马碧鸡坊",
+      "district": "西山区",
+      "kind": "landmark",
+      "coords": [
+        102.70864,
+        25.03626
+      ],
+      "summary": "金碧路上的一东一西两座牌坊，认清题额，再向北找第三座忠爱坊。",
+      "history": [
+        {
+          "heading": "老城中轴南端的双坊",
+          "text": "金马、碧鸡二坊立在金碧路与三市街交汇处，正对老昆明传统南北中轴的南端。金马坊在东，碧鸡坊在西，两座牌坊均高约十二米、宽约十八米，中间隔着数十米。往北还有一座纪念元代治滇官员赛典赤的忠爱坊，三坊平面位置近似一个“品”字，也成了辨认老城街道格局的线索。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "heading": "街道拓宽时重立的地标",
+          "text": "双坊初建于明宣德年间，清代两次被毁，又分别在康熙和光绪年间重建。第二次重建由当时的云贵总督岑毓英主持。二十世纪六十年代以后，旧坊在文化大革命期间被拆除。今天广场上的两座牌坊，是二十世纪九十年代末拓宽金碧路时重建的，延续了东金马、西碧鸡的布局。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明宣德年间",
+          "text": "在昆明旧城中轴南端初建金马、碧鸡两座牌坊。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "date": "1687年",
+          "text": "清康熙二十六年，在顺治年间被毁的双坊重建。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "date": "清光绪年间",
+          "text": "云贵总督岑毓英主持重建在咸丰年间遭毁的牌坊。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "date": "1998—1999年",
+          "text": "金碧路拓宽，拆毁多年的双坊重建，形成今天所见的城市地标。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从广场辨认东西双坊",
+          "text": "站在金碧广场开阔处先看两坊的相对位置，再走近看题额和层层挑出的檐角。面向金碧路时，抬头读题额就能分清哪一座是金马、哪一座是碧鸡。",
+          "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "heading": "顺三市街找忠爱坊",
+          "text": "看完东西双坊，沿人行过街设施往北走向三市街南端，找题着“忠爱”的第三座牌坊。回望金碧路，可以看出三坊与旧城轴线的关系。",
+          "source": "https://www.kmmuseum.com/wap/info.asp?id=1399"
+        }
+      ],
+      "season": "四季都可步行看坊。白天宜看檐下彩饰和题额，想把两坊都留在照片里，可趁黄昏从广场内取景。",
+      "food": [
+        {
+          "heading": "宝善街过桥米线",
+          "text": "从双坊往北面的老商街走，宝善街是吃过桥米线的老去处。传统吃法把滚汤、肉片、蔬菜与米线分开端来，按店家的顺序下料。",
+          "source": "https://www.kunming.cn/news/c/2012-07-26/3030105.shtml"
+        },
+        {
+          "heading": "南屏街玫瑰鲜花饼",
+          "text": "从广场逛到南屏步行街，可在糕饼铺找玫瑰鲜花饼。薄酥皮包着食用玫瑰花馅，想带走就选独立包装，想尝酥皮可先买单个。",
+          "source": "https://www.highspeed.mtr.com.hk/res/pdf/Attraction-Guide-Kunming_sc.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "金马碧鸡坊",
+          "url": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+        },
+        {
+          "label": "金碧路",
+          "url": "https://zh.wikipedia.org/wiki/金碧路"
+        }
+      ],
+      "images": [
+        {
+          "article": "金马碧鸡坊",
+          "file": "金碧广场 - 航拍 - 2025-05-16 01.jpg",
+          "caption": "俯看金碧广场与牌坊周边街道"
+        },
+        {
+          "article": "金马碧鸡坊",
+          "file": "Kunming Jinma Biji Fang 20250813 183853.jpg",
+          "caption": "二十世纪九十年代末重建的金马碧鸡坊"
+        },
+        {
+          "article": "金马碧鸡坊",
+          "file": "金马碧鸡坊 1930-06 (Dia 018-057).jpg",
+          "caption": "1930年6月拍下的昆明牌坊旧影"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次去云南怎么玩❓",
+          "author": "小云在旅行🏅",
+          "likes": 1452,
+          "takeaway": "看完金马碧鸡坊，想在老城里顺路吃饭，可参考图集里南屏街一带的过桥米线、汽锅鸡和鲜花饼。挑一份热食，再带一块鲜花饼边走边吃。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a845daf000000003301297a",
+          "noteId": "6a845daf000000003301297a"
+        },
+        {
+          "title": "昆明老街翠湖Citywalk一日游",
+          "author": "奶油NN",
+          "likes": null,
+          "takeaway": "白天去金碧广场，可以留意日照下牌坊的金色细部。看过双坊，想接着逛旧街可步行去昆明老街。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/azzgw2l5/"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/kunming-jinma-biji-archways-f218cf8c5456.webp",
+          "caption": "俯看金碧广场与牌坊周边街道",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%A2%A7%E5%B9%BF%E5%9C%BA_-_%E8%88%AA%E6%8B%8D_-_2025-05-16_01.jpg"
+        },
+        {
+          "src": "./media/kunming-jinma-biji-archways-6d468ef88948.webp",
+          "caption": "二十世纪九十年代末重建的金马碧鸡坊",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Kunming_Jinma_Biji_Fang_20250813_183853.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dounan-flower-market",
+      "name": "斗南花市",
+      "district": "呈贡区",
+      "kind": "district",
+      "coords": [
+        102.7864874,
+        24.90557
+      ],
+      "summary": "滇池东岸的一座鲜切花批发和零售市场。到主场馆看成捆的玫瑰、百合和洋桔梗，从分级、包装与发货看懂花是怎样走出云南的。",
+      "history": [
+        {
+          "heading": "滇池东岸从种菜到种花",
+          "text": "斗南花市在滇池东岸的呈贡区，当地原有蔬菜种植传统。二十世纪八十年代，斗南开始发展商品花卉种植，鲜切花逐渐从田里走向批发市场。到二〇一三年，斗南供应的鲜切花已超过当时国内供应量的一半。",
+          "source": "https://en.wikipedia.org/wiki/Chenggong,_Kunming#Economy"
+        },
+        {
+          "heading": "地铁通到交易区旁",
+          "text": "地铁1号线的斗南站在2013年启用，站址位于彩云中路与兴呈路交叉口。2020年4号线通车后，金桂街站成为距离斗南花市更近的车站。两站同在斗南街道一带，去市场时可把金桂街和花都路当作参照，沿途还能找到花卉电子交易中心。",
+          "source": "https://zh.wikipedia.org/wiki/斗南站"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20世纪80年代",
+          "text": "斗南开始发展商业花卉种植，为后来的鲜切花交易铺路。",
+          "source": "https://en.wikipedia.org/wiki/Chenggong,_Kunming#Economy"
+        },
+        {
+          "date": "至2010年代初",
+          "text": "斗南花卉市场发展成面向全国的主要鲜切花交易市场。",
+          "source": "https://en.wikipedia.org/wiki/Chenggong,_Kunming#Economy"
+        },
+        {
+          "date": "2013年",
+          "text": "昆明地铁1号线开通斗南站，轨道交通抵达斗南片区。",
+          "source": "https://zh.wikipedia.org/wiki/斗南站"
+        },
+        {
+          "date": "2020年9月",
+          "text": "地铁4号线金桂街站开通，成为距花市更近的地铁站。",
+          "source": "https://zh.wikipedia.org/wiki/斗南站"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从金桂街走进“花花世界”主场馆",
+          "text": "从金桂街沿导向标识走进花市，认准“花花世界”主场馆。先比较同一种花的枝长、花苞开放程度和每把支数，再决定买整把还是做混搭。",
+          "source": "https://nync.yn.gov.cn/html/2023/lvseshipin-lunbo_1206/402623.html"
+        },
+        {
+          "heading": "往花都路看交易与发货",
+          "text": "出主场馆后可沿街找花卉电子交易中心外观，回到零售区观察商户分拣和包扎。带花过夜或跨城前，先问清保水包装、发货时间和配送范围。",
+          "source": "https://nync.yn.gov.cn/html/2023/lvseshipin-lunbo_1206/402623.html"
+        }
+      ],
+      "season": "一年四季都有鲜切花可看，品类跟随产季和供货变化。节日前若要找特定品种或颜色，多留时间在摊位间比较。",
+      "food": [
+        {
+          "heading": "花市里的现烤玫瑰鲜花饼",
+          "text": "用食用玫瑰做馅的酥皮点心，出炉时外壳容易掉酥屑，掰开便能闻到馅里的花香。逛花市时可先买一枚现尝。",
+          "source": "https://nync.yn.gov.cn/html/2026/zhoushilianbo-new_0424/1425833.html"
+        },
+        {
+          "heading": "花卉主题店的玫瑰拿铁",
+          "text": "花市餐饮里常见的花香饮品，可先问店家用的是玫瑰糖浆还是花酱，再决定甜度，适合找座位歇一会儿时点。",
+          "source": "https://yn.people.com.cn/n2/2026/0407/c372455-41544898.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "呈贡区・斗南的花卉经济",
+          "url": "https://en.wikipedia.org/wiki/Chenggong,_Kunming#Economy"
+        },
+        {
+          "label": "斗南街道",
+          "url": "https://zh.wikipedia.org/wiki/斗南街道"
+        },
+        {
+          "label": "金桂街站",
+          "url": "https://zh.wikipedia.org/wiki/金桂街站"
+        }
+      ],
+      "images": [
+        {
+          "article": "斗南街道",
+          "file": "昆明斗南花卉市场01.jpg",
+          "caption": "2018年斗南花卉市场主入口"
+        },
+        {
+          "article": "斗南街道",
+          "file": "斗南花卉电子交易中心01.jpg",
+          "caption": "斗南花卉电子交易中心建筑"
+        },
+        {
+          "article": "斗南街道",
+          "file": "昆明斗南花卉市场 (8511603207).jpg",
+          "caption": "2013年迁址前的斗南鲜切花交易现场"
+        }
+      ],
+      "notes": [
+        {
+          "title": "昆明旅游真实感受。。（仅个人观点）",
+          "author": "椰也一二三",
+          "likes": 2637,
+          "takeaway": "作者建议想看批发交易就把斗南放到晚些时候，主场馆里可以先逛鲜切花和多肉，再决定要不要买。图中以金桂街作为靠近市场的地铁下车点。",
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6d9fb7000000002403fd21",
+          "noteId": "6a6d9fb7000000002403fd21"
+        },
+        {
+          "title": "零基础第一次去云南旅游保姆级攻略！",
+          "author": "丽江阿泉",
+          "likes": 2293,
+          "takeaway": "作者把斗南花市同翠湖、昆明老街及滇池列进市内游览建议。花市位置与老城有距离，适合单独预留一段交通和挑花时间。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69ee9d74000000003502e638",
+          "noteId": "69ee9d74000000003502e638"
+        },
+        {
+          "title": "亚洲最大的鲜花交易市场-昆明斗南花市",
+          "author": "10087（互关好友）",
+          "likes": null,
+          "takeaway": "挑鲜切花可以先绕摊问一圈，看看花瓣有没有焦边、枝条切口是否新鲜。已经扎紧又不方便验货的花束可以先缓一缓。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/al464848/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/kunming-dounan-flower-market-15fff47e56c1.webp",
+          "caption": "2018年斗南花卉市场主入口",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E6%96%97%E5%8D%97%E8%8A%B1%E5%8D%89%E5%B8%82%E5%9C%BA01.jpg"
+        },
+        {
+          "src": "./media/kunming-dounan-flower-market-2441ff304b9a.webp",
+          "caption": "斗南花卉电子交易中心建筑",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%96%97%E5%8D%97%E8%8A%B1%E5%8D%89%E7%94%B5%E5%AD%90%E4%BA%A4%E6%98%93%E4%B8%AD%E5%BF%8301.jpg"
+        }
+      ]
+    }
+  ]
+}

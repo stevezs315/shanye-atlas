@@ -1,0 +1,1015 @@
+{
+  "id": "lijiang",
+  "name": "丽江",
+  "english": "Lijiang",
+  "theme": "纳西瓦灰与雪山靛蓝",
+  "subtitle": "石巷沿水，雪峰在北",
+  "intro": "丽江在滇西北的玉龙雪山脚下。黑龙潭的泉水流入大研古城，铺着灰瓦的纳西民居沿水巷展开。往北，束河的石桥与白沙的殿宇壁画保留着不同的聚落记忆。雪山东麓的蓝月谷与高处的冰川，各有一种看山的距离。",
+  "places": [
+    {
+      "id": "sifang-square",
+      "name": "丽江古城四方街",
+      "district": "古城区",
+      "kind": "heritage",
+      "coords": [
+        100.23283,
+        26.87553
+      ],
+      "summary": "大研古城的梯形老集市。到广场认清几条主街的走向，再往东走到大石桥，看石板街怎样接上水巷。",
+      "history": [
+        {
+          "heading": "茶马古道上的集市",
+          "text": "四方街位于大研古城中心，广场呈梯形，旧时是茶马古道上的互市之所。七一街向东南伸展，五一街向东，新华街和东大街则从北侧向外延伸，主街再分出许多小巷。四周砖木店屋紧贴街面，从广场一角就能看清集市、商铺与街巷的关系。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%96%B9%E8%A1%97_(%E4%B8%BD%E6%B1%9F)"
+        },
+        {
+          "heading": "水渠、石桥与古城修复",
+          "text": "大研是丽江的历史中心，水道把石桥与街巷串在一起，纳西民居的木构和雕花窗又留下了与明代汉族商人往来的痕迹。1996年丽江地震之后，地方政府开展传统民居修复。次年，大研连同北面的白沙、束河一并列入世界遗产名录。",
+          "source": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang#History"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "大理国末至元初",
+          "text": "纳西首领将统治中心由白沙迁往狮子山一带，大研古城开始形成。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "明代",
+          "text": "木氏土司在今四方街东侧修建大石桥，双孔石拱横跨中河。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%A4%A7%E7%9F%B3%E6%A1%A5"
+        },
+        {
+          "date": "清道光年间",
+          "text": "杨家三人先后中举，官民出资在广场附近的巷口修建科贡坊。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%A7%91%E8%B4%A1%E5%9D%8A#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "1997年",
+          "text": "大研、白沙和束河以丽江古城之名一同列入世界遗产名录。",
+          "source": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang#History"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从西侧看五花石广场",
+          "text": "先站在广场西侧找西河，再往场心走，看看铺地石色与几条主街的岔口。过去这里借河道高差放水洗街，沿边走一圈比匆匆穿过更容易看清地势。",
+          "source": "https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml"
+        },
+        {
+          "heading": "向东走到大石桥",
+          "text": "从广场沿五一街向东走约百米，在密士巷口找大石桥。先从河边看双拱，再上桥看五花石铺面和两岸贴水而建的屋子。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%A4%A7%E7%9F%B3%E6%A1%A5"
+        }
+      ],
+      "season": "想看清街巷和铺石，上午光线较好。夏季降雨多，湿石板和桥面容易滑，下雨时可缩短临水一段。",
+      "food": [
+        {
+          "heading": "鸡豆凉粉",
+          "text": "大石桥一带的密士巷可找古城小吃。鸡豆凉粉切薄片拌香醋、蒜水和辣椒油，口感滑嫩，怕辣可以请店家少放辣油。",
+          "source": "https://lijiang.yunnan.cn/system/2025/09/25/033662548.shtml"
+        },
+        {
+          "heading": "纳西蜜饯",
+          "text": "逛大研街巷时可留意装罐或散卖的纳西蜜饯。它是用果蔬糖渍制成的甜点，买一小份分着尝，看看店里有哪些原料。",
+          "source": "https://www.thepaper.cn/newsDetail_forward_23555030"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "四方街",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9B%9B%E6%96%B9%E8%A1%97_(%E4%B8%BD%E6%B1%9F)"
+        },
+        {
+          "label": "丽江古城",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+        },
+        {
+          "label": "丽江大石桥",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%A4%A7%E7%9F%B3%E6%A1%A5"
+        }
+      ],
+      "images": [
+        {
+          "article": "四方街 (丽江)",
+          "file": "丽江四方街.JPG",
+          "caption": "大研四方街的石铺广场"
+        },
+        {
+          "article": "Old Town of Lijiang",
+          "file": "Square Street, Old Town of Lijiang 1.JPG",
+          "caption": "四方街西侧科贡坊附近的街景"
+        },
+        {
+          "article": "Old Town of Lijiang",
+          "file": "Square Street cobblestones.JPG",
+          "caption": "四方街的石板铺面近景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "懒人版路线｜1天如何游玩丽江古城？",
+          "author": "陈小梨与旅行家",
+          "likes": 2600,
+          "takeaway": "作者从挂满油纸伞的小巷走到四方街，再去大研花巷看彩色许愿墙和楼梯。这段可以把窄巷、广场和街巷的不同尺度连着看。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/693d632f000000001b024fa5"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/lijiang-sifang-square-be7313702d8e.webp",
+          "caption": "丽江古城四方街 · 丽江四方街",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E5%9B%9B%E6%96%B9%E8%A1%97.JPG"
+        },
+        {
+          "src": "./media/lijiang-sifang-square-91406effc4a0.webp",
+          "caption": "四方街西侧科贡坊附近的街景",
+          "author": "BrokenSphere",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Square_Street,_Old_Town_of_Lijiang_1.JPG"
+        }
+      ]
+    },
+    {
+      "id": "mu-mansion",
+      "name": "木府",
+      "district": "古城区",
+      "kind": "museum",
+      "coords": [
+        100.2329306,
+        26.8726694
+      ],
+      "summary": "狮子山脚下的木氏土司衙署旧址。从忠义坊沿轴线走过议事厅、万卷楼，最后登上靠山一侧的院落。",
+      "history": [
+        {
+          "heading": "从衙署到山脚的宫室",
+          "text": "木府始建于明洪武十五年，是纳西族木氏土司处理政务与居住的府署。万历年间增建了忠义坊、玉音楼与寿星楼，府署的营建吸收了中原官式建筑讲求对称的做法。1639年徐霞客到丽江，在游记中把府中殿宇的华丽与王者宫室相比。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "heading": "兵火之后的重建",
+          "text": "1860年战火焚毁了木府大部分建筑。光绪年间后人曾在原址重修住宅，只恢复了三进院落，后来连幸存的忠义石牌坊也遭到毁坏。1996年丽江地震后，当地筹款恢复府署规模，工程于1999年竣工，并在这里设立丽江古城博物院。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1382年",
+          "text": "明洪武十五年，木氏土司府署始建。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "1639年",
+          "text": "徐霞客游历丽江，在游记中写到木氏土司府的殿宇规模。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "1860年",
+          "text": "杜文秀攻占丽江，木府大部分建筑毁于战火。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        },
+        {
+          "date": "1999年",
+          "text": "木府恢复重建工程竣工，这里成为丽江古城博物院。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%8E%86%E5%8F%B2"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿中轴辨认各院用途",
+          "text": "从光义街官院巷到忠义坊，过仪门先看宽阔的议事厅，再往万卷楼与护法殿走，对照展板分辨议政、藏书与处理家事的空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%BB%BA%E7%AD%91"
+        },
+        {
+          "heading": "从光碧楼向山坡走",
+          "text": "经过后花园门楼光碧楼再去玉音楼，体力充足可继续上台阶到三清殿一带。回身看中轴怎样顺着狮子山坡抬升，雨天可以在较低的院落折返。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%BB%BA%E7%AD%91"
+        }
+      ],
+      "season": "晴天适合走到高处看屋脊和院落层次。雨天上坡石阶会湿滑，留出看低处展陈的时间。",
+      "food": [
+        {
+          "heading": "忠义市场小锅米线",
+          "text": "出木府可往光义街南侧的忠义市场找小吃区，点现煮的小锅米线当早点或简餐，按口味选辣度。",
+          "source": "https://m.yunnan.cn/system/2025/07/09/033540046.shtml"
+        },
+        {
+          "heading": "古城腊排骨火锅",
+          "text": "想坐下来吃正餐，可在古城街巷找腊排骨火锅。排骨风干后下锅，汤有咸鲜的腊香，可先尝汤再加豆腐或青菜。",
+          "source": "https://lijiang.yunnan.cn/system/2025/09/25/033662548.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "木府",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C"
+        },
+        {
+          "label": "丽江土司",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%9C%9F%E5%8F%B8"
+        }
+      ],
+      "images": [
+        {
+          "article": "木府",
+          "file": "木府议事厅 - 42772093244.jpg",
+          "caption": "木府中轴线上的议事厅正面"
+        },
+        {
+          "article": "木府",
+          "file": "木府万卷楼 - 28601935417.jpg",
+          "caption": "木府的万卷楼与重檐"
+        }
+      ],
+      "notes": [
+        {
+          "title": "丽江古城一日游 市场→木府→花巷→四方街",
+          "author": "小小树莓",
+          "likes": 1297,
+          "takeaway": "作者从忠义市场一带步行到木府，参观时听了土司故事，并推荐在三清殿一带回看古城屋顶。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/69d4ead2000000002202aeba"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/lijiang-mu-mansion-3ee03ca47174.webp",
+          "caption": "木府 · Mu Mansion entrance",
+          "author": "BrokenSphere",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mu_Mansion_entrance.JPG"
+        },
+        {
+          "src": "./media/lijiang-mu-mansion-184041d5fc45.webp",
+          "caption": "木府 · 丽江古城 木府 2026-04-01 01",
+          "author": "Roller Coaster Philosophy",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E_%E6%9C%A8%E5%BA%9C_2026-04-01_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "black-dragon-pool",
+      "name": "黑龙潭与东巴文化博物馆",
+      "district": "古城区",
+      "kind": "heritage",
+      "coords": [
+        100.233275,
+        26.8876083
+      ],
+      "summary": "象山脚下的泉潭供养着大研古城的水巷。潭边看得月楼与雪峰，北端的市博物院读东巴经书和纳西仪式。",
+      "history": [
+        {
+          "heading": "从象山泉眼到古城水巷",
+          "text": "黑龙潭又叫玉泉，泉群位于象山脚下，主要由山另一侧的九子海洼地及周边山系补给。潭水从锁翠桥下流出，沿玉河南下，分成东、中、西三路进入大研。古城里依渠开出的街巷、横跨河道的石桥，都能从这处水源找到线索。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        },
+        {
+          "heading": "龙神祠与迁来的五凤楼",
+          "text": "乾隆二年，当地纳西人兴建龙神祠，祭祀与玉泉相连的龙神。潭边古建筑的来历各异，得月楼在火灾后于1963年重建，五凤楼原是明代福国寺的建筑，后来迁入园中。沿潭走一圈，可以看到清代祠庙、迁建木构与桥楼在同一处水景里相接。",
+          "source": "https://en.wikipedia.org/wiki/Black_Dragon_Pool"
+        },
+        {
+          "heading": "五凤楼里的第一批藏品",
+          "text": "丽江县博物馆于1984年开馆，最初借用黑龙潭内的五凤楼，首批藏品来自原县文化馆。后来博物馆迁入新馆，2004年与丽江市文物管理所合并组建市博物院。馆里的东巴展把古籍、仪式场景和艺术品放在一起，帮助访客理解文字怎样用于纳西人的祭仪。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1737年",
+          "text": "当地纳西人于乾隆二年修建龙神祠。",
+          "source": "https://en.wikipedia.org/wiki/Black_Dragon_Pool"
+        },
+        {
+          "date": "1963年",
+          "text": "得月楼在原楼失火后重建。",
+          "source": "https://en.wikipedia.org/wiki/Black_Dragon_Pool"
+        },
+        {
+          "date": "1984年",
+          "text": "丽江县博物馆在公园内的五凤楼开馆，后来发展为丽江市博物院。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "date": "2006年",
+          "text": "黑龙潭古建筑群列入第六批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从文明坊辨认出水口",
+          "text": "从古城一侧到文明坊，先认锁翠桥下流向大研的水道，再在潭南岸沿岸找五孔桥与得月楼的同框位置。雪峰露出时抬高视线，风静时留意水里的倒影。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        },
+        {
+          "heading": "到北端读一页东巴经书",
+          "text": "从潭边往北走到丽江市博物院。可先看古籍文献和象形文字的说明，再对照展厅里的礼仪场景，留意经书里的人物、动物和器物怎样被画成符号。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2"
+        }
+      ],
+      "season": "晴静的清晨可以试拍倒影，雪山能见度与潭水水位都会变化。雨天把更多时间留给馆内展览，潭边石面湿滑，过桥放慢脚步。",
+      "food": [
+        {
+          "heading": "象山市场的腊排骨火锅",
+          "text": "出园后可到象山市场一带找丽江腊排骨。排骨经腌制风干，煮出来的汤已经有咸鲜底味，适合配白菜、豆腐一类吸汤的食材。",
+          "source": "https://www.lijiang.cn/news/other/article/177848.html"
+        },
+        {
+          "heading": "纳西米灌肠",
+          "text": "古城周边纳西小吃摊可留意这道米食，常用米和猪血灌入肠衣，切片煎热。口感软糯，外缘微焦，可和鸡豆凉粉各点一小份。",
+          "source": "https://www.ynxc.gov.cn/html/2025/zsdt_0123/3019368.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "丽江黑龙潭",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+        },
+        {
+          "label": "丽江市博物院",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "label": "Black Dragon Pool",
+          "url": "https://en.wikipedia.org/wiki/Black_Dragon_Pool"
+        }
+      ],
+      "images": [
+        {
+          "article": "丽江黑龙潭",
+          "file": "Lijiang-Parc de l'étang du dragon noir.JPG",
+          "caption": "隔潭看五孔桥、得月楼与远处的玉龙雪山"
+        },
+        {
+          "article": "丽江黑龙潭",
+          "file": "丽江黑龙潭 07.jpg",
+          "caption": "黑龙潭边的得月楼与潭面倒影"
+        },
+        {
+          "article": "Dongba Culture Museum",
+          "file": "Lijiang Oct 2007 205.jpg",
+          "caption": "2007年东巴文化博物馆里给访客书写东巴文字的人"
+        },
+        {
+          "article": "Dongba Culture Museum",
+          "file": "Lijiang Oct 2007 206.jpg",
+          "caption": "博物馆旧展板上东巴文与埃及、巴比伦图符的对照"
+        }
+      ],
+      "notes": [],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/lijiang-black-dragon-pool-851f2c526505.webp",
+          "caption": "黑龙潭与东巴文化博物馆 · 丽江黑龙潭 07",
+          "author": "madras91",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD_07.jpg"
+        },
+        {
+          "src": "./media/lijiang-black-dragon-pool-c467f3aa82b1.webp",
+          "caption": "隔潭看五孔桥、得月楼与远处的玉龙雪山",
+          "author": "Gérald Tapp",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lijiang-Parc_de_l%27%C3%A9tang_du_dragon_noir.JPG"
+        }
+      ]
+    },
+    {
+      "id": "shuhe-ancient-town",
+      "name": "束河古镇",
+      "district": "古城区",
+      "kind": "heritage",
+      "coords": [
+        100.20333,
+        26.92278
+      ],
+      "summary": "从束河老四方街过青龙桥，再向上游找九鼎龙潭。泉水、皮匠和马帮曾在这里养成一座纳西集镇。",
+      "history": [
+        {
+          "heading": "茶马古道上的皮匠集镇",
+          "text": "束河是纳西人在丽江较早形成的聚居地之一。明代以来，经营皮革加工等手艺的人陆续聚居，村寨逐渐发展成茶马古道上的集镇。老四方街曾是夜市，人们提灯沿青龙河往来。三圣宫还设有供奉皮匠祖师孙膑的楼阁，留下了当年手工业的痕迹。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        },
+        {
+          "heading": "从十和院到束河民居建筑群",
+          "text": "束河的纳西语村名意为高峰下的村寨，指的是村后的聚宝山。明末徐霞客在去芝山解脱林途中，记下了靠近中济海、临水而建的大聚落，称它为十和院。今天以束河民居建筑群列入世界遗产的，正是这处依山傍水的聚落。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代",
+          "text": "皮革加工等手工业者在束河聚集，村落发展为茶马古道上的集镇。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "明末",
+          "text": "徐霞客前往芝山解脱林途中，在游记中记下当时称作十和院的束河聚落。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "清代",
+          "text": "九鼎龙潭上端建有三圣宫，殿楼供奉观音、龙王与皮匠祖师孙膑。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "1997年",
+          "text": "束河民居建筑群和白沙、大研共同成为世界文化遗产丽江古城的组成部分。",
+          "source": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从老四方街到青龙桥",
+          "text": "导航时写清“束河老四方街”。从市场广场往西到青龙桥，先在桥头看桥面与街巷的接法，再从岸边看石拱如何跨过青龙河。",
+          "source": "https://ynmz.yn.gov.cn/index.php/cms/dimingfengcai/10076.html"
+        },
+        {
+          "heading": "沿水渠向上游走",
+          "text": "从青龙桥沿渠往聚宝山脚走到九鼎龙潭，先从岸边找泉水入渠的方向，再看三圣宫临水一侧的楼基和回廊。晴天无风时可以留意潭中的倒影。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        }
+      ],
+      "season": "春天留意青龙桥旁的新柳，秋天可看西坡漆树变色。雨后桥面和沿渠石板易滑，沿溪走时可在开阔处停下看景。",
+      "food": [
+        {
+          "heading": "鸡豆凉粉",
+          "text": "在古镇小吃店找这道纳西小食。鸡豆磨浆凝成凉粉，切条凉拌滑嫩，煎过则有一层焦香脆边。",
+          "source": "https://ljw.e.lijiang.cn/article/183070.html"
+        },
+        {
+          "heading": "北门附近的罐罐米线",
+          "text": "逛完老街可以往北门一带找小锅现煮的罐罐米线，店家常有不同汤底，想吃清爽一点可以先问有哪些口味。它是云南风味的简餐。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "束河古镇",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+        },
+        {
+          "label": "丽江古城世界遗产",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+        }
+      ],
+      "images": [
+        {
+          "article": "束河古镇",
+          "file": "20240503 Qinglong Qiao, Lijiang.jpg",
+          "caption": "束河老四方街西侧的青龙桥"
+        },
+        {
+          "article": "束河古镇",
+          "file": "Shuhe Street, Lijiang, Yunnan, China.jpg",
+          "caption": "束河古镇的街巷和沿街铺面"
+        },
+        {
+          "article": "束河古镇",
+          "file": "束河古鎮－民居.jpg",
+          "caption": "束河古镇的传统民居"
+        }
+      ],
+      "notes": [
+        {
+          "title": "束河古镇（美食篇）",
+          "author": "面腆小美",
+          "likes": 2252,
+          "takeaway": "作者住在束河期间常到北门一带吃米线，罐罐米线偏爱臭豆腐味，土鸡米线则连吃了五天。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a5f243a000000000401ed31"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/lijiang-shuhe-ancient-town-6b7f89a3b241.webp",
+          "caption": "束河老四方街西侧的青龙桥",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240503_Qinglong_Qiao,_Lijiang.jpg"
+        },
+        {
+          "src": "./media/lijiang-shuhe-ancient-town-c0ddb6eb66c8.webp",
+          "caption": "束河古镇的街巷和沿街铺面",
+          "author": "Luke Chantrell",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shuhe_Street,_Lijiang,_Yunnan,_China.jpg"
+        }
+      ]
+    },
+    {
+      "id": "baisha-murals",
+      "name": "白沙壁画",
+      "district": "玉龙纳西族自治县",
+      "kind": "museum",
+      "coords": [
+        100.21546,
+        26.95838
+      ],
+      "summary": "先在白沙古街找到大宝积宫与琉璃殿，再进殿看明清壁画里不同信仰如何共处一墙。",
+      "history": [
+        {
+          "heading": "从琉璃殿到大宝积宫",
+          "text": "白沙村的琉璃殿和大宝积宫是先后兴建的明代建筑，相邻而立。琉璃殿始建于永乐年间，大宝积宫建于万历年间。两座殿宇都采用中国传统营造方式，殿中的壁画与建筑一起保留下来，今天走进院落仍可把建筑和画作放在原来的空间关系里看。",
+          "source": "https://de.wikipedia.org/wiki/Dabaoji-Palast_und_Liuli-Halle"
+        },
+        {
+          "heading": "同处一院的宗教图像",
+          "text": "大宝积宫与琉璃殿所在的建筑群曾承载禅宗、密教与道教等信仰活动。墙画的图像中可见金刚乘佛教的题材，而这组建筑本身沿用中式殿堂形制。把殿名、建筑和壁画并在一起读，就能看见明代白沙怎样把不同来源的宗教艺术留在同一处场所。",
+          "source": "https://de.wikipedia.org/wiki/Dabaoji-Palast_und_Liuli-Halle"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明永乐年间",
+          "text": "白沙村建起琉璃殿，是现存壁画建筑群中较早的一座。",
+          "source": "https://de.wikipedia.org/wiki/Dabaoji-Palast_und_Liuli-Halle"
+        },
+        {
+          "date": "明万历年间",
+          "text": "大宝积宫建于琉璃殿近旁，后成为白沙壁画的重要保存地点。",
+          "source": "https://de.wikipedia.org/wiki/Dabaoji-Palast_und_Liuli-Halle"
+        },
+        {
+          "date": "1996年",
+          "text": "大宝积宫与琉璃殿以明代古建筑列入第四批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%AC%AC%E5%9B%9B%E6%89%B9%E5%85%A8%E5%9B%BD%E9%87%8D%E7%82%B9%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D"
+        },
+        {
+          "date": "1997年",
+          "text": "白沙民居建筑群作为丽江古城的一部分，列入联合国教科文组织《世界遗产名录》。",
+          "source": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先抬头看两座殿的出檐",
+          "text": "到院内先辨认琉璃殿与大宝积宫，站在殿外比较屋檐下的斗拱。大宝积宫是重檐，从侧面看层层相交的斜拱，容易读出两座建筑的差别。",
+          "source": "https://m.ynghy.cn/nd.jsp?id=961"
+        },
+        {
+          "heading": "进殿先看整铺，再找人物",
+          "text": "原作展厅如开放，在大宝积宫先找《如来海会图》的说明，退开看主尊与周围人像的层次，再近看小像的衣饰和手势。照明和拍摄按现场标识。",
+          "source": "https://llw.yunnan.cn/html/2018-04/11/content_5159746.htm"
+        },
+        {
+          "heading": "再沿白沙古街看民居",
+          "text": "出院后顺白沙古街走到开阔处，回望店屋之间的街轴和雪山方向。街巷保留的民居格局可以与壁画所在的宗教院落对照着看。",
+          "source": "https://whc.unesco.org/en/list/811/"
+        }
+      ],
+      "season": "参观重点在室内，阴雨天也适合读壁画。若还想在白沙古街望雪山，把这段散步放在云层较薄时，雨后留心庭院石阶。",
+      "food": [
+        {
+          "heading": "白沙古街的牦牛肉小锅",
+          "text": "出馆可到白沙古街找云南酸菜或牦牛肉小锅。想保留汤的鲜味，可以先尝原汤，再加蘸水，洋芋和时蔬留到后面下锅。"
+        },
+        {
+          "heading": "丽江粑粑配酥油茶",
+          "text": "白沙纳西人有用酥油茶配丽江粑粑当早点的吃法。出馆想简单垫一口，可在古街小店找这组搭配，问一问粑粑的甜咸口味。",
+          "source": "https://m.ynghy.cn/nd.jsp?id=961"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大宝积宫与琉璃殿",
+          "url": "https://de.wikipedia.org/wiki/Dabaoji-Palast_und_Liuli-Halle"
+        },
+        {
+          "label": "白沙镇文物保护单位",
+          "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E6%B2%99%E9%95%87_(%E7%8E%89%E9%BE%99%E5%8E%BF)#%E6%96%87%E7%89%A9%E4%BF%9D%E6%8A%A4%E5%8D%95%E4%BD%8D"
+        },
+        {
+          "label": "丽江古城世界遗产",
+          "url": "https://en.wikipedia.org/wiki/Old_Town_of_Lijiang"
+        }
+      ],
+      "images": [
+        {
+          "article": "白沙镇 (玉龙县)",
+          "file": "Dabaoji Gong.jpg",
+          "caption": "保存白沙壁画的大宝积宫殿宇"
+        },
+        {
+          "article": "白沙镇 (玉龙县)",
+          "file": "Liuli Dian.jpg",
+          "caption": "与大宝积宫并列为全国重点文物保护单位的琉璃殿"
+        },
+        {
+          "article": "白沙镇 (玉龙县)",
+          "file": "白沙壁画景区大门 2024-08-06.jpg",
+          "caption": "白沙古街一侧的壁画参观入口"
+        }
+      ],
+      "notes": [
+        {
+          "title": "丽江白沙古镇最值得一来的地方是这里！",
+          "author": "紫陌的陌行记",
+          "likes": null,
+          "takeaway": "作者看壁画时先认出画面中央的如来和周围神像，再留意飞天童子手中的花果与飘动的衣带。",
+          "evidence": "repost",
+          "source": "https://post.m.smzdm.com/p/a46oxge7/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/lijiang-baisha-murals-5510b6b38b4a.webp",
+          "caption": "白沙壁画 · 白沙古镇 03",
+          "author": "Caitriana Nicholson",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%B2%99%E5%8F%A4%E9%95%87_03.jpg"
+        },
+        {
+          "src": "./media/lijiang-baisha-murals-c88ff0467dd3.webp",
+          "caption": "白沙壁画 · Former Residence of Joseph Francis Charles Rock in Lijiang 06 2017-09",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Joseph_Francis_Charles_Rock_in_Lijiang_06_2017-09.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jade-dragon-snow-mountain",
+      "name": "玉龙雪山",
+      "district": "玉龙纳西族自治县",
+      "kind": "nature",
+      "coords": [
+        100.175,
+        27.098333
+      ],
+      "summary": "从甘海子的高山草甸望扇子陡，索道与步道开放时可到冰川公园近看白水一号冰川。",
+      "history": [
+        {
+          "heading": "灰岩抬升成雪岭",
+          "text": "玉龙雪山主要由泥盆纪和石炭纪的碳酸盐岩组成，部分岩层变成了大理岩。山体在第四纪大幅抬升，形成今天的断块褶皱山，主峰扇子陡由石炭纪灰岩构成。主峰附近仍可见悬冰川和冰斗冰川，山脚谷地也保存着古冰川磨蚀留下的地形。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E5%9C%B0%E7%90%86"
+        },
+        {
+          "heading": "扇子陡的登山记录",
+          "text": "主峰扇子陡海拔五千五百九十六米。澳大利亚登山家玛丽·拜尔斯一九三八年率队尝试攀登，因天气恶劣折返。一九八七年，菲尔·佩拉尔塔-拉莫斯与埃里克·珀尔曼沿积雪沟槽和石灰岩陡壁攀爬，并在随后发表的登山简报里报告已抵达峰顶。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain#Exploration_history"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1938年",
+          "text": "玛丽·拜尔斯率领一支六人队伍尝试攀登，因恶劣天气未能抵达峰顶。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain#Exploration_history"
+        },
+        {
+          "date": "1987年5月8日",
+          "text": "菲尔·佩拉尔塔-拉莫斯和埃里克·珀尔曼报告登上扇子陡。他们的登山报告刊于次年的《美国高山年刊》。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain#Exploration_history"
+        },
+        {
+          "date": "1988年",
+          "text": "玉龙雪山与丽江古城、虎跳峡、泸沽湖共同组成丽江玉龙雪山风景名胜区，列入第二批国家级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到甘海子先认雪岭",
+          "text": "在东麓约2900米的草甸选开阔处，朝西看并列的峰脊和谷地。峰顶入云时，可以沿开放的游道看草甸和山麓林带的交界。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E7%94%98%E6%B5%B7%E5%AD%90"
+        },
+        {
+          "heading": "在冰川公园选观景高度",
+          "text": "若冰川公园索道及步道当天开放，先在4506米平台停一停，辨认白水一号冰川与裸露岩壁的边界。状态舒适且上段开放时，再沿栈道分段走向4680米观景台。",
+          "source": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain#Tourism"
+        }
+      ],
+      "season": "冬春晴朗时可在甘海子等雪峰从云里露出，早晚风冷。夏季降雨多，云雾容易遮住高处，出发前查看天气与景区的索道、栈道公告。",
+      "food": [
+        {
+          "heading": "白沙古街的纳西铜火锅",
+          "text": "下山后可去白沙古街吃热锅。纳西铜锅常用土鸡或腊排骨作底，再加洋芋、豆腐、粉丝和时蔬，跟同行的人分吃更合适。",
+          "source": "https://www.lijiang.cn/article/116698.html"
+        },
+        {
+          "heading": "进山前吃丽江粑粑",
+          "text": "可在城区早点铺买刚烙好的粑粑，咬开能见到酥松的面层。甜口、咸口都常见，赶早出发时可当早餐带走。",
+          "source": "https://www.yn.gov.cn/ynxwfbt/html/twzb/1049.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "玉龙雪山",
+          "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1"
+        },
+        {
+          "label": "玉龙雪山的攀登与风景区",
+          "url": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain"
+        }
+      ],
+      "images": [
+        {
+          "article": "Jade Dragon Snow Mountain",
+          "file": "Yulong xue shan.jpg",
+          "caption": "从丽江远望玉龙雪山的连绵峰脊"
+        },
+        {
+          "article": "Jade Dragon Snow Mountain",
+          "file": "1 yulong xueshan 2012.jpg",
+          "caption": "玉龙雪山高处的冰川与裸露山岩"
+        },
+        {
+          "article": "玉龙雪山",
+          "file": "云南，玉龙雪山4.jpg",
+          "caption": "夏季冰川公园，画面左侧为白水一号冰川"
+        }
+      ],
+      "notes": [
+        {
+          "title": "10号 丽江玉龙雪山日照金山概率为90%",
+          "author": "丽江旅行自由行",
+          "likes": null,
+          "takeaway": "作者选在甘海子瑞士风情园等日出，出发前会把日出时间、云层覆盖和能见度一起看，再判断雪峰有没有机会被照亮。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ax6qq4g9/"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/lijiang-jade-dragon-snow-mountain-fc223f50b6ee.webp",
+          "caption": "从丽江远望玉龙雪山的连绵峰脊",
+          "author": "Evilbish",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yulong_xue_shan.jpg"
+        },
+        {
+          "src": "./media/lijiang-jade-dragon-snow-mountain-6afd8d10cd2d.webp",
+          "caption": "玉龙雪山高处的冰川与裸露山岩",
+          "author": "chensiyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:1_yulong_xueshan_2012.jpg"
+        }
+      ]
+    },
+    {
+      "id": "blue-moon-valley",
+      "name": "蓝月谷",
+      "district": "玉龙纳西族自治县",
+      "kind": "nature",
+      "coords": [
+        100.24192,
+        27.12939
+      ],
+      "summary": "白水河在雪山东麓串起蓝绿湖面和浅色阶瀑，从湖边就能看见山、林与水的层次。",
+      "history": [
+        {
+          "heading": "白水河的融水与浅色河床",
+          "text": "蓝月谷在玉龙雪山东麓，夹在甘海子和云杉坪之间，白水河流经谷底。河水来自海拔四五千米处冰川和雪原的融水。河床和浅台铺着大理岩等浅色碎石，清水漫过去，仍能看见一层灰白的石底。白水河的名字就来自这样的河床和水色。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E7%99%BD%E6%B0%B4%E6%B2%B3"
+        },
+        {
+          "heading": "同一段水色的两个名字",
+          "text": "白水河指的是流过谷底的河，蓝月谷是后来用来称呼这一处河谷的景区名称。流过石滩的清水露出浅色河床，到了宽阔水面又能显出蓝色。当地一种说法把弯如月牙的谷形与晴日的水色相连，由此有了蓝月谷这个名字。沿岸走一段，可以对照两种命名所指的景象。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E8%97%8D%E6%9C%88%E8%B0%B7"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "第四纪冰川活动期",
+          "text": "玉龙雪山山体大幅抬升，山麓保留了冰川磨蚀形成的古地貌。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E5%9C%B0%E7%90%86"
+        },
+        {
+          "date": "1988年",
+          "text": "蓝月谷所在的玉龙雪山片区被纳入丽江玉龙雪山国家级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1"
+        },
+        {
+          "date": "2007年5月8日",
+          "text": "包含蓝月谷在内的玉龙雪山景区获批国家5A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看玉液湖和白水台",
+          "text": "按当天指示到蓝月谷下车，先走玉液湖和白水台瀑布一侧的开放步道。从浅色阶瀑转向开阔湖面，能看出水深与光线变化时的不同色调。",
+          "source": "https://mapcarta.com/W1000077392"
+        },
+        {
+          "heading": "沿湖找雪山倒影",
+          "text": "有时间就沿开放游道继续看镜潭湖、蓝月湖和听涛湖。无风时在开阔岸边等水面平静，把林线和远处山峰一起收入倒影，返程按当日站牌找接驳。",
+          "source": "https://lijiang.yunnan.cn/system/2022/03/23/031986203.shtml"
+        }
+      ],
+      "season": "水色随云量和日照变化，晴日可多走几段岸线比较，风小的时候更容易看到倒影。雨天留意台阶、石面和木栈道湿滑。",
+      "food": [
+        {
+          "heading": "白沙鸡豆凉粉",
+          "text": "可把小吃留到出景区后，在白沙古街找鸡豆凉粉。当地鸡豆磨浆制成的凉粉颜色偏灰，天气凉时可找煎热的吃法。",
+          "source": "https://m.ynghy.cn/nd.jsp?id=961"
+        },
+        {
+          "heading": "回丽江城里吃腊排骨",
+          "text": "风干的腊排骨炖出偏咸鲜的汤，适合点青菜和土豆入锅一起煮。可留到回丽江城区再坐下来吃。",
+          "source": "https://www.lijiang.cn/article/140825.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "蓝月谷（玉龙雪山条目）",
+          "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E8%97%8D%E6%9C%88%E8%B0%B7"
+        },
+        {
+          "label": "白水河",
+          "url": "https://en.wikipedia.org/wiki/Baishui_River"
+        }
+      ],
+      "images": [
+        {
+          "article": "玉龙雪山",
+          "file": "玉龙雪山风光 - panoramio (6).jpg",
+          "caption": "蓝月谷里，白水河越过浅色阶台形成的瀑布"
+        },
+        {
+          "article": "玉龙雪山",
+          "file": "玉龙雪山的湖泊 - panoramio.jpg",
+          "caption": "玉龙雪山脚下的蓝月湖"
+        },
+        {
+          "article": "玉龙雪山",
+          "file": "玉龙雪山蓝月谷 20260221-5.jpg",
+          "caption": "从蓝月谷岸边望向玉龙雪山主峰"
+        }
+      ],
+      "notes": [],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/lijiang-blue-moon-valley-cbb8c19aab9a.webp",
+          "caption": "蓝月谷里，白水河越过浅色阶台形成的瀑布",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1%E9%A3%8E%E5%85%89_-_panoramio_(6).jpg"
+        },
+        {
+          "src": "./media/lijiang-blue-moon-valley-10e0de50f083.webp",
+          "caption": "玉龙雪山脚下的蓝月湖",
+          "author": "空之境界",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1%E7%9A%84%E6%B9%96%E6%B3%8A_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wangu-pavilion",
+      "name": "狮子山万古楼",
+      "district": "古城区",
+      "kind": "landmark",
+      "coords": [
+        100.2301611,
+        26.87385
+      ],
+      "summary": "大研西侧狮子山顶的五层木楼。沿楼梯换一层视线，东望古城灰瓦，天气清朗时北望玉龙雪山。",
+      "history": [
+        {
+          "heading": "山顶看整座木构城镇",
+          "text": "万古楼坐落于丽江古城西侧的狮子山。现今所见的五层木楼建于1997年，与丽江古城入列世界遗产同年。楼身由十六根高木柱支撑，四面可见成对的石狮，内梯逐层通向楼上。登楼后，坡下民居的瓦顶与远处雪峰可以放在同一片视野里看。",
+          "source": "https://en.wikipedia.org/wiki/Wangu_Pavilion"
+        },
+        {
+          "heading": "同一座山上的清代院落",
+          "text": "狮子山另有一处清代文昌宫。它始建于雍正三年，1831年才迁到这座山上，咸丰、同治年间在战乱中毁坏，1878年重建大殿。文昌宫的迁址和修复都早于如今的万古楼，在山坡走访时，可以从这座院落读到狮子山在成为古城观景地之前的历史。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1831年",
+          "text": "文昌宫于清道光十一年迁至狮子山。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        },
+        {
+          "date": "1878年",
+          "text": "战乱后，狮子山上的文昌宫重建大殿。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        },
+        {
+          "date": "1997年",
+          "text": "山顶现存的万古楼建成，同年丽江古城列入世界遗产名录。",
+          "source": "https://en.wikipedia.org/wiki/Wangu_Pavilion"
+        },
+        {
+          "date": "2023年",
+          "text": "狮子山文昌宫被列为丽江市第四批市级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从新华街一侧走上狮子山",
+          "text": "由四方街转新华街黄山上段，顺坡认狮子山和万古楼的指示。山腰可留意文昌宫所在的院落，走到山顶再用石阶、石狮和五重屋檐辨认万古楼。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        },
+        {
+          "heading": "先看木柱，再找雪峰",
+          "text": "如遇楼层开放，沿内梯走时留意高木柱如何贯穿各层。向东俯看成片的纳西民居和折入巷间的屋脊，北面云开时再找玉龙雪山。",
+          "source": "https://en.wikipedia.org/wiki/Wangu_Pavilion"
+        }
+      ],
+      "season": "晴日看得清屋脊和北面的雪峰，树荫下的坡道入夜会凉得快。雨后上下石阶宜慢走，远山被云遮住时，仍可近看瓦顶与山坡的关系。",
+      "food": [
+        {
+          "heading": "酥油茶配丽江粑粑",
+          "text": "下山后可在大研街巷找茶馆，先问有无咸口酥油茶。打匀的酥油茶入口带奶香，配一块挂着酥层的现烙粑粑，适合坐下歇脚。",
+          "source": "https://lijiang.yunnan.cn/system/2024/12/26/033347971.shtml"
+        },
+        {
+          "heading": "纳西铜锅煮鱼",
+          "text": "想吃正餐，可在古城纳西菜馆找铜锅煮鱼。鱼肉煮熟后先尝汤再试店家的蘸水，问清当天用什么鱼，按同行人数点一锅。",
+          "source": "https://www.lijiang.cn/news/travel/article/175139.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "万古楼",
+          "url": "https://en.wikipedia.org/wiki/Wangu_Pavilion"
+        },
+        {
+          "label": "丽江古城文昌宫",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+        }
+      ],
+      "images": [
+        {
+          "article": "Wangu Pavilion",
+          "file": "丽江万古楼 02.jpg",
+          "caption": "狮子山上的丽江万古楼"
+        },
+        {
+          "article": "Wangu Pavilion",
+          "file": "Wangu Pagoda (48369105057).jpg",
+          "caption": "狮子山顶的万古楼与木楼檐角"
+        },
+        {
+          "article": "Wangu Pavilion",
+          "file": "Wangu Pavilion ceiling 1.JPG",
+          "caption": "万古楼内仰视可见的天花构件和装饰"
+        },
+        {
+          "article": "Wangu Pavilion",
+          "file": "Wangu Pavilion lion 1.JPG",
+          "caption": "万古楼前的石狮细部"
+        }
+      ],
+      "notes": [
+        {
+          "title": "‼️丽江古城的“偷懒”指南｜这样📸拍赞爆朋友",
+          "author": "来日并不方长",
+          "likes": 138,
+          "takeaway": "作者喜欢日落前约一小时到狮子山观景台，把古城瓦顶与玉龙雪山拍进同一画面。半山的文昌宫也可俯拍屋顶。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/69bd5c2c0000000022002a6e"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/lijiang-wangu-pavilion-f24ed252a925.webp",
+          "caption": "狮子山上的丽江万古楼",
+          "author": "Caitriana Nicholson",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E4%B8%87%E5%8F%A4%E6%A5%BC_02.jpg"
+        },
+        {
+          "src": "./media/lijiang-wangu-pavilion-9dbcbeac12da.webp",
+          "caption": "狮子山顶的万古楼与木楼檐角",
+          "author": "David Stanley from Nanaimo, Canada",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wangu_Pagoda_(48369105057).jpg"
+        }
+      ]
+    }
+  ]
+}

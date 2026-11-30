@@ -1,0 +1,1013 @@
+{
+  "id": "dali",
+  "name": "大理",
+  "english": "Dali",
+  "theme": "苍山松青与白族石墙",
+  "subtitle": "从苍山溪谷走到洱海村巷",
+  "intro": "苍山东麓，大理古城的城门和崇圣寺三塔相隔不远，往北到喜洲，白族院落沿集市和田畴展开。洱海西岸的村路通向码头，东岸则能从双廊和海印村回望苍山。把山里的清碧溪和湖边的村巷放在一起看，就能读出大理从山脊到水岸的地形。",
+  "places": [
+    {
+      "id": "dali-old-town",
+      "name": "大理古城",
+      "district": "大理市·大理镇",
+      "kind": "heritage",
+      "coords": [
+        100.161081,
+        25.693911
+      ],
+      "summary": "从南门踏进明代府城的街巷，沿复兴路看五华楼、元帅府旧址和白族民居的青瓦白墙。",
+      "history": [
+        {
+          "heading": "从南诏故都到明代府城",
+          "text": "南诏先以太和城为都，后来迁入阳苴咩城，大理国也沿用后者。明军平定云南后，在阳苴咩城以东另筑大理府城，形成今日古城的基础。府城四面设门、四角建楼，南门称承恩楼，西门原称苍山楼，门名也标出了古城与山水之间的方位关系。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城#歷史"
+        },
+        {
+          "heading": "复兴路上的旧址与重建",
+          "text": "杜文秀在一八五六年攻占大理府城，城内的元帅府旧址如今为大理市博物馆。连接南北两门的复兴路还经过五华楼、城隍庙和文庙，沿路可辨认府城生活的不同层次。今天所见的南北门楼重建于一九八四年，复兴路上的五华楼则于一九九九年重修。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1382年",
+          "text": "明洪武十五年兴建大理府城，奠定现存古城的格局。",
+          "source": "https://zh.wikipedia.org/wiki/大理市#历史"
+        },
+        {
+          "date": "1692年",
+          "text": "清廷重修四座城楼，东门改称承清楼，西门改称永镇楼。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城#歷史"
+        },
+        {
+          "date": "1856年",
+          "text": "杜文秀攻下大理府城，城内成为其政权的政治中心。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城#歷史"
+        },
+        {
+          "date": "1982年",
+          "text": "大理列入第一批国家历史文化名城。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从南门进入复兴路",
+          "text": "先在城门外看城楼与砖石城台的比例，再沿复兴路向北走。元帅府旧址和五华楼相距不远，时间紧可先看这段。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城#現狀"
+        },
+        {
+          "heading": "从五华楼往文庙走",
+          "text": "继续向北认一认文庙和城隍庙，再拐入护国路。主街看街市，两侧巷口适合留意白墙上的彩绘、瓦檐和门楼。",
+          "source": "https://zh.wikipedia.org/wiki/大理古城#現狀"
+        }
+      ],
+      "season": "早晨适合看门楼和巷子，傍晚适合逛店吃饭。夏季遇阵雨时，石板路容易湿滑，步行穿有纹路的鞋。",
+      "food": [
+        {
+          "heading": "北门菜市的烤乳扇",
+          "text": "把牛奶做成的薄片在炭火上烤软、卷起，趁热吃能尝到奶香和薄边的焦香。想尝甜口可加一点玫瑰酱。",
+          "source": "https://dalidaily.dlzrm.cn/pad/202507/02/88a2beb2-c8b1-43be-bbdc-46314accf7e0.pdf"
+        },
+        {
+          "heading": "古城街头的烧饵块",
+          "text": "饵块是压成薄圆片的米食，烤到两面微焦再卷馅。点单时可问有没有油条，酱料可按自己口味选甜或辣。",
+          "source": "https://qc.hg.hbjc.gov.cn/qjxmt/qjfc/202204/t20220425_1703667.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大理古城",
+          "url": "https://zh.wikipedia.org/wiki/大理古城"
+        },
+        {
+          "label": "大理镇与古城（英文）",
+          "url": "https://en.wikipedia.org/wiki/Dali_Town,_Yunnan"
+        },
+        {
+          "label": "五华楼",
+          "url": "https://zh.wikipedia.org/wiki/五华楼"
+        }
+      ],
+      "images": [
+        {
+          "article": "大理古城",
+          "file": "Dali Ancient Town 20260220-7.jpg",
+          "caption": "大理古城南城门"
+        },
+        {
+          "article": "五华楼",
+          "file": "Wuhua Tower (48570460141).jpg",
+          "caption": "复兴路上的五华楼"
+        },
+        {
+          "article": "大理古城",
+          "file": "Dali Ancient Town 20260220-2.jpg",
+          "caption": "从五华楼俯瞰古城街巷"
+        }
+      ],
+      "notes": [
+        {
+          "title": "在大理体验了七种不同的手工👂",
+          "author": "和我去吃饭好吗",
+          "likes": null,
+          "takeaway": "作者在古城一家手作店选图案、蘸色压印，用店里的手工东巴纸做甲马，也试做了冰箱贴。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a19b7160000000006034e5d"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/dali-dali-old-town-82332946c627.webp",
+          "caption": "复兴路上的五华楼",
+          "author": "David Stanley from Nanaimo, Canada",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wuhua_Tower_(48570460141).jpg"
+        },
+        {
+          "src": "./media/dali-dali-old-town-b7b5e660d276.webp",
+          "caption": "从五华楼俯瞰古城街巷",
+          "author": "ShuQizhe",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dali_Ancient_Town_20260220-2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "chongsheng-three-pagodas",
+      "name": "崇圣寺三塔",
+      "district": "大理市·大理镇",
+      "kind": "heritage",
+      "coords": [
+        100.145939,
+        25.708489
+      ],
+      "summary": "苍山应乐峰下，一座方形千寻塔与南北两座八角砖塔错落而立，转到聚影池可候一池倒影。",
+      "history": [
+        {
+          "heading": "千寻塔与两座八角塔",
+          "text": "三塔立在苍山应乐峰下，东侧千寻塔是方形密檐砖塔，十六层塔檐逐层向上收束。西侧分列南北的两座小塔平面呈八角，塔身与主塔形成鲜明对比。三塔确切的建造年份仍有不同说法，千寻塔第十四层发现的南诏中兴二年题记，是辨认主塔年代的重要线索。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔"
+        },
+        {
+          "heading": "塔身里留下的修缮史",
+          "text": "明嘉靖年间，大理士绅李元阳先主持重修千寻塔，再修南、北两座小塔，塔基石栏杆也是这次整修留下的。一九七八年至一九八一年，修缮人员填补塔身裂缝、清去明代在外面加砌的包砖，还复原了曾因地面抬升而被当作塔门的二层后窗。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#历史"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "889年",
+          "text": "千寻塔第十四层留有南诏中兴二年题记。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#历史"
+        },
+        {
+          "date": "1550—1553年",
+          "text": "李元阳主持重修千寻塔与南北小塔。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#历史"
+        },
+        {
+          "date": "1961年",
+          "text": "崇圣寺三塔被列入第一批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔"
+        },
+        {
+          "date": "1978—1981年",
+          "text": "三塔实施大修，处理塔身裂缝并清理塔内，期间出土多件佛教文物。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#历史"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先正看，再侧看三塔",
+          "text": "从东面看高低相衬的三塔，再沿塔区步道换侧面角度，比较千寻塔的密檐与小塔的八角轮廓，顺带辨认塔基东侧的石照壁。",
+          "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#结构"
+        },
+        {
+          "heading": "到聚影池看水面与塔影",
+          "text": "从塔区移步聚影池，沿池岸找能同时收入三座塔的角度。风大时可把苍松和砖塔作为前后景，等水面平静再拍倒影。",
+          "source": "https://www.dalisanta.com/content/read/32.html"
+        }
+      ],
+      "season": "想看倒影，风小比季节更重要。夏季云雨变化快，更适合留些机动时间。冬季晴早能看见清晰的山脊，塔区空地受风时偏凉。",
+      "food": [
+        {
+          "heading": "古城北门方向的酸辣鱼",
+          "text": "看完三塔可回古城找白族菜馆。酸辣鱼以酸木瓜、青梅和辣椒提味，喜欢果酸的可以先尝一口汤，也可配米饭。",
+          "source": "https://www.dalidaily.com/wl/fydl/2026/0130/65385.html"
+        },
+        {
+          "heading": "城里的凉鸡米线",
+          "text": "从三塔回古城后，想简单吃一餐可找凉鸡米线。米线上铺鸡丝，再浇酸甜调味汁，点单时可按口味请店家少放辣。",
+          "source": "https://dali.yunnan.cn/system/2026/04/24/033979879.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "崇圣寺三塔",
+          "url": "https://zh.wikipedia.org/wiki/崇圣寺三塔"
+        },
+        {
+          "label": "三塔（英文）",
+          "url": "https://en.wikipedia.org/wiki/Three_Pagodas"
+        },
+        {
+          "label": "崇圣寺（英文）",
+          "url": "https://en.wikipedia.org/wiki/Chongsheng_Temple_(Yunnan)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Three Pagodas",
+          "file": "Three Pagodas of Chongsheng Temple front view from entrance.jpg",
+          "caption": "从入口正面看千寻塔和两座小塔"
+        },
+        {
+          "article": "崇圣寺三塔",
+          "file": "20260223 Dali Chongsheng Temple, viewing the Three Pagodas and their reflections from the Juying Pool 02.jpg",
+          "caption": "聚影池水面里的三塔倒影"
+        },
+        {
+          "article": "崇圣寺三塔",
+          "file": "The Three Pagodas of the Chongsheng Temple in 1930s.jpg",
+          "caption": "二十世纪三十年代的崇圣寺三塔旧照"
+        }
+      ],
+      "notes": [],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/dali-chongsheng-three-pagodas-1d8fe27a1c63.webp",
+          "caption": "聚影池水面里的三塔倒影",
+          "author": "Ngguls",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20260223_Dali_Chongsheng_Temple,_viewing_the_Three_Pagodas_and_their_reflections_from_the_Juying_Pool_02.jpg"
+        },
+        {
+          "src": "./media/dali-chongsheng-three-pagodas-a447b4cbfa76.webp",
+          "caption": "二十世纪三十年代的崇圣寺三塔旧照",
+          "author": "不详",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_Three_Pagodas_of_the_Chongsheng_Temple_in_1930s.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xizhou",
+      "name": "喜洲古镇",
+      "district": "大理市·喜洲镇",
+      "kind": "district",
+      "coords": [
+        100.1306694,
+        25.8559
+      ],
+      "summary": "从四方街转进白族商宅，看照壁和门楼，再走到东安门外的田边回望古镇。",
+      "history": [
+        {
+          "heading": "茶马古道上的商埠",
+          "text": "喜洲坐落在洱海西北侧的平原，历史上是茶马古道上的贸易站。南诏时期，这里距王国的政治和军事中心仅数公里，曾作军事据点，也有王室行宫。到了二十世纪初，商人严子珍在镇中心留下宅院，后来经过修整，成为介绍喜洲地方历史和白族建筑的场所。",
+          "source": "https://en.wikipedia.org/wiki/Xizhou,_Dali"
+        },
+        {
+          "heading": "白族大院的两种格局",
+          "text": "喜洲受保护的白族古建筑群包括严家院、杨家院、董家院等，宅院多用土、木、砖、石建造。三坊一照壁由三面房屋和一面照壁围出院心，四合五天井则在四面房屋围合的主院之外，把四角也留作小天井。进院后抬头看屋檐之间的开口，就能辨认这两种格局。",
+          "source": "https://zh.wikipedia.org/wiki/喜洲白族古建筑群"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "8世纪",
+          "text": "南诏兴起，喜洲靠近王国中心，曾设军事据点和王室行宫。",
+          "source": "https://en.wikipedia.org/wiki/Xizhou,_Dali"
+        },
+        {
+          "date": "1920年",
+          "text": "经营永昌祥商号的严子珍在四方街西南角建成严家大院。",
+          "source": "https://zh.wikipedia.org/wiki/严家院"
+        },
+        {
+          "date": "第二次世界大战期间",
+          "text": "喜洲一带曾设飞虎队使用的简易机场和无线电站。",
+          "source": "https://en.wikipedia.org/wiki/Xizhou,_Dali"
+        },
+        {
+          "date": "2001年6月",
+          "text": "喜洲白族古建筑群列入第五批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/喜洲白族古建筑群"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从四方街进严家大院",
+          "text": "先在四方街看几条街巷如何汇到镇中心。若院落开放，再进严家大院，从门楼走到庭心，抬头辨认正房、厢房和照壁的位置。",
+          "source": "https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html"
+        },
+        {
+          "heading": "从东安门看田和镇",
+          "text": "从镇中心穿巷向东安门，走到田边后沿公共小路停一停，回头看从白墙、瓦顶到大片田地的过渡，把田埂留给耕作的人。",
+          "source": "https://www.yndali.gov.cn/dlsrmzf/c106753/2018963858960453632/4AxcMQDG.pdf"
+        }
+      ],
+      "season": "田景随播种、长势与收割而变。初秋临近稻熟时可留意田色，遇雨可把更多时间留给街巷和院落。",
+      "food": [
+        {
+          "heading": "喜洲破酥粑粑",
+          "text": "四方街周边可以找现烤的破酥粑粑。面团揉入猪油，烤出层层酥皮，点单时可问当天的甜口和咸口。",
+          "source": "https://www.ynxc.gov.cn/html/2026/ymkyn_0318/3032896.html"
+        },
+        {
+          "heading": "白族三道茶",
+          "text": "在镇上找有三道茶的茶席，顺次喝苦茶、甜茶、回味茶。可以留意第二杯的甜香怎样过渡到第三杯的坚果香。",
+          "source": "https://www.neac.gov.cn/seac/ztzl/201806/1067375.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "喜洲镇",
+          "url": "https://en.wikipedia.org/wiki/Xizhou,_Dali"
+        },
+        {
+          "label": "喜洲白族古建筑群",
+          "url": "https://zh.wikipedia.org/wiki/喜洲白族古建筑群"
+        },
+        {
+          "label": "严家院",
+          "url": "https://zh.wikipedia.org/wiki/严家院"
+        }
+      ],
+      "images": [
+        {
+          "article": "喜洲白族古建筑群",
+          "file": "Former Residence of Yan Zizhen 092 2017-09.jpg",
+          "caption": "严子珍故居第三进的主房和厢房"
+        },
+        {
+          "article": "喜洲白族古建筑群",
+          "file": "喜洲古镇-严家大院大门.jpg",
+          "caption": "严家大院的门楼与院墙"
+        },
+        {
+          "article": "Xizhou, Dali",
+          "file": "Rice fields and the town of Xizhou.JPG",
+          "caption": "喜洲镇外的稻田与远处村屋"
+        },
+        {
+          "article": "Xizhou, Dali",
+          "file": "大理喜洲扎染.jpg",
+          "caption": "严家大院内展示的蓝白扎染布"
+        }
+      ],
+      "notes": [
+        {
+          "title": "18套云南穿搭合集🦋附拍照机位！！",
+          "author": "白水鉴心",
+          "likes": 8874,
+          "takeaway": "笔记第2张在喜洲古镇转角楼的门口拍摄。想找这个拍摄位置，可以直接定位转角楼。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69ccc797000000001d01eee5"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/dali-xizhou-dc0f7b4fba60.webp",
+          "caption": "严家大院的门楼与院墙",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%96%9C%E6%B4%B2%E5%8F%A4%E9%95%87-%E4%B8%A5%E5%AE%B6%E5%A4%A7%E9%99%A2%E5%A4%A7%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/dali-xizhou-a729847bced8.webp",
+          "caption": "喜洲镇外的稻田与远处村屋",
+          "author": "Chris DeLacy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Rice_fields_and_the_town_of_Xizhou.JPG"
+        }
+      ]
+    },
+    {
+      "id": "longkan-wharf",
+      "name": "龙龛码头",
+      "district": "大理市·大理镇龙龛村",
+      "kind": "landmark",
+      "coords": [
+        100.2075759,
+        25.6958416
+      ],
+      "summary": "从龙下登村的古渡照壁走到临水观景台，清晨正对洱海东岸。回身进村，还能在巷口读到古渡与白族聚落的关系。",
+      "history": [
+        {
+          "heading": "龙下登的湖岸聚落",
+          "text": "大理镇的聚落分布在苍山与洱海之间，镇域从西面的山峰向东降到洱海西岸。龙龛村就位于这条山水轴线上，临水的龙下登是龙龛村委会下辖的自然村。2013年，龙下登列入第二批中国传统村落。从古渡往村里走，能看到村巷如何接到渡口。",
+          "source": "https://zh.wikipedia.org/wiki/大理镇"
+        },
+        {
+          "heading": "渡口所在的洱海航道",
+          "text": "公路运输还不发达时，木船曾从下关或上关装运粮食、煤炭和红糖，一湖连着不同岸段与集镇。洱海后来发展国营客货运输，又有专门的游览艇。按大理港的港区划分，龙龛码头与才村、桃源码头同属洱海港区，也正是这张航运网络中的一个湖西节点。",
+          "source": "https://zh.wikipedia.org/wiki/大理港#历史"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1872年",
+          "text": "洱海设船官管理船舶运输，龙龛所在的湖区有了专门的航运管理职务。",
+          "source": "https://zh.wikipedia.org/wiki/大理港#管理"
+        },
+        {
+          "date": "1958年",
+          "text": "下关、双廊、挖色及海岛的木船运输合作社合并，成立大理州航运公司。",
+          "source": "https://zh.wikipedia.org/wiki/大理港#管理"
+        },
+        {
+          "date": "2013年8月",
+          "text": "龙龛古渡所在的龙下登村入选第二批中国传统村落。",
+          "source": "https://zh.wikipedia.org/wiki/大理镇#文化"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先找古渡，再转水杉观景台",
+          "text": "从龙下登村走到龙龛古渡牌坊，留意青石码头遗迹，再沿生态廊道走到图钉所标的水杉观景台。看日出可先找一段面朝东岸、能同时看到开阔水面和岸树的步道，停留时给人车留出通行空间。",
+          "source": "https://rbhrc.pku.edu.cn/info/1160/2526.htm"
+        },
+        {
+          "heading": "回村看海晏庵的照壁",
+          "text": "从古渡往村内走，在大青树附近找海晏庵。若院门开放，可看彩绘照壁、梁枋和金漆龙纹，把庵堂与渡口放在一起看。若打算乘船，另向运营方核对当日实际发船点和班次。",
+          "source": "https://dalidaily.dlzrm.cn/202511/26/content_75961.html"
+        }
+      ],
+      "season": "秋末到冬季可留意岸上水杉变色。为看日出出门前查东岸云量，临湖等候时备件挡风外套。阴天也可把重点放在古渡和村巷。",
+      "food": [
+        {
+          "heading": "烤乳扇",
+          "text": "看完日出可在村口小吃店或回古城时找现烤乳扇。薄片是牛奶凝成后拉制、晾干的，趁热卷玫瑰糖浆，能同时尝到乳香和花香。",
+          "source": "https://dali.yunnan.cn/system/2025/09/07/033628168.shtml"
+        },
+        {
+          "heading": "酸辣鱼",
+          "text": "午饭可到村内或古城的白族菜馆找酸辣鱼。鲜鱼在酸香带辣的汤里煮熟，有些做法还会同煮洋芋片。点一碗米饭，可以用鱼汤拌饭。",
+          "source": "https://dali.yunnan.cn/system/2025/09/07/033628168.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大理镇·龙下登村",
+          "url": "https://zh.wikipedia.org/wiki/大理镇#文化"
+        },
+        {
+          "label": "大理港·洱海港区",
+          "url": "https://zh.wikipedia.org/wiki/大理港#港区"
+        },
+        {
+          "label": "洱海",
+          "url": "https://en.wikipedia.org/wiki/Erhai_Lake"
+        }
+      ],
+      "images": [
+        {
+          "article": "大理港",
+          "file": "洱海游船码头 - panoramio.jpg",
+          "caption": "2009年龙龛湖岸游船码头的彩绘门厅"
+        },
+        {
+          "article": "大理港",
+          "file": "洱海岸边的游船 - panoramio.jpg",
+          "caption": "2009年停靠在龙龛湖岸的双层游船"
+        },
+        {
+          "article": "Erhai Lake",
+          "file": "洱海岸边 - panoramio - 江上清风1961.jpg",
+          "caption": "2009年龙龛湖岸浅水中的树木与木栈道"
+        }
+      ],
+      "notes": [
+        {
+          "title": "18套云南穿搭合集🦋附拍照机位！！",
+          "author": "白水鉴心",
+          "likes": 8874,
+          "takeaway": "笔记第5张拍于龙龛码头。作者特意记下了好看的岸边树景，也提到拍照时人很多。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69ccc797000000001d01eee5"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/dali-longkan-wharf-acfbbfe21e09.webp",
+          "caption": "2009年停靠在龙龛湖岸的双层游船",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B2%B8%E8%BE%B9%E7%9A%84%E6%B8%B8%E8%88%B9_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/dali-longkan-wharf-9d89b754dd49.webp",
+          "caption": "2009年龙龛湖岸浅水中的树木与木栈道",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B2%B8%E8%BE%B9_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961.jpg"
+        }
+      ]
+    },
+    {
+      "id": "caicun",
+      "name": "才村",
+      "district": "大理市·大理镇才村",
+      "kind": "district",
+      "coords": [
+        100.19011,
+        25.72255
+      ],
+      "summary": "从才村巷子走到洱海码头，再去龙凤村寻洱水神祠。湖岸与白族本主庙之间，是这里和洱海打交道的旧日痕迹。",
+      "history": [
+        {
+          "heading": "从才村到洱海",
+          "text": "才村坐落在大理镇的湖西平地，山边来的村道在这里通到洱海。才村码头属于洱海港区，和下关、桃源及龙龛一同列在港区名录中。一湖的交通曾服务于沿岸的集镇和村子，才村码头所处的位置，让人从旧村巷走到湖边时，还能看出这条水路与陆路交接的地形。",
+          "source": "https://zh.wikipedia.org/wiki/大理港#港区"
+        },
+        {
+          "heading": "龙凤村的洱水神",
+          "text": "才村所辖龙凤村的洱水神祠也是南才村的本主庙，主殿奉斩蟒传说中的段赤城。正德年间的方志将洱海西岸的龙神庙上溯到南诏，万历年间的方志则记作明初始建。祠边沙滩在二十世纪八十年代陆续发现二十八枚明代卫所官印，研究者推测与祭祀水神有关。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#历史"
+        },
+        {
+          "heading": "一座曾经要过桥的庙",
+          "text": "洱水神祠坐西朝东，大门望向洱海。二十世纪三十年代的记载中，祠还在湖中小岛上，要经桥走过去，后来水位下降，祠与湖岸之间露出一段陆地。现存大殿为三开间歇山顶，北厢房采用白族民居常见的硬山屋顶，留下了同一间院子里庙堂与民居两种做法。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#建筑"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1514年",
+          "text": "据《万历云南通志》，洱水神祠因地震倾颓，知府梁珠重修。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#历史"
+        },
+        {
+          "date": "1693年",
+          "text": "清康熙三十二年，提督诺穆图重修洱水神祠。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#历史"
+        },
+        {
+          "date": "1925年",
+          "text": "洱水神祠在大理地震中被毁，后来重建。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#历史"
+        },
+        {
+          "date": "1985年9月",
+          "text": "洱水神祠列入大理市第一批文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#历史"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从村巷出到才村码头",
+          "text": "进村后步行到才村码头，先看村道怎样接上湖岸。想多走一段，可沿生态廊道向北，留意近处的湖滨植被与远处东岸之间的开阔水面。打算乘船时，向运营方核对是否从才村发航。",
+          "source": "https://www.ctgii.com/scenic/holiday/967"
+        },
+        {
+          "heading": "去龙凤村辨认两种屋顶",
+          "text": "从才村码头往北走到龙凤村，另以“洱水神祠”定位。院门开放时，先看大殿两端折下来的歇山屋面，再转向一旁的北厢房，比较平直抵到山墙的硬山屋面。遇村民祭祀时给仪式留出空间。",
+          "source": "https://zh.wikipedia.org/wiki/洱水神祠#建筑"
+        }
+      ],
+      "season": "晴天可从湖边辨认对岸文笔村。阵雨后村巷石面和临水路段容易湿滑，安排村内散步时留意脚下。湖面风起时，沿村巷返回比在码头久留舒适。",
+      "food": [
+        {
+          "heading": "凉鸡米线",
+          "text": "在才村主路小吃店或回古城时可找大理凉鸡米线，凉米线搭鸡丝和酸甜带辣的调味，想尝清爽一点可请店家把辣椒另放。",
+          "source": "https://pc.dllyjszx.com/mobile/article/detail/1065"
+        },
+        {
+          "heading": "海菜芋头汤",
+          "text": "在村中白族菜馆遇到海菜芋头汤，可和口味重的菜一起点。当地称海菜的水生菜吃的是鲜嫩茎叶，芋头煮软后给清汤带来绵糯口感。",
+          "source": "https://dali.yunnan.cn/system/2025/09/07/033628168.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "洱水神祠",
+          "url": "https://zh.wikipedia.org/wiki/洱水神祠"
+        },
+        {
+          "label": "大理镇·才村",
+          "url": "https://zh.wikipedia.org/wiki/大理镇#行政区划"
+        },
+        {
+          "label": "大理港·才村码头",
+          "url": "https://zh.wikipedia.org/wiki/大理港#港区"
+        }
+      ],
+      "images": [
+        {
+          "article": "Erhai Lake",
+          "file": "大理才村的洱海 01.jpg",
+          "caption": "在才村湖岸拍摄的洱海"
+        },
+        {
+          "article": "Erhai Lake",
+          "file": "大理才村望向洱海对岸的文笔村.jpg",
+          "caption": "由才村隔湖望向东岸文笔村"
+        },
+        {
+          "article": "洱水神祠",
+          "file": "洱水神祠-段赤城 2025-02-09.jpg",
+          "caption": "龙凤村洱水神祠大殿里的段赤城塑像"
+        }
+      ],
+      "notes": [
+        {
+          "title": "慢游城市清单｜这5个地方，太适合退休慢逛了",
+          "author": "静静嗨皮日记",
+          "likes": 369,
+          "takeaway": "作者把才村列为洱海西岸沿湖散步和住宿的选择，建议清晨到湖边看鸥、傍晚看霞。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/698538ba000000000d00b2b8"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/dali-caicun-bc696e5e520c.webp",
+          "caption": "由才村隔湖望向东岸文笔村",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E6%89%8D%E6%9D%91%E6%9C%9B%E5%90%91%E6%B4%B1%E6%B5%B7%E5%AF%B9%E5%B2%B8%E7%9A%84%E6%96%87%E7%AC%94%E6%9D%91.jpg"
+        },
+        {
+          "src": "./media/dali-caicun-5c9fe9f91298.webp",
+          "caption": "在才村湖岸拍摄的洱海",
+          "author": "Liuxingy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E6%89%8D%E6%9D%91%E7%9A%84%E6%B4%B1%E6%B5%B7_01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "shuanglang",
+      "name": "双廊古镇",
+      "district": "大理市·双廊镇",
+      "kind": "district",
+      "coords": [
+        100.19227,
+        25.91228
+      ],
+      "summary": "洱海东北岸的白族村镇。从魁星阁走进民族文化街，再穿巷到水边，沿岸院落与隔湖苍山近远相接。",
+      "history": [
+        {
+          "heading": "双廊村与民族文化街",
+          "text": "双廊立在洱海东北岸，西临湖水，南邻挖色。镇政府设在双廊村民族文化街，临湖村落与镇上主街在这里相接。双廊村于2013年列入第二批中国传统村落名录。今天沿主街走几步便可转向水边，能看清沿湖聚落的街巷层次。",
+          "source": "https://zh.wikipedia.org/wiki/双廊镇"
+        },
+        {
+          "heading": "街巷边的魁星阁",
+          "text": "双廊村的魁星阁是一座民国时期的楼阁，被收入大理州第五批文物保护单位名录。它就在古镇临湖的街巷边，楼阁的层叠屋檐在周围民居之间十分醒目。把这里当作步行起点，转进民族文化街，再走到湖边，能把村落的公共建筑和临水街区连起来看。",
+          "source": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第五批"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "民国时期",
+          "text": "双廊村现存的魁星阁建于这一时期。",
+          "source": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第五批"
+        },
+        {
+          "date": "2013年8月26日",
+          "text": "双廊村列入第二批中国传统村落名录。",
+          "source": "https://zh.wikipedia.org/wiki/双廊镇"
+        },
+        {
+          "date": "2023年3月1日",
+          "text": "双廊镇民族文化街入选第二批国家级旅游休闲街区。",
+          "source": "https://zh.wikipedia.org/wiki/国家级旅游休闲街区#第二批"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从魁星阁转进主街",
+          "text": "地图标在双廊村魁星阁。先在阁外抬头看叠檐，再沿民族文化街往南走，留意两侧青瓦白墙、门楼和伸向湖岸的短巷。",
+          "source": "https://zh.wikipedia.org/wiki/大理市各级文物保护单位列表"
+        },
+        {
+          "heading": "在玉几岛一带看岸线",
+          "text": "到玉几岛一带的公共水边，回望沿湖排开的村屋，再隔水看南诏风情岛。想乘船时到码头确认当天班次和风浪，岸边也有完整的看湖视角。",
+          "source": "https://www.rddl.com.cn/CN/abstract/article/1001-5221/54031"
+        }
+      ],
+      "season": "从东岸向西望苍山，晴朗清晨容易看清山脊。傍晚可在水边看落日方向的湖光，起风时先逛有遮挡的街巷。",
+      "food": [
+        {
+          "heading": "民族文化街烤乳扇",
+          "text": "白族乳扇是薄片状的乳制品。走主街时可找现烤小摊，趁热吃能尝到奶香和微焦的边，喜欢甜口可问是否有玫瑰糖。",
+          "source": "https://m.yunnan.cn/system/2025/08/04/033570963.shtml"
+        },
+        {
+          "heading": "大建旁村瓦片烤五花",
+          "text": "镇南大建旁村的白族烧烤店有瓦片烤五花。五花烤至边角焦香，再蘸辣椒料，适合走完临水街巷后坐下慢慢吃。",
+          "source": "https://gs.ctrip.com/html5/you/foods/fooddetail/31/16439085.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "双廊镇",
+          "url": "https://zh.wikipedia.org/wiki/双廊镇"
+        },
+        {
+          "label": "双廊魁星阁文保记录",
+          "url": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第五批"
+        },
+        {
+          "label": "国家级旅游休闲街区",
+          "url": "https://zh.wikipedia.org/wiki/国家级旅游休闲街区#第二批"
+        }
+      ],
+      "images": [
+        {
+          "article": "双廊镇",
+          "file": "大理双廊-2489796.jpg",
+          "caption": "从山坡上空俯看双廊临湖村屋和伸入洱海的岸线"
+        },
+        {
+          "article": "双廊镇",
+          "file": "双廊古镇 Shuanglang Town - panoramio.jpg",
+          "caption": "双廊古镇的建筑"
+        },
+        {
+          "article": "双廊镇",
+          "file": "双廊魁星阁 2024-08-20 01.jpg",
+          "caption": "双廊村的民国楼阁魁星阁"
+        }
+      ],
+      "notes": [
+        {
+          "title": "18套云南穿搭合集🦋附拍照机位！！",
+          "author": "白水鉴心",
+          "likes": 8874,
+          "takeaway": "作者把第17张照片留给双廊古镇，觉得适合拍照，也记下了当地人多的体验。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/69ccc797000000001d01eee5"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/dali-shuanglang-81441e19a386.webp",
+          "caption": "从山坡上空俯看双廊临湖村屋和伸入洱海的岸线",
+          "author": "Zhouqiyang",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E5%8F%8C%E5%BB%8A-2489796.jpg"
+        },
+        {
+          "src": "./media/dali-shuanglang-22ecb0ba0743.webp",
+          "caption": "双廊古镇的建筑",
+          "author": "Ma Martin",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8F%8C%E5%BB%8A%E5%8F%A4%E9%95%87_Shuanglang_Town_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "little-putuo",
+      "name": "洱海小普陀",
+      "district": "大理市·挖色镇海印村",
+      "kind": "landmark",
+      "coords": [
+        100.221917,
+        25.810639
+      ],
+      "summary": "挖色镇海印村对岸的一块石灰岩小岛。石栏围着两层观音阁，站在岸边就能看见岛礁与屋檐。",
+      "history": [
+        {
+          "heading": "石灰岩岛与海印的名字",
+          "text": "小普陀是挖色镇海印村对面的石灰岩小岛。当地传说观音用一方大印镇住洱海风浪，水中的岩岛正像那方印，因此又叫海印岛，对岸的海印村也从这个说法得名。小普陀之名则借自观音信仰中的南海普陀山，岛上的观音阁延续着这层联系。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "heading": "观音阁的重建与保护",
+          "text": "岛上观音阁始建于明崇祯年间，1856年毁于战火，1861年重建，其后又经历重修。现有阁为两层亭阁式建筑，上层供奉观音，阁前设大理石栏杆。从湖岸望去，亭阁几乎占据岛面，裸露的石灰岩在石栏下伸入水中。2016年，小普陀列为州级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明崇祯年间",
+          "text": "海印岛上始建观音阁。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "date": "1856年",
+          "text": "观音阁毁于兵火。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "date": "1861年",
+          "text": "清咸丰十一年，岛上重建观音阁。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "date": "2016年9月20日",
+          "text": "洱海小普陀列入第六批大理白族自治州文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在海印村岸边看全岛",
+          "text": "从环海东路到海印村临湖处，在公共岸边找一处正对小岛的视角。先看岛下石礁，再看两层屋檐与栏杆。沿岸走几步，远山与楼阁的叠合会随视角变化。",
+          "source": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "heading": "按当天条件决定是否登岛",
+          "text": "想近看阁前大理石栏杆，先到岸边确认是否有合规船只和登岛安排，再按现场指引行动。遇到风浪或暂停登岛时，留在岸边看阁与湖面即可。"
+        }
+      ],
+      "season": "冬季常见来洱海越冬的红嘴鸥，适合在岸边观察。晴天下午向西望岛容易遇到逆光，想看清屋檐和石栏，可选上午或等云层滤去强光。",
+      "food": [
+        {
+          "heading": "挖色岸上吃白族酸辣鱼",
+          "text": "看岛前后可到海印村岸上或挖色村一带找白族菜馆。酸辣鱼适合配米饭，点单时先问当天鱼种与辣度。",
+          "source": "https://you.ctrip.com/food/1445616/22509702.html"
+        },
+        {
+          "heading": "海菜花汤",
+          "text": "挖色村菜馆可问有没有水性杨花汤。水性杨花也叫海菜花，细长菜茎入口滑嫩，清汤适合搭配酸辣鱼。",
+          "source": "https://you.ctrip.com/food/1445616/22509702.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "小普陀",
+          "url": "https://zh.wikipedia.org/wiki/小普陀"
+        },
+        {
+          "label": "挖色镇",
+          "url": "https://zh.wikipedia.org/wiki/挖色镇"
+        }
+      ],
+      "images": [
+        {
+          "article": "小普陀",
+          "file": "洱海小普陀 01.jpg",
+          "caption": "从海印村一侧隔石拱桥望洱海小普陀"
+        },
+        {
+          "article": "小普陀",
+          "file": "洱海小普陀 04.jpg",
+          "caption": "洱海东岸近处的岩岛和两层观音阁"
+        },
+        {
+          "article": "小普陀",
+          "file": "洱海小普陀 07.jpg",
+          "caption": "2015年11月拍摄的小普陀与岛前湖面上的鸥群"
+        }
+      ],
+      "notes": [],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/dali-little-putuo-f08d3e007a62.webp",
+          "caption": "从海印村一侧隔石拱桥望洱海小普陀",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B0%8F%E6%99%AE%E9%99%80_01.jpg"
+        },
+        {
+          "src": "./media/dali-little-putuo-39deba6214ed.webp",
+          "caption": "洱海东岸近处的岩岛和两层观音阁",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B0%8F%E6%99%AE%E9%99%80_04.jpg"
+        }
+      ]
+    },
+    {
+      "id": "gantong-qingbixi",
+      "name": "苍山感通索道与清碧溪",
+      "district": "大理市·大理镇上末村",
+      "kind": "nature",
+      "coords": [
+        100.167118,
+        25.6474432
+      ],
+      "summary": "从感通寺旁的索道下站向苍山半腰上行，在清碧溪看叠潭、崖石与山林。",
+      "history": [
+        {
+          "heading": "清碧溪与三潭石刻",
+          "text": "清碧溪在苍山东坡，是从北向南数的第十五条溪，夹在马龙峰与圣应峰之间。溪谷里有三处潭水，两侧悬岩上留有从明代到民国的摩崖题刻。州级文物名录把这些石刻合列为一处遗存，记录的位置就在上末村所辖山谷的三潭两侧。",
+          "source": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第七批"
+        },
+        {
+          "heading": "沿山腰修起的玉带路",
+          "text": "一九九一年，苍山开始在大理古城西侧的索道上站附近修筑铺装步道，线路沿山腰向南北展开，途经数处瀑布，也有能望见洱海和古城的位置。这条步道因峰间的玉带云得名，一九九二年建成，二〇〇四年又启动了拓宽和延长工程。",
+          "source": "https://en.wikipedia.org/wiki/Cang_Mountain#History"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代至民国",
+          "text": "清碧溪三潭两侧的岩壁陆续留下题刻。",
+          "source": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第七批"
+        },
+        {
+          "date": "1991—1992年",
+          "text": "苍山修建沿山腰延伸的玉带云游路。",
+          "source": "https://en.wikipedia.org/wiki/Cang_Mountain#History"
+        },
+        {
+          "date": "2004年",
+          "text": "玉带云游路启动拓宽和延长工程。",
+          "source": "https://en.wikipedia.org/wiki/Cang_Mountain#History"
+        },
+        {
+          "date": "2020年9月",
+          "text": "清碧溪摩崖石刻列入大理州第七批州级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第七批"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "到感通寺旁的索道下站",
+          "text": "导航认准感通索道下站。市发改部门资料记载这段索道于1999年建成，从寺旁升到清碧溪景区。当天若运行，上山前先问末班下行时间和可走的步道。",
+          "source": "https://www.yndali.gov.cn/dlsrmzf/c106727/1983766502048894976/PIid6PJf.pdf"
+        },
+        {
+          "heading": "到溪谷看潭水和崖壁",
+          "text": "上站出来先按指示走清碧溪方向，在开放的观景点看水如何顺岩坎落入潭中。玉带云游路若开放，再沿山腰走一段，预留原路回站的时间。",
+          "source": "https://www.dalitravel.cn/content/read/119.html"
+        }
+      ],
+      "season": "雨季山腰易起雾，溪谷石阶湿滑。晴天远眺洱海的机会更大，遇大风、雷雨或步道封闭时按现场安排折返。",
+      "food": [
+        {
+          "heading": "苍山脚下的感通茶",
+          "text": "感通茶与苍山山麓的茶树和徐霞客游历的地方记忆有关。想尝可在下山后向山脚茶铺询问，茶叶适合随行带走。",
+          "source": "https://www.jyxcc.gov.cn/html/1/155/8710.html"
+        },
+        {
+          "heading": "大理古城烧饵块",
+          "text": "下山回古城，可找炭火上翻烤的米制饵块，卷豆芽、酸菜或肉末趁热吃。赶早上山前也可在古城先买好。",
+          "source": "https://qc.hg.hbjc.gov.cn/qjxmt/qjfc/202204/t20220425_1703667.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "点苍山·十九峰十八溪",
+          "url": "https://zh.wikipedia.org/wiki/点苍山#十九峰十八溪"
+        },
+        {
+          "label": "苍山·玉带云游路",
+          "url": "https://en.wikipedia.org/wiki/Cang_Mountain#History"
+        },
+        {
+          "label": "大理州文物保护单位·清碧溪摩崖石刻",
+          "url": "https://zh.wikipedia.org/wiki/大理白族自治州文物保护单位#第七批"
+        }
+      ],
+      "images": [
+        {
+          "article": "点苍山",
+          "file": "大理苍山的清碧溪.jpg",
+          "caption": "苍山清碧溪溪谷"
+        },
+        {
+          "article": "点苍山",
+          "file": "感通索道下站站房.jpg",
+          "caption": "感通索道下站站房"
+        }
+      ],
+      "notes": [],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/dali-gantong-qingbixi-937540172473.webp",
+          "caption": "苍山清碧溪溪谷",
+          "author": "JLDragon",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E8%8B%8D%E5%B1%B1%E7%9A%84%E6%B8%85%E7%A2%A7%E6%BA%AA.jpg"
+        },
+        {
+          "src": "./media/dali-gantong-qingbixi-c17d87e28bd9.webp",
+          "caption": "感通索道下站站房",
+          "author": "Kcx36",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%84%9F%E9%80%9A%E7%B4%A2%E9%81%93%E4%B8%8B%E7%AB%99%E7%AB%99%E6%88%BF.jpg"
+        }
+      ]
+    }
+  ]
+}

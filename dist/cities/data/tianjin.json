@@ -1,0 +1,1038 @@
+{
+  "id": "tianjin",
+  "name": "天津",
+  "english": "Tianjin",
+  "theme": "海河靛蓝与租界砖红",
+  "subtitle": "沿海河读津门",
+  "intro": "海河穿过天津旧城与近代租界。三岔河口一带留下了漕运和天后信俗的痕迹，解放北路的银行、五大道的住宅和意式风情区的广场各有来历。到河西的天津博物馆，还能从租界界碑和近代工业展品里读到这些街道的前史。",
+  "places": [
+    {
+      "id": "wudadao",
+      "name": "五大道",
+      "district": "和平区",
+      "kind": "district",
+      "coords": [
+        117.1967,
+        39.1095
+      ],
+      "summary": "从民园广场的环形看台走进大理道、睦南道，在低矮院墙、花园洋房和转角门楼之间，读天津近代住宅的尺度。",
+      "history": [
+        {
+          "heading": "从填洼修路到花园住宅",
+          "text": "二十世纪初，今天的五大道由城南低洼地逐步开发为天津英租界的住宅区。工部局利用疏浚海河所得的淤泥填垫洼地，再铺路建房。辛亥革命后，清室旧贵、北洋政界人物和实业家陆续在附近落脚。街区在二三十年代形成连片的花园住宅，单栋小楼常有花木、院墙和退让于街面的入口。",
+          "source": "https://zh.wikipedia.org/wiki/五大道"
+        },
+        {
+          "heading": "民园曾是英租界运动场",
+          "text": "英租界工部局在住宅区中间预留了空地，1920年在这里建起运动场。1924年巴黎奥运会男子四百米冠军埃里克·利德尔后来到天津，参与跑道与看台的改建设计，运动场于1926年重新开放。民园后来用作天津足球的主场，改造时保留并加固了原有看台结构，2014年以广场的形式重新开放。",
+          "source": "https://zh.wikipedia.org/wiki/民园广场"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1903年",
+          "text": "英租界从原墙子河以北向南扩展至马场道一带，低洼区域随后填筑开发。",
+          "source": "https://zh.wikipedia.org/wiki/民园广场"
+        },
+        {
+          "date": "1920年",
+          "text": "英租界工部局在住宅区预留的空地上建成早期民园体育场。",
+          "source": "https://zh.wikipedia.org/wiki/民园广场"
+        },
+        {
+          "date": "2013年",
+          "text": "包括庆王府旧址在内的39处建筑以天津五大道近代建筑群的名义列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/五大道"
+        },
+        {
+          "date": "2014年5月",
+          "text": "由原体育场改造而来的民园广场开放，场内保留环形场地和看台格局。",
+          "source": "https://zh.wikipedia.org/wiki/民园广场"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在民园辨认体育场格局",
+          "text": "从重庆道一侧到民园广场，沿外圈看连续的拱廊，再找一处能望进中央场地的位置，回看草坪、环形跑道与看台的关系。",
+          "source": "https://zh.wikipedia.org/wiki/民园广场"
+        },
+        {
+          "heading": "用门牌串起三条路",
+          "text": "先到重庆道55号看庆王府旧址，再走到大理道48号看陈光远旧居。从大理道折向平行的睦南道，比较临街门楼、院墙和主楼之间留出的距离。住宅从公共人行道看即可。",
+          "source": "https://zh.wikipedia.org/wiki/五大道"
+        }
+      ],
+      "season": "大理道两侧有海棠，常在春季、尤其清明前后形成花景，花期随气温移动。以看建筑为主，可以选非节庆的清晨，留意树影落在砖墙和门柱上的细节。",
+      "food": [
+        {
+          "heading": "成都道桂园餐厅的黑蒜子牛肉粒",
+          "text": "想坐下吃一顿津菜，可到成都道找桂园餐厅。黑蒜子牛肉粒把牛肉切成大粒，外层轻炸，再以蒜粒和黑胡椒提味，适合配米饭。",
+          "source": "https://jinwanbaoepaper.enorth.com.cn/zlnsb/html/2026-03/25/content_87943_3258502.htm"
+        },
+        {
+          "heading": "民园一带的咖啡",
+          "text": "从民园广场出来，可在民园及周边街巷找咖啡店歇脚。想边坐边看街景，可以选临街座位，看看小洋楼一层如何改作今日的店面。",
+          "source": "https://www.tj.gov.cn/sy/tpxw/202512/t20251226_7207980.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "五大道",
+          "url": "https://zh.wikipedia.org/wiki/五大道"
+        },
+        {
+          "label": "民园广场",
+          "url": "https://zh.wikipedia.org/wiki/民园广场"
+        },
+        {
+          "label": "Five Great Avenues",
+          "url": "https://en.wikipedia.org/wiki/Five_Great_Avenues"
+        }
+      ],
+      "images": [
+        {
+          "article": "民园广场",
+          "file": "Minyuan Stadium 21455-Tianjin (49063748051).jpg",
+          "caption": "民园广场的纪念性拱门及两侧立面"
+        },
+        {
+          "article": "天津庆王府",
+          "file": "庆王府.jpg",
+          "caption": "重庆道庆王府旧址的大门与院墙"
+        },
+        {
+          "article": "民园西里",
+          "file": "民园西里.jpg",
+          "caption": "常德道民园西里临街的砖砌住宅"
+        }
+      ],
+      "notes": [
+        {
+          "title": "第一次逛天津五大道🏟️请直接复制这条路线",
+          "author": "小包同学",
+          "likes": 2755,
+          "takeaway": "笔记建议在民园广场看跑道和草坪，再到旁边的疙瘩楼看凹凸的砖墙。沿睦南道，还能留意红砖洋楼的白窗和铁艺阳台。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/discovery/item/69e3653c000000002202712f"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/tianjin-wudadao-af6fb865cc8b.webp",
+          "caption": "五大道民园广场",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Minyuan_Stadium_21455-Tianjin_(49063748051).jpg"
+        },
+        {
+          "src": "./media/tianjin-wudadao-120c7994e02d.webp",
+          "caption": "五大道重庆道的庆王府旧址",
+          "author": "TJAchi-STUDIO",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%BA%86%E7%8E%8B%E5%BA%9C.jpg"
+        }
+      ]
+    },
+    {
+      "id": "italian-style-town",
+      "name": "意大利风情区",
+      "district": "河北区",
+      "kind": "district",
+      "coords": [
+        117.19237,
+        39.13345389
+      ],
+      "summary": "在民族路与自由道交会处数广场周围的角楼，再沿街看梁启超旧居。海河东岸的旧意租界，保留了广场、花园住宅与公共建筑相连的街巷。",
+      "history": [
+        {
+          "heading": "海河与铁路之间的旧意租界",
+          "text": "1902年，天津海关道唐绍仪与意大利驻华公使签订章程合同，划定意租界范围。租界南临海河，北至津山铁路，夹在旧奥租界与俄租界之间。开发时用海河清淤的土垫平低地，铺排水设施，兴建带花园的住宅，也修有菜市、俱乐部与警察局，逐步形成一片功能齐备的街区。",
+          "source": "https://zh.wikipedia.org/wiki/天津意式风情区"
+        },
+        {
+          "heading": "广场四周是花园别墅",
+          "text": "马可波罗广场周围的六幢别墅建于1908至1916年，都是带半地下室的砖木两层建筑，角楼和阳台各有变化。广场中央后来竖起一战纪念柱，顶端的女神像手持橄榄枝。雕像一度损毁，广场修复时依据历史资料复原，今天可在交叉路口同时看见纪念柱和周围的住宅。",
+          "source": "https://zh.wikipedia.org/wiki/马可波罗广场"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1902年6月",
+          "text": "清政府与意大利方面签订租界章程合同，划定天津意租界的范围。",
+          "source": "https://zh.wikipedia.org/wiki/天津意式风情区"
+        },
+        {
+          "date": "1924年",
+          "text": "由意大利雕塑家朱塞佩·博尼设计的马可波罗广场建成，中央设一战纪念雕塑。",
+          "source": "https://zh.wikipedia.org/wiki/马可波罗广场"
+        },
+        {
+          "date": "1947年",
+          "text": "根据意大利与同盟国签订的和约，意大利正式将天津意租界归还中国。",
+          "source": "https://en.wikipedia.org/wiki/Italian_concession_of_Tianjin"
+        },
+        {
+          "date": "2008年",
+          "text": "经保护性开发和修缮的意式风情区开始对外接待游客。",
+          "source": "https://zh.wikipedia.org/wiki/天津意式风情区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从民族路走到纪念柱",
+          "text": "从建国道与民族路路口向马可波罗广场走，到自由道交会处看纪念柱。绕广场经过不同街角，比较别墅角楼的圆拱、阳台和窗形。",
+          "source": "https://zh.wikipedia.org/wiki/马可波罗广场"
+        },
+        {
+          "heading": "去民族路看饮冰室",
+          "text": "从广场走到民族路44号和46号，对照梁启超旧居的两部分。原住宅是两层楼，旁边的饮冰室是他后期读书、著述的书斋。沿外侧先辨认两座建筑，入内参观以现场信息为准。",
+          "source": "https://zh.wikipedia.org/wiki/天津梁启超旧居"
+        }
+      ],
+      "season": "春秋的午后适合在街口慢慢看立面。夏日可把步行放在傍晚，沿街会逐渐由日光转为店面灯光，若想拍清围墙、门窗和阳台，宜在天黑前到广场。",
+      "food": [
+        {
+          "heading": "民族路、自由道一带的意式餐饮",
+          "text": "在马可波罗广场周边找意式餐厅，薄底披萨或意面适合当作步行后的简餐。坐在街边可以继续看别墅立面，这是街区的西餐选择。",
+          "source": "https://zh.wikipedia.org/wiki/天津意式风情区#文化和娱乐"
+        },
+        {
+          "heading": "天津小馆的老爆三",
+          "text": "若正餐想吃津味，可在景区外找天津菜馆点老爆三。传统做法以猪肝、猪腰和猪肉旺火爆炒，味咸鲜、蒜香明显，适合和米饭分食。",
+          "source": "https://shangwuju.tj.gov.cn/tjsswjzz/zwdt/gsgg/202303/W020230331642262095936.pdf"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天津意式风情区",
+          "url": "https://zh.wikipedia.org/wiki/天津意式风情区"
+        },
+        {
+          "label": "马可波罗广场",
+          "url": "https://zh.wikipedia.org/wiki/马可波罗广场"
+        },
+        {
+          "label": "天津意租界",
+          "url": "https://en.wikipedia.org/wiki/Italian_concession_of_Tianjin"
+        }
+      ],
+      "images": [
+        {
+          "article": "天津意式风情区",
+          "file": "Italian Style Town 21295-Tianjin (48709349507).jpg",
+          "caption": "马可波罗广场及围合广场的意式角楼"
+        },
+        {
+          "article": "天津意式风情区",
+          "file": "天津意式风情区街景.jpg",
+          "caption": "沿民族路望向马可波罗广场的街景"
+        },
+        {
+          "article": "马可波罗广场",
+          "file": "原天津意租界马可波罗广场旧照.jpg",
+          "caption": "旧意租界时期的广场和欧战纪念柱"
+        }
+      ],
+      "notes": [
+        {
+          "title": "天津一日游City Walk",
+          "author": "Amy",
+          "likes": 4969,
+          "takeaway": "作者走到北安桥一带后过海河进入意风区，逛完顺路经过钟书阁。她到访时书店在排队，选择继续步行。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69f5e60e000000001a034530"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/tianjin-italian-style-town-6e6fe2177d8e.webp",
+          "caption": "天津意大利风情区的意式建筑",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Italian_Style_Town_21295-Tianjin_(48709349507).jpg"
+        },
+        {
+          "src": "./media/tianjin-italian-style-town-e7944f2e76d7.webp",
+          "caption": "沿民族路望向马可波罗广场",
+          "author": "TJBH",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%84%8F%E5%BC%8F%E9%A3%8E%E6%83%85%E5%8C%BA%E8%A1%97%E6%99%AF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianjin-eye",
+      "name": "天津之眼",
+      "district": "河北区与红桥区交界",
+      "kind": "landmark",
+      "coords": [
+        117.1802616,
+        39.1533636
+      ],
+      "summary": "永乐桥上的摩天轮把桥、河与天际线叠在一起。去金钢桥看完整轮廓，再从河北区一侧沿河走近，看轮架怎样落到桥身上。",
+      "history": [
+        {
+          "heading": "从海河滨水改造长出的地标",
+          "text": "二十一世纪初，天津启动海河综合开发与提升工程，将沿岸景观和滨水公共空间纳入改造。永乐桥原名慈海桥，规划将观景摩天轮直接架在桥身中央，设计由日本川口卫团队负责。2007年12月，轮盘最后一段完成安装，三岔河口上游由此出现了桥面、钢构支架和巨大圆轮相连的景观。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        },
+        {
+          "heading": "从钢轮合拢到轿厢更新",
+          "text": "这座观景轮总高约一百二十米，直径约一百一十米，德国制造的主轴与武昌造船厂制造的支架相接。主体合拢后还经过设备调试与检测，于2009年4月正式运营。2023年，摩天轮完成一轮更新，更换了全部四十八个观光轿厢，其中十二个装了可播放影像的屏幕。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2007年12月",
+          "text": "摩天轮轮盘合拢，主体结构安装基本完成。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        },
+        {
+          "date": "2009年4月16日",
+          "text": "完成试转和检测后，永乐桥摩天轮正式投入运营。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        },
+        {
+          "date": "2010年11月",
+          "text": "天津之眼摩天轮景区被评为国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        },
+        {
+          "date": "2023年",
+          "text": "完成设施更新，四十八个观光轿厢全部更换。",
+          "source": "https://zh.wikipedia.org/wiki/天津之眼"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从金钢桥看整轮",
+          "text": "在金钢桥人行道往上游看，适合把摩天轮外缘、永乐桥和一段海河放在同一画面。想看倒影，可走下桥，在开放的沿河步道换低一点的视角。",
+          "source": "https://commons.wikimedia.org/wiki/File:天津之眼from金刚桥.jpg"
+        },
+        {
+          "heading": "走近永乐桥看轮架",
+          "text": "沿河北区一侧的沿河步道往李公祠大街方向走，靠近永乐桥时看斜向钢支架、桥面和河道之间的关系。打算登轮或在附近乘船，可先查当日运营与天气，遇调整便在岸边观景。",
+          "source": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=241&ID=25268"
+        }
+      ],
+      "season": "晴朗的傍晚可以先看桥轮的轮廓，再等滨水灯光。冬天桥面风大，宜戴好围巾手套，转到岸边步道可缩短迎风停留时间。",
+      "food": [
+        {
+          "heading": "西北角锅巴菜",
+          "text": "想把津味早点和河景分开安排，可另去红桥区西北角特色街区。锅巴菜在天津也叫嘎巴菜，把绿豆和小米摊成薄饼再切条，浇咸卤，趁热吃能保留一点韧劲。",
+          "source": "https://zh.wikipedia.org/wiki/锅巴菜"
+        },
+        {
+          "heading": "西北角大饼卷圈",
+          "text": "卷圈用豆皮裹豆芽、香干等素馅，炸得金黄再夹进大饼，外面软、夹心脆。它是西北角的早点，适合看河前当一份便于拿走的早餐。",
+          "source": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=241&ID=25078"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天津之眼",
+          "url": "https://zh.wikipedia.org/wiki/天津之眼"
+        },
+        {
+          "label": "Tianjin Eye",
+          "url": "https://en.wikipedia.org/wiki/Tianjin_Eye"
+        }
+      ],
+      "images": [
+        {
+          "article": "天津之眼",
+          "file": "天津之眼北1.jpg",
+          "caption": "从永乐桥北侧望向天津之眼与桥身"
+        },
+        {
+          "article": "Tianjin Eye",
+          "file": "天津之眼from金刚桥.jpg",
+          "caption": "从金钢桥沿河向上游望天津之眼"
+        },
+        {
+          "article": "天津之眼",
+          "file": "炫彩津门11Tianjin Eye and Haihe River.jpg",
+          "caption": "引滦入津纪念碑与亮灯后的天津之眼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "国内适合女生第一次solotrip的城市❷",
+          "author": "是谁在逃🛴",
+          "likes": 771,
+          "takeaway": "笔记建议从天津之眼沿海河散步到解放桥，沿岸步道较宽，走累了可以找临河台阶小坐。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a5640080000000007021777"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/tianjin-tianjin-eye-c1f8e518adaf.webp",
+          "caption": "从永乐桥北侧望向天津之眼",
+          "author": "KangTyngrwey",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%B9%8B%E7%9C%BC%E5%8C%971.jpg"
+        },
+        {
+          "src": "./media/tianjin-tianjin-eye-e1d2f11c8909.webp",
+          "caption": "从金钢桥沿海河眺望天津之眼",
+          "author": "KangTyngrwey",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%B9%8B%E7%9C%BCfrom%E9%87%91%E5%88%9A%E6%A1%A5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ancient-culture-street",
+      "name": "古文化街与天后宫",
+      "district": "南开区",
+      "kind": "heritage",
+      "coords": [
+        117.18627,
+        39.14206
+      ],
+      "summary": "海河西岸的妈祖庙串起宫南、宫北两条老街。看山门前的幡杆和对面的戏楼，再沿街找年画与泥塑。",
+      "history": [
+        {
+          "heading": "船工祭海神的地方",
+          "text": "天后宫在旧天津城东门外、三岔河口西岸。庙宇在元代已有建置，明永乐元年重建，清康熙年间改称天后宫。早年船工在此祭祀妈祖，也会演戏酬神。后来庙宇两侧逐渐有了集市和年货交易，商贸和节庆都依着这座临河的庙生长。",
+          "source": "https://zh.wikipedia.org/wiki/天津天后宫"
+        },
+        {
+          "heading": "宫南宫北如何成为古文化街",
+          "text": "漕运兴盛时，宫南大街和宫北大街聚集了银号、商贩和来往船工。两条街在二十世纪初两度受到战乱冲击，商业逐渐迁向租界，沿街渐多民宅。改造后的古文化街于一九八六年元旦开放，如今所见的成片仿清店面主要来自这次更新。",
+          "source": "https://zh.wikipedia.org/wiki/古文化街"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1326年",
+          "text": "元代天后宫在旧城东门外、三岔河口西岸建置。",
+          "source": "https://zh.wikipedia.org/wiki/天津天后宫"
+        },
+        {
+          "date": "1403年",
+          "text": "天后宫于明永乐元年重建。",
+          "source": "https://zh.wikipedia.org/wiki/天津天后宫"
+        },
+        {
+          "date": "1684年",
+          "text": "清康熙二十三年，庙宇改称天后宫。",
+          "source": "https://zh.wikipedia.org/wiki/天津天后宫"
+        },
+        {
+          "date": "1986年",
+          "text": "修缮后的天后宫向公众开放，天津民俗博物馆在这里展出漕运与天津民俗。",
+          "source": "https://zh.wikipedia.org/wiki/天津天后宫"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从北口走到天后宫",
+          "text": "从通北路一侧的“沽上艺苑”牌坊走进宫北大街，沿步行街到天后宫前。先在广场上看东侧戏楼与西侧山门的相对位置，再找山门前一对高长的幡杆。",
+          "source": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467964.html"
+        },
+        {
+          "heading": "从殿宇转入民艺店铺",
+          "text": "若殿院开放，沿山门、前殿、正殿看妈祖祭祀的空间次序。出庙再看沿街的年画、泥塑和风筝，挑同一题材在年画和泥塑之间比一比，便能看出不同媒介如何处理人物表情。",
+          "source": "https://zh.wikipedia.org/wiki/古文化街"
+        }
+      ],
+      "season": "春秋适合慢走街巷并到海河岸边看天后宫的朝向。春节前后店面常挂吊钱与灯笼，想完整看山门和戏楼可挑工作日，庙会活动以当年公告为准。",
+      "food": [
+        {
+          "heading": "古文化街的津式饽饽",
+          "text": "沿街留意饽饽铺的酥皮点心和节令礼盒。可先挑一两块试口味，尝过酥皮、甜馅的搭配，再决定是否带盒装回去。",
+          "source": "https://www.tj.gov.cn/sy/tpxw/202501/t20250110_6829531.html"
+        },
+        {
+          "heading": "耳朵眼炸糕",
+          "text": "这是由红桥北大关一带传出的津门小吃，糯米面包入红小豆馅再炸。趁热能吃到外壳的酥和内里的糯，出古文化街后可往估衣街、北大关方向找。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/61bc2c426b124fe3a4d3212f8b29d541"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天津天后宫",
+          "url": "https://zh.wikipedia.org/wiki/天津天后宫"
+        },
+        {
+          "label": "古文化街",
+          "url": "https://zh.wikipedia.org/wiki/古文化街"
+        },
+        {
+          "label": "Guwenhua Jie",
+          "url": "https://en.wikipedia.org/wiki/Guwenhua_Jie"
+        }
+      ],
+      "images": [
+        {
+          "article": "Guwenhua Jie",
+          "file": "Ancient Culture Street entrance.jpg",
+          "caption": "古文化街的入口牌坊"
+        },
+        {
+          "article": "天津天后宫",
+          "file": "天津天后宫正殿2021 (2).jpg",
+          "caption": "供奉妈祖的天后宫正殿"
+        },
+        {
+          "article": "天津天后宫",
+          "file": "天津天后宫戏楼2022.5.jpg",
+          "caption": "天后宫山门外、隔广场相望的戏楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "本J人总结的天津旅游攻略不要太全面",
+          "author": "今你吃嘛了",
+          "likes": 840,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a45fe1b00000000150257d2",
+          "takeaway": "笔记配图把天后宫和泥人张列为古文化街的两个看点，可以先看宫院，再找泥塑。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/tianjin-ancient-culture-street-b662163cd126.webp",
+          "caption": "天津古文化街入口牌坊",
+          "author": "William M Benson",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ancient_Culture_Street_entrance.jpg"
+        },
+        {
+          "src": "./media/tianjin-ancient-culture-street-9813b1e7e7ce.webp",
+          "caption": "天津天后宫正殿",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%A4%A9%E5%90%8E%E5%AE%AB%E6%AD%A3%E6%AE%BF2021_(2).jpg"
+        }
+      ]
+    },
+    {
+      "id": "porcelain-house",
+      "name": "瓷房子",
+      "district": "和平区",
+      "kind": "museum",
+      "coords": [
+        117.19602,
+        39.12379
+      ],
+      "summary": "赤峰道上的法式旧宅被贴上碎瓷和彩釉。先认四层洋楼的轮廓，再看一块块瓷片如何拼出墙面纹样。",
+      "history": [
+        {
+          "heading": "赤峰道上的法式旧宅",
+          "text": "瓷房子的前身是民国时期外交官黄荣良在天津的住宅。今天的赤峰道七十二号，当时位于法租界丰领事路。房屋原是四层砖木结构的法式洋房，带有意大利式外廊，两种样式同处一栋建筑，是天津租界住宅里可见的折中主义做法。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "heading": "给老洋楼披上瓷片",
+          "text": "二〇〇二年，收藏者张连志买下旧宅，以瓷片、瓷器和石雕大幅改装楼体。黄荣良故居在改装期间被列为天津市历史风貌建筑，瓷房子随后于二〇〇七年开放。这座房子既保存了一栋租界住宅的基本体量，也记录了后来的收藏者怎样改造它。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "20世纪20年代",
+          "text": "黄荣良旧宅建于天津法租界丰领事路，即今天的赤峰道。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "date": "2002年",
+          "text": "张连志买下旧宅并着手以瓷片、瓷器和石雕改装。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "date": "2005年",
+          "text": "黄荣良故居列入天津市历史风貌建筑，定为重点保护等级。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "date": "2007年9月3日",
+          "text": "改装后的瓷房子开放。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在赤峰道先认洋楼轮廓",
+          "text": "从赤峰道七十二号门前的步道找全景，先沿窗洞和外廊看出楼层，再凑近观察碎瓷怎样围合窗框、整件瓷瓶怎样重复排列。人多时可先沿街看外墙。",
+          "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "heading": "进屋看陈设，出门看街区",
+          "text": "若室内开放，按现场动线看古家具和陶瓷陈设，把注意力从墙面的拼贴转到器物本身。出门沿赤峰道经过张学良旧居一带，比较同一条街上洋楼的外廊、窗形和近年的装饰。",
+          "source": "https://www.tj.gov.cn/sy/zwdt/bmdt/202602/t20260224_7248399.html"
+        }
+      ],
+      "season": "外墙的碎瓷适合白天看，阴天的漫射光也便于辨认密集的釉色。节假日赤峰道人流集中，想慢看门脸细部可优先选平日。",
+      "food": [
+        {
+          "heading": "和平路的桂顺斋京八件",
+          "text": "沿和平路去找津门老字号桂顺斋。传统京八件是一盒不同馅料的酥皮点心，可以从枣泥、红果与椒盐吃起，比较果馅的甜酸和椒盐的咸香。",
+          "source": "https://lzhbwg.mofcom.gov.cn/edi_ecms_web_front/thb/detail/31a8c7e1b7e74830b1bdc00670c3fab1"
+        },
+        {
+          "heading": "和平路的狗不理包子",
+          "text": "看完洋楼，可在赤峰道口的和平路商圈找天津老字号包子。狗不理的传统做法用半发面皮包水打馅，顶部收成菊花状的细褶，趁热吃时留意湿润的肉馅。",
+          "source": "https://www.ihchina.cn/art/detail/id/14644.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "黄荣良故居",
+          "url": "https://zh.wikipedia.org/wiki/黄荣良故居"
+        },
+        {
+          "label": "Porcelain House",
+          "url": "https://en.wikipedia.org/wiki/Porcelain_House"
+        }
+      ],
+      "images": [
+        {
+          "article": "黄荣良故居",
+          "file": "21599-Tianjin (49063975102).jpg",
+          "caption": "黄荣良故居改装后密布瓷饰的临街外立面"
+        },
+        {
+          "article": "Porcelain House",
+          "file": "天津瓷房子.jpg",
+          "caption": "瓷房子外墙的碎瓷拼贴与瓷器装饰"
+        }
+      ],
+      "notes": [
+        {
+          "title": "为什么我去天津旅游之前没刷到这篇😅",
+          "author": "玉子烧游游记💋",
+          "likes": 5363,
+          "takeaway": "笔记配图既拍了瓷房子的正面，也拉近看了外墙和窗上的碎瓷片。只想看建筑外观，作者建议在街上看。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69de095a0000000021012dd7"
+        }
+      ],
+      "score": "4.4",
+      "photos": [
+        {
+          "src": "./media/tianjin-porcelain-house-9c66ce9c9f22.webp",
+          "caption": "天津瓷房子装饰密集的外立面",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:21599-Tianjin_(49063975102).jpg"
+        },
+        {
+          "src": "./media/tianjin-porcelain-house-c6246c3a42da.webp",
+          "caption": "瓷房子的碎瓷拼贴和瓷器装饰",
+          "author": "Comer Zhao",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E7%93%B7%E6%88%BF%E5%AD%90.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jingyuan",
+      "name": "静园",
+      "district": "和平区",
+      "kind": "heritage",
+      "coords": [
+        117.1828,
+        39.1223
+      ],
+      "summary": "鞍山道的西班牙式旧宅。从院落走进复原陈列，读溥仪离开紫禁城后在静园度过的两年。",
+      "history": [
+        {
+          "heading": "乾园改名静园",
+          "text": "静园一九二一年建在天津日租界宫岛路，也就是今天的鞍山道七十号。宅院原称乾园，曾是民国时期驻日公使陆宗舆的私宅。溥仪在一九二九年迁入并改了园名。主楼带西班牙式建筑特征，一楼由客厅、餐厅等组成，二楼当时作居住之用。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        },
+        {
+          "heading": "从办公宿舍到故居展馆",
+          "text": "天津市人民政府在一九四九年后接收静园，院落一度用作办公室和职工宿舍，部分格局随使用需求发生变化。二〇〇五年，静园被列为特殊保护等级的历史风貌建筑，随后启动腾迁和修复。二〇〇七年重新开放，让曾经的私宅变成公众可以参观的故居。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1921年",
+          "text": "陆宗舆的住宅乾园兴建于天津日租界宫岛路。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        },
+        {
+          "date": "1929年7月",
+          "text": "溥仪迁入乾园，更名为静园。",
+          "source": "https://en.wikipedia.org/wiki/Garden_of_Serenity"
+        },
+        {
+          "date": "1931年",
+          "text": "溥仪离开静园，结束在这座宅院的居住。",
+          "source": "https://en.wikipedia.org/wiki/Garden_of_Serenity"
+        },
+        {
+          "date": "2007年7月20日",
+          "text": "院落完成保护修复后正式向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在院里看主楼",
+          "text": "从鞍山道七十号入园后，先在院中看主楼的西班牙式外观，再走近看二层住宅与廊道的关系。从街道、院门走到楼前，能体会旧租界宅院如何安排内外空间。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        },
+        {
+          "heading": "按房间用途读陈列",
+          "text": "如主楼开放，先看一楼会客与用餐的空间，再按现场动线看楼上寝居陈列。留意展签中乾园、迁居、离津的时间，把房间用途与溥仪在天津的经历对应起来。",
+          "source": "https://zh.wikipedia.org/wiki/静园"
+        }
+      ],
+      "season": "春秋适合先在院内看廊道和主楼，再入室读展。雨天可把时间留给展签和历史照片，进入铺砖院落时留意湿滑。",
+      "food": [
+        {
+          "heading": "鞍山道一带的煎饼馃子",
+          "text": "在鞍山道沿线找早点铺，绿豆面糊摊薄加蛋，夹软韧的油条或酥脆的馃箅。点单时先说想夹哪种，趁热最容易吃出差别。",
+          "source": "https://news.enorth.com.cn/system/2013/05/28/011005573.shtml"
+        },
+        {
+          "heading": "锅巴菜配烧饼",
+          "text": "院外的另一种津味早餐是锅巴菜，也叫嘎巴菜。绿豆薄饼切条后浇卤，香味在卤汁里，可配麻酱烧饼。去静园前可在附近街巷的早点铺找。",
+          "source": "https://news.enorth.com.cn/system/2007/09/11/001941676.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "静园",
+          "url": "https://zh.wikipedia.org/wiki/静园"
+        },
+        {
+          "label": "Garden of Serenity",
+          "url": "https://en.wikipedia.org/wiki/Garden_of_Serenity"
+        }
+      ],
+      "images": [
+        {
+          "article": "Garden of Serenity",
+          "file": "Jing yuan mansion tianjin.jpg",
+          "caption": "静园院内的西班牙式主楼"
+        },
+        {
+          "article": "静园",
+          "file": "20230220 Jing Yuan (122746).jpg",
+          "caption": "静园庭院与喷水池"
+        },
+        {
+          "article": "Garden of Serenity",
+          "file": "Wanrong and Puyi in the Jing Garden, Tianjin, 1920s.jpg",
+          "caption": "婉容与溥仪在静园的历史合影"
+        }
+      ],
+      "notes": [
+        {
+          "title": "天津一日游City Walk",
+          "author": "Amy",
+          "likes": 4969,
+          "takeaway": "作者在静园看了介绍溥仪在天津生活的老照片。可以先用照片理清他在津的经历，再看各房间的复原陈列。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69f5e60e000000001a034530"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/tianjin-jingyuan-e469d2da67c5.webp",
+          "caption": "静园院内的主楼",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jing_yuan_mansion_tianjin.jpg"
+        },
+        {
+          "src": "./media/tianjin-jingyuan-48ecf5bfa7cd.webp",
+          "caption": "天津静园庭院的石砌壁泉",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230220_Jing_Yuan_(122746).jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianjin-museum",
+      "name": "天津博物馆",
+      "district": "河西区",
+      "kind": "museum",
+      "coords": [
+        117.20547,
+        39.08411
+      ],
+      "summary": "到平江道的天津文化中心，从租界界碑读天津近代史，再从太保鼎和隋代白瓷认识馆藏。",
+      "history": [
+        {
+          "heading": "从天津博物院到天博",
+          "text": "严智怡等人于民国初年着手筹办天津博物院，1918年正式成立。此后馆名和主管机构几经变动。1952年，两所市立博物馆合为天津市历史博物馆，艺术部又于1957年单独成馆。2004年，历史馆和艺术馆合并，成为今天天津博物馆的建制。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "heading": "从城市史走进器物史",
+          "text": "2012年启用的文化中心馆舍以「世纪之窗」为设计主题，北入口叠成层层门框，挑高大厅串联各展厅。馆藏兼顾古代书画、青铜器、陶瓷和地方史料。近代天津展曾陈列日租界与德租界界碑、牌匾及工业机械，把开埠后的城市变化落实在具体物件上。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1918年6月",
+          "text": "天津博物院正式成立，严智怡参与筹建。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "date": "1957年",
+          "text": "天津市历史博物馆艺术部析出，组建天津市艺术博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "date": "2004年12月",
+          "text": "历史博物馆与艺术博物馆合并，天津博物馆在友谊路31号开馆。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "date": "2012年5月",
+          "text": "迁入平江道62号的天津文化中心新馆。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看天津的近代史",
+          "text": "到馆先核对当天展览导览。若「中华百年看天津」展出，可以从租界界碑和工业机械入手，留意碑上的地界标识，再看展厅如何呈现海河港口、铁路与工厂。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "heading": "在精品展里选两件细看",
+          "text": "如遇太保鼎展出，绕到侧面观察四足与足上的圆盘。看隋代白釉龙柄双联传瓶时，留意两个瓶腹如何连成一器，以及双龙柄怎样从肩部探向瓶口。",
+          "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+        }
+      ],
+      "season": "室内展厅适合盛夏或寒冷天气。若想从文化中心广场看北入口的层层门框，秋日晴天可把这一段留给馆外。",
+      "food": [
+        {
+          "heading": "南楼煎饼馃子",
+          "text": "想吃河西一带的津味，可另到隆昌路与围堤道交口的南楼片区。绿豆面摊薄后打蛋，可以夹油条，也可以选薄脆的馃箅儿。",
+          "source": "https://zh.wikipedia.org/wiki/煎饼馃子"
+        },
+        {
+          "heading": "乐园道万象城",
+          "text": "馆外用餐可朝乐园道一侧的万象城走。若还要逛文化中心的其他场馆，可以在这里安排一顿正餐，之后折回广场。",
+          "source": "https://www.tjbn.net/system/2026/02/11/030184684.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天津博物馆",
+          "url": "https://zh.wikipedia.org/wiki/天津博物馆"
+        },
+        {
+          "label": "天津市文化中心",
+          "url": "https://zh.wikipedia.org/wiki/天津市文化中心"
+        }
+      ],
+      "images": [
+        {
+          "article": "天津博物馆",
+          "file": "天津博物馆2.jpg",
+          "caption": "天津文化中心馆舍外观"
+        },
+        {
+          "article": "天津博物馆",
+          "file": "天津博物馆中华百年看天津.jpg",
+          "caption": "「中华百年看天津」陈列现场"
+        },
+        {
+          "article": "天津博物馆",
+          "file": "1918年的天津博物馆.png",
+          "caption": "1918年的天津博物院旧影"
+        }
+      ],
+      "notes": [
+        {
+          "title": "本J人总结的天津旅游攻略不要太全面",
+          "author": "今你吃嘛了",
+          "likes": 840,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a45fe1b00000000150257d2",
+          "takeaway": "笔记配图重点标出《耀世奇珍》，想看青铜、瓷器和书画，可先把这一展厅列进参观清单。"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/tianjin-tianjin-museum-759f66cae298.webp",
+          "caption": "天津文化中心内的天津博物馆",
+          "author": "Tyngrwey",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%862.jpg"
+        },
+        {
+          "src": "./media/tianjin-tianjin-museum-9cbdc63d8984.webp",
+          "caption": "天津博物馆「中华百年看天津」展厅",
+          "author": "KangTyngrwey",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%AD%E5%8D%8E%E7%99%BE%E5%B9%B4%E7%9C%8B%E5%A4%A9%E6%B4%A5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jiefang-north-road",
+      "name": "解放北路历史街区",
+      "district": "和平区",
+      "kind": "district",
+      "coords": [
+        117.20449,
+        39.12663
+      ],
+      "summary": "从解放桥到大清邮政津局，沿街读银行柱廊、青砖转角和近代邮政史。地图点设在老邮局。",
+      "history": [
+        {
+          "heading": "两条租界干道接成一街",
+          "text": "解放北路所在的海河西岸原有沼泽和紫竹林村落。1860年底，紫竹林庙以南辟为英租界，次年北侧设法租界。英租界以维多利亚道为干道，法租界一段称大法国路。1870年天津教案之后，外侨陆续迁往租界，维多利亚道沿线逐渐集聚洋行和金融机构。",
+          "source": "https://zh.wikipedia.org/wiki/解放北路_(天津)"
+        },
+        {
+          "heading": "看银行街如何建起来",
+          "text": "20世纪初，海河疏浚清出的淤泥用于填整租界内的低地，沿街商业随之发展。到民国初年，维多利亚道两侧兴建了一批金融楼宇。如今从解放桥沿街向南，仍能看到原汇丰银行和金城银行的建筑。抗战胜利后，街道改称中正路，1949年定名解放北路。",
+          "source": "https://zh.wikipedia.org/wiki/解放北路_(天津)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1860—1861年",
+          "text": "紫竹林庙南北先后划为英、法租界，维多利亚道和大法国路成为今天街道的两段前身。",
+          "source": "https://zh.wikipedia.org/wiki/解放北路_(天津)"
+        },
+        {
+          "date": "1925年",
+          "text": "汇丰银行在维多利亚道与领事道交口兴建分行大楼。",
+          "source": "https://zh.wikipedia.org/wiki/滙豐銀行大樓_(天津)"
+        },
+        {
+          "date": "1927年10月",
+          "text": "街区北端的万国桥建成通车，即今天的解放桥。",
+          "source": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+        },
+        {
+          "date": "1949年",
+          "text": "沿用过中正路之名的街道改称解放北路。",
+          "source": "https://zh.wikipedia.org/wiki/解放北路_(天津)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从解放桥进街区",
+          "text": "由天津站一侧过解放桥，先看钢桁架和可以向上翻起的中跨，再从津湾广场这一侧进入解放北路。走一遍桥面，再到岸边看桁架的侧面，更容易看清桥的结构。",
+          "source": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+        },
+        {
+          "heading": "在营口道路口找青砖与砖雕",
+          "text": "到解放北路103至111号，看大清邮政津局旧址的八角转角楼、拱窗和青砖雕花。转角两面的窗列连续排开，找一扇窗细看砖雕如何嵌进窗间墙。",
+          "source": "https://zh.wikipedia.org/wiki/大清邮政津局大楼"
+        },
+        {
+          "heading": "在大同道看汇丰旧楼的柱式",
+          "text": "到解放北路82至86号，从大同道转角看建筑的两面。先找石台基上的高台阶，再认爱奥尼克式柱头上卷起的涡纹。",
+          "source": "https://zh.wikipedia.org/wiki/滙豐銀行大樓_(天津)"
+        }
+      ],
+      "season": "沿街以户外步行为主，春秋适合停下来细看不同方向的立面。冬天从解放桥一侧入街，桥面风大，宜多备一层挡风衣物。",
+      "food": [
+        {
+          "heading": "小白楼的起士林罐焖牛肉",
+          "text": "想把租界时期的餐饮史也接上，可去小白楼找起士林的罐焖牛肉。炖牛肉盛在小罐里，常见酥皮封口，是天津老式西餐的代表菜。",
+          "source": "https://zh.wikipedia.org/wiki/起士林餐厅"
+        },
+        {
+          "heading": "津菜馆点八珍豆腐",
+          "text": "想换成津菜，可以在小白楼附近找津菜馆，点八珍豆腐配饭。豆腐外层经煎炸，浇上芡汁，各家配料会有差别。",
+          "source": "https://www.tj.gov.cn/zmhd/hygqx/202602/t20260209_7241555.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "解放北路",
+          "url": "https://zh.wikipedia.org/wiki/解放北路_(天津)"
+        },
+        {
+          "label": "大清邮政津局",
+          "url": "https://zh.wikipedia.org/wiki/大清邮政津局大楼"
+        },
+        {
+          "label": "汇丰银行大楼",
+          "url": "https://zh.wikipedia.org/wiki/滙豐銀行大樓_(天津)"
+        },
+        {
+          "label": "解放桥",
+          "url": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+        }
+      ],
+      "images": [
+        {
+          "article": "大清邮政津局",
+          "file": "French Concession IMG 4591 Tianjin Postal Museum.jpg",
+          "caption": "营口道口的大清邮政津局旧址"
+        },
+        {
+          "article": "滙豐銀行大樓 (天津)",
+          "file": "天津汇丰银行大楼.jpg",
+          "caption": "原汇丰银行大楼的石质柱廊"
+        },
+        {
+          "article": "解放北路 (天津)",
+          "file": "天津金城银行大楼和利华大楼.jpg",
+          "caption": "解放北路上的金城银行旧楼与利华大楼"
+        }
+      ],
+      "notes": [
+        {
+          "title": "天津一日游City Walk",
+          "author": "Amy",
+          "likes": 4969,
+          "takeaway": "作者从津湾广场沿解放北路走，留意两侧旧银行和洋行的外墙，建议在邮政博物馆停留。她到访那天上午光线适合拍建筑。",
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/69f5e60e000000001a034530"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/tianjin-jiefang-north-road-6d4fcba71dcf.webp",
+          "caption": "解放北路大清邮政津局旧址",
+          "author": "Bjoertvedt",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:French_Concession_IMG_4591_Tianjin_Postal_Museum.jpg"
+        },
+        {
+          "src": "./media/tianjin-jiefang-north-road-cafb93dde650.webp",
+          "caption": "解放北路原汇丰银行大楼",
+          "author": "TJArchi-Studio",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%B1%87%E4%B8%B0%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC.jpg"
+        }
+      ]
+    }
+  ]
+}

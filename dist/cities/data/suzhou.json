@@ -1,0 +1,1020 @@
+{
+  "id": "suzhou",
+  "name": "苏州",
+  "english": "Suzhou",
+  "theme": "园林黛瓦与竹影",
+  "subtitle": "沿一条水巷走进园林，再到开阔的湖边。",
+  "intro": "在拙政园看池水怎样把庭院连成一片，在留园看石峰怎样成为庭院主角。穿过平江与山塘的水巷，去虎丘、寒山寺看古塔和河道留下的时间。金鸡湖两岸开阔，正适合拿来和老城的桥、巷、粉墙比尺度。",
+  "places": [
+    {
+      "id": "humble-administrators-garden",
+      "name": "拙政园",
+      "district": "姑苏区",
+      "kind": "heritage",
+      "coords": [
+        120.6256389,
+        31.3267222
+      ],
+      "summary": "苏州东北老城的一片园林水景。沿中央池面换几个位置，远香堂、廊桥和假山会主动换位。",
+      "history": [
+        {
+          "heading": "从退居生活开始",
+          "text": "明代官员王献臣退居苏州后，在旧寺园地上营建拙政园。园名借用西晋潘岳《闲居赋》的意思，把耕种、浇园和士人的退居生活联系起来。文徵明的园景图册保存了早期布局的线索。后来园地几度分割和易主，今日看到的空间兼有明代设想和历次修造的印记。",
+          "source": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        },
+        {
+          "heading": "用水面安排园林视线",
+          "text": "全园分东、中、西三部分。中部将大片水面放在核心，远香堂和水边楼阁通过池水相望。入西部后水面变窄，隔断、游廊与起伏的岸线让步行节奏变慢。看园时可以留意门洞收住一小块景色，再从开阔水岸看同一组建筑如何与远近山石重新排列。",
+          "source": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1513年",
+          "text": "王献臣在苏州旧寺园地上营建园林。",
+          "source": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        },
+        {
+          "date": "1860年",
+          "text": "中部园址成为太平天国忠王李秀成的居所范围，并经历改建。",
+          "source": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        },
+        {
+          "date": "1952年",
+          "text": "重新合并后的园林再次进行修复。",
+          "source": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        },
+        {
+          "date": "1997年",
+          "text": "作为苏州古典园林的一部分列入世界遗产。",
+          "source": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先把中部池面看完整",
+          "text": "从入园口进园后留时间给远香堂附近的开阔水面，再从小飞虹一带回望。贴着水面低看和站在廊中远看，荷叶、石岸和屋檐的比例会不同。"
+        },
+        {
+          "heading": "到西部找窄景与窗景",
+          "text": "转进西部廊院，留意水道变窄之后，墙窗和走廊怎样裁景。若还要看苏州博物馆本馆，分别确认两个景点的入场时间，把步行缓冲留在东北街。"
+        }
+      ],
+      "season": "初夏到盛夏可看荷叶和水面，闷热天气沿廊走更舒服。春秋适合少停几处、反复看池边视线，周末和长假尽量留出排队余量。",
+      "food": [
+        {
+          "heading": "苏式汤面",
+          "text": "东北街和临顿路周边可找苏式面馆。汤底可按口味选红汤或白汤，浇头单点焖肉、爆鱼或素浇，想轻食可以少面或少汤。"
+        },
+        {
+          "heading": "松鼠鳜鱼",
+          "text": "想坐下来尝苏帮菜，可到观前街方向找正餐。鳜鱼改刀后炸出花形，再浇酸甜汁，和一碟清炒时蔬搭着吃更平衡。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "拙政园",
+          "url": "https://en.wikipedia.org/wiki/Humble_Administrator%27s_Garden"
+        },
+        {
+          "label": "苏州古典园林",
+          "url": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou"
+        },
+        {
+          "label": "文徵明",
+          "url": "https://en.wikipedia.org/wiki/Wen_Zhengming"
+        }
+      ],
+      "images": [
+        {
+          "article": "Humble Administrator's Garden",
+          "file": "拙政园见山楼2024.11 (1).jpg",
+          "caption": "拙政园水畔的见山楼"
+        },
+        {
+          "article": "Humble Administrator's Garden",
+          "file": "Humble garden distant fragrance hall.jpg",
+          "caption": "中部园林的远香堂"
+        },
+        {
+          "article": "Humble Administrator's Garden",
+          "file": "Humble garden flying rainbow.jpg",
+          "caption": "横跨水面的廊桥小飞虹"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🎀苏州美哭🌸chiikawa版苏州旅游攻略",
+          "author": "环游世界日记",
+          "likes": 2433,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a43c5740000000016027bf9",
+          "noteId": "6a43c5740000000016027bf9",
+          "takeaway": "如果想细看水榭和廊桥，可以参考原帖建议选靠前的入园时段。把隔壁苏博本馆的入场时间另算，不必在两个预约点之间匆忙赶路。"
+        },
+        {
+          "title": "夏天的苏州美爆了！！！！！！！！！！！！！！！！！！！！！！！！",
+          "author": "MelonSeeds",
+          "likes": null,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a226a1300000000370360a0",
+          "noteId": "6a226a1300000000370360a0",
+          "takeaway": "作者在日落前把拙政园的池面、树梢和远处塔影放进同一画面。沿池边换几个站位，可以先找倒影，再用岸边树枝给画面收边。"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/suzhou-humble-administrators-garden-8a09868afdcb.webp",
+          "caption": "拙政园水畔的见山楼",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%8B%99%E6%94%BF%E5%9B%AD%E8%A7%81%E5%B1%B1%E6%A5%BC2024.11_(1).jpg"
+        },
+        {
+          "src": "./media/suzhou-humble-administrators-garden-8210a0bfcbf8.webp",
+          "caption": "中部园林的远香堂",
+          "author": "Lamassu Design Gurdjieff (talk)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Humble_garden_distant_fragrance_hall.jpg"
+        }
+      ]
+    },
+    {
+      "id": "suzhou-museum",
+      "name": "苏州博物馆本馆",
+      "district": "姑苏区",
+      "kind": "museum",
+      "coords": [
+        120.623526,
+        31.325204
+      ],
+      "summary": "在贝聿铭设计的本馆看天光与片石山水，再到相邻忠王府比较旧宅院和现代展厅的尺度。",
+      "history": [
+        {
+          "heading": "从忠王府起步",
+          "text": "苏州博物馆创立于1960年，早期馆址利用太平天国忠王府建筑。府内的厅堂、廊间和彩绘留下苏州府邸营造的细节。街区中的居民住宅、古典园林和博物馆彼此相邻，因此逛馆时可以把一件工艺品放回它生产、使用和流传的城市环境。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        },
+        {
+          "heading": "新建筑怎样借来园林语汇",
+          "text": "贝聿铭参与设计毗邻忠王府的新馆，2002年开工，2006年开放。新馆沿用苏州建筑的粉墙深瓦色谱，用几何屋顶和玻璃采光重新组织空间。中央水院的片石靠白墙排列，远看山形与倒影，近看石片的高低和留白，能读出一幅立体山水。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1960年",
+          "text": "苏州博物馆创立，馆址设在忠王府。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        },
+        {
+          "date": "2002年",
+          "text": "贝聿铭参与设计的本馆新馆动工。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        },
+        {
+          "date": "2006年",
+          "text": "本馆新建筑正式启用。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认预约的是本馆",
+          "text": "搜索东北街的苏州博物馆本馆，和位于苏州高新区的西馆分开规划。想参观当期专题，先对馆方预约页面核清馆区和入场方式。"
+        },
+        {
+          "heading": "先看水院和采光，再挑展柜",
+          "text": "进入新馆可先去中央水院看白墙、石山和倒影，再挑书画、瓷器或文人案头器物的一类慢看。建筑动线允许时，接着去忠王府，比较屋架、门扇和彩绘。"
+        }
+      ],
+      "season": "全年适合。阴晴转换时，玻璃屋顶与庭院光影变化明显。雨天水院仍有景，记得给安检和馆内步行留出时间。",
+      "food": [
+        {
+          "heading": "苏式糕团",
+          "text": "逛馆后走向平江历史街区或观前街。购买芝麻糕、定胜糕或时令青团可选小份，糯米糕团口感黏软，配热茶合适。"
+        },
+        {
+          "heading": "枫镇大面",
+          "text": "想吃一碗清鲜的苏式面，按店内季节供应问枫镇大面。白汤配大块焖肉，风味与偏酱香的普通红汤面截然不同。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "苏州博物馆",
+          "url": "https://en.wikipedia.org/wiki/Suzhou_Museum"
+        },
+        {
+          "label": "贝聿铭",
+          "url": "https://en.wikipedia.org/wiki/I._M._Pei"
+        },
+        {
+          "label": "苏州古典园林",
+          "url": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou"
+        }
+      ],
+      "images": [
+        {
+          "article": "Suzhou Museum",
+          "file": "苏州博物馆·苏州·西南向东北.jpg",
+          "caption": "苏州博物馆本馆的几何屋顶与水院"
+        },
+        {
+          "article": "Suzhou Museum",
+          "file": "Garden Rocks at the Central Water Court.jpg",
+          "caption": "苏博本馆中央水院的片石假山"
+        },
+        {
+          "article": "Suzhou Museum",
+          "file": "Suzhou Taipingtianguo Zhongwang Fu 2015.04.25 13-50-33.jpg",
+          "caption": "毗邻苏博本馆的忠王府"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🎀苏州美哭🌸chiikawa版苏州旅游攻略",
+          "author": "环游世界日记",
+          "likes": 2433,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a43c5740000000016027bf9",
+          "noteId": "6a43c5740000000016027bf9",
+          "takeaway": "作者把苏州博物馆本馆和隔壁拙政园连着逛。预约时先看清“本馆”，园林和博物馆各核对自己的入场方式。"
+        }
+      ],
+      "score": "4.9",
+      "photos": [
+        {
+          "src": "./media/suzhou-suzhou-museum-01929a9c9cf8.webp",
+          "caption": "苏州博物馆本馆的几何屋顶与水院",
+          "author": "Legolas1024",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%8B%8F%E5%B7%9E%E5%8D%9A%E7%89%A9%E9%A6%86%C2%B7%E8%8B%8F%E5%B7%9E%C2%B7%E8%A5%BF%E5%8D%97%E5%90%91%E4%B8%9C%E5%8C%97.jpg"
+        },
+        {
+          "src": "./media/suzhou-suzhou-museum-187f9b34b855.webp",
+          "caption": "苏博本馆中央水院的片石假山",
+          "author": "Kathyljy",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Garden_Rocks_at_the_Central_Water_Court.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lingering-garden",
+      "name": "留园",
+      "district": "姑苏区",
+      "kind": "heritage",
+      "coords": [
+        120.5881111,
+        31.3175278
+      ],
+      "summary": "转几道短廊才见水院的苏式园林，适合沿不同视角辨认冠云峰和五峰仙馆。",
+      "history": [
+        {
+          "heading": "东园、刘园和留园",
+          "text": "明代徐泰时于1593年营建东园。清代刘恕购得园地并扩修，园中增植松竹，还增藏观赏石，人们以他的姓氏叫它刘园。园地在近代战事中受损，盛康接手修复，1876年改称留园。两种称呼读音相同，留园这个名字继续沿用。",
+          "source": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        },
+        {
+          "heading": "廊道与石峰共同造景",
+          "text": "留园分为功能和气氛各异的几个片区，中部一池水连接假山、亭榭与观景廊，东部则以厅堂和独立观赏石安排空间。沿着窄廊走，视线会被转折压短，再在庭院中突然放开。冠云峰旁的围廊提供不同距离，用来判断一座石峰如何改变院子的重心。",
+          "source": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1593年",
+          "text": "徐泰时营建东园，为留园前身。",
+          "source": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        },
+        {
+          "date": "1798年",
+          "text": "刘恕接手后扩修园林，园内增加松竹和观赏石。",
+          "source": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        },
+        {
+          "date": "1876年",
+          "text": "盛康主持的重修完成，园名改为留园。",
+          "source": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        },
+        {
+          "date": "1997年",
+          "text": "留园作为苏州古典园林的一部分列入世界遗产。",
+          "source": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从入口窄廊走到开阔水院",
+          "text": "不要匆匆穿过入园廊，让视线先适应墙、窗与拐角。进入中部后，抬头辨认亭台和石岸，再回头找刚才连通水院的门洞。"
+        },
+        {
+          "heading": "给冠云峰留三个站位",
+          "text": "在冠云峰前先退到能看到整块石形的位置，再靠近看孔洞和褶皱，最后从侧廊观察石与墙面怎样互为背景。五峰仙馆与庭院相邻，可顺势看厅堂构造。"
+        }
+      ],
+      "season": "春秋步行舒服，秋季可留意桂花和深色秋叶。梅雨天适合看廊下水光，晴午拍石峰纹理则宜挑较少强逆光的方向。",
+      "food": [
+        {
+          "heading": "西园寺一带的素浇面",
+          "text": "留园到西园寺之间可以安排素面休息，菌菇、木耳和豆制品浇头更能尝出清味。在寺院用餐要看当天供应与地点。"
+        },
+        {
+          "heading": "蟹壳黄",
+          "text": "留园路和阊门方向的苏式点心铺可留意小只酥饼，咸口常见葱香、甜口常见糖馅。带一只边走边吃比买大盒更好控制分量。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "留园",
+          "url": "https://en.wikipedia.org/wiki/Lingering_Garden"
+        },
+        {
+          "label": "苏州古典园林",
+          "url": "https://en.wikipedia.org/wiki/Classical_Gardens_of_Suzhou"
+        },
+        {
+          "label": "中国园林",
+          "url": "https://en.wikipedia.org/wiki/Chinese_garden"
+        }
+      ],
+      "images": [
+        {
+          "article": "Lingering Garden",
+          "file": "Lingering Garden - Cloud-Capped Peak 20220904.jpg",
+          "caption": "留园冠云峰"
+        },
+        {
+          "article": "Lingering Garden",
+          "file": "Lingering garden zigzag hallway.jpg",
+          "caption": "留园曲折的游廊"
+        },
+        {
+          "article": "Lingering Garden",
+          "file": "Lingering Garden - 五峰仙馆 20220904.jpg",
+          "caption": "留园五峰仙馆"
+        }
+      ],
+      "notes": [
+        {
+          "title": "江浙沪怎么玩",
+          "author": "枣点睡a",
+          "likes": 4904,
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6a6f59150000000005028283",
+          "noteId": "6a6f59150000000005028283",
+          "takeaway": "留园可与附近七里山塘接着逛。作者走过多座苏州园林后建议挑着看，想在留园慢慢读石峰和廊道，可以给这一处留足时间。"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/suzhou-lingering-garden-c181b0a2fcad.webp",
+          "caption": "留园冠云峰",
+          "author": "颐园居",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lingering_Garden_-_Cloud-Capped_Peak_20220904.jpg"
+        },
+        {
+          "src": "./media/suzhou-lingering-garden-9d2e6cd7b969.webp",
+          "caption": "留园曲折的游廊",
+          "author": "Lamassu Design Gurdjieff (talk)",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Lingering_garden_zigzag_hallway.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tiger-hill",
+      "name": "虎丘",
+      "district": "姑苏区",
+      "kind": "heritage",
+      "coords": [
+        120.576167,
+        31.337531
+      ],
+      "summary": "沿石阶从千人石走到剑池，最后抬头看倾斜的云岩寺塔，让山体、传说与建筑在同一路线上相遇。",
+      "history": [
+        {
+          "heading": "吴王故事与山上的寺院",
+          "text": "虎丘是苏州旧城西北的山丘，名字有伏虎形状与白虎守墓两种解释。春秋吴王阖闾葬于附近的说法与剑池相连，但墓葬的具体位置并未因此坐实。东晋已有寺院在山上营建，此后反复修葺，今日仍能从山岩、台地和寺塔看出不同时期的叠加。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou"
+        },
+        {
+          "heading": "一座可以从地面读懂的砖塔",
+          "text": "云岩寺塔建于五代至北宋之际，塔中发现的题记把完工的时间定在961年。砖塔做出层层木构檐口的轮廓，地基土石受力条件不一使塔身长期倾斜。20世纪工程人员加固基础，保留可见倾斜。站在开阔处对比塔和近旁竖直物，容易辨认倾斜方向。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill_Pagoda"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "327年",
+          "text": "虎丘山上开始营建云岩寺。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou"
+        },
+        {
+          "date": "961年",
+          "text": "塔内题记记载云岩寺塔完工。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill_Pagoda"
+        },
+        {
+          "date": "1871年",
+          "text": "寺院在太平天国战事受损后得到修葺。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou"
+        },
+        {
+          "date": "1957年",
+          "text": "砖塔进行加固，工程中发现记载塔龄的石函。",
+          "source": "https://en.wikipedia.org/wiki/Tiger_Hill_Pagoda"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从千人石走近剑池",
+          "text": "沿主路到千人石找上行台阶，再进入剑池一带观察窄水、陡石壁和石刻。停在安全的观景位置，就能看出空间从开阔石坪向狭窄裂谷收拢。"
+        },
+        {
+          "heading": "在塔下换角度看砖檐",
+          "text": "绕到视线开阔处再看一轮塔身，留意每层砖檐和上部倾斜的方向。若想把山丘与水路连起来，可以去山塘街看通向虎丘的河道。"
+        }
+      ],
+      "season": "秋季适合慢爬石阶，春天有林荫。降雨后剑池和石阶附近容易滑，带孩子时宜从较平缓的主路走。",
+      "food": [
+        {
+          "heading": "奥灶面风味的红汤面",
+          "text": "虎丘出口外可找苏式面馆，想尝酱亮鲜咸的口味可以选红汤爆鱼面。奥灶面源于昆山，市内面坊出品按当地店铺为准。"
+        },
+        {
+          "heading": "酒酿饼",
+          "text": "逛完下山可以到山塘街或阊门附近吃酒酿饼，趁温热时能尝出发酵香。若遇到豆沙或玫瑰馅，适合和同伴分着尝。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "虎丘",
+          "url": "https://en.wikipedia.org/wiki/Tiger_Hill,_Suzhou"
+        },
+        {
+          "label": "虎丘云岩寺塔",
+          "url": "https://en.wikipedia.org/wiki/Tiger_Hill_Pagoda"
+        },
+        {
+          "label": "吴王阖闾",
+          "url": "https://en.wikipedia.org/wiki/Hel%C3%BC_of_Wu"
+        }
+      ],
+      "images": [
+        {
+          "article": "Tiger Hill, Suzhou",
+          "file": "2024-Apr Suzhou - Tiger Hill Pagoda 虎丘塔 (Huqiu Ta) - img 01.jpg",
+          "caption": "虎丘云岩寺塔"
+        },
+        {
+          "article": "Tiger Hill, Suzhou",
+          "file": "Sword pond tiger hill suzhou 2004 07 25.jpg",
+          "caption": "虎丘剑池与岩壁"
+        },
+        {
+          "article": "Tiger Hill, Suzhou",
+          "file": "Tiger Hill Penjing Garden.jpg",
+          "caption": "虎丘景区中的盆景"
+        }
+      ],
+      "notes": [
+        {
+          "title": "夏天的苏州美爆了！！！！！！！！！！！！！！！！！！！！！！！！",
+          "author": "MelonSeeds",
+          "likes": null,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a226a1300000000370360a0",
+          "noteId": "6a226a1300000000370360a0",
+          "takeaway": "原帖的虎丘照片选的是林荫下的小水道。看塔之后，可以在开放步道上另找一段树和水同时入画的景色，把虎丘的山林一面一起留下。"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/suzhou-tiger-hill-2ff69bb76d06.webp",
+          "caption": "虎丘云岩寺塔",
+          "author": "Chainwit.",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:2024-Apr_Suzhou_-_Tiger_Hill_Pagoda_%E8%99%8E%E4%B8%98%E5%A1%94_(Huqiu_Ta)_-_img_01.jpg"
+        },
+        {
+          "src": "./media/suzhou-tiger-hill-e9067b2a2ce8.webp",
+          "caption": "虎丘剑池与岩壁",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Sword_pond_tiger_hill_suzhou_2004_07_25.jpg"
+        }
+      ]
+    },
+    {
+      "id": "hanshan-temple",
+      "name": "寒山寺",
+      "district": "姑苏区",
+      "kind": "heritage",
+      "coords": [
+        120.5648306,
+        31.3124083
+      ],
+      "summary": "从枫桥的停舟位置看回寺院，再在殿、碑和钟之间读张继写下的夜泊场景。",
+      "history": [
+        {
+          "heading": "寺址与诗里的声音",
+          "text": "寒山寺的创寺传说可上溯至南朝梁，寺名与僧人寒山相联系。唐诗人张继写过夜泊枫桥、隔水听钟的情景，使寺、桥、船与夜色长期被一起记住。今天从枫桥看周边，桥头的坡度、水路和寺院的距离帮助理解行船者如何听到岸上的钟声。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        },
+        {
+          "heading": "重建以后留下的钟和碑",
+          "text": "寺院旧建筑几经损毁，现存主要格局与1906年前后的重建有关。清末分别在中国和日本铸造的钟，让寒山寺又有一段跨海流传的故事。寺中碑刻与钟塔各自保存不同线索。看《枫桥夜泊》题名时，可以比较同一首诗在拓片和石刻上的文字布局。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "502—519年",
+          "text": "按传统说法，寺院始建于南朝梁天监年间。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        },
+        {
+          "date": "唐代",
+          "text": "张继写下《枫桥夜泊》，把钟声与枫桥夜景联系起来。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        },
+        {
+          "date": "1906年前后",
+          "text": "寺院重建，清末亦有新钟铸成。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        },
+        {
+          "date": "2007年",
+          "text": "寺院委托铸造的新钟竣工。",
+          "source": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从枫桥看水路",
+          "text": "走到枫桥桥面，辨认城外旧水路如何穿过桥拱，再转回山门。若桥面人多，靠边短停，移到岸边还可以把桥、流水与船一起收进画面。"
+        },
+        {
+          "heading": "进寺把钟与碑分开看",
+          "text": "在殿前看院落如何由开到合，再依现场导向看看钟、题诗碑以及塔的不同位置。寺院礼佛动线与游客参观交错，依提示通行和拍照。"
+        }
+      ],
+      "season": "春秋适合枫桥与寺院连走。冬日雾气重时水面层次柔和，跨年活动时人多，应按馆方或景区当期公告安排。",
+      "food": [
+        {
+          "heading": "素面和豆制品浇头",
+          "text": "枫桥附近可选素面，尝鲜菇、面筋与青菜的搭配。喜欢清口可选汤面，店内菜单与寺院活动期间供应各不相同。"
+        },
+        {
+          "heading": "糖粥",
+          "text": "在枫桥、石路一带吃完正餐，可以找小份苏式糖粥。糯米粥和赤豆沙交错，口感比普通米粥更加绵密，适合慢慢吃。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "寒山寺",
+          "url": "https://en.wikipedia.org/wiki/Hanshan_Temple"
+        },
+        {
+          "label": "张继",
+          "url": "https://en.wikipedia.org/wiki/Zhang_Ji_(poet_from_Hubei)"
+        }
+      ],
+      "images": [
+        {
+          "article": "Hanshan Temple",
+          "file": "Hansyan-daiyuhodenmae.jpg",
+          "caption": "寒山寺大雄宝殿前的庭院"
+        },
+        {
+          "article": "Hanshan Temple",
+          "file": "Pagoda of Hanshan Temple.jpg",
+          "caption": "寒山寺的塔"
+        },
+        {
+          "article": "Hanshan Temple",
+          "file": "Feng Qiao of Suzhou.jpg",
+          "caption": "寺外运河上的枫桥"
+        }
+      ],
+      "notes": [
+        {
+          "title": "跟着语文课本去旅行第27站《枫桥夜泊》寒山寺",
+          "author": "大希小云旅行记",
+          "likes": null,
+          "takeaway": "带孩子走古诗路线，可以先认寺内的诗碑和钟，再从山门向外经铁铃关到枫桥，从桥上回看停船水道和寺院的位置。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a50q0lz3/",
+          "noteId": "6951f502000000001e028a27"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/suzhou-hanshan-temple-187d1df1f17e.webp",
+          "caption": "寒山寺大雄宝殿前的庭院",
+          "author": "Greenland4",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hansyan-daiyuhodenmae.jpg"
+        },
+        {
+          "src": "./media/suzhou-hanshan-temple-8f0ffe00375b.webp",
+          "caption": "寒山寺的塔",
+          "author": "Janez Lülf",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Pagoda_of_Hanshan_Temple.jpg"
+        }
+      ]
+    },
+    {
+      "id": "pingjiang-road",
+      "name": "平江历史街区",
+      "district": "姑苏区",
+      "kind": "district",
+      "coords": [
+        120.62969,
+        31.31493
+      ],
+      "summary": "街与河并排往前走，拐入支巷还能看到水门、石阶和跨河短桥怎样服务住家。",
+      "history": [
+        {
+          "heading": "宋代地图上的东城水巷",
+          "text": "平江是苏州的旧称，平江路保留了古城东部的街河格局，1229年刻成的《平江图》里已有这条走向。今日仍是路沿河走，短巷从主街横向伸入坊里。住家、桥、临水石阶和商铺并排出现，单是过桥就能比较街区日常交通怎样和水运相接。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        },
+        {
+          "heading": "从保护院落到保护整个街区",
+          "text": "平江路周围包含耦园、历史民居和成串的小桥。街巷格局延续，并经历2004年前后的更新与保护。2015年成为首批中国历史文化街区之一。主街沿河经营密集，拐入支巷可以更清楚地看到居住部分保留的低矮屋顶和石铺地面。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1229年",
+          "text": "南宋《平江图》记录了延续至今的部分街河网络。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        },
+        {
+          "date": "2004年前",
+          "text": "街区经历保护性修缮，世界遗产委员会会议在苏州召开。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        },
+        {
+          "date": "2009年",
+          "text": "平江路列入首批中国历史文化名街。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        },
+        {
+          "date": "2015年",
+          "text": "平江历史街区被认定为中国历史文化街区。",
+          "source": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从干将东路向北走一段河岸",
+          "text": "从南口进，先看石板路与平江河处在怎样的高差，再沿河比较石拱桥、窄巷和临水门。拍屋檐倒影时可退到桥侧，给行人留空。"
+        },
+        {
+          "heading": "在桥口拐进支巷再决定是否上船",
+          "text": "想看安静的街景，可从河边转往大儒巷或钮家巷一带，留意宅门尺度和桥端石阶。若当天有合适船班，乘船可以补看墙脚和水门。"
+        }
+      ],
+      "season": "清早更容易看清沿水住家的细节。晴天晚些适合在桥边拍倒影，雨天短巷湿滑，遇节日可从支巷绕开主街最挤的路段。",
+      "food": [
+        {
+          "heading": "桂花鸡头米",
+          "text": "秋天在平江路周边常能遇到桂花鸡头米。芡实剥成小粒后煮甜汤，咀嚼时微韧，配桂花更香。买前可问清是当季鲜粒还是冷冻品。"
+        },
+        {
+          "heading": "苏式三虾面",
+          "text": "虾仁、虾籽和虾脑合做浇头，鲜香集中。夏季供应更常见，想吃可以在进店前问当天是否出这款，不必为找一碗面打乱步行。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "平江路",
+          "url": "https://en.wikipedia.org/wiki/Pingjiang_Road"
+        },
+        {
+          "label": "平江历史街区",
+          "url": "https://zh.wikipedia.org/wiki/平江历史街区"
+        },
+        {
+          "label": "耦园",
+          "url": "https://en.wikipedia.org/wiki/Couple%27s_Retreat_Garden"
+        }
+      ],
+      "images": [
+        {
+          "article": "Pingjiang Road",
+          "file": "Suzhou Pingjiang Road.jpg",
+          "caption": "平江路的江南水巷"
+        },
+        {
+          "article": "Pingjiang Road",
+          "file": "The stone steps and houses along the riverside of Pingjiang Road (6650476957).jpg",
+          "caption": "平江河沿岸的临水民居与石阶"
+        },
+        {
+          "article": "Pingjiang Road",
+          "file": "A stone arch bridge in Pingjiang Road, Suzhou.jpg",
+          "caption": "平江街区连接两岸的石拱桥"
+        }
+      ],
+      "notes": [
+        {
+          "title": "“你一句春不晚，我便到了真江南”",
+          "author": "小龙的旅行日记",
+          "likes": 3850,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a1518a20000000035025c18",
+          "noteId": "6a1518a20000000035025c18",
+          "takeaway": "作者建议沿平江路的石板路看桥、水和白墙。时间合适可留到傍晚，观察灯笼亮起后街面与河岸的变化。"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/suzhou-pingjiang-road-acf1501b8228.webp",
+          "caption": "平江路的江南水巷",
+          "author": "User:Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Suzhou_Pingjiang_Road.jpg"
+        },
+        {
+          "src": "./media/suzhou-pingjiang-road-0889b7b1ea8a.webp",
+          "caption": "平江河沿岸的临水民居与石阶",
+          "author": "kevinmcgill from Den Bosch, Netherlands",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_stone_steps_and_houses_along_the_riverside_of_Pingjiang_Road_(6650476957).jpg"
+        }
+      ]
+    },
+    {
+      "id": "shantang-street",
+      "name": "山塘街",
+      "district": "姑苏区",
+      "kind": "district",
+      "coords": [
+        120.59911,
+        31.31868
+      ],
+      "summary": "从阊门一侧接近山塘河，看见廊棚、小桥和水岸商业，再沿堤往虎丘方向慢走。",
+      "history": [
+        {
+          "heading": "运河先于热闹街景",
+          "text": "白居易任苏州刺史时，主持疏浚从阊门到虎丘方向的河道，挖出的泥土用于堆筑河堤，北岸通道后来称白公堤。由水运和步行形成的这条线渐渐发展为山塘街。今天贴河行走能看出老街为何细长，桥、商铺和住家都需要在窄河岸安排出入口。",
+          "source": "https://en.wikipedia.org/wiki/Shantang_Street"
+        },
+        {
+          "heading": "桥旁商业如何聚集",
+          "text": "山塘依河组织街巷，桥把对岸支路和商铺连接起来，形成旧城口与虎丘之间不断变化的居住和商业地带。靠阊门的桥头更容易看到紧凑的店面和集中人流，往西池、虎丘方向则可以体会同一河道在不同地段的生活尺度。2015年街区获得国家级历史文化街区称号。",
+          "source": "https://zh.wikipedia.org/wiki/山塘街"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "825年",
+          "text": "白居易主持山塘河开浚，连通阊门与虎丘一带。",
+          "source": "https://en.wikipedia.org/wiki/Shantang_Street"
+        },
+        {
+          "date": "明清时期",
+          "text": "水陆交通带动沿街商贸，山塘成为苏州的繁华街区之一。",
+          "source": "https://zh.wikipedia.org/wiki/山塘街"
+        },
+        {
+          "date": "2015年",
+          "text": "山塘街列入首批中国历史文化街区。",
+          "source": "https://en.wikipedia.org/wiki/Shantang_Street"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从山塘桥看街与河的剖面",
+          "text": "以靠阊门的山塘桥附近为起点，先看桥如何把两岸的铺面与河道连起来，再走至通贵桥一带回望。河岸小台阶和不同檐口高度比店招更能解释街巷。"
+        },
+        {
+          "heading": "想避拥堵便沿河往西多走",
+          "text": "常见灯笼夜景集中在入口一带。经过桥头后沿河往西挑一段更宽或更安静的步道慢走，想接虎丘可根据体力、天色和桥梁通行情况决定。"
+        }
+      ],
+      "season": "平日傍晚能同时看到天色和灯光。长假夜间桥面狭窄易拥挤，想看古街结构宜白天走，雨天避免靠近没有护栏的湿滑石阶。",
+      "food": [
+        {
+          "heading": "苏式汤面加爆鱼",
+          "text": "在山塘桥或石路站周边可找面馆，爆鱼先炸再浸酱，放面上可趁边缘还有脆感时吃。配苏式红汤，浇头不必叠加太多。"
+        },
+        {
+          "heading": "梅花糕和海棠糕",
+          "text": "想边走边吃，可找花模压出的热糕点。梅花糕往往更像层叠的小碗，海棠糕常有焦糖表层。看清现场配料，豆沙馅通常偏甜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "山塘街",
+          "url": "https://en.wikipedia.org/wiki/Shantang_Street"
+        },
+        {
+          "label": "山塘街与沿河桥梁",
+          "url": "https://zh.wikipedia.org/wiki/山塘街"
+        },
+        {
+          "label": "白居易",
+          "url": "https://en.wikipedia.org/wiki/Bai_Juyi"
+        }
+      ],
+      "images": [
+        {
+          "article": "Shantang Street",
+          "file": "1 shantang street canal 2023.jpg",
+          "caption": "山塘河两岸民居与街巷"
+        },
+        {
+          "article": "Shantang Street",
+          "file": "山塘桥.jpg",
+          "caption": "山塘街的桥与沿河建筑"
+        }
+      ],
+      "notes": [
+        {
+          "title": "“你一句春不晚，我便到了真江南”",
+          "author": "小龙的旅行日记",
+          "likes": 3850,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a1518a20000000035025c18",
+          "noteId": "6a1518a20000000035025c18",
+          "takeaway": "山塘街可以白天先看沿河住家与桥，天色暗下来再找一处能看到灯笼倒影的岸边。沿途也可以挑少量苏式小吃尝。"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/suzhou-shantang-street-ede09b571e97.webp",
+          "caption": "山塘河两岸民居与街巷",
+          "author": "Chensiyuan",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:1_shantang_street_canal_2023.jpg"
+        },
+        {
+          "src": "./media/suzhou-shantang-street-40dd73e701f4.webp",
+          "caption": "山塘街的桥与沿河建筑",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E5%A1%98%E6%A1%A5.jpg"
+        }
+      ]
+    },
+    {
+      "id": "jinji-lake",
+      "name": "金鸡湖",
+      "district": "苏州工业园区",
+      "kind": "nature",
+      "coords": [
+        120.691667,
+        31.313611
+      ],
+      "summary": "从东方之门一侧看开阔水面，或到李公堤走旧堤与桥。两条短线都能看出苏州新城的水岸尺度。",
+      "history": [
+        {
+          "heading": "先有通路，再有湖滨公园",
+          "text": "金鸡湖南端的李公堤形成于晚清，由元和知县李超琼主持兴建，让湖东一侧和原有道路更方便相通。到1990年代苏州工业园区建设推进，周围用地逐渐改变。湖中旧堤见证了原有通行需要，今天它同时承担慢行、观景与休闲商业的功能。",
+          "source": "https://zh.wikipedia.org/wiki/金鸡湖"
+        },
+        {
+          "heading": "岸线怎样变成公共空间",
+          "text": "早期金鸡湖水域浅而多湿地，2003年的湖岸景观计划把湖与城市道路、公园及公共建筑连接起来。西岸东方之门框住现代天际线，东岸则有文化艺术中心等建筑。两岸远望会发现水面提供了很长的视距，这恰好和老城园林层层被墙、廊打断的视线形成对照。",
+          "source": "https://en.wikipedia.org/wiki/Jinji_Lake"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1890—1891年",
+          "text": "元和知县李超琼主持兴建李公堤，方便湖区交通。",
+          "source": "https://zh.wikipedia.org/wiki/金鸡湖"
+        },
+        {
+          "date": "1994年",
+          "text": "苏州工业园区启动建设，湖畔逐步成为城市新区。",
+          "source": "https://en.wikipedia.org/wiki/Suzhou_Industrial_Park"
+        },
+        {
+          "date": "2003年",
+          "text": "湖滨景观规划推动金鸡湖成为城市滨水公园。",
+          "source": "https://en.wikipedia.org/wiki/Jinji_Lake"
+        },
+        {
+          "date": "2015年",
+          "text": "金鸡湖西岸的东方之门建成。",
+          "source": "https://zh.wikipedia.org/wiki/金鸡湖"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "湖西看东方之门与干净水面",
+          "text": "在东方之门附近走湖滨步道，以拱门轮廓和明暗交界定方向，再走到水边寻找能同时保留近岸和远岸的视角。若想看建筑正面，先确保站在行人空间。"
+        },
+        {
+          "heading": "选李公堤或湖东做第二段",
+          "text": "想看较有老堤意境的岸段，去李公堤沿桥堤慢走。更偏爱演出或现代城市空间，就选湖东文化艺术中心一带。湖面大，无须执着于徒步绕完整圈。"
+        }
+      ],
+      "season": "春秋湖边风大但较凉爽，适宜黄昏散步。夏季遮荫不连续，可选太阳低的时候走。喷泉和船班可能按天气调整，按当天公告决定。",
+      "food": [
+        {
+          "heading": "李公堤的苏帮菜",
+          "text": "需要坐下休息时可在李公堤一带找苏帮菜馆，清蒸白鱼或清炒虾仁与湖边环境搭。点鱼前问清是按份、按条还是称重。"
+        },
+        {
+          "heading": "湖西简单吃一碗面",
+          "text": "不准备专门坐餐时，可在湖西商业区找苏式面、小馄饨或桂花酒酿圆子。想搭两种风味可一人点咸食，另一人点甜汤分着尝。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "金鸡湖",
+          "url": "https://en.wikipedia.org/wiki/Jinji_Lake"
+        },
+        {
+          "label": "金鸡湖与李公堤",
+          "url": "https://zh.wikipedia.org/wiki/金鸡湖"
+        },
+        {
+          "label": "苏州工业园区",
+          "url": "https://en.wikipedia.org/wiki/Suzhou_Industrial_Park"
+        }
+      ],
+      "images": [
+        {
+          "article": "Jinji Lake",
+          "file": "Suzhou Industrial Park (SIP) - West Bank of Jin Ji Lake.jpg",
+          "caption": "金鸡湖西岸的滨水天际线"
+        },
+        {
+          "article": "Jinji Lake",
+          "file": "Jinji Lake Suzhou November 2017 002.jpg",
+          "caption": "金鸡湖水面与岸线"
+        }
+      ],
+      "notes": [
+        {
+          "title": "“你一句春不晚，我便到了真江南”",
+          "author": "小龙的旅行日记",
+          "likes": 3850,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a1518a20000000035025c18",
+          "noteId": "6a1518a20000000035025c18",
+          "takeaway": "如果想看现代岸线和落日，作者列出的三个点是东方之门、金鸡湖大桥与月光码头。挑一侧岸走到有开阔水面的地方，给夕阳留一点时间。"
+        },
+        {
+          "title": "夏天的苏州美爆了！！！！！！！！！！！！！！！！！！！！！！！！",
+          "author": "MelonSeeds",
+          "likes": null,
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a226a1300000000370360a0",
+          "noteId": "6a226a1300000000370360a0",
+          "takeaway": "作者在金鸡湖大草坪用靠水的大树作前景。从草坪找能同时看到树冠、湖面和对岸楼群的位置，比分别拍下来更能看出水面的开阔。"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/suzhou-jinji-lake-d39e72c12695.webp",
+          "caption": "金鸡湖西岸的滨水天际线",
+          "author": "Donaldytong",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Suzhou_Industrial_Park_(SIP)_-_West_Bank_of_Jin_Ji_Lake.jpg"
+        },
+        {
+          "src": "./media/suzhou-jinji-lake-e3b66a3a3d9e.webp",
+          "caption": "金鸡湖水面与岸线",
+          "author": "King of Hearts",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jinji_Lake_Suzhou_November_2017_002.jpg"
+        }
+      ]
+    }
+  ]
+}

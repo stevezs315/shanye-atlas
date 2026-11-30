@@ -105,13 +105,13 @@ function mapPaths(tile,key,project,target) {
   }
 }
 
-function buildingsFrom(tile,key,project,target) {
+function buildingsFrom(tile,key,project,target,minHeight) {
   const layer = tile.layers.building;
   if (!layer) return;
   for (let i=0;i<layer.length;i++) {
     const feature = layer.feature(i);
     const height = Number(feature.properties.render_height);
-    if (!Number.isFinite(height) || height<17) continue;
+    if (!Number.isFinite(height) || height<minHeight) continue;
     for (const ring of rings(feature,key,project,4).slice(0,1)) {
       if (ring.length>75) continue;
       const cx = ring.reduce((a,p)=>a+p[0],0)/ring.length;
@@ -143,7 +143,7 @@ for (const city of selected) {
   const buildings = [];
   await processTiles(tileBox(city.center,.60,.49,10),(tile,key)=>mapPaths(tile,key,project,wide));
   await processTiles(tileBox(city.center,.20,.15,12),(tile,key)=>mapPaths(tile,key,project,urban));
-  await processTiles(tileBox(city.center,.032,.025,14),(tile,key)=>buildingsFrom(tile,key,project,buildings));
+  await processTiles(tileBox(city.center,.032,.025,14),(tile,key)=>buildingsFrom(tile,key,project,buildings,city.minBuildingHeight ?? 17));
   if (!wide.main || !urban.main) throw new Error(`Incomplete basemap: ${city.id}`);
   const footprintKeys = new Set();
   const footprints=[];

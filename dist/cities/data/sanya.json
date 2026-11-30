@@ -1,0 +1,1005 @@
+{
+  "id": "sanya",
+  "name": "三亚",
+  "english": "Sanya",
+  "theme": "椰影绿与热带海蓝",
+  "subtitle": "从椰林海岸走向珊瑚离岛",
+  "intro": "三亚沿海南岛南岸展开。从三亚湾的椰林、大东海的城市沙滩到亚龙湾的开阔湾岸，岸线各有性格。鹿回头适合登高认海湾，天涯海角和南山留下石刻与佛教地标。西岛与蜈支洲岛都在近海，需另看码头船班。",
+  "places": [
+    {
+      "id": "yalong-bay",
+      "name": "亚龙湾",
+      "district": "吉阳区",
+      "kind": "nature",
+      "coords": [
+        109.6413846,
+        18.2319813
+      ],
+      "summary": "三亚东郊的月牙湾。沿白沙滩看海水由浅入深，再从北侧山岭回望整条湾线。",
+      "history": [
+        {
+          "heading": "白沙月牙下的珊瑚礁",
+          "text": "亚龙湾位于三亚东郊，细白沙滩沿月牙形的湾岸展开，近七公里的沙岸背后是滨海林地。湾心一带有野猪岛，南侧还有东洲岛、西洲岛。亚龙湾的部分海域纳入三亚珊瑚礁自然保护区，保护的核心是近岸珊瑚礁，以及依托礁体栖息的鱼、贝等海洋生物。",
+          "source": "https://zh.wikipedia.org/wiki/亚龙湾"
+        },
+        {
+          "heading": "从海滨风景区到度假海湾",
+          "text": "国务院在一九九二年启动国家旅游度假区试办，鼓励投资建设旅游设施，三亚亚龙湾列入首批。度假区沿湾岸发展，后来聚集了喜来登、万豪等国际品牌和本土经营的酒店。今天从沙滩回望，海滨林带与酒店建筑共同构成了湾岸的轮廓。",
+          "source": "https://zh.wikipedia.org/wiki/国家旅游度假区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1990年9月",
+          "text": "三亚珊瑚礁自然保护区获批为国家级海洋类型自然保护区，亚龙湾海域为其片区之一。",
+          "source": "https://zh.wikipedia.org/wiki/中华人民共和国国家级自然保护区列表"
+        },
+        {
+          "date": "1992年",
+          "text": "国务院批准建立三亚亚龙湾国家旅游度假区，列入首批试办名单。",
+          "source": "https://zh.wikipedia.org/wiki/国家旅游度假区"
+        },
+        {
+          "date": "2013年",
+          "text": "湾岸北侧的亚龙湾热带天堂森林旅游区获评国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/国家4A级旅游景区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿沙滩辨认月牙形湾岸",
+          "text": "地图标在亚龙湾中心广场。可从广场附近找通往沙滩的步道，沿浪线走一段，再回身看沙滩和林带怎样随弧线展开。想下水时，先确认当天开放的泳区和现场旗示。",
+          "source": "https://www.visitsanya.com/zh/destination/亚龙湾-2"
+        },
+        {
+          "heading": "换到山上看完整湾线",
+          "text": "想看全景时，再前往湾北的热带天堂森林公园。晴天选山上海景观景点，辨认前景林冠、沙岸和湾中岛影。低云遮海时可把时间留给林下步道的板根、藤本和附生植物。",
+          "source": "https://www.visitsanya.com/zh/destination/亚龙湾热带天堂森林公园"
+        }
+      ],
+      "season": "冬春适合沙滩慢走和登高观海。夏秋留意阵雨、热带气旋与海况，潜水和其他水上活动以当天开放条件为准。",
+      "food": [
+        {
+          "heading": "博后村海南鸡饭",
+          "text": "从沙滩转到度假区内陆的博后村吃一餐。鸡饭通常把清香的米饭、鸡肉和蘸碟分开上，想吃得清淡可把酱汁另放。",
+          "source": "https://www.visitsanya.com/zh/destination/博后村"
+        },
+        {
+          "heading": "椰子鸡火锅",
+          "text": "在度假区百花谷商业街一带找琼味餐厅。椰子水做的锅底清甜，等鸡肉煮熟后先尝一口原汤，再用小青桔、沙姜调蘸碟。",
+          "source": "https://www.visitsanya.com/zh/17329.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "亚龙湾",
+          "url": "https://zh.wikipedia.org/wiki/亚龙湾"
+        },
+        {
+          "label": "Yalong Bay",
+          "url": "https://en.wikipedia.org/wiki/Yalong_Bay"
+        },
+        {
+          "label": "国家旅游度假区",
+          "url": "https://zh.wikipedia.org/wiki/国家旅游度假区"
+        }
+      ],
+      "images": [
+        {
+          "article": "Yalong Bay",
+          "file": "Yalong Bay from hotel.JPG",
+          "caption": "从临海酒店窗边俯望亚龙湾"
+        },
+        {
+          "article": "亚龙湾",
+          "file": "海南-三亚.亚龙湾的沙滩 - panoramio.jpg",
+          "caption": "亚龙湾白沙滩与近岸海水"
+        },
+        {
+          "article": "Yalong Bay",
+          "file": "Admiralty Chart No 1021 Tien-pe-hien Harbour and Gallong or Gelang Bay, Published 1779.jpg",
+          "caption": "1779年出版的海图以 Gallong 或 Gelang 标注亚龙湾"
+        }
+      ],
+      "notes": [
+        {
+          "title": "三亚美食心得（亚龙湾）",
+          "author": "Momo",
+          "likes": 3245,
+          "takeaway": "作者在百花谷商业街试了糟粕醋涮小海鲜，又在博后村夜市吃了椰奶沙冰版清补凉。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a37c54200000000160271eb"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/sanya-yalong-bay-7a2e7be7a6b7.webp",
+          "caption": "亚龙湾白沙滩与近岸海水",
+          "author": "Nyx Ning",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%8D%97-%E4%B8%89%E4%BA%9A.%E4%BA%9A%E9%BE%99%E6%B9%BE%E7%9A%84%E6%B2%99%E6%BB%A9_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/sanya-yalong-bay-b1756bf9a3fe.webp",
+          "caption": "亚龙湾的海岸与沙滩",
+          "author": "Kusafiri",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Strand_in_der_Yalong_Bay_Bucht_in_Sanya_auf_der_Insel_Hainan.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tianya-haijiao",
+      "name": "天涯海角",
+      "district": "天涯区",
+      "kind": "heritage",
+      "coords": [
+        109.3450447,
+        18.2926242
+      ],
+      "summary": "下马岭脚下的沙滩和礁群间，散落着“天涯”“海角”“南天一柱”等不同时期的题刻。",
+      "history": [
+        {
+          "heading": "题刻分落在不同巨石上",
+          "text": "清雍正十一年，崖州知州程哲在海滨巨石东面题下“天涯”。到了清宣统元年，另一任崖州知州范云梯将“南天一柱”题在东侧独立的石柱上。“海角”二字则出自民国时期的王毅。三处题字分刻在不同巨石上，从清代一直延续到民国。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角#歷史"
+        },
+        {
+          "heading": "从海岬意象到省级保护",
+          "text": "“天涯海角”在诗文中常指极远之处，也逐渐成为相伴不离的象征，海边两块题字巨石因而成了情侣留影的去处。景区的石刻遗产还包括“南天一柱”和“海判南天”。2009年，海南省将题刻及周边礁石群一并列入第二批省级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1733年",
+          "text": "崖州知州程哲题写“天涯”，二字刻在巨石东面。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角#歷史"
+        },
+        {
+          "date": "1909年",
+          "text": "崖州知州范云梯题写“南天一柱”，留在主石群东侧的立石上。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角#歷史"
+        },
+        {
+          "date": "2009年",
+          "text": "天涯海角石刻及相邻礁群列入海南省第二批省级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角#历史"
+        },
+        {
+          "date": "2024年",
+          "text": "文化和旅游部公布新一批国家5A级旅游景区，天涯海角游览区入列。",
+          "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "绕着主石群辨认两方题字",
+          "text": "沿海滨步道走到“天涯”石，先读东面的题字，再从步道上换一个角度找邻石高处的“海角”。风浪大时留在步道上看全景。",
+          "source": "https://zh.wikipedia.org/wiki/天涯海角"
+        },
+        {
+          "heading": "向东看立石和日月石",
+          "text": "从主石群向东沿海走，先认独立直立的“南天一柱”，再从岸上看成对的日月石。退到较开阔的沙滩取景，才容易把巨石、岸线和海平面一起拍进去。",
+          "source": "https://en.wikipedia.org/wiki/Tianya_Haijiao#Popular_tourist_attractions"
+        }
+      ],
+      "season": "晴天能从步道远望离岸小岛。夏秋有阵雨和风浪时，按现场指引走干燥步道，礁面被浪打湿后很滑。",
+      "food": [
+        {
+          "heading": "马岭黄龙街虾饼",
+          "text": "出景区后可去相邻的天涯小镇，沿黄龙街找现炸虾饼。趁热吃，薄面糊的酥脆和虾香最明显。",
+          "source": "https://lwj.sanya.gov.cn/wljsite/gqdt/202503/ca895e30b4944ee7914d652561dae6b0.shtml"
+        },
+        {
+          "heading": "天涯小镇椰子饭",
+          "text": "小镇有把糯米放进椰壳蒸的海南椰子饭，糯米会吸进椰香，切开能连椰肉一起吃。两人可以分一份当点心，也能配海鲜作主食。",
+          "source": "https://lwj.sanya.gov.cn/wljsite/gqdt/202503/ca895e30b4944ee7914d652561dae6b0.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天涯海角",
+          "url": "https://zh.wikipedia.org/wiki/天涯海角"
+        },
+        {
+          "label": "天涯海角英文条目",
+          "url": "https://en.wikipedia.org/wiki/Tianya_Haijiao"
+        }
+      ],
+      "images": [
+        {
+          "article": "天涯海角",
+          "file": "Beach of Tianya-Haijiao near Tianya Rock (20230325134441).jpg",
+          "caption": "天涯石附近的沙滩、海浪和巨石"
+        },
+        {
+          "article": "Tianya Haijiao",
+          "file": "Tianya.jpg",
+          "caption": "天涯石上的红色题字"
+        },
+        {
+          "article": "Tianya Haijiao",
+          "file": "Nantianyizhu.jpg",
+          "caption": "滨海礁石间独立的南天一柱"
+        },
+        {
+          "article": "天涯海角",
+          "file": "20240504 海角.jpg",
+          "caption": "海角石高处的红色题刻"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🌟三亚隐藏玩法！天涯海角直达天涯小镇",
+          "author": "Dummer浅时光",
+          "likes": null,
+          "takeaway": "游览建议以南天一柱、天涯石和海角石为主，想取礁石群的全景可到观海平台换个角度。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a65row8o/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/sanya-tianya-haijiao-f7ca99f388b9.webp",
+          "caption": "天涯石上的红色题字",
+          "author": "No machine-readable author provided. Wangguoqin1001 assumed (based on copyright claims).",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tianya.jpg"
+        },
+        {
+          "src": "./media/sanya-tianya-haijiao-40b9fdf80f80.webp",
+          "caption": "滨海礁石间独立的南天一柱",
+          "author": "No machine-readable author provided. Wangguoqin1001 assumed (based on copyright claims).",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nantianyizhu.jpg"
+        }
+      ]
+    },
+    {
+      "id": "nanshan-cultural-tourism-zone",
+      "name": "南山文化旅游区",
+      "district": "崖州区",
+      "kind": "heritage",
+      "coords": [
+        109.2066329,
+        18.3000907
+      ],
+      "summary": "崖州区南山村的滨海佛教园区，仿唐的南山寺依山面海，108米海上观音立在海中人工岛上。",
+      "history": [
+        {
+          "heading": "海岸边新建的仿唐寺院",
+          "text": "南山寺于1998年4月12日建成，用以纪念佛教传入中国两千年。寺院占地约四万平方米，建筑取仿唐样式，寺名取意于祝颂语中的“寿比南山”。在规模更大的南山文化旅游区内，寺院和园林、雕塑及多处礼佛场所一起沿海岸展开。",
+          "source": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)"
+        },
+        {
+          "heading": "六年建成的三面观音",
+          "text": "南山海上观音的建造历时六年，于2005年4月24日举行开光仪式，来自内地和港澳台等地的僧众参加。造像由三面合为一体，一面朝陆地，两面朝南海，分别持经箧、念珠和莲花。白色立像本身高约78米，加上基座后总高108米。",
+          "source": "https://en.wikipedia.org/wiki/Guanyin_of_Nanshan"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1998年",
+          "text": "南山寺建成，寺院建筑取仿唐风格。",
+          "source": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)#History"
+        },
+        {
+          "date": "1999年",
+          "text": "南山海上观音造像工程开工。",
+          "source": "https://zh.wikipedia.org/wiki/南山海上观音圣像#沿革"
+        },
+        {
+          "date": "2005年",
+          "text": "南山海上观音于4月24日举行开光典礼。",
+          "source": "https://en.wikipedia.org/wiki/Guanyin_of_Nanshan#History"
+        },
+        {
+          "date": "2007年",
+          "text": "南山文化旅游区列入首批国家5A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在观音广场先看三面像的尺度",
+          "text": "入园后先到观音广场，从陆地看普济桥与海中人工岛的全景。若桥上通行正常，再沿桥向前，换角度辨认经箧、念珠与莲花。",
+          "source": "https://www.nanshan.com/www.nanshan.com/index.php/haishangguanyin/index.html"
+        },
+        {
+          "heading": "到南山寺看仿唐殿宇",
+          "text": "从观音广场回到园内道路，按指示去南山寺。由仁王门向内走，留意殿宇随山势逐重升高，回望能看见寺前的海面。",
+          "source": "https://www.nanshan.com/www.nanshan.com/index.php/nss/index.html"
+        }
+      ],
+      "season": "观音广场和跨海桥上少遮阴，晴热时可把这段放在上午，把寺院和园林留给稍后的时段。多云而能见度好时，白色造像轮廓也清晰。",
+      "food": [
+        {
+          "heading": "园内南山素斋",
+          "text": "可以把园内午餐留给南山素斋，尝一餐以本地蔬果为主、调味清淡的素菜，再接着逛殿宇与园林。",
+          "source": "https://www.visitsanya.com/zh/destination/南山文化旅游区"
+        },
+        {
+          "heading": "崖州城里的酸粉",
+          "text": "若出园后还去崖州古城，可在城区找崖州酸粉。米浆蒸成粉皮再切条，配酸汁、炒花生与腌菜，酸香和脆口配料衬出粉皮的柔韧。",
+          "source": "https://www.sohu.com/a/495262494_121123867"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南山寺",
+          "url": "https://en.wikipedia.org/wiki/Nanshan_Temple_(Sanya)"
+        },
+        {
+          "label": "南山海上观音圣像",
+          "url": "https://zh.wikipedia.org/wiki/南山海上观音圣像"
+        }
+      ],
+      "images": [
+        {
+          "article": "Guanyin of Nanshan",
+          "file": "Guan Yin of the South Sea of Sanya 20150426 140252.jpg",
+          "caption": "从南山寺旁的海岸远眺海上观音"
+        },
+        {
+          "article": "Nanshan Temple (Sanya)",
+          "file": "Nanshanlarge.jpg",
+          "caption": "南山寺殿宇全景"
+        },
+        {
+          "article": "Guanyin of Nanshan",
+          "file": "HainanSanya2.jpg",
+          "caption": "海上观音白色立像与底座"
+        },
+        {
+          "article": "Nanshan Temple (Sanya)",
+          "file": "三亚南山景区入口处风光 - panoramio.jpg",
+          "caption": "南山景区入口景观"
+        }
+      ],
+      "notes": [
+        {
+          "title": "怎么没人告诉我，三亚南山海上观音怎么玩？",
+          "author": "Leona琪琪格",
+          "likes": null,
+          "takeaway": "作者建议先由不二法门去看海上观音，再到南山寺附近回望，能换个方向把海与造像一起收入画面。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a65x864n/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/sanya-nanshan-cultural-tourism-zone-070653bc52cd.webp",
+          "caption": "南山寺殿宇全景",
+          "author": "Hostage820",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanshanlarge.jpg"
+        },
+        {
+          "src": "./media/sanya-nanshan-cultural-tourism-zone-32863dbcf067.webp",
+          "caption": "海上观音白色立像与底座",
+          "author": "Fanghong",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:HainanSanya2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "luhuitou",
+      "name": "鹿回头",
+      "district": "吉阳区",
+      "kind": "landmark",
+      "coords": [
+        109.49621,
+        18.22715
+      ],
+      "summary": "到伸入海中的山脊看鹿回头石雕，再辨认三亚河口、三亚湾和大东海。",
+      "history": [
+        {
+          "heading": "黎族传说如何成为城标",
+          "text": "鹿回头的名字来自一则黎族传说。猎手追着梅花鹿来到海边，小鹿回首化成少女。雕塑家林毓豪把故事收在山顶石雕里，用猎手、鹿和少女三组形体表现追逐与回眸。三亚由此有了“鹿城”的别称，山顶雕塑也成了辨认这座城市的标志。",
+          "source": "https://zh.wikipedia.org/wiki/鹿回头"
+        },
+        {
+          "heading": "从石雕委托到山顶纪念物",
+          "text": "林毓豪早年在广州美术学院学习雕塑。1983年，他受邀为三亚设计鹿回头石雕，之后主持雕刻，作品于1987年落成。他为作品挑选了伸向大海的小山，让传说里的转身和眼前的岬角有了呼应。山顶面北可以看到三亚河对岸的城区，向东则是大东海。",
+          "source": "https://zh.wikipedia.org/wiki/林毓豪"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1983年",
+          "text": "林毓豪受邀设计以黎族传说为题的大型石雕《鹿回头》。",
+          "source": "https://zh.wikipedia.org/wiki/林毓豪"
+        },
+        {
+          "date": "1987年",
+          "text": "由林毓豪主持雕刻的《鹿回头》石雕在山顶落成。",
+          "source": "https://zh.wikipedia.org/wiki/林毓豪"
+        },
+        {
+          "date": "2017年",
+          "text": "鹿回头列入国家4A级旅游景区名录。",
+          "source": "https://zh.wikipedia.org/wiki/国家4A级旅游景区#海南省"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿山径到石雕前",
+          "text": "从鹿岭路侧的入口上山，在中途观景点先辨认河口。到石雕前沿基座周围的步道换两个角度，看鹿的回首与人物手势如何连接。",
+          "source": "https://www.visitsanya.com/zh/destination/鹿回头风景区"
+        },
+        {
+          "heading": "换到面海平台辨认海湾",
+          "text": "在朝城区的平台先找三亚河出海口和外侧的凤凰岛，再到东向观景点看大东海。想拍亮灯前后的海湾，可在天色暗下来之前先认好下山步道。",
+          "source": "https://www.visitsanya.com/zh/destination/鹿回头风景区"
+        }
+      ],
+      "season": "秋冬晴日能见度好时适合辨认岸线。夏季雨后石阶容易湿滑，低云会挡住远湾，登山前可先从山下看一眼云层。",
+      "food": [
+        {
+          "heading": "港门粉",
+          "text": "下山回市区，可找港门村一带的米粉店。港门粉汤里的鱼饼和虾皮带来海味，先尝一口原汤，再按口味加胡椒或辣酱。",
+          "source": "https://www.visitsanya.com/zh/17329.html"
+        },
+        {
+          "heading": "糟粕醋火锅",
+          "text": "下山后一群人吃正餐，可以点带发酵酸香的糟粕醋锅涮海鲜。它是海南风味，喜欢清淡可从少量蘸汁试起。",
+          "source": "https://www.visitsanya.com/zh/17329.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "鹿回头",
+          "url": "https://zh.wikipedia.org/wiki/鹿回头"
+        },
+        {
+          "label": "林毓豪",
+          "url": "https://zh.wikipedia.org/wiki/林毓豪"
+        }
+      ],
+      "images": [
+        {
+          "article": "鹿回头",
+          "file": "Luhuitou.JPG",
+          "caption": "鹿回头山顶的猎手、梅花鹿与少女石雕"
+        },
+        {
+          "article": "鹿回头",
+          "file": "Luhuitou Park at night.jpg",
+          "caption": "夜色中的鹿回头公园观景区"
+        }
+      ],
+      "notes": [
+        {
+          "title": "避雷鹿回头景区",
+          "author": "滴滴",
+          "likes": null,
+          "takeaway": "作者遇到步行上坡一段才到观光车乘车点的情况。如果同行者走坡吃力，进园时先问清当天的上车位置和步行距离。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ad72dvwp/"
+        }
+      ],
+      "score": "4.7",
+      "photos": [
+        {
+          "src": "./media/sanya-luhuitou-e14c01ed3b9e.webp",
+          "caption": "鹿回头山顶的猎手、梅花鹿与少女石雕",
+          "author": "Brookqi",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Luhuitou.JPG"
+        },
+        {
+          "src": "./media/sanya-luhuitou-9fe7d3fc7742.webp",
+          "caption": "夜色中的鹿回头公园观景区",
+          "author": "Renek78",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Luhuitou_Park_at_night.jpg"
+        }
+      ]
+    },
+    {
+      "id": "dadonghai",
+      "name": "大东海",
+      "district": "吉阳区",
+      "kind": "nature",
+      "coords": [
+        109.51821,
+        18.22048
+      ],
+      "summary": "沙滩与街区贴得很近，从大东海广场走到椰林步道，就能看见鹿回头半岛围住的弧形海湾。",
+      "history": [
+        {
+          "heading": "贴着城市长出的沙滩",
+          "text": "大东海的沙滩在三亚主城区东南侧，西边是鹿回头半岛，椰林隔开岸上的街道与沙滩。三亚早期的海滩度假文化由此兴起。海湾紧邻居民区和旅馆，游客从海边走回街市只需穿过几条街，这种格局使它成为三亚有代表性的城市浴场。",
+          "source": "https://en.wikipedia.org/wiki/Dadonghai"
+        },
+        {
+          "heading": "从早期滨海游览区到城市商圈",
+          "text": "三亚的滨海旅游后来沿着多条湾岸展开，度假酒店也在不同海湾聚集。大东海和三亚湾仍是与中心城区联系最紧的两处海滨，大东海的旅游设施沿榆亚路一带延伸到沙滩。海滨广场、椰林和商业街相邻，游客走到岸边，也能看到居民日常活动的空间。",
+          "source": "https://zh.wikipedia.org/wiki/三亚市"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2009年",
+          "text": "三亚免税店在大东海旅游区的榆亚路开业，为海滩商圈增加了购物客流。",
+          "source": "https://zh.wikipedia.org/wiki/三亚国际免税城"
+        },
+        {
+          "date": "2014年",
+          "text": "三亚获批新设市辖区，大东海所在的河东区街道划入吉阳区。",
+          "source": "https://zh.wikipedia.org/wiki/吉阳区"
+        },
+        {
+          "date": "2025年",
+          "text": "三亚大东海旅游区获评国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/国家4A级旅游景区#海南省"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从大东海广场沿湾向西",
+          "text": "以大东海广场临海一侧为起点，沿椰林步道往西走。先在开阔处看沙滩弧线，走到西段再回望广场和背后的城市楼群。",
+          "source": "https://www.visitsanya.com/zh/destination/大东海"
+        },
+        {
+          "heading": "看浴场标识再选亲水方式",
+          "text": "打算下水时先找开放的划线泳区和当日旗号。风浪较大或现场暂停下水时，改走沿海步道，再从广场折回榆亚路的夏日商圈。",
+          "source": "https://www.visitsanya.com/zh/30606.html"
+        }
+      ],
+      "season": "秋冬晴早适合在岸上散步，冬季也可能起风。盛夏中午在沙滩上遮阴少，遇到台风或涌浪应听从现场广播和挡栏指引。",
+      "food": [
+        {
+          "heading": "大东海广场与夏日商圈",
+          "text": "从广场回到榆亚路一带可找正餐。点蒸鱼或白灼虾时先问计价单位和加工费，配一份清炒地瓜叶，口味也能和海鲜区分开。",
+          "source": "https://www.visitsanya.com/zh/destination/大东海"
+        },
+        {
+          "heading": "海南清补凉",
+          "text": "在商圈甜品店找椰奶底的清补凉，常见配料有绿豆、薏米或西瓜。不同店的底汤和甜度有区别，可以先问是椰奶还是糖水。",
+          "source": "https://www.visitsanya.com/zh/28517.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大东海",
+          "url": "https://zh.wikipedia.org/wiki/大东海"
+        },
+        {
+          "label": "Dadonghai",
+          "url": "https://en.wikipedia.org/wiki/Dadonghai"
+        }
+      ],
+      "images": [
+        {
+          "article": "大东海",
+          "file": "Dadonghai Beach, Sanya, Hainan Island (10098625104).jpg",
+          "caption": "大东海湾内的城市沙滩与海面"
+        },
+        {
+          "article": "大东海",
+          "file": "Dadonghai Beach, Sanya, Hainan Island (10098700986).jpg",
+          "caption": "从大东海岸边望向海湾"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🏔️旅行必去榜来啦！",
+          "author": "用过的都说好bot",
+          "likes": 182,
+          "takeaway": "这份海边目的地清单把大东海列作学生出游的住宿选点，可用作挑选三亚市区落脚地的参考。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a12e2c90000000008001291"
+        }
+      ],
+      "score": "4.5",
+      "photos": [
+        {
+          "src": "./media/sanya-dadonghai-153bcea6b3af.webp",
+          "caption": "大东海湾内的城市沙滩与海面",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dadonghai_Beach,_Sanya,_Hainan_Island_(10098625104).jpg"
+        },
+        {
+          "src": "./media/sanya-dadonghai-bb274da60fed.webp",
+          "caption": "从大东海岸边望向海湾",
+          "author": "Gary Todd from Xinzheng, China",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dadonghai_Beach,_Sanya,_Hainan_Island_(10098700986).jpg"
+        }
+      ]
+    },
+    {
+      "id": "sanya-bay-coconut-dream-corridor",
+      "name": "三亚湾椰梦长廊",
+      "district": "天涯区",
+      "kind": "district",
+      "coords": [
+        109.4900517,
+        18.2612333
+      ],
+      "summary": "海月广场是进长廊的好入口，沿椰林向西走一段，傍晚可看海岛剪影和长岸线。",
+      "history": [
+        {
+          "heading": "一条贴着沙滩的城市绿带",
+          "text": "三亚湾在城区西侧展开，三亚湾路及湾岸绵延约二十二公里，沿线有沙滩、椰树、广场和滨海公园。椰梦长廊沿其中的城市海岸展开，海月广场是辨认这段岸线的地标。站在广场上，一侧是城区路网，另一侧就是连成弧线的海滩。",
+          "source": "https://zh.wikipedia.org/wiki/三亚湾"
+        },
+        {
+          "heading": "人工岛改变湾口水流",
+          "text": "三亚湾东端近岸的凤凰岛建在礁盘上，经跨海桥接入城区。一期填海后，专家调查发现近岸水流变化并引起沙滩侵蚀。二期工程随后引发整治和修复，从长廊望向海上的楼群时，也能理解人工工程如何影响附近的天然岸线。",
+          "source": "https://zh.wikipedia.org/wiki/凤凰岛#环境与贪腐问题"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2008年",
+          "text": "北京奥运会火炬的中国境内传递从长廊东端湾外的凤凰岛起跑。",
+          "source": "https://zh.wikipedia.org/wiki/凤凰岛"
+        },
+        {
+          "date": "2013年",
+          "text": "当年的报道记录了三亚湾沙滩露营需求增长以及公共配套不足，反映市区岸滩使用的变化。",
+          "source": "https://zh.wikipedia.org/wiki/三亚湾#参考文献"
+        },
+        {
+          "date": "2017年",
+          "text": "中央生态环境保护督察要求整改三亚湾东端的凤凰岛二期填海工程。",
+          "source": "https://zh.wikipedia.org/wiki/凤凰岛#环境与贪腐问题"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从海月广场向西走",
+          "text": "地图标记在海月广场。先在广场找到靠海的椰林步行道，再向金鸡岭路口方向走，从步道选有通道的地方下到沙滩。只想散步时走到方便回城的路口即可折返。",
+          "source": "https://www.visitsanya.com/destination/sanya-bay"
+        },
+        {
+          "heading": "傍晚到沙滩边看双岛",
+          "text": "在海平线无遮挡的地段向西南看，可辨认相邻的西岛、东岛。退回树下可把椰树和海湾一同收进照片，云厚时还可以沿灯光照明的步道回广场。",
+          "source": "https://en.wikipedia.org/wiki/Sanya_Bay"
+        },
+        {
+          "heading": "在海月广场沿岸看养护过的沙滩",
+          "text": "海月广场所在的三亚湾东段在2014年实施过人工补沙。沿滨海步道走时，可看看向海倾斜的沙滩如何衔接靠路一侧的植被带。",
+          "source": "https://rd.sanya.gov.cn/rdsite/dcdy/202106/266baa57ad59466abcb9e9fc5a84874d.shtml"
+        }
+      ],
+      "season": "十一月至次年三月，午后通常较凉爽，适合沿岸慢走。看日落先留意西向云量，雨季可把步行距离留短一些。",
+      "food": [
+        {
+          "heading": "椰子鸡火锅",
+          "text": "海月广场散步后可回到迎宾路一带找锅店。椰青水作汤底，先喝一小碗再下配菜，更容易尝到椰香和鸡肉的鲜味。",
+          "source": "https://www.visitsanya.com/zh/28517.html"
+        },
+        {
+          "heading": "第一市场海鲜",
+          "text": "走完长廊东段可折回市区第一市场。想买鲜货再加工，先把海鲜称重的价格与餐馆按菜或按斤收的费用问清，再选清蒸或白灼。",
+          "source": "https://www.visitsanya.com/zh/destination/第一市场"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "三亚湾与海月广场",
+          "url": "https://zh.wikipedia.org/wiki/三亚湾"
+        },
+        {
+          "label": "三亚湾东端的凤凰岛",
+          "url": "https://en.wikipedia.org/wiki/Phoenix_Island"
+        }
+      ],
+      "images": [
+        {
+          "article": "Sanya Bay",
+          "file": "三亚椰梦长廊 - panoramio.jpg",
+          "caption": "三亚湾椰梦长廊的沿岸景观"
+        },
+        {
+          "article": "Sanya Bay",
+          "file": "Phoenix Island in Sanya.jpg",
+          "caption": "三亚湾东端近岸的凤凰岛建筑群"
+        },
+        {
+          "article": "Sanya Bay",
+          "file": "椰夢長廊 Coconut Dream Avenue - panoramio.jpg",
+          "caption": "三亚湾滨海椰林与长廊"
+        }
+      ],
+      "notes": [
+        {
+          "title": "来三亚必吃❗️椰梦长廊海之眼夜市纯吃攻略",
+          "author": "粉红恶魔",
+          "likes": null,
+          "takeaway": "海之眼夜市靠近椰梦长廊。作者把椰林海边的逆光和散步后的海南小吃连在一起，想尝甜食可留意斑斓椰丝包。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/agol380m/"
+        }
+      ],
+      "score": "4.6",
+      "photos": [
+        {
+          "src": "./media/sanya-sanya-bay-coconut-dream-corridor-f47309046b01.webp",
+          "caption": "三亚湾椰梦长廊的沿岸景观",
+          "author": "空之境界",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E4%BA%9A%E6%A4%B0%E6%A2%A6%E9%95%BF%E5%BB%8A_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/sanya-sanya-bay-coconut-dream-corridor-00b4ad3a79cd.webp",
+          "caption": "三亚湾东端近岸的凤凰岛建筑群",
+          "author": "Zhangmoon618",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Phoenix_Island_in_Sanya.jpg"
+        }
+      ]
+    },
+    {
+      "id": "west-island",
+      "name": "西岛",
+      "district": "天涯区",
+      "kind": "nature",
+      "coords": [
+        109.36972,
+        18.24083
+      ],
+      "summary": "三亚湾西部的离岛西瑁洲，渔村小巷里有珊瑚老屋，近岸海域留有造礁石珊瑚。",
+      "history": [
+        {
+          "heading": "与东瑁洲并列的离岛",
+          "text": "西岛也叫西瑁洲，隔着三亚湾与岸上的城区相望。岛上北部较低，向南转为丘陵。邻近的东瑁洲与它隔海并列，从岸上看两岛，常把轮廓比作两只浮在海面的玳瑁，合称“波浮双玳”。西瑁洲在1993年开始开发旅游，岛上的渔村也成为理解海岛生活的入口。",
+          "source": "https://zh.wikipedia.org/wiki/西瑁洲"
+        },
+        {
+          "heading": "海面下的珊瑚记录",
+          "text": "2009年的海洋环境调查在西瑁洲海域记录到造礁石珊瑚三十四种，其中包括丛生盔形珊瑚和澄黄滨珊瑚。调查区域当时的活珊瑚平均覆盖率为百分之三十五点九。这个历史数字反映的是那次调查的礁区状况，也为认识西岛周边的海底生境提供了基线。",
+          "source": "https://zh.wikipedia.org/wiki/西瑁洲"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1993年",
+          "text": "西瑁洲开始进行旅游业开发。",
+          "source": "https://zh.wikipedia.org/wiki/西瑁洲"
+        },
+        {
+          "date": "2009年",
+          "text": "海洋环境调查在西瑁洲附近海域记录到三十四种造礁石珊瑚。",
+          "source": "https://zh.wikipedia.org/wiki/西瑁洲"
+        },
+        {
+          "date": "2011年",
+          "text": "三亚西岛海洋文化旅游区获评国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/国家4A级旅游景区#海南省"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "肖旗港换船，上岛先逛渔村",
+          "text": "先看肖旗港当天的往返船班和停航通知。登岛后向西岛渔村的临海路老屋区走，留意墙体上珊瑚石的孔隙和砌法，沿村巷到渔村广场找由旧渔船改造的海上书房。",
+          "source": "https://zhuanti.mct.gov.cn/csxz2022/hainan/detail/1527.html"
+        },
+        {
+          "heading": "再走牛王岭前的海岸",
+          "text": "留足回码头的时间后再去牛王岭方向看开阔海岸。涨潮或浪大时从岸上看礁滩，别沿裸露礁面绕行。想参加涉水项目，以现场开放区域和海况为准。",
+          "source": "https://www.visitsanya.com/destination/west-island"
+        }
+      ],
+      "season": "晴稳天气适合逛渔村和步行，强风、涌浪或热带气旋来临时船班可能调整。想看低潮露出的岸礁，出发前可以同时查潮汐和返程船讯。",
+      "food": [
+        {
+          "heading": "西岛渔村的海鲜",
+          "text": "老屋和村巷走完可到村中的餐饮区找海鲜。按当日供应选可清蒸的鱼，先确认大小和做法。清蒸与椒盐的风味区别明显，几个人可以分着尝。",
+          "source": "https://www.visitsanya.com/destination/west-island"
+        },
+        {
+          "heading": "三亚酱爆虾饼",
+          "text": "回到主城区可在小吃摊找这种薄脆虾饼。小虾和面糊一起炸，出锅刷酸甜辣酱，适合趁热吃。它是三亚街头小吃。",
+          "source": "https://www.visitsanya.com/zh/24737.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西瑁洲",
+          "url": "https://zh.wikipedia.org/wiki/西瑁洲"
+        },
+        {
+          "label": "三亚湾与双岛位置",
+          "url": "https://en.wikipedia.org/wiki/Sanya_Bay"
+        }
+      ],
+      "images": [
+        {
+          "article": "西瑁洲",
+          "file": "Ximaozhou in Sanya Bay.jpg",
+          "caption": "从三亚湾岸线上望向西瑁洲"
+        },
+        {
+          "article": "西瑁洲",
+          "file": "三亚西岛牛王岭 - panoramio.jpg",
+          "caption": "西岛南侧的牛王岭"
+        }
+      ],
+      "notes": [
+        {
+          "title": "西岛新体验：下船后，你有三个聪明的选择✔",
+          "author": "意外的幸运签",
+          "likes": null,
+          "takeaway": "想看渔村，作者建议把时间留给巷子里的珊瑚老屋，再转去海上书屋。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/ago7er4w/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/sanya-west-island-469d91302d1e.webp",
+          "caption": "从三亚湾岸线上望向西瑁洲",
+          "author": "Zhangmoon618",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ximaozhou_in_Sanya_Bay.jpg"
+        },
+        {
+          "src": "./media/sanya-west-island-3cb72716c0ac.webp",
+          "caption": "从鹿回头远眺东瑁洲和西瑁洲的岛影",
+          "author": "lienyuan lee",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E6%B5%AE%E9%9B%99%E7%8E%B3_Turtle_Islands_-_panoramio.jpg"
+        }
+      ]
+    },
+    {
+      "id": "wuzhizhou-island",
+      "name": "蜈支洲岛",
+      "district": "海棠区",
+      "kind": "nature",
+      "coords": [
+        109.761829,
+        18.311521
+      ],
+      "summary": "海棠湾外约2.7公里的离岛。沙滩、礁岸与珊瑚海域各有看点，船班随海况调整。",
+      "history": [
+        {
+          "heading": "古崎洲与清代登岛故事",
+          "text": "蜈支洲岛旧称古崎洲，坐落于海南岛外的海棠湾海域。当地相传，清代道士吴华存为了寻找炼丹之地而登岛建屋。岛的轮廓不规则，俯看像展开的蝶翼，也有人把它比作心形，“情人岛”的别称便由此而来。",
+          "source": "https://en.wikipedia.org/wiki/Wuzhizhou_Island"
+        },
+        {
+          "heading": "岛外海底的人工鱼礁",
+          "text": "岛周水域有海参、海胆和热带鱼。二〇一一年启动的热带海洋牧场项目计划在约六十七公顷的海域布设人工鱼礁，为海洋生物提供栖息空间。此后蜈支洲岛海洋牧场获列国家级示范区，海洋生态修复也成为这座旅游岛近年的另一段历史。",
+          "source": "https://en.wikipedia.org/wiki/Wuzhizhou_Island#Tropical_sea_ranch"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清代（地方故事）",
+          "text": "相传道士吴华存登岛寻找炼丹之地，并在岛上建屋。",
+          "source": "https://en.wikipedia.org/wiki/Wuzhizhou_Island#History"
+        },
+        {
+          "date": "2011年5月",
+          "text": "蜈支洲岛热带海洋牧场项目启动，规划投放人工鱼礁。",
+          "source": "https://en.wikipedia.org/wiki/Wuzhizhou_Island#Tropical_sea_ranch"
+        },
+        {
+          "date": "2016年",
+          "text": "蜈支洲岛旅游区列入国家5A级旅游景区名单。",
+          "source": "https://zh.wikipedia.org/wiki/国家5A级旅游景区"
+        },
+        {
+          "date": "2019年",
+          "text": "蜈支洲岛海洋牧场入选第五批国家级海洋牧场示范区。",
+          "source": "https://en.wikipedia.org/wiki/Wuzhizhou_Island#Tropical_sea_ranch"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从后海一侧的码头上岛",
+          "text": "导航到岸上的蜈支洲岛码头，先确认当天海况、船班与末班返程，再安排岛上停留。遇停航时，可在旁边的后海村走藤海街和渔港一带。",
+          "source": "https://www.visitsanya.com/zh/destination/蜈支洲岛"
+        },
+        {
+          "heading": "白沙滩看水色，观日岩看礁岸",
+          "text": "上岛后先在白沙滩观察从浅水到外海的色带。若当天观景线路开放，再去观日岩从高处看礁岸。想体验潜水时，按当天开放水域和浪况决定，水下避开珊瑚。",
+          "source": "https://www.visitsanya.com/zh/56110.html"
+        }
+      ],
+      "season": "十月至次年四月通常更适合登岛散步。风浪会改变船班和水下能见度，是否登岛和下水都以当日通知为准。",
+      "food": [
+        {
+          "heading": "后海村疍家风味海鲜",
+          "text": "回到岸上可在后海村吃清蒸鱼或白灼虾，用小酸桔和黄辣椒蘸食。按斤点菜时，先问清称重和加工费。",
+          "source": "https://www.visitsanya.com/zh/destination/后海村-2"
+        },
+        {
+          "heading": "林旺夜市清补凉",
+          "text": "如果回程经过海棠区林旺，可在林旺夜市点椰奶底的清补凉，搭配豆类、芋圆或水果。夜市在岸上，适合把甜品安排在返航之后。",
+          "source": "https://www.visitsanya.com/zh/destination/三亚夜市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "蜈支洲岛",
+          "url": "https://zh.wikipedia.org/wiki/蜈支洲岛"
+        },
+        {
+          "label": "Wuzhizhou Island",
+          "url": "https://en.wikipedia.org/wiki/Wuzhizhou_Island"
+        }
+      ],
+      "images": [
+        {
+          "article": "Wuzhizhou Island",
+          "file": "Wuzhizhou Island - 01.jpg",
+          "caption": "蜈支洲岛沙滩与近岸海面"
+        },
+        {
+          "article": "Wuzhizhou Island",
+          "file": "Wuzhizhou Island seaside scenery.jpg",
+          "caption": "蜈支洲岛海岸风光"
+        },
+        {
+          "article": "蜈支洲岛",
+          "file": "蜈支洲岛妈祖庙 - panoramio.jpg",
+          "caption": "2012年拍摄的蜈支洲岛妈祖庙"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🏔️旅行必去榜来啦！",
+          "author": "用过的都说好bot",
+          "likes": 182,
+          "takeaway": "作者在海边清单里把蜈支洲岛列为看清透海水的选点，适合当作挑海岛风景的参考。",
+          "evidence": "body",
+          "source": "https://www.xiaohongshu.com/discovery/item/6a12e2c90000000008001291"
+        },
+        {
+          "title": "三亚必冲！蜈支洲岛0踩雷玩法｜拍照玩海攻略",
+          "author": "Oneoni🍃",
+          "likes": null,
+          "takeaway": "作者在情人岛把礁石拍进浅海画面，再到海洋之星登高看海。",
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/a8wgzk8q/"
+        }
+      ],
+      "score": "4.8",
+      "photos": [
+        {
+          "src": "./media/sanya-wuzhizhou-island-74a9b0475f4b.webp",
+          "caption": "蜈支洲岛海岸风光",
+          "author": "我乃野云鹤",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wuzhizhou_Island_seaside_scenery.jpg"
+        },
+        {
+          "src": "./media/sanya-wuzhizhou-island-bf67b7bf3690.webp",
+          "caption": "2012年拍摄的蜈支洲岛妈祖庙",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%9C%88%E6%94%AF%E6%B4%B2%E5%B2%9B%E5%A6%88%E7%A5%96%E5%BA%99_-_panoramio.jpg"
+        }
+      ]
+    }
+  ]
+}
