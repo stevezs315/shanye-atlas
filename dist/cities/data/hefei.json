@@ -1,0 +1,916 @@
+{
+  "id": "hefei",
+  "name": "合肥",
+  "english": "Hefei",
+  "theme": "庐州砖灰与巢湖水绿",
+  "subtitle": "从庐州水关和晚清院落，走向今天的巢湖北岸",
+  "intro": "包公园、逍遥津与淮河路分布在老城，不妨把护城河、旧渡口和晚清家宅放在一条步行线里。安徽博物院蜀山馆值得留一段室内时间，骆岗公园、巢湖边的纪念馆、三河和姥山则代表不同的城南走法。",
+  "places": [
+    {
+      "id": "bao-park",
+      "name": "包公园·包公祠",
+      "district": "包河区·包河与芜湖路",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "沿旧城河道走到香花墩，看包公祠、水上浮庄和后迁的墓园。",
+      "coords": [
+        117.28533,
+        31.85811
+      ],
+      "history": [
+        {
+          "heading": "从宋代祭祀传统到香花墩的祠",
+          "text": "包拯在宋代以官员身份生活，后世小说、戏剧又把他塑造成公正的象征。合肥早期已有奉祀包拯的场所，香花墩今祠的沿革主要从明代包公书院和清代重建讲起。看正堂时可分辨题匾、塑像与民间叙事属于不同年代和表达方式。",
+          "source": "https://zh.wikipedia.org/wiki/包公祠_(合肥)"
+        },
+        {
+          "heading": "护城水系把祠、楼和墓园串起来",
+          "text": "河湾的祠堂、浮庄、清风阁和墓园不是一笔画成的同代园林。包拯墓原在今大兴一带，经考古清理和迁葬后才到现在河畔。先沿河观察建筑之间的距离，再到墓园看门阙、神道与享堂的序列。",
+          "source": "https://zh.wikipedia.org/wiki/包公墓"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1066年",
+          "text": "合肥旧城内已有祭祀包拯的祠堂记载。",
+          "source": "https://zh.wikipedia.org/wiki/包公祠_(合肥)"
+        },
+        {
+          "date": "1539年",
+          "text": "香花墩的包公书院重修，更名为包公祠。",
+          "source": "https://zh.wikipedia.org/wiki/包公祠_(合肥)"
+        },
+        {
+          "date": "1882年",
+          "text": "包公祠毁损之后由李鸿章筹资重建。",
+          "source": "https://zh.wikipedia.org/wiki/包公祠_(合肥)"
+        },
+        {
+          "date": "1987年",
+          "text": "包公墓完成迁建和迁葬。",
+          "source": "https://zh.wikipedia.org/wiki/包公墓"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在桥上看香花墩的祠和两岸",
+          "text": "先沿包河走一段，再走向牌坊、祠门或可进入的院落。水面一侧更容易看出香花墩与周边道路线的距离，入祠后再看合院的正堂和两侧。",
+          "source": "https://zh.wikipedia.org/wiki/包公园"
+        },
+        {
+          "heading": "想看墓园沿河另走一段",
+          "text": "包公祠、清风阁、包公墓和浮庄各有入口，按当天开放选择。体力有限时，祠与一段河岸就能看清城南的水与建筑。",
+          "source": "https://zh.wikipedia.org/wiki/包公园"
+        }
+      ],
+      "food": [
+        {
+          "heading": "出园尝庐州鸭油烧饼",
+          "text": "想继续走老城，可找现烤的鸭油烧饼当小食，尝外壳与内馅的油香，配一杯清茶。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "正餐点一份包公无私藕圆",
+          "text": "这款合肥传统藕制小吃可作为共享菜，想吃得轻些再配一份时蔬或清汤。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "包公园",
+          "url": "https://zh.wikipedia.org/wiki/包公园"
+        },
+        {
+          "label": "包公祠（合肥）",
+          "url": "https://zh.wikipedia.org/wiki/包公祠_(合肥)"
+        },
+        {
+          "label": "包公墓",
+          "url": "https://zh.wikipedia.org/wiki/包公墓"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🏮 合肥两天一夜终极保姆攻略｜不走回头路️✨",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/68ad4ba5000000001d002f3d",
+          "takeaway": "作者把包公祠和清风阁放在同一段游览，并把日落前的时间留给包河边。想拍水岸与楼阁，可在光线变暗前走到开阔处。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/hefei-bao-park-130057e4d049.webp",
+          "caption": "包河水面与浮庄园林",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8C%85%E5%85%AC%E5%9B%AD%E5%86%85%E7%9A%84%E6%B5%AE%E8%8E%8A1.jpg"
+        },
+        {
+          "src": "./media/hefei-bao-park-b55c5fdf003c.webp",
+          "caption": "包公祠内供奉的包拯塑像",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_Memorial_Temple_of_Bao_Zheng_in_Hefei_2012-06.JPG"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "包公园内的浮莊1.jpg",
+          "caption": "包河水面与浮庄园林"
+        },
+        {
+          "article": "",
+          "file": "The Memorial Temple of Bao Zheng in Hefei 2012-06.JPG",
+          "caption": "包公祠内供奉的包拯塑像"
+        }
+      ],
+      "season": "春秋临水舒适，夏季可清晨走桥和河岸。冬日风大，早晨背阴处注意湿滑。"
+    },
+    {
+      "id": "xiaoyaojin-park",
+      "name": "逍遥津公园",
+      "district": "庐阳区·寿春路",
+      "kind": "nature",
+      "score": "4.6",
+      "summary": "沿老城东北的湖边慢走，读历史渡口、三国叙事和今天的城市公园。",
+      "coords": [
+        117.28907,
+        31.87107
+      ],
+      "history": [
+        {
+          "heading": "津渡在合肥旧城的东北角",
+          "text": "古逍遥津原是淝水一处渡口，过水交通与合肥城的位置关系紧密。东汉末年孙权与据守合肥的曹军交战，后来小说和地方叙事使逍遥津的名字格外有辨识度。今天宜把湖、公园的建筑和历史地点记忆分层看。",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Xiaoyao_Ford"
+        },
+        {
+          "heading": "同一片水面在不同时代的名字",
+          "text": "宋代合肥城扩大，逍遥津一带纳入城内。明清水面一度以窦家池、斗鸭池等名称流传，近代又成为城市公共公园。游客走的是现今的环水步道，湖中土丘与张辽衣冠冢相联系的说法属于地方传说。",
+          "source": "https://zh.wikipedia.org/wiki/逍遥津公园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "215年",
+          "text": "逍遥津一带的合肥之战发生。",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Xiaoyao_Ford"
+        },
+        {
+          "date": "南宋乾道年间",
+          "text": "合肥城扩建，古逍遥津划入城内。",
+          "source": "https://zh.wikipedia.org/wiki/逍遥津公园"
+        },
+        {
+          "date": "明清时期",
+          "text": "这片水面曾见窦家池、斗鸭池等名称。",
+          "source": "https://zh.wikipedia.org/wiki/逍遥津公园"
+        },
+        {
+          "date": "1953年",
+          "text": "旧城水面及其周边陆续改造为逍遥津公园。",
+          "source": "https://www.fx361.com/page/2022/1121/11282983.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从寿春路入口先绕湖走",
+          "text": "看入口名称后沿主水面走，挑一个能看见对岸树线的位置，再沿园路换角度。水面、步桥和湖心小岛适合步行观察。",
+          "source": "https://zh.wikipedia.org/wiki/逍遥津公园"
+        },
+        {
+          "heading": "与淮河路的旧建筑搭配",
+          "text": "读完湖畔的三国解说后，如果还想看晚清民居，可步行去淮河路李鸿章故居。公园与故居的开放方式不同，先看现场导览。",
+          "source": "https://www.sh-cits.cn/guide/intro640.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "转去淮河路吃一小笼鸭油汤包",
+          "text": "汤包趁热但入口慢些，小份适合边走街边找地方坐下吃。也可配一碗桂花赤豆糊。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "晚餐尝吴山贡鹅",
+          "text": "这道卤制鹅肉适合与同伴分食，接受不了太咸可搭清淡配菜。公园里走轻便一点，正餐留给园外。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "逍遥津公园",
+          "url": "https://zh.wikipedia.org/wiki/逍遥津公园"
+        },
+        {
+          "label": "Battle of Xiaoyao Ford",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Xiaoyao_Ford"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-xiaoyaojin-park-862aa07cd8e4.webp",
+          "caption": "合肥逍遥津公园实景",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiaoyaojin_Park_59660-Hefei_(49221884366).jpg"
+        },
+        {
+          "src": "./media/hefei-xiaoyaojin-park-b89dd1650212.webp",
+          "caption": "逍遥津公园入口",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Main_Gate_of_Xiaoyaojin_Park.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Xiaoyaojin Park 59660-Hefei (49221884366).jpg",
+          "caption": "合肥逍遥津公园实景"
+        },
+        {
+          "article": "",
+          "file": "Main Gate of Xiaoyaojin Park.jpg",
+          "caption": "逍遥津公园入口"
+        }
+      ],
+      "season": "春秋上午走湖岸舒适，盛夏留早晚。湖边和树荫雨后湿滑，活动日按现场流线绕行。"
+    },
+    {
+      "id": "li-hongzhang-residence",
+      "name": "李鸿章故居",
+      "district": "庐阳区·淮河路步行街",
+      "kind": "heritage",
+      "score": "4.7",
+      "summary": "从步行街进晚清江淮院落，沿门厅、中厅走到走马楼。",
+      "coords": [
+        117.28588,
+        31.86629
+      ],
+      "history": [
+        {
+          "heading": "老宅是一部分李氏旧居",
+          "text": "淮河路上留下的是李氏家族宅院的一部分。由临街门面入内能看到前厅、中厅和走马楼，院与院之间靠门、天井和廊道衔接。街上店面尺度可以对照院内纵深，辨认传统江淮城市宅第如何在狭长地块中布置公共与日常空间。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        },
+        {
+          "heading": "从家宅展览读晚清公共生活",
+          "text": "李鸿章科举入仕，后来建立淮军并参与洋务、外交等事务。展陈中的正式牌匾、信札和年表分属不同用途，品读时可对照书写对象以及写于何年。家具陈列包含复原展示，不能等同于原来每日的摆放。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1823年",
+          "text": "李鸿章出生于合肥县。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章"
+        },
+        {
+          "date": "1847年",
+          "text": "李鸿章考中进士。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章"
+        },
+        {
+          "date": "1999年",
+          "text": "淮河路故居修复后向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        },
+        {
+          "date": "2013年",
+          "text": "以李氏家族旧宅名义列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按院落纵向走一遍",
+          "text": "进门后先看前厅和厅间天井，再到靠后的走马楼；如果某段临时关闭，可以回头看从不同门框透出的院落层次。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        },
+        {
+          "heading": "用一封信札与一件家具对照",
+          "text": "若展陈开放，可以各挑一件读标签。一个是公共事务文本，一个提示居家生活。时间短时先把建筑本身走透，再在门外找淮河路的近代商铺尺度。",
+          "source": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在老城试李鸿章大杂烩",
+          "text": "这道菜在合肥名菜中有独立名目，可问店家当天用料，再点小份同桌共享。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "在步行街边找庐州烤鸭",
+          "text": "选择几块烤鸭尝皮香，配清淡主食。比起一边走一边吃，找旁巷能坐下的店更方便看完故居接着逛。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "李鸿章故居",
+          "url": "https://zh.wikipedia.org/wiki/李鸿章故居"
+        },
+        {
+          "label": "李鸿章",
+          "url": "https://zh.wikipedia.org/wiki/李鸿章"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-li-hongzhang-residence-01afea106550.webp",
+          "caption": "淮河路上的李鸿章故居入口",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Li_Hongzhang_2012-06.JPG"
+        },
+        {
+          "src": "./media/hefei-li-hongzhang-residence-1f6ea35e8664.webp",
+          "caption": "李鸿章故居陈列的淮军与近代国防展",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Li_Hongzhang7.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Former Residence of Li Hongzhang 2012-06.JPG",
+          "caption": "淮河路上的李鸿章故居入口"
+        },
+        {
+          "article": "",
+          "file": "Former Residence of Li Hongzhang7.jpg",
+          "caption": "李鸿章故居陈列的淮军与近代国防展"
+        }
+      ],
+      "season": "春秋可和老城步行合走，夏季展室适合中午。狭小院落和楼梯遇团体参观时按现场规则走。"
+    },
+    {
+      "id": "anhui-museum",
+      "name": "安徽博物院·蜀山馆",
+      "district": "蜀山区·怀宁路",
+      "kind": "museum",
+      "score": "4.8",
+      "summary": "在安徽博物院新馆用楚地青铜和徽派民居展陈读安徽历史。",
+      "coords": [
+        117.2149,
+        31.804
+      ],
+      "history": [
+        {
+          "heading": "两个馆址对应不同年代",
+          "text": "安徽省博物馆由多个早期科学馆和文保机构合并筹建，1956年正式成立。安庆路庐阳馆的老展览大楼本身也是受保护的建筑。今天的蜀山馆于2011年开放，是在政务区为更大公共展览空间另建的场馆。",
+          "source": "https://zh.wikipedia.org/wiki/安徽博物院"
+        },
+        {
+          "heading": "在一个馆里比较器物与房屋",
+          "text": "博物院收藏考古器物、文献和工艺品等。想读安徽古代史，可把青铜器的铭文和出土位置放在一起看；想理解徽州，注意展厅使用的天井、木雕和屋檐构件如何进入建筑复原。件目与在展情况以当期陈列为准。",
+          "source": "https://www.ahm.cn/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1953年",
+          "text": "安徽省博物馆筹备处成立。",
+          "source": "https://zh.wikipedia.org/wiki/安徽博物院"
+        },
+        {
+          "date": "1956年",
+          "text": "安徽省博物馆正式成立。",
+          "source": "https://zh.wikipedia.org/wiki/安徽博物院"
+        },
+        {
+          "date": "2010年",
+          "text": "机构更名为安徽博物院。",
+          "source": "https://zh.wikipedia.org/wiki/安徽博物院"
+        },
+        {
+          "date": "2011年",
+          "text": "蜀山新馆开放。",
+          "source": "https://zh.wikipedia.org/wiki/安徽博物院"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先确认是怀宁路蜀山馆",
+          "text": "查馆方公布的预约和临展事项，导航至怀宁路蜀山馆。到展厅后选一条主题线，青铜、地方历史或徽州建筑均可作为起点。",
+          "source": "https://www.ahm.cn/"
+        },
+        {
+          "heading": "看建筑展时寻找尺度参照",
+          "text": "遇到徽派建筑展品可看构件与人体高度的关系，对照屋面、院面、门罩的位置。把收藏器物与实地三河、皖南古村里的空间放回不同的历史语境。",
+          "source": "https://www.ahm.cn/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在政务区用一份肥西老母鸡汤",
+          "text": "想吃热食可找本地做法的老母鸡汤，和主食一起点。下午还要逛湖时，这种搭配较好控制饭量。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "想换口味试肥东泥鳅挂面",
+          "text": "它把泥鳅和挂面煮为热汤面，有鱼骨时慢些吃。多人同行可以和清爽蔬菜或者小份汤包一起点。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "安徽博物院",
+          "url": "https://zh.wikipedia.org/wiki/安徽博物院"
+        },
+        {
+          "label": "安徽博物院馆方",
+          "url": "https://www.ahm.cn/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-anhui-museum-14942e3e747d.webp",
+          "caption": "合肥市蜀山区安徽博物院新馆",
+          "author": "白色瑰宝",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E6%AD%A3%E9%9D%A2.jpg"
+        },
+        {
+          "src": "./media/hefei-anhui-museum-fe4fd32469bf.webp",
+          "caption": "安徽博物院新馆中庭",
+          "author": "白色瑰宝",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%AE%89%E5%BE%BD%E5%8D%9A%E7%89%A9%E9%99%A2%E4%B8%AD%E5%BA%AD.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "安徽博物院正面.jpg",
+          "caption": "合肥市蜀山区安徽博物院新馆"
+        },
+        {
+          "article": "",
+          "file": "安徽博物院中庭.jpg",
+          "caption": "安徽博物院新馆中庭"
+        }
+      ],
+      "season": "室内展厅全年可游，展览和休馆日以馆方信息为准。政务区露天段长，盛夏可选较近出口。"
+    },
+    {
+      "id": "luogang-park",
+      "name": "骆岗公园·原航站楼",
+      "district": "包河区·骆岗街道",
+      "kind": "landmark",
+      "score": "4.6",
+      "summary": "从旧航站楼出发，沿原机场的开阔尺度找今天的园博园和城市公共空间。",
+      "coords": [
+        117.29261,
+        31.77401
+      ],
+      "history": [
+        {
+          "heading": "机场曾是很多人认识合肥的第一站",
+          "text": "骆岗机场1977年投入使用，曾承担合肥民航服务。航站楼、跑道、停机坪的大小由当年的飞机和旅客流线决定。2013年民航航班转至新桥之后，这块大面积连续用地开始寻找新的用途。",
+          "source": "https://zh.wikipedia.org/wiki/骆岗机场"
+        },
+        {
+          "heading": "保留的候机楼如何进入今天的公园",
+          "text": "旧机场在第十四届中国国际园林博览会前后改造为城市公园。原候机楼保留为城市建设展陈空间，开阔的场地可看清旧机场长直尺度与新园林之间的差异。园博园、锦绣湖等片区距离不近，可以按兴趣选其中一段。",
+          "source": "https://4b6.cscec.com/xwzx/tjyd/202402/3755432.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1977年",
+          "text": "合肥骆岗机场投入使用。",
+          "source": "https://zh.wikipedia.org/wiki/骆岗机场"
+        },
+        {
+          "date": "2013年",
+          "text": "民航服务迁往合肥新桥国际机场。",
+          "source": "https://en.wikipedia.org/wiki/Hefei_Luogang_International_Airport"
+        },
+        {
+          "date": "2023年",
+          "text": "骆岗公园随园博会部分开放。",
+          "source": "https://zh.wikipedia.org/wiki/骆岗公园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从原航站楼一侧进入",
+          "text": "地图点在旧机场一带，有兴趣先看城市建设博物馆当日开放，再从建筑周围对照旧机场范围。要进园博园可提前选最近的出入口。",
+          "source": "https://4b6.cscec.com/xwzx/tjyd/202402/3755432.html"
+        },
+        {
+          "heading": "跑道和园林选一段步行",
+          "text": "想体验巨大尺度就沿开放的原机场空间走一段，想看园林就挑近的几处展园。两端跨区时优先看接驳运行，入园前先定返程方向。",
+          "source": "https://4b6.cscec.com/xwzx/tjyd/202402/3755432.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "进园前先吃一份鸭油烧饼或汤包",
+          "text": "散步线路较长，往公园途中先吃简单主食。补给点与展区间有距离，准备少量水更方便。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "回包河街区再吃合肥小龙虾",
+          "text": "晚餐可试本地馆子的虾，入夏到秋初常见。怕重辣先问口味，几人分吃再配主食。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "骆岗公园",
+          "url": "https://zh.wikipedia.org/wiki/骆岗公园"
+        },
+        {
+          "label": "合肥骆岗国际机场",
+          "url": "https://zh.wikipedia.org/wiki/骆岗机场"
+        },
+        {
+          "label": "Hefei Luogang International Airport",
+          "url": "https://en.wikipedia.org/wiki/Hefei_Luogang_International_Airport"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-luogang-park-d4ea0c80bbda.webp",
+          "caption": "骆岗原候机楼改为合肥城市建设博物馆",
+          "author": "Zhou Guanhuai",
+          "license": "CC0",
+          "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+          "credit": "https://commons.wikimedia.org/wiki/File:City_Construction_Museum_(Hefei).jpg"
+        },
+        {
+          "src": "./media/hefei-luogang-park-a36c869c4840.webp",
+          "caption": "同一地点作为骆岗机场时的候机楼",
+          "author": "Taiyo FUJII",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hefei_Airport_01.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "City Construction Museum (Hefei).jpg",
+          "caption": "骆岗原候机楼改为合肥城市建设博物馆"
+        },
+        {
+          "article": "",
+          "file": "Hefei Airport 01.jpg",
+          "caption": "同一地点作为骆岗机场时的候机楼"
+        }
+      ],
+      "season": "春秋早晚适合长走，夏天开阔处日晒明显。当天气转坏，选有遮挡和较近的出口。"
+    },
+    {
+      "id": "yangtze-crossing-memorial",
+      "name": "渡江战役纪念馆",
+      "district": "包河区·巢湖北岸",
+      "kind": "museum",
+      "score": "4.6",
+      "summary": "在滨湖沿建筑轴线看倾斜的馆体、胜利塔和室内史料陈列。",
+      "coords": [
+        117.32445,
+        31.71236
+      ],
+      "history": [
+        {
+          "heading": "纪念长江中下游的一场战役",
+          "text": "展馆纪念1949年春至初夏发生于长江中下游的渡江战役。室内资料以历史时间线组织，能够把照片、参与人员和关键事件放回各自年代。地图上的馆址在合肥巢湖边，是后建的纪念地，瑶岗的总前委旧址在肥东另一个地点。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役"
+        },
+        {
+          "heading": "从广场到塔是一条纪念轴线",
+          "text": "解放广场、倾斜的纪念馆建筑、人物群像、胜利广场和胜利塔依南北布置。接近主馆时可观察斜面与宽阔的地面如何塑造方向感，走到南端则能看到轴线伸向湖岸。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1949年4—6月",
+          "text": "渡江战役在长江中下游发生。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役"
+        },
+        {
+          "date": "2009年",
+          "text": "滨湖纪念馆开工。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        },
+        {
+          "date": "2012年",
+          "text": "渡江战役纪念馆向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先在外面看完整馆体",
+          "text": "从北侧广场循中轴前往入口，把倾斜馆体和群像当作两个停留点。若风雨不适合走完全程，先进入馆内展厅。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        },
+        {
+          "heading": "对照示意图读展览",
+          "text": "重点找一件原物、一张历史照片和相应的图文说明。结束后根据体力再步行至胜利广场一带，体感风大时可以在开敞段缩短行程。",
+          "source": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        }
+      ],
+      "food": [
+        {
+          "heading": "滨湖地区找一份热汤饭",
+          "text": "在场馆外的餐饮区先吃汤面或鸡汤饭，把室内和室外访问的时间隔开。合肥风味可试肥西老母鸡汤。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "想尝水乡做法可问巢湖虾糊",
+          "text": "这道地方菜常把虾和糊状汤底结合，点餐前问口味、分量和食材来源。回到餐饮更集中的街区选择较多。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "渡江战役纪念馆",
+          "url": "https://zh.wikipedia.org/wiki/渡江战役纪念馆"
+        },
+        {
+          "label": "渡江战役",
+          "url": "https://zh.wikipedia.org/wiki/渡江战役"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-yangtze-crossing-memorial-941b1ca0e1d4.webp",
+          "caption": "渡江战役纪念馆正面与广场雕塑",
+          "author": "HenryMakerCH",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_Yangtze-crossing_Campaign_Memorial_Museum_Front_with_Sculpture.jpg"
+        },
+        {
+          "src": "./media/hefei-yangtze-crossing-memorial-9743b2fad81f.webp",
+          "caption": "渡江战役纪念馆内的纪念浮雕",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%90%88%E8%82%A5%E6%B8%A1%E6%B1%9F%E6%88%98%E5%BD%B9%E7%BA%AA%E5%BF%B5%E9%A6%86_3.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "The Yangtze-crossing Campaign Memorial Museum Front with Sculpture.jpg",
+          "caption": "渡江战役纪念馆正面与广场雕塑"
+        },
+        {
+          "article": "",
+          "file": "合肥渡江战役纪念馆 3.jpg",
+          "caption": "渡江战役纪念馆内的纪念浮雕"
+        }
+      ],
+      "season": "春秋晴日可把馆外轴线走一遍，夏天中午可留给馆内。冬季湖边风大，外出备衣。"
+    },
+    {
+      "id": "sanhe-ancient-town",
+      "name": "三河古镇",
+      "district": "肥西县·三河镇",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "顺小南河走桥和临水老街，读三条河汇合处的商镇与交通。",
+      "coords": [
+        117.2387,
+        31.51828
+      ],
+      "history": [
+        {
+          "heading": "水陆交通塑成三河的街巷",
+          "text": "三河在杭埠河、丰乐河与小南河相接的区域，水道又通巢湖。地方历史上有鹊渚、三汊等不同称呼，后来以三河为名。临水街铺、桥、沿河住宅和稍远处的陆路串起来，才是镇子如何形成的主线。",
+          "source": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        },
+        {
+          "heading": "商镇在近代也曾是一处战事节点",
+          "text": "三河的地理位置既便于周边交换货物，也曾成为清代交通和军事事件的一部分。1858年三河之战发生在这里。看古镇现有建筑时，把历史事件、店铺用途、后来修复的建筑分开理解比较稳妥。",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Sanhe"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "春秋时期",
+          "text": "古籍出现当地所关联的鹊岸地名。",
+          "source": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        },
+        {
+          "date": "1858年",
+          "text": "三河之战发生。",
+          "source": "https://en.wikipedia.org/wiki/Battle_of_Sanhe"
+        },
+        {
+          "date": "2007年",
+          "text": "三河入选中国历史文化名镇。",
+          "source": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        },
+        {
+          "date": "2015年",
+          "text": "三河古镇获评国家5A级景区。",
+          "source": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从主街转入小南河两岸",
+          "text": "到镇后沿街找临水段，从桥面看主街与河道是否平行。再选一段沿河石路走，留意靠河的楼面、两岸高度和桥头的商铺分布。",
+          "source": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        },
+        {
+          "heading": "把朝阳楼同沿河小巷串起来",
+          "text": "在朝阳楼一带看水面和建筑的相对方向。喜欢建筑可加一两处开放的旧宅，离市区较远，回程车辆的时间从进镇时就预留。",
+          "source": "https://www.sh-cits.cn/guide/intro640.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "到镇上先吃三河米饺",
+          "text": "三河米饺常现炸，米粉外皮酥韧、内馅咸鲜。一人先尝一两只，和同伴分着点再走河岸。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "正餐点三河小炒和老母鸡汤",
+          "text": "小炒与汤可以搭着点，前者是本地家常味，后者更适合搭饭。忌口明确时先问当日配菜。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "三河镇（肥西县）",
+          "url": "https://zh.wikipedia.org/wiki/三河镇_(肥西县)"
+        },
+        {
+          "label": "Sanhe, Feixi County",
+          "url": "https://en.wikipedia.org/wiki/Sanhe,_Feixi_County"
+        },
+        {
+          "label": "Battle of Sanhe",
+          "url": "https://en.wikipedia.org/wiki/Battle_of_Sanhe"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-sanhe-ancient-town-d2f65806d4c5.webp",
+          "caption": "三河古镇老街的沿街民居",
+          "author": "NTooru",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E8%80%81%E8%A1%97.jpg"
+        },
+        {
+          "src": "./media/hefei-sanhe-ancient-town-f717b7992607.webp",
+          "caption": "三河古镇朝阳楼的砖砌门拱",
+          "author": "JtWang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%B2%B3%E5%8F%A4%E9%95%87%E6%9C%9D%E9%98%B3%E6%A5%BC_-_panoramio.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "三河古镇老街.jpg",
+          "caption": "三河古镇老街的沿街民居"
+        },
+        {
+          "article": "",
+          "file": "三河古镇朝阳楼 - panoramio.jpg",
+          "caption": "三河古镇朝阳楼的砖砌门拱"
+        }
+      ],
+      "season": "春秋适合看河与街面。连日降雨时临水路段湿滑，遇临时管控走邻近的街道。"
+    },
+    {
+      "id": "laoshan-island",
+      "name": "巢湖·姥山岛",
+      "district": "巢湖市·中庙街道",
+      "kind": "nature",
+      "score": "4.7",
+      "summary": "从中庙坐船进巢湖，沿岛上山道走到文峰塔，看湖面与岸线。",
+      "coords": [
+        117.43944,
+        31.56556
+      ],
+      "history": [
+        {
+          "heading": "巢湖湖心的居住和通行",
+          "text": "姥山岛是巢湖内最大的岛，四周被开阔湖面围住。岛上山道把水边聚落与高处旧塔连在一起，南侧还保留与旧避风港有关的地名。站在水边和站在山上观察的重点不同，前者能感到风浪，后者看得清湖岸离岛有多远。",
+          "source": "https://zh.wikipedia.org/wiki/姥山岛"
+        },
+        {
+          "heading": "明清两代把一座塔接续建完",
+          "text": "最高处的文峰塔始建于明末，清晚期续建，呈八角七层，塔身以石料砌筑，曾有砖雕小像。经历岁月变迁，今天看它更适合认塔身的收分、开口与叠檐，而不是期待每项旧日陈设都完整留存。",
+          "source": "https://zh.wikipedia.org/wiki/巢湖"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1631年",
+          "text": "文峰塔由庐州地方官员主持始建。",
+          "source": "https://zh.wikipedia.org/wiki/姥山岛"
+        },
+        {
+          "date": "1878年",
+          "text": "文峰塔续建为七层。",
+          "source": "https://zh.wikipedia.org/wiki/巢湖"
+        },
+        {
+          "date": "2002年",
+          "text": "巢湖风景名胜区列入国家级风景名胜区。",
+          "source": "https://zh.wikipedia.org/wiki/巢湖"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从中庙码头安排往返",
+          "text": "上岛前查船班、返程及风浪公告，地图点位落在姥山岛，不是岸边码头。只想看湖或当天停航时，留在中庙岸线也能望见岛。",
+          "source": "https://en.wikipedia.org/wiki/Chao_Lake"
+        },
+        {
+          "heading": "上山看文峰塔与湖面",
+          "text": "体力允许沿开放山道上到塔附近，先从外面看八角塔身，再换角度辨认湖岸。登塔与否以当天开放和楼梯条件为准。",
+          "source": "https://zh.wikipedia.org/wiki/姥山岛"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在中庙岸边尝巢湖银鱼或虾糊",
+          "text": "想吃巢湖风味，先问馆子鱼虾的当天供应。银鱼适合清淡做法，虾糊可和青菜及主食分食。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "候船前用少量主食",
+          "text": "湖上游览前不宜赶着吃太重的正餐。可先在码头附近买一份鸭油烧饼，回岸后再坐下用餐。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "姥山岛",
+          "url": "https://zh.wikipedia.org/wiki/姥山岛"
+        },
+        {
+          "label": "巢湖",
+          "url": "https://zh.wikipedia.org/wiki/巢湖"
+        },
+        {
+          "label": "Chao Lake",
+          "url": "https://en.wikipedia.org/wiki/Chao_Lake"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hefei-laoshan-island-19b696fbc985.webp",
+          "caption": "从地面远望姥山岛上的文峰塔",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A7%A5%E5%B1%B1%E5%B2%9B%E6%96%87%E5%B3%B0%E5%A1%94.jpg"
+        },
+        {
+          "src": "./media/hefei-laoshan-island-42697e6d92e4.webp",
+          "caption": "从姥山岛文峰塔俯瞰巢湖",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%96%87%E5%B3%B0%E5%A1%94%E4%B8%8A%E7%9C%8B%E5%B7%A2%E6%B9%96.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "姥山岛文峰塔.jpg",
+          "caption": "从地面远望姥山岛上的文峰塔"
+        },
+        {
+          "article": "",
+          "file": "文峰塔上看巢湖.jpg",
+          "caption": "从姥山岛文峰塔俯瞰巢湖"
+        }
+      ],
+      "season": "春秋气温适合登岛，晴天能看清远岸。大风和低能见度会影响航线，去前核对轮船运行。"
+    }
+  ]
+}

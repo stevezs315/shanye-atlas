@@ -1,0 +1,796 @@
+{
+  "id": "hohhot",
+  "name": "呼和浩特",
+  "english": "Hohhot",
+  "theme": "召庙琉璃绿与草原土金",
+  "subtitle": "从归化城的召庙走到绥远城的院落",
+  "intro": "绕着大召与五塔寺走一段旧城，再到清真大寺附近尝焙子和烧麦。想把时间拉长一些，去内蒙古博物院看草原通史，向南看昭君墓的青冢，往东再到白塔下找丰州故城的痕迹。",
+  "places": [
+    {
+      "id": "dazhao-temple",
+      "name": "大召无量寺",
+      "district": "玉泉区",
+      "kind": "heritage",
+      "coords": [
+        111.6470776,
+        40.7986264
+      ],
+      "score": "4.9",
+      "summary": "沿着玉泉旧城的召庙轴线进院，从银佛、壁画和匾额认出归化城的起点。",
+      "history": [
+        {
+          "heading": "召庙与旧城一起形成",
+          "text": "十六世纪后期，土默特首领俺答汗主持兴建大召。明廷赐寺名弘慈寺，寺旁的城市后来叫归化城。走过今天的大召前街，可以想象庙宇、集市和街巷怎样围绕同一处中心逐渐展开。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        },
+        {
+          "heading": "银佛与三种文字的匾额",
+          "text": "大殿供奉释迦牟尼银佛，三世达赖索南嘉措曾到此主持开光。十七世纪重修后改称无量寺，寺名曾以满、蒙古、汉三种文字题写。看殿内展陈时，可以留意这些来自不同时代的线索。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1579—1580 年",
+          "text": "明万历年间起建并落成，赐名弘慈寺。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        },
+        {
+          "date": "1586 年",
+          "text": "三世达赖索南嘉措来寺主持银佛开光。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        },
+        {
+          "date": "1640 年",
+          "text": "扩修后改称无量寺。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        },
+        {
+          "date": "1652 年",
+          "text": "五世达赖赴京途经归化城，在此停留。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从广场读院落次序",
+          "text": "先进大召前的公共广场看门面和脊线，再沿开放路线进院，比较前殿、正殿的尺度和光线。殿内拍摄规则、参观边界随寺方现场安排。"
+        },
+        {
+          "heading": "离开殿门后继续走旧城",
+          "text": "可以先去塞上老街看旧式铺面与街巷，再向东接五塔寺。想集中看建筑时，就把逛街留到出寺后，院内多留几分钟给正殿门前。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "老城吃一笼羊肉烧麦",
+          "text": "沿大南街周边找现蒸烧麦，羊肉和大葱常见。菜单按两点单时，先问一两大约几只，同行可先分食。"
+        },
+        {
+          "heading": "走去宽巷子吃焙子",
+          "text": "想边走边吃，可以到回民区宽巷子选一个刚烤好的焙子。咸口和甜口并排，热的时候更容易吃出层次。"
+        }
+      ],
+      "season": "春末初秋适合从寺院一路步行到旧街。冬季天黑早，可把院内参观排在日照最足的时段。",
+      "wiki": [
+        {
+          "label": "大召",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A4%A7%E5%8F%AC"
+        },
+        {
+          "label": "大召英文词条",
+          "url": "https://en.wikipedia.org/wiki/Dazhao_Temple_(Hohhot)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "呼和浩特真吃报告‼️宽巷子美食攻略（不踩雷）",
+          "author": "小小探索家",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69f079030000000023017a04",
+          "takeaway": "作者将大召附近的旧城步行与宽巷子逛吃串联。从召庙出来，想找小份点心可以往宽巷子试现烤焙子和烤酸奶。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/hohhot-dazhao-temple-6d333ad43e23.webp",
+          "caption": "大召寺建筑实景",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230608_Da_Ju.jpg"
+        },
+        {
+          "src": "./media/hohhot-dazhao-temple-5d3a71c2c054.webp",
+          "caption": "大召无量寺的入口与屋顶",
+          "author": "兜兜",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dazhao_(Wuliang)_Temple_in_Hohhot1.JPG"
+        }
+      ]
+    },
+    {
+      "id": "five-pagoda-temple",
+      "name": "五塔寺·慈灯寺",
+      "district": "玉泉区",
+      "kind": "heritage",
+      "coords": [
+        111.6574837,
+        40.7985585
+      ],
+      "score": "4.8",
+      "summary": "先看五座小塔如何落在同一座金刚座上，再绕到后侧找蒙古文天文石刻。",
+      "history": [
+        {
+          "heading": "一座金刚座上立起五塔",
+          "text": "慈灯寺在清雍正年间营建。后院的塔由一座台基和五座小塔共同构成，中间略高，四周分列。塔面有一千五百余尊雕刻佛像。从近处辨认一两排造像，再向后退远，可以看到图案如何组成完整的塔身。",
+          "source": "https://en.wikipedia.org/wiki/Five_Pagoda_Temple_(Hohhot)"
+        },
+        {
+          "heading": "后墙藏着一幅星图",
+          "text": "金刚座背后的石刻中可以看到蒙古文星图。它把天区组织成圆形图面，与旁边的佛教题材石刻相邻。看完屋脊和造像再看星图，一趟参观能把建筑、宗教图像和天文记录连起来。",
+          "source": "https://en.wikipedia.org/wiki/Five_Pagoda_Temple_(Hohhot)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1727 年",
+          "text": "金刚座舍利宝塔开始营建。",
+          "source": "https://en.wikipedia.org/wiki/Five_Pagoda_Temple_(Hohhot)"
+        },
+        {
+          "date": "1732 年",
+          "text": "宝塔建成。",
+          "source": "https://en.wikipedia.org/wiki/Five_Pagoda_Temple_(Hohhot)"
+        },
+        {
+          "date": "1988 年",
+          "text": "金刚座舍利宝塔列入第三批全国重点文物保护单位。",
+          "source": "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Inner_Mongolia"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先正面后背面",
+          "text": "从前院走到塔前，先找能同时看到五座塔的位置。开放路线允许时再沿侧边走到背面，注意读现场星图说明。"
+        },
+        {
+          "heading": "和大召放在同一段步行里",
+          "text": "两处都在旧城，路线可以把开放时间更受限制的院落放在前面。对砖刻感兴趣可多留时间辨认转角和门楣。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "五塔寺前街找羊杂碎",
+          "text": "冬天可在附近找一碗羊杂碎，先喝原汤，再按口味加辣。想加主食可以配焙子或饼。"
+        },
+        {
+          "heading": "去大南街尝蒙古奶茶",
+          "text": "想坐下来歇脚，可找咸口奶茶和炒米。先点一小壶，奶皮子可单吃，也可掰一点和热茶一起尝。"
+        }
+      ],
+      "season": "春秋适合院落串游。晴天斜照更容易看到塔面浅浮雕，雨雪天留意砖石台阶。",
+      "wiki": [
+        {
+          "label": "五塔寺",
+          "url": "https://en.wikipedia.org/wiki/Five_Pagoda_Temple_(Hohhot)"
+        },
+        {
+          "label": "内蒙古全国重点文物名录",
+          "url": "https://en.wikipedia.org/wiki/List_of_Major_National_Historical_and_Cultural_Sites_in_Inner_Mongolia"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-five-pagoda-temple-0ffc525ee477.webp",
+          "caption": "金刚座舍利宝塔上层的五座小塔",
+          "author": "ScareCriterion12",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E9%87%91%E5%88%9A%E5%BA%A7%E8%88%8D%E5%88%A9%E5%AE%9D%E5%A1%942024.9.jpg"
+        },
+        {
+          "src": "./media/hohhot-five-pagoda-temple-a2d09a19e869.webp",
+          "caption": "慈灯寺大雄宝殿",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%85%88%E7%81%AF%E5%AF%BA%E5%A4%A7%E9%9B%84%E5%AE%9D%E6%AE%BF.jpg"
+        }
+      ]
+    },
+    {
+      "id": "inner-mongolia-museum",
+      "name": "内蒙古博物院新馆",
+      "district": "赛罕区",
+      "kind": "museum",
+      "coords": [
+        111.7580335,
+        40.8402054
+      ],
+      "score": "4.9",
+      "summary": "从草原通史到史前化石，在东站附近的新馆分两条线读内蒙古。",
+      "history": [
+        {
+          "heading": "从博物馆到区域综合馆",
+          "text": "内蒙古博物馆于1957年成立，早期馆舍位于市中心。2007年迁入新华东街与东二环一带的馆舍并改名为内蒙古博物院，2025年再迁到万通路附近的新址。三个馆址的变化对应馆藏、自然展和公共空间的扩展。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "heading": "文物和化石可以分开看",
+          "text": "历史展可从金属器物、服饰和早期交通读草原社会，古生物展则把时间推远到化石形成的环境。先为最想看的主题留足时间，再选另一条线挑展台，比从一层依次走到最高层更从容。",
+          "source": "https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/nmg/202512/t20251217_963739.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1957 年",
+          "text": "内蒙古博物馆成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "date": "2007 年",
+          "text": "馆名改为内蒙古博物院，东二环附近馆舍开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "date": "2025 年 6 月",
+          "text": "万通路附近的新馆开放试运行。",
+          "source": "https://mct.gov.cn/wlbphone/wlbydd/xxfb/qglb/nmg/202512/t20251217_963739.html"
+        },
+        {
+          "date": "2026 年 5 月",
+          "text": "新馆举行正式开馆活动。",
+          "source": "https://www.xlgl.gov.cn/xlgl/zx/qnyw/2026051910155334442/index.html"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先核对新馆入口",
+          "text": "出行前在馆方公告查看预约和入口。定位用新华东街76号新址，进馆后用当天楼层导览找通史或古生物展。"
+        },
+        {
+          "heading": "每条展线选一个问题",
+          "text": "看通史时可比较金属器的纹饰和使用方式。到化石展时，先找模型与原件的说明，再看动物体型如何根据骨骼复原。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "东站周边找一顿手把肉",
+          "text": "想坐下来吃饭，可在东站片区找提供按份点单的餐馆。手把羊肉适合分食，再加一份凉菜或素菜。"
+        },
+        {
+          "heading": "喝一杯咸奶茶",
+          "text": "时间紧时，可在沿线找能单点奶茶的餐馆。咸口茶可配炒米，想尝奶豆腐可以问有没有小份。"
+        }
+      ],
+      "season": "全年可按开馆安排参观。节假日人流较集中，建议出发前看官方放票和临展信息。",
+      "wiki": [
+        {
+          "label": "内蒙古博物院",
+          "url": "https://zh.wikipedia.org/wiki/%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%9A%E7%89%A9%E9%99%A2"
+        },
+        {
+          "label": "内蒙古博物院英文词条",
+          "url": "https://en.wikipedia.org/wiki/Inner_Mongolia_Museum"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-inner-mongolia-museum-8eb2d834cf05.webp",
+          "caption": "内蒙古博物院馆藏鹰顶金冠饰",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8C%88%E5%A5%B4%E7%8E%8B%E9%87%91%E5%86%A0.jpg"
+        },
+        {
+          "src": "./media/hohhot-inner-mongolia-museum-b0dbd33efb58.webp",
+          "caption": "内蒙古博物院馆藏鹦鹉嘴龙化石",
+          "author": "Sam / Olai Ose / Skjaervoy from Zhangjiagang, China",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Psittacosaurus_sp.jpg"
+        }
+      ]
+    },
+    {
+      "id": "zhaojun-museum",
+      "name": "昭君博物院·青冢",
+      "district": "玉泉区",
+      "kind": "museum",
+      "coords": [
+        111.6766422,
+        40.7072413
+      ],
+      "score": "4.7",
+      "summary": "沿城南大黑河看青冢，把昭君的史书记载、墓址传说和匈奴历史展放在同一趟看。",
+      "history": [
+        {
+          "heading": "青冢的名字如何传下来",
+          "text": "昭君与匈奴呼韩邪单于的婚姻见诸史书。呼和浩特南郊这处墓址较早见于地理文献，后来常被称为青冢。多地也有与昭君相关的墓址传说，参观这里可以分开阅读史实、地方记忆和遗址说明。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        },
+        {
+          "heading": "从封土到博物院",
+          "text": "土丘、神道和后期布置组成今天可见的参观轴线。博物院加入匈奴历史与和亲文化等展陈，把封土周边的空间扩展为阅读边塞交往的入口。走到神道上时，可以看看平原地形怎样衬出土丘的轮廓。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "公元前 33 年",
+          "text": "王昭君嫁匈奴呼韩邪单于。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%98%AD%E5%90%9B"
+        },
+        {
+          "date": "唐代",
+          "text": "杜佑《通典》记载昭君墓方位。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        },
+        {
+          "date": "1964 年",
+          "text": "昭君墓列入内蒙古首批自治区级文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        },
+        {
+          "date": "2006 年",
+          "text": "昭君墓列入第六批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "展厅和封土各留一段",
+          "text": "先按路线选一个以匈奴史或和亲为主题的展厅，再沿开放步道到青冢附近。留意院方对墓址史料与民间传说的不同说明。"
+        },
+        {
+          "heading": "回城交通提前看一眼",
+          "text": "景点在城南，逛完还要回城区用餐的话，先查当天返程公交或车辆接驳。遇风大时可优先保留室内展馆。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "回玉泉旧城吃羊肉烧麦",
+          "text": "想把正餐放在步行街区，可以回大南街附近找现蒸烧麦，再点清茶配着吃。"
+        },
+        {
+          "heading": "选一份莜面配热汤",
+          "text": "回城后也可尝莜面窝窝，先问冷热吃法，配热羊肉汤或蘑菇汤都适合。"
+        }
+      ],
+      "season": "春末、初秋适合沿神道步行。城南地形开阔，冬天户外风大，夏季注意遮阳。",
+      "wiki": [
+        {
+          "label": "昭君墓",
+          "url": "https://zh.wikipedia.org/wiki/%E6%98%AD%E5%90%9B%E5%A2%93"
+        },
+        {
+          "label": "王昭君",
+          "url": "https://zh.wikipedia.org/wiki/%E7%8E%8B%E6%98%AD%E5%90%9B"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-zhaojun-museum-31286b47f2f9.webp",
+          "caption": "昭君墓在平原上隆起的封土",
+          "author": "Thebrainchamber1",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhaojun_Tomb_9.jpg"
+        },
+        {
+          "src": "./media/hohhot-zhaojun-museum-0c75157f8f3d.webp",
+          "caption": "昭君博物院建筑实景",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhaojun_Bowuyuan.jpg"
+        }
+      ]
+    },
+    {
+      "id": "great-mosque",
+      "name": "呼和浩特清真大寺",
+      "district": "回民区",
+      "kind": "heritage",
+      "coords": [
+        111.6490823,
+        40.808641
+      ],
+      "score": "4.6",
+      "summary": "在旧归化城北侧看青砖院落、礼拜殿和望月楼，再走进周边生活街巷。",
+      "history": [
+        {
+          "heading": "商路边长出的礼拜空间",
+          "text": "清代归化是互市地点之一。往来行商和留居者参与了本地礼拜场所的形成，清真大寺始建于康熙年间。后来几次扩建逐渐形成现存院落，门、照壁、讲堂和礼拜大殿分处不同位置。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        },
+        {
+          "heading": "青砖与伊斯兰装饰共处",
+          "text": "礼拜空间以传统木构院落组织，并结合伊斯兰装饰。站在公共区域可比较窗格、匾额和屋顶线条。望月楼晚得多，沿街远望它与两重院落并置的轮廓，能看出寺院跨时代的变化。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1693 年",
+          "text": "清真大寺始建。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        },
+        {
+          "date": "1789 年",
+          "text": "院落扩建。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        },
+        {
+          "date": "1923—1925 年",
+          "text": "募资重修寺内建筑。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        },
+        {
+          "date": "1939 年",
+          "text": "望月楼建成。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从通道南街看入口",
+          "text": "沿公共人行道找入口和照壁，先观察院落与旧街的关系。进入开放区域前看现场提示，礼拜时段给信众留出通行与活动空间。"
+        },
+        {
+          "heading": "用宽巷子接一段街巷",
+          "text": "沿公共街道去宽巷子找面点和甜食。连续看过大召和清真大寺后，此处特别适合比较两类院落面向街道的方式。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "挑刚出炉的焙子",
+          "text": "宽巷子一带可以尝烤焙子。喜欢咸口可问有没有油酥款，先买一个趁热吃。"
+        },
+        {
+          "heading": "焙子之后来一小碗稀果羹",
+          "text": "稀果羹偏甜，可与咸点错开吃。按店家现做的品种选，几个人分一碗就能兼顾其他小吃。"
+        }
+      ],
+      "season": "春秋适合街巷步行。参观安排以当日寺方开放与礼拜信息为准。",
+      "wiki": [
+        {
+          "label": "呼和浩特清真大寺",
+          "url": "https://zh.wikipedia.org/wiki/%E5%91%BC%E5%92%8C%E6%B5%A9%E7%89%B9%E6%B8%85%E7%9C%9F%E5%A4%A7%E5%AF%BA"
+        },
+        {
+          "label": "清真大寺英文词条",
+          "url": "https://en.wikipedia.org/wiki/Great_Mosque_of_Hohhot"
+        }
+      ],
+      "notes": [
+        {
+          "title": "呼和浩特真吃报告‼️宽巷子美食攻略（不踩雷）",
+          "author": "小小探索家",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69f079030000000023017a04",
+          "takeaway": "笔记在回民区宽巷子对比了焙子、糕点和稀果羹。游完附近的清真大寺，可把咸面点和甜汤分开尝。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/hohhot-great-mosque-6da3679d895b.webp",
+          "caption": "通道南街上的清真大寺入口",
+          "author": "Tigerzeng",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Hohhot_front_view_202509.jpg"
+        },
+        {
+          "src": "./media/hohhot-great-mosque-92c24d80ccf8.webp",
+          "caption": "清真大寺望月楼",
+          "author": "Tigerzeng",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Great_Mosque_of_Hohhot_Wangyue_Tower_202509.jpg"
+        }
+      ]
+    },
+    {
+      "id": "suiyuan-general-office",
+      "name": "绥远城将军衙署",
+      "district": "新城区",
+      "kind": "museum",
+      "coords": [
+        111.6800618,
+        40.8250675
+      ],
+      "score": "4.7",
+      "summary": "跟着衙署院落从接待走向办公和居住区，读十八世纪的绥远新城。",
+      "history": [
+        {
+          "heading": "归化城东北另建新城",
+          "text": "雍正末年，清廷决定在归化城外营建绥远驻防城。乾隆初年，将军改驻绥远，衙署成为处理驻防事务的中枢。今天在新华大街遇到这组院落，正是从召庙旧城转向驻防新城的一处历史界标。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        },
+        {
+          "heading": "衙署建筑多次换了用途",
+          "text": "清代用作将军办公和居住，民国时先后成为都统公署和省政办公处，近现代又曾为文物研究机构使用。展厅里的陈设与院落位置可以对读，辨认一处宅院怎样承担会客、文书与生活。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1735 年",
+          "text": "清廷决定在归化城东北营建绥远城。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        },
+        {
+          "date": "1737 年",
+          "text": "驻防将军改驻绥远，将军衙署成为其府衙。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        },
+        {
+          "date": "2003 年",
+          "text": "将军衙署博物院开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        },
+        {
+          "date": "2006 年",
+          "text": "绥远城墙和将军衙署列入第六批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿中轴走，再回看跨院",
+          "text": "先看院门与主厅的相对位置，再找开放的侧院和展柜。若展出老照片，可回到街面比照新华大街一带的变化。"
+        },
+        {
+          "heading": "找两样可以带走的观察",
+          "text": "注意门洞如何分出正式与日常通行，再看公堂陈设给等候、问事和办理文书怎样安排位置。参观路线以当天提示为准。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "鼓楼商圈吃莜面",
+          "text": "参观完可在鼓楼与新华大街附近找家常内蒙菜。莜面窝窝配蘸卤，冷天也可选热汤。"
+        },
+        {
+          "heading": "点一桌少量多样的蒙餐",
+          "text": "多人同行可以选一份手把肉，再搭沙葱或时蔬，让羊肉的味道和清爽菜交替。"
+        }
+      ],
+      "season": "春秋适合衙署和老街步行，展馆四季均可按开馆安排参观。",
+      "wiki": [
+        {
+          "label": "绥远城将军衙署",
+          "url": "https://zh.wikipedia.org/wiki/%E7%BB%A5%E8%BF%9C%E5%9F%8E%E5%B0%86%E5%86%9B%E8%A1%99%E7%BD%B2"
+        },
+        {
+          "label": "呼和浩特",
+          "url": "https://en.wikipedia.org/wiki/Hohhot"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-suiyuan-general-office-1a9cc0f5c492.webp",
+          "caption": "绥远城将军衙署院内建筑",
+          "author": "Mongol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Suiyuan_Governor_4.JPG"
+        },
+        {
+          "src": "./media/hohhot-suiyuan-general-office-c3d75c381355.webp",
+          "caption": "将军衙署院落实景",
+          "author": "Mongol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Suiyuan_Governor_5.JPG"
+        }
+      ]
+    },
+    {
+      "id": "princess-mansion",
+      "name": "和硕恪靖公主府",
+      "district": "新城区",
+      "kind": "heritage",
+      "coords": [
+        111.6473801,
+        40.8370535
+      ],
+      "score": "4.6",
+      "summary": "从照壁走到静宜堂和寝殿，读一座清代公主府如何把礼仪和生活分进不同院落。",
+      "history": [
+        {
+          "heading": "清代联姻留下的府第",
+          "text": "康熙帝的女儿恪靖嫁给喀尔喀蒙古贵族敦多布多尔济。府邸营建在归化城北侧，兼有府苑与马场。今天留下的主体院落可以帮助理解当时的生活空间及清代北疆的政治往来。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        },
+        {
+          "heading": "门、厅、寝的空间变化",
+          "text": "从照壁和府门往里，经过轿厅及静宜堂，再到寝殿一带。主要院落排列在轴线上，厢房分列两侧。对照门洞尺度和屋顶做法，可以读出不同院子的用途。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1697 年",
+          "text": "康熙帝女儿受封为和硕公主，嫁敦多布多尔济。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        },
+        {
+          "date": "康熙年间",
+          "text": "归化城以北营建公主府。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        },
+        {
+          "date": "1724 年",
+          "text": "公主晋封固伦恪靖公主。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        },
+        {
+          "date": "1990 年",
+          "text": "公主府辟为呼和浩特博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从照壁看街道怎么转入院落",
+          "text": "先看从街道到府门的转折，再沿开放区域走中轴。过每一道门时回看一眼，可以发现厢房和主厅怎样形成围合。"
+        },
+        {
+          "heading": "对照复原陈列看看生活区",
+          "text": "若陈列开放，先从厅堂的礼仪用法看起，再到寝殿和侧院留意日常起居。展厅关闭时仍可从室外观察屋顶与梁架。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "公主府片区找现蒸烧麦",
+          "text": "在府周边或回市中心途中找烧麦馆，先问菜单如何计量。羊肉烧麦与清茶搭配，适合简单午餐。"
+        },
+        {
+          "heading": "试一块新鲜奶豆腐",
+          "text": "奶豆腐有带酸香和甜口的做法，先选小份。赶时间可换成一枚焙子。"
+        }
+      ],
+      "season": "春秋院内光线柔和，适合读屋顶和门窗。阴雨时可把时间留给开放陈列。",
+      "wiki": [
+        {
+          "label": "和硕恪靖公主府",
+          "url": "https://zh.wikipedia.org/wiki/%E5%92%8C%E7%A1%95%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C"
+        },
+        {
+          "label": "固伦恪靖公主",
+          "url": "https://zh.wikipedia.org/wiki/%E5%9B%BA%E5%80%AB%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-princess-mansion-b095267c325b.webp",
+          "caption": "和硕恪靖公主府建筑实景",
+          "author": "Sunatnight",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%9B%BA%E4%BC%A6%E6%81%AA%E9%9D%96%E5%85%AC%E4%B8%BB%E5%BA%9C.jpg"
+        },
+        {
+          "src": "./media/hohhot-princess-mansion-852bba1d7c5b.webp",
+          "caption": "公主府院落与屋顶",
+          "author": "Mongol",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Gongzhufu1.JPG"
+        }
+      ]
+    },
+    {
+      "id": "wanbu-huayanjing-pagoda",
+      "name": "万部华严经塔·丰州故城",
+      "district": "赛罕区",
+      "kind": "heritage",
+      "coords": [
+        111.8799077,
+        40.83693
+      ],
+      "score": "4.7",
+      "summary": "从白塔的八角七层和真假券门入手，读呼和浩特东郊更早的一座城。",
+      "history": [
+        {
+          "heading": "白塔原在辽金城中",
+          "text": "这座塔始建于辽代中晚期，确切年份尚无定论。塔曾属于丰州故城内的寺院。当地曾有市场、街巷和驿路，砖塔是古城空间中仍可直接辨认的地面建筑。塔身曾施白垩，民间因此称它白塔。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "heading": "塔体结构里保存了旅人题记",
+          "text": "塔身八角七层，檐部以砖砌模拟木构，门洞真假相间。一些碑铭记有丰州的坊巷，塔内还留有多种文字的游人题记。现在看到的塔顶部分来自现代修复，可以借外立面的不同层次辨认历史与保护工作。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "辽代中晚期",
+          "text": "丰州城内营建万部华严经塔。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "date": "1162 年",
+          "text": "金代有修葺记载。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "date": "元末",
+          "text": "丰州故城毁坏，塔顶受损。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "date": "1978—1987 年",
+          "text": "现代修复展开，塔刹等部分得到恢复。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "date": "1982 年",
+          "text": "列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先从南面仰看塔额",
+          "text": "沿参观步道看塔额和下层砖雕，绕到不同方向后比较券门与假门的安排。塔内开放与否以现场保护要求为准。"
+        },
+        {
+          "heading": "用展陈把塔放回丰州故城",
+          "text": "展馆开放时可阅读街巷、碑刻或题记说明。室外则用塔、村落与地形当作定位线索，理解白塔为何在今天城区以东。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "到机场东站一带再安排正餐",
+          "text": "白塔村周边用餐选择随营业情况变化。若还要回东站一带，可以在那里找羊杂碎或家常蒙餐。"
+        },
+        {
+          "heading": "带一份简单主食走东郊",
+          "text": "只做短停时可在城内先买焙子，配热水或奶茶，参观建筑时把食物收好。"
+        }
+      ],
+      "season": "晚春和初秋更适合在开阔处仰看塔身。阴天也能观察细部，冬天风大宜缩短室外停留。",
+      "wiki": [
+        {
+          "label": "万部华严经塔",
+          "url": "https://zh.wikipedia.org/wiki/%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%94"
+        },
+        {
+          "label": "万部华严经塔英文词条",
+          "url": "https://en.wikipedia.org/wiki/Wanbu_Huayanjing_Pagoda"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/hohhot-wanbu-huayanjing-pagoda-c42f7fa2ac97.webp",
+          "caption": "丰州故城内的万部华严经塔",
+          "author": "HCCB3947",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%87%E9%83%A8%E5%8D%8E%E4%B8%A5%E7%BB%8F%E5%A1%942025.jpg"
+        },
+        {
+          "src": "./media/hohhot-wanbu-huayanjing-pagoda-fa43043fc1c5.webp",
+          "caption": "万部华严经塔上的龙纹",
+          "author": "BabelStone",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hohhot_White_Pagoda_dragon.jpg"
+        }
+      ]
+    }
+  ]
+}

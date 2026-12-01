@@ -1,0 +1,953 @@
+{
+  "id": "nanchang",
+  "name": "南昌",
+  "english": "Nanchang",
+  "theme": "赣江暮蓝与滕阁丹漆",
+  "subtitle": "沿赣江进老城，从唐代楼阁读到西汉墓园",
+  "intro": "登滕王阁看赣江，再到万寿宫、中山路和绳金塔走街巷。八一广场与起义纪念馆各有一段城市历史。想看器物可以跨江去江西省博物馆，想读汉代墓园与考古现场，则另留时间去北面的海昏侯国遗址公园。",
+  "places": [
+    {
+      "id": "tengwang-pavilion",
+      "name": "滕王阁",
+      "district": "东湖区·赣江东岸",
+      "kind": "heritage",
+      "score": "4.9",
+      "summary": "从赣江东岸看楼阁与江面，再上楼辨认序文写到的山、水和天光。",
+      "coords": [
+        115.8758,
+        28.6841
+      ],
+      "history": [
+        {
+          "heading": "滕王的楼阁为何留下了王勃的名字",
+          "text": "唐宗室李元婴在洪州任职时建阁，他受封为滕王，楼阁也因此得名。后任都督重修并邀文人作序，王勃写下流传最广的那一篇。文中把楼台、江面、远山和饯别场景写进同一次登临，所以先在江岸看地形，再读文章，更容易理解视野是怎样打开的。",
+          "source": "https://zh.wikipedia.org/wiki/滕王阁"
+        },
+        {
+          "heading": "宋式轮廓来自二十世纪重建",
+          "text": "这座楼在火灾和战乱之后多次重建，各代形制不一。现楼在1989年落成，以梁思成与莫宗江留下的复原意向草图为基础，主楼借鉴宋式楼阁，层间看似相同实则错开。可从底座先找屋檐和斗拱，再到较高层看赣江两岸。",
+          "source": "https://zh.wikipedia.org/wiki/滕王阁"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "653年",
+          "text": "唐永徽四年，李元婴建滕王阁。",
+          "source": "https://zh.wikipedia.org/wiki/滕王阁"
+        },
+        {
+          "date": "675年",
+          "text": "阎公重修，王勃作《滕王阁序》。",
+          "source": "https://zh.wikipedia.org/wiki/滕王阁"
+        },
+        {
+          "date": "1926年",
+          "text": "清末再建的楼阁毁于火。",
+          "source": "https://zh.wikipedia.org/wiki/滕王阁"
+        },
+        {
+          "date": "1989年",
+          "text": "今见滕王阁落成。",
+          "source": "https://en.wikipedia.org/wiki/Pavilion_of_Prince_Teng"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从外看清主楼和江岸",
+          "text": "到赣江东岸先找能拉开距离的开放观景位。把主楼、底座和外侧江岸一起看，再沿园内指路走到正面。高处回望时可以判断面江的台基为何这样设置。",
+          "source": "https://en.wikipedia.org/wiki/Pavilion_of_Prince_Teng"
+        },
+        {
+          "heading": "登楼和夜游分开选",
+          "text": "指定楼层、外廊和夜场开放可能不同。想看江面和轮渡就安排白天，想看亮灯外观则傍晚走岸边。只停留较短，以外观和一段可达的楼层为主。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "food": [
+        {
+          "heading": "往老城找南昌拌粉和瓦罐汤",
+          "text": "从江边回到老街，点一碗拌粉配一罐煨汤。先拌开萝卜干、葱和粉，再加辣；汤可选肉饼或鸡蛋做的版本。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "晚餐点藜蒿炒腊肉",
+          "text": "有正餐时间可在老城区点一道藜蒿炒腊肉配米饭。新鲜藜蒿的供应随季节，菜单没写可以先问店家。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "滕王阁",
+          "url": "https://zh.wikipedia.org/wiki/滕王阁"
+        },
+        {
+          "label": "Pavilion of Prince Teng",
+          "url": "https://en.wikipedia.org/wiki/Pavilion_of_Prince_Teng"
+        },
+        {
+          "label": "滕王阁序",
+          "url": "https://zh.wikisource.org/zh-hans/滕王閣序"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南昌三天两晚爽吃玩旅游攻略（免费看滕王阁…",
+          "author": "Dameinvm",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw3md90/",
+          "takeaway": "公开引述提到从赣江边看阁楼全景。只想看外观时，可走现场开放的公共岸线，选一处同时看得到江面与楼阁的位置。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/nanchang-tengwang-pavilion-339f0bbe29a8.webp",
+          "caption": "赣江东岸滕王阁的主楼全景",
+          "author": "No machine-readable author provided. BetacommandBot assumed (based on copyright claims).",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Pavilion_of_Prince_Teng_3.jpg"
+        },
+        {
+          "src": "./media/nanchang-tengwang-pavilion-522bb3fe05c9.webp",
+          "caption": "赣江畔重建的滕王阁",
+          "author": "xiquinhosilva",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%BB%95%E7%8E%8B%E9%98%81_2024-08-05_04.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Pavilion of Prince Teng 3.jpg",
+          "caption": "赣江东岸滕王阁的主楼全景"
+        },
+        {
+          "article": "",
+          "file": "滕王阁 2024-08-05 04.jpg",
+          "caption": "赣江畔重建的滕王阁"
+        }
+      ],
+      "season": "春秋的下午和傍晚适合看岸线。夏季登楼注意雷雨和暑热，远眺清晰度取决于当天的能见度。"
+    },
+    {
+      "id": "bayi-square",
+      "name": "八一广场",
+      "district": "东湖区·八一大道",
+      "kind": "landmark",
+      "score": "4.6",
+      "summary": "从开阔广场看纪念塔和周边街道，再对照邻近的江西省美术馆建筑。",
+      "coords": [
+        115.89972,
+        28.67722
+      ],
+      "history": [
+        {
+          "heading": "人民广场转向公共纪念",
+          "text": "今天的八一广场原称人民广场，处在八一大道与老城路网交接处。纪念塔立在广场端部，让原本开敞的城市空地与南昌起义的纪念主题连在一起。看塔时可以先找铺地的主要通行方向，再理解纪念建筑为什么要在远处也能被认出。",
+          "source": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        },
+        {
+          "heading": "在广场边读不同年代的城市建筑",
+          "text": "二十世纪后半叶纪念塔建成，本世纪初又经过广场改扩建。周边仍有不同时期的公共建筑，江西省美术馆与广场之间隔着干道。平日有人休憩和穿行，举行活动时又能作为大型公共集会空间，每种用途需要的尺度在现场很容易比较。",
+          "source": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1952年",
+          "text": "人民广场在城市建设中形成。",
+          "source": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        },
+        {
+          "date": "1977年",
+          "text": "人民广场更名为八一广场。",
+          "source": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        },
+        {
+          "date": "1979年",
+          "text": "八一南昌起义纪念塔建成。",
+          "source": "https://zh.wikipedia.org/wiki/八一南昌起义纪念塔"
+        },
+        {
+          "date": "2002年起",
+          "text": "广场实施改扩建，形成今日尺度。",
+          "source": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "顺广场轴线走近纪念塔",
+          "text": "先沿可通行的边缘走到正对纪念塔的位置，再走近看碑名、基座和浮雕。遇到活动或临时围挡，遵循人行流线，从另一端照样能判断广场尺度。",
+          "source": "https://zh.wikipedia.org/wiki/八一南昌起义纪念塔"
+        },
+        {
+          "heading": "隔街对照江西省美术馆",
+          "text": "用正式人行过街设施到美术馆一侧。若想入馆，查当天展览与开放；准备去起义纪念馆则沿老城另走一段，塔与旧址分处两个地点。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "food": [
+        {
+          "heading": "从广场转街巷吃白糖糕",
+          "text": "小吃铺里的白糖糕是糯米甜点，可以少买一只趁热尝，比把糕点当成一顿餐更适合散步。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        },
+        {
+          "heading": "正餐试鳜鱼煮粉",
+          "text": "在老城餐馆找用鱼汤煮的米粉。鱼有刺或接受不了辣时提前和店家沟通，和拌粉相比它更偏向一碗热汤主食。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "八一广场（南昌市）",
+          "url": "https://zh.wikipedia.org/wiki/八一广场_(南昌市)"
+        },
+        {
+          "label": "南昌市",
+          "url": "https://zh.wikipedia.org/wiki/南昌市"
+        },
+        {
+          "label": "八一起义纪念塔",
+          "url": "https://zh.wikipedia.org/wiki/八一南昌起义纪念塔"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南昌三天两晚爽吃玩旅游攻略（免费看滕王阁…",
+          "author": "Dameinvm",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw3md90/",
+          "takeaway": "公开引述把八一广场和旁边的江西美术馆安排在一起。可以先在广场辨认纪念塔，再到展馆看当期展。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/nanchang-bayi-square-8c4a490a51db.webp",
+          "caption": "八一广场与纪念塔",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Guangchang_20120723-03.jpg"
+        },
+        {
+          "src": "./media/nanchang-bayi-square-9fcdb6d5e7fa.webp",
+          "caption": "从八一广场铺装步道看周边楼宇",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Guangchang_20120723-12.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Nanchang Bayi Guangchang 20120723-03.jpg",
+          "caption": "八一广场与纪念塔"
+        },
+        {
+          "article": "",
+          "file": "Nanchang Bayi Guangchang 20120723-12.jpg",
+          "caption": "从八一广场铺装步道看周边楼宇"
+        }
+      ],
+      "season": "晴天傍晚更容易看清纪念塔轮廓，白天空地日照较强。大型活动期间注意入口、封路与通行公告。"
+    },
+    {
+      "id": "uprising-memorial",
+      "name": "南昌八一起义纪念馆",
+      "district": "西湖区·中山路",
+      "kind": "museum",
+      "score": "4.8",
+      "summary": "进原江西大旅社看天井、总指挥部旧址及按年代组织的展览。",
+      "coords": [
+        115.88437,
+        28.67816
+      ],
+      "history": [
+        {
+          "heading": "一栋旅社为何成为总指挥部",
+          "text": "原江西大旅社1923年开建，临中山路，为砖木结构的五层楼房。各层客房围绕天井排布。1927年南昌起义期间这里用作总指挥部，展览中保留了与当时活动有关的房间线索。站在天井边回望廊道，比只看外立面更能理解楼房原先的旅社功能。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        },
+        {
+          "heading": "旧址和纪念馆对应不同层次",
+          "text": "纪念馆依总指挥部旧址建立，同时用展览说明起义前因、参与人员与行程。在读陈列时可区分一九二七年的事件、建筑本体和后期的展示复原。总指挥部以外还有分处其他地址的几处相关旧址，街区地图可帮助判断彼此关系。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1923年",
+          "text": "江西大旅社始建。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        },
+        {
+          "date": "1927年8月1日",
+          "text": "南昌起义发生，旅社作为总指挥部。",
+          "source": "https://zh.wikipedia.org/wiki/南昌起义"
+        },
+        {
+          "date": "1959年",
+          "text": "南昌八一起义纪念馆正式开放。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        },
+        {
+          "date": "1961年",
+          "text": "八一起义指挥部旧址列入首批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "边看房间边对照当年的城市图",
+          "text": "从中山路到馆后沿当日指引先看总指挥部旧建筑，再按展陈时间线读旧物和事件。想看建筑则把注意力留给回字形平面与中央天井。",
+          "source": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        },
+        {
+          "heading": "和万寿宫同段步行",
+          "text": "纪念馆挨着万寿宫街区，可以在同一次老城步行中安排。两个场所的门票与开放独立，临行前确认纪念馆入馆规则，开始前预留足够参观时间。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "food": [
+        {
+          "heading": "从中山路转珠宝街尝老城早餐",
+          "text": "老城小吃店可以点少量米粉和瓦罐汤，想继续步行时不必加大份。赶入馆时间先简单用餐，逛完再坐下来。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "晚些尝南昌水煮",
+          "text": "到周边小吃街再点水煮。用菜单里看得懂的肉丸、豆制品和蔬菜组合成小碗，接受不了重辣先问汤底。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南昌八一起义纪念馆",
+          "url": "https://zh.wikipedia.org/wiki/南昌八一起义纪念馆"
+        },
+        {
+          "label": "南昌起义",
+          "url": "https://zh.wikipedia.org/wiki/南昌起义"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanchang-uprising-memorial-00338cf1730e.webp",
+          "caption": "原江西大旅社改作的南昌八一起义纪念馆",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Qiyi_Jinianguan_20120712-03.jpg"
+        },
+        {
+          "src": "./media/nanchang-uprising-memorial-f36231832088.webp",
+          "caption": "南昌八一起义纪念馆旧址建筑一侧",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Bayi_Qiyi_Jinianguan_20120712-01.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Nanchang Bayi Qiyi Jinianguan 20120712-03.jpg",
+          "caption": "原江西大旅社改作的南昌八一起义纪念馆"
+        },
+        {
+          "article": "",
+          "file": "Nanchang Bayi Qiyi Jinianguan 20120712-01.jpg",
+          "caption": "南昌八一起义纪念馆旧址建筑一侧"
+        }
+      ],
+      "season": "全年可作为室内访问，节假日及活动日先查开放场次。中山路的步行段盛夏可留在早晚。"
+    },
+    {
+      "id": "wanshou-palace",
+      "name": "万寿宫历史文化街区",
+      "district": "西湖区·船山路与翠花街",
+      "kind": "district",
+      "score": "4.7",
+      "summary": "围绕铁柱万寿宫走石板街与小巷，看老城商业记忆和近年修复如何叠在一起。",
+      "coords": [
+        115.8832,
+        28.6768
+      ],
+      "history": [
+        {
+          "heading": "宫观旁长出商贸街区",
+          "text": "城内铁柱万寿宫祭祀许逊。围绕其聚集的店铺和居民街巷，后来与江右商帮、江西会馆传统相连。许逊锁蛟属于地方传说，可以在看井、宫观与周边街巷时理解传说怎样依托实物留在城市记忆中。铁柱万寿宫在老城区，西山万寿宫则是另外一处道观。",
+          "source": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        },
+        {
+          "heading": "新开街有历史建筑也有更新街面",
+          "text": "当前街区经过风貌保护、建筑修复和商业导入。看宫观、老民居和新店面时，可以比较墙体和铺面如何嵌回原有巷道尺度。街区的热闹来自今天的经营，老城市井和商贸历史则能到民俗展陈中补读。",
+          "source": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "东晋时期",
+          "text": "地方沿革将纪念许逊的早期宫观追溯到东晋。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnca/202210/e5386edbb3f5417a95a31b02b9e639b3.shtml"
+        },
+        {
+          "date": "2013年",
+          "text": "启动街区保护与更新工程。",
+          "source": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        },
+        {
+          "date": "2021年",
+          "text": "万寿宫历史文化街区正式开街运营。",
+          "source": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿翠花街找铁柱万寿宫",
+          "text": "先把宫观作为定位点，再走几条与主街垂直的小巷。下午拍门头与屋檐较容易，遇到主巷人多也可以绕到可通行的支巷。",
+          "source": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        },
+        {
+          "heading": "把宫观、展厅和吃饭分开走",
+          "text": "街区的商铺、博物馆及宫观各有自己的开放时间。只停一小时，可先看宫观外部再选一条巷子吃小食；有兴趣再加民俗展或与起义纪念馆连走。",
+          "source": "https://zh.wikipedia.org/wiki/南昌市民俗博物馆"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在珠宝街或街区边喝瓦罐汤",
+          "text": "把拌粉和煨汤当作简单的一餐，粉的辣度和配料以现场菜单为准。时间充裕再挑糯米点心。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "买一小份白糖糕或糊羹",
+          "text": "白糖糕口感软糯，糊羹适合趁热慢吃。若想多尝几种，和同伴分食，比每样都买一份更轻松。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南昌市",
+          "url": "https://zh.wikipedia.org/wiki/南昌市"
+        },
+        {
+          "label": "南昌市民俗博物馆",
+          "url": "https://zh.wikipedia.org/wiki/南昌市民俗博物馆"
+        },
+        {
+          "label": "南昌万寿宫历史文化街区",
+          "url": "https://zjj.nc.gov.cn/nczfbzglj/gkzwxx/202404/62df70844f864f22875eb4a795a9845c.shtml"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南昌三天两晚爽吃玩旅游攻略（免费看滕王阁…",
+          "author": "Dameinvm",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw3md90/",
+          "takeaway": "公开引述把夜间散步安排在万寿宫周边。适合边走街巷边找一处座位休息，再决定是否接着往江边走。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/nanchang-wanshou-palace-65097889e2bd.webp",
+          "caption": "南昌万寿宫历史文化街区的沿街建筑",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wanshou_Palace_Histroric_Street.jpg"
+        },
+        {
+          "src": "./media/nanchang-wanshou-palace-a177aa11b54c.webp",
+          "caption": "老城街区内的铁柱万寿宫",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Wanshou_Palace,_Nanchang.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Wanshou Palace Histroric Street.jpg",
+          "caption": "南昌万寿宫历史文化街区的沿街建筑"
+        },
+        {
+          "article": "",
+          "file": "Wanshou Palace, Nanchang.jpg",
+          "caption": "老城街区内的铁柱万寿宫"
+        }
+      ],
+      "season": "春秋傍晚街上凉爽。节日夜间人流集中，喜欢看老屋轮廓可在白天来。"
+    },
+    {
+      "id": "shengjin-pagoda",
+      "name": "绳金塔",
+      "district": "西湖区·绳金塔街",
+      "kind": "heritage",
+      "score": "4.6",
+      "summary": "从老城巷口找八角七层砖塔，绕塔看檐口和佛寺院落。",
+      "coords": [
+        115.89528,
+        28.66417
+      ],
+      "history": [
+        {
+          "heading": "在古城南门外立一座砖塔",
+          "text": "绳金塔建于唐末，原在老南昌进贤门外。传说僧人掘得金绳、铁函等物，名称由此而来。现塔为清代重建的八角七层楼阁式砖塔，楼层向上逐渐收分，最好从几个角度看檐口在砖身上的组合。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "heading": "塔下寺与地方镇火记忆",
+          "text": "绳金塔下曾有寺院，与周围街巷一起形成城市日常空间。塔内历史上曾安置镇火鼎，也留下镇火消灾的地方传说。今天四周的街区修复和商业展览可以看到古塔如何继续成为周边的定位标志。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "904—907年",
+          "text": "唐天祐年间始建。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "date": "1709年",
+          "text": "原塔倒塌。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "date": "1713—1714年",
+          "text": "清康熙年间重建并竣工。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "date": "2000年",
+          "text": "古塔进行近代一次较大规模修缮。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在塔外绕看塔身层数",
+          "text": "先在街区开阔处看完整塔形，再沿开放的院外一侧看砖砌、转角和短檐。有开放展览或寺院入口再进。",
+          "source": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "heading": "傍晚沿历史街区回到主路",
+          "text": "古塔与街区可分开停留。外观最好在亮灯前后各看一眼；想逛摊可留到后半程，不必等人流挤满正前方再拍塔。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在塔边小吃街点南昌水煮",
+          "text": "南昌水煮的食材可按喜好选配，想尝鲜先夹少量。白糖糕作为中间换口味的甜点。",
+          "source": "https://www.nc.gov.cn/ncszf/jrnc/202606/cefd55d7065f4dc0a8105e3ae9369c26.shtml"
+        },
+        {
+          "heading": "去进贤仓一带找热汤",
+          "text": "走累了可以选饭馆喝瓦罐煨汤，配一碗米粉或米饭。晚些还要往老城走，不必只在景区入口买齐所有吃的。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "绳金塔",
+          "url": "https://zh.wikipedia.org/wiki/绳金塔"
+        },
+        {
+          "label": "南昌市",
+          "url": "https://zh.wikipedia.org/wiki/南昌市"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanchang-shengjin-pagoda-0c177370f46b.webp",
+          "caption": "从阶前近看绳金塔的八角楼阁式塔身",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Shengjin_Ta_20120608-03.jpg"
+        },
+        {
+          "src": "./media/nanchang-shengjin-pagoda-8cf166995146.webp",
+          "caption": "沿院中步道正对绳金塔",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Shengjin_Ta_20120608-07.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Nanchang Shengjin Ta 20120608-03.jpg",
+          "caption": "从阶前近看绳金塔的八角楼阁式塔身"
+        },
+        {
+          "article": "",
+          "file": "Nanchang Shengjin Ta 20120608-07.jpg",
+          "caption": "沿院中步道正对绳金塔"
+        }
+      ],
+      "season": "春秋白天或傍晚适合看塔身。冬季空气清亮时适合看砖色与檐口，雨后石板较滑。"
+    },
+    {
+      "id": "bada-shanren-memorial",
+      "name": "八大山人纪念馆·青云谱",
+      "district": "青云谱区·梅湖",
+      "kind": "museum",
+      "score": "4.7",
+      "summary": "在梅湖畔看原青云谱道院，再到展厅对照朱耷的笔墨和留白。",
+      "coords": [
+        115.91164,
+        28.60785
+      ],
+      "history": [
+        {
+          "heading": "朱耷在王朝更迭之后作画",
+          "text": "朱耷是明宗室后裔，明亡后经历出家，晚年以八大山人的名号著称。他的花鸟画时常把一只鸟、一竿枝或一尾鱼放在大量留白中。看画时可先辨墨色变化、枝石位置和画中动物的眼神，再对照题跋，避免把每一幅画直接套成同一则身世寓言。",
+          "source": "https://en.wikipedia.org/wiki/Bada_Shanren"
+        },
+        {
+          "heading": "在道院与近现代展馆之间走一遍",
+          "text": "纪念场所沿用了青云谱道院旧建筑，在传统院落与梅湖水面之间设置展陈。清代曾改建并形成青云谱的名称，近现代则有古建修复和真迹陈列馆。以道路和门墙来区分道院、园林和展厅，是读懂这个场所的第二条线。",
+          "source": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "17世纪中后期",
+          "text": "朱耷经历僧居、还俗等人生变化，在南昌一带创作。",
+          "source": "https://en.wikipedia.org/wiki/Bada_Shanren"
+        },
+        {
+          "date": "1959年",
+          "text": "八大山人纪念馆成立。",
+          "source": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        },
+        {
+          "date": "2006年",
+          "text": "青云谱列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        },
+        {
+          "date": "2009—2010年",
+          "text": "馆区增修古建筑并更新陈列。",
+          "source": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿梅湖走进青云谱",
+          "text": "从馆区入口按指路进入旧院，观察门楼、庭院与湖之间的遮挡。绕行一小段再看馆舍和湖面，可体会园林环境与画面留白的相近之处。",
+          "source": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        },
+        {
+          "heading": "选两件作品慢看",
+          "text": "入展厅后查展品说明，选一件花鸟和一件山水对比。留意原作与临摹、影印的标注；真迹有轮展，具体以馆方当日陈列为准。",
+          "source": "https://en.wikipedia.org/wiki/Bada_Shanren"
+        }
+      ],
+      "food": [
+        {
+          "heading": "青云谱附近吃南昌米粉",
+          "text": "离开园区后可在居民街巷找拌粉和热汤。想看完展就去下一个景点，先选一份小碗更方便。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "点藜蒿炒腊肉配清淡蔬菜",
+          "text": "把这道赣菜作为一起吃的主菜，另外点一份口味轻的青菜。怕辣或怕咸可以先说明。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "八大山人纪念馆",
+          "url": "https://zh.wikipedia.org/wiki/八大山人纪念馆"
+        },
+        {
+          "label": "Bada Shanren",
+          "url": "https://en.wikipedia.org/wiki/Bada_Shanren"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanchang-bada-shanren-memorial-d393eea71f56.webp",
+          "caption": "青云谱道院的入口建筑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Qingyunpu_20120608-09.jpg"
+        },
+        {
+          "src": "./media/nanchang-bada-shanren-memorial-544c73fdf5d1.webp",
+          "caption": "青云谱内纪念馆展室一侧",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanchang_Qingyunpu_20120608-10.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Nanchang Qingyunpu 20120608-09.jpg",
+          "caption": "青云谱道院的入口建筑"
+        },
+        {
+          "article": "",
+          "file": "Nanchang Qingyunpu 20120608-10.jpg",
+          "caption": "青云谱内纪念馆展室一侧"
+        }
+      ],
+      "season": "清晨与春秋晴日适合看湖和院落，夏季午间可把更多时间给展厅。"
+    },
+    {
+      "id": "jiangxi-museum",
+      "name": "江西省博物馆·红谷滩新馆",
+      "district": "红谷滩区·凤凰洲",
+      "kind": "museum",
+      "score": "4.8",
+      "summary": "在赣江北大道的方盒形新馆里，看江西青铜、陶瓷和地方历史如何串联。",
+      "coords": [
+        115.87698,
+        28.70926
+      ],
+      "history": [
+        {
+          "heading": "从八一广场的陈列馆迁到赣江边",
+          "text": "江西省博物馆前身经历科学馆和筹备处阶段，初次正式开放在八一广场一带。随后曾和江西革命博物馆合并，也使用过新洲路馆。2020年开放的新馆在凤凰洲文化中心，箱形外观表达宝盒的设计意象。",
+          "source": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        },
+        {
+          "heading": "江西历史可以从材质入手",
+          "text": "博物馆涵盖考古、地方文献和工艺等多类收藏。与其逐层扫一遍，不妨挑两类材质比较。例如从青铜器的铸造、陶瓷釉色和纹饰追问作品由什么地方出产、在什么社会环境里被使用。馆藏与当期在展品会有差别。",
+          "source": "https://www.jxmuseum.cn/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1953年",
+          "text": "江西省博物馆筹备处成立。",
+          "source": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        },
+        {
+          "date": "1961年",
+          "text": "八一广场南端馆舍正式开馆。",
+          "source": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        },
+        {
+          "date": "1999年",
+          "text": "新洲路馆开放。",
+          "source": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        },
+        {
+          "date": "2020年",
+          "text": "红谷滩凤凰洲新馆开放。",
+          "source": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先核对地址与本次想看的展",
+          "text": "地图指向赣江北大道698号新馆，老资料里的新洲路并非这个馆址。出门前看馆方公布的参观安排，入馆后从导览找一两个最感兴趣的主题。",
+          "source": "https://www.jxmuseum.cn/"
+        },
+        {
+          "heading": "在同一展厅挑三件东西读标签",
+          "text": "注意出土地点、朝代和用途。碰到陶瓷可区分未上釉的胎和釉面，碰到青铜可看器物形制；结束后有时间可沿赣江一侧散步。",
+          "source": "https://www.jxmuseum.cn/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在凤凰洲或返程街区补简餐",
+          "text": "先把看展时间定下来，再到附近餐饮区吃拌粉配瓦罐汤。参观开始前宜留出入馆排队时间。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "晚上回老城尝一碗鳜鱼煮粉",
+          "text": "若想在省博后继续逛中山路，可把完整晚饭留到老城。用辣度较轻的鱼汤粉体会赣菜的另一种做法。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "江西省博物馆",
+          "url": "https://zh.wikipedia.org/wiki/江西省博物馆"
+        },
+        {
+          "label": "江西省博物馆官网",
+          "url": "https://www.jxmuseum.cn/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "南昌三天两晚爽吃玩旅游攻略（免费看滕王阁…",
+          "author": "Dameinvm",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/apw3md90/",
+          "takeaway": "公开引述推荐给江西省博物馆的铜器和瓷器多留时间。可以挑感兴趣的器物看材料、器形和年代，再继续走展线。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/nanchang-jiangxi-museum-c6366d2db659.webp",
+          "caption": "江西省博物馆馆藏的双面神人青铜头像",
+          "author": "RoundNoName",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8F%8C%E9%9D%A2%E7%A5%9E%E4%BA%BA%E9%9D%92%E9%93%9C%E5%A4%B4%E5%83%8F.jpg"
+        },
+        {
+          "src": "./media/nanchang-jiangxi-museum-7430aad04988.webp",
+          "caption": "江西省博物馆馆藏青瓷水注",
+          "author": "RoundNoName",
+          "license": "CC BY 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%B4%B4%E5%A1%91%E8%9E%AD%E9%BE%99%E9%9D%92%E7%93%B7%E6%B0%B4%E6%B3%A8.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "双面神人青铜头像.jpg",
+          "caption": "江西省博物馆馆藏的双面神人青铜头像"
+        },
+        {
+          "article": "",
+          "file": "贴塑螭龙青瓷水注.jpg",
+          "caption": "江西省博物馆馆藏青瓷水注"
+        }
+      ],
+      "season": "室内馆全年可游，休馆与节假日开放以馆方通知为准。江边冬季风大，露天段适合另备外衣。"
+    },
+    {
+      "id": "haihunhou-site",
+      "name": "汉代海昏侯国遗址公园·墎墩苑",
+      "district": "新建区·大塘坪乡",
+      "kind": "heritage",
+      "score": "4.9",
+      "summary": "先到遗址博物馆读刘贺身份与随葬品，再到墎墩苑理解墓园与车马坑位置。",
+      "coords": [
+        115.94293,
+        29.03358
+      ],
+      "history": [
+        {
+          "heading": "西汉一位在位二十七日的皇帝",
+          "text": "刘贺先继承昌邑王爵，汉昭帝去世后即位，很快在霍光主导下被废，后来受封海昏侯。他墓中出土的印章、简牍、金器和其他物件，提供了可与传世记载相互对照的线索。要认识这位墓主人，可以从器物的铭文和出土位置下手。",
+          "source": "https://zh.wikipedia.org/wiki/刘贺"
+        },
+        {
+          "heading": "在发掘平面图上读墓园",
+          "text": "墎墩山墓园由主墓、陪葬墓、车马坑、墓园通道和礼仪建筑等构成。二十一世纪的发掘从调查外围到清理木椁，墓园空间逐步显露。展厅的器物说明来自哪里，走到原址再对照主墓与车马坑的相对位置，有助于把出土物放回考古语境。",
+          "source": "https://zh.wikipedia.org/wiki/海昏侯墓"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "前74年",
+          "text": "昌邑王刘贺即位，约二十七日后被废。",
+          "source": "https://zh.wikipedia.org/wiki/刘贺"
+        },
+        {
+          "date": "前59年",
+          "text": "海昏侯刘贺去世。",
+          "source": "https://zh.wikipedia.org/wiki/刘贺"
+        },
+        {
+          "date": "2011年",
+          "text": "考古工作者对墎墩山墓地展开抢救性发掘。",
+          "source": "https://zh.wikipedia.org/wiki/海昏侯墓"
+        },
+        {
+          "date": "2020年",
+          "text": "遗址公园一期开放。",
+          "source": "https://fgw.nc.gov.cn/ncfzggw/tzgg/202506/b76eec9152654ef4a375b4a06a15b0f2.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "把展厅和墎墩苑分作两段",
+          "text": "园区较大，从游客中心出发先判断接驳、步行和回程时间。遗址博物馆先看刘贺相关金器、简牍或铭文，留出到墎墩苑看墓葬空间的时间。地图上的点位代表墓园核心，购票与入园从游客中心开始。",
+          "source": "https://www.nc.gov.cn/ncszf/rwfg/202208/8621e793af2543cbbb817e2ca2b7c1ca.shtml"
+        },
+        {
+          "heading": "用展览图对照车马坑",
+          "text": "到墎墩苑注意区分祭祀建筑遗迹、主墓和车马坑。对某件器物感兴趣时记住其出土地点，再按馆方示意图定位；不要把多场馆的一张照片当作当前的展陈保证。",
+          "source": "https://www.nc.gov.cn/ncszf/rwfg/202208/8621e793af2543cbbb817e2ca2b7c1ca.shtml"
+        }
+      ],
+      "food": [
+        {
+          "heading": "去园前备水和简单主食",
+          "text": "从南昌市区出发可先用小份米粉或汤，再按景区规定携带少量补给。参观中间若需要坐下来，优先核对游客服务区的营业情况。",
+          "source": "https://swj.nc.gov.cn/ncsswj/zxzx/202102/9b4b78b8e1684e459234048f406edad8.shtml"
+        },
+        {
+          "heading": "在新建一带尝大塘东坡肉",
+          "text": "大塘东坡肉属地方传统做法，较适合和同行者分食。若当日交通接驳紧凑，可以把完整用餐移到回城之后。",
+          "source": "https://www.nc.gov.cn/ncszf/whtya/201911/aa1f950471794a6bb6f4d83962001fe6.shtml"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "海昏侯墓",
+          "url": "https://zh.wikipedia.org/wiki/海昏侯墓"
+        },
+        {
+          "label": "刘贺",
+          "url": "https://zh.wikipedia.org/wiki/刘贺"
+        },
+        {
+          "label": "南昌汉代海昏侯国遗址公园",
+          "url": "https://www.nc.gov.cn/ncszf/rwfg/202208/8621e793af2543cbbb817e2ca2b7c1ca.shtml"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanchang-haihunhou-site-ef5b9c6ffa50.webp",
+          "caption": "2016年海昏侯考古成果展陈列的玉印",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Haihunhou_Tomb_Exhibition_20161105_34.jpg"
+        },
+        {
+          "src": "./media/nanchang-haihunhou-site-41ce74257029.webp",
+          "caption": "海昏侯墓出土的青铜雁鱼灯",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Haihunhou_Tomb_Exhibition_20161105_26.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Haihunhou Tomb Exhibition 20161105 34.jpg",
+          "caption": "2016年海昏侯考古成果展陈列的玉印"
+        },
+        {
+          "article": "",
+          "file": "Haihunhou Tomb Exhibition 20161105 26.jpg",
+          "caption": "海昏侯墓出土的青铜雁鱼灯"
+        }
+      ],
+      "season": "春秋适合在场馆之间步行，夏季露天段有日晒与短时降雨。往返市区距离较长，先安排返程再排餐饮。"
+    }
+  ]
+}

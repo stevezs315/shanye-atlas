@@ -1,0 +1,804 @@
+{
+  "id": "dunhuang",
+  "name": "敦煌",
+  "english": "Dunhuang",
+  "theme": "沙丘暖金与壁画石青",
+  "subtitle": "从窟檐到汉代关塞",
+  "intro": "城东的莫高窟和城南的月牙泉能看出石窟、沙丘和绿洲的地形关系。向西沿同一片戈壁，白马塔、西千佛洞、汉长城与两座汉代关塞各有不同的历史时间。",
+  "places": [
+    {
+      "name": "莫高窟",
+      "district": "莫高镇",
+      "kind": "heritage",
+      "coords": [
+        94.805,
+        40.03806
+      ],
+      "summary": "鸣沙山东麓的石窟寺群，沿崖有窟檐和栈道，历代彩塑、壁画留在崖内。",
+      "season": "春秋较便于安排窟区室外步行。节假日票量、天气停开、特殊事项以研究院公告为准。",
+      "score": "4.9",
+      "id": "mogao-caves",
+      "history": [
+        {
+          "heading": "石窟接力开凿了近千年",
+          "text": "唐代碑记把莫高窟的开凿传说追到366年，僧人乐僔在崖壁开窟。北朝、隋唐乃至西夏与元代继续增修。各时期开窟者用壁画和泥塑组织礼拜空间，常能从中心柱或覆斗形窟顶等可见形状辨认时代差异。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        },
+        {
+          "heading": "一间侧室带出了敦煌学",
+          "text": "1900年，王圆箓发现后来编号为第17窟的藏经洞，室内留有大量纸本文献与绘画。近代以来文物分藏多地，原件、影像和释读成为敦煌学的重要材料。现地看明暗很难读全细节，适合在行前配合数字敦煌看对照图。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "366年",
+          "text": "唐代碑刻所载的早期开窟年代。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        },
+        {
+          "date": "隋唐",
+          "text": "随丝路交流发展，石窟的营建和壁画创作进入兴盛期。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        },
+        {
+          "date": "1900年",
+          "text": "藏经洞发现。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        },
+        {
+          "date": "1987年",
+          "text": "莫高窟列入联合国教科文组织世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/440/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "按预约种类和集合地点入场",
+          "text": "先看研究院票务与开放公告，核对当日票种、可参观内容和集合地点。地图的莫高窟点位落在窟区，凭票报到通常要到指定的数字展示中心或当日公告所列地点。",
+          "source": "https://www.dunhuangcaves.org/info/1020/7498.htm"
+        },
+        {
+          "heading": "入窟时只做一两件观察",
+          "text": "跟随讲解看当次开放洞窟。可选择佛像的姿势、窟顶的形状或一幅画里的建筑，出来后再用数字资源补看。保护区内遵守摄影和照明管理。",
+          "source": "https://www.e-dunhuang.com/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "先给集合和接驳留余量",
+          "text": "报到前在城区用餐比在窟区临时找店稳妥。想简单补给，可选羊肉汤面或一份饼配清淡菜，等参观结束再吃正餐。"
+        },
+        {
+          "heading": "回城吃驴肉黄面",
+          "text": "朝阳路和沙州夜市一带可以找敦煌黄面，常见浇汁或肉菜与面分开的上法。想尝多样，先选一碗面，加小份驴肉或凉拌配菜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "莫高窟",
+          "url": "https://zh.wikipedia.org/wiki/%E8%8E%AB%E9%AB%98%E7%AA%9F"
+        },
+        {
+          "label": "Mogao Caves",
+          "url": "https://en.wikipedia.org/wiki/Mogao_Caves"
+        }
+      ],
+      "notes": [
+        {
+          "title": "青甘大环线行程花费分享（五日版）",
+          "author": "郭郭小可爱😎",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69fb5fc1000000003502ebce",
+          "takeaway": "作者将莫高窟安排在沙山前，并单独留意陈列中心的接待时间。想一起看展，建议按当天开放安排留足窟区与展厅之间的时间。"
+        },
+        {
+          "title": "🌟〖青甘大环线｜遇见山川湖海的的浪漫〗",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/68ca80d2000000000b011e09",
+          "takeaway": "笔记把敦煌的石窟游和市区夜间活动分开，特别提醒提前预约莫高窟。可以先确定窟区的参观批次，再安排市区步行。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dunhuang-mogao-caves-924ceb9999db.webp",
+          "caption": "莫高窟崖面与九层楼窟檐",
+          "author": "慕尼黑啤酒",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Jiucenglou_of_Mogao_Caves.jpg"
+        },
+        {
+          "src": "./media/dunhuang-mogao-caves-89f2dd0ebff9.webp",
+          "caption": "莫高窟相关的洞窟壁画展示",
+          "author": "xiquinhosilva",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mogao_Caves_(54376977152).jpg"
+        }
+      ]
+    },
+    {
+      "name": "鸣沙山月牙泉",
+      "district": "月牙泉镇",
+      "kind": "nature",
+      "coords": [
+        94.66944,
+        40.08744
+      ],
+      "summary": "两侧沙丘抱住狭长泉水，日落前可从开放坡道看见完整的弯月形水面。",
+      "season": "春末和秋初的早晚较宜停留。夏日避开正午热沙，准备水和遮阳用品，风沙大时保护眼睛与相机。",
+      "score": "4.9",
+      "id": "crescent-lake",
+      "history": [
+        {
+          "heading": "泉水从沙下出来",
+          "text": "月牙泉处在不同洪积扇之间的低地。当地地质调查认为，区域地下水在低处出露形成泉水，党河补给盆地地下水。站在沙坡上看得最清楚的是泉水落在洼地中，周围连续的沙丘使水形显得格外细长。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        },
+        {
+          "heading": "水位变化改写了泉岸",
+          "text": "20世纪后半叶，泉水明显收缩。2008年启动的相关工程开始发挥补给作用，治理后水面变化仍和区域水位有关。岸边建筑和游览设施适合从不同高度横向看，别只在泉边绕行一圈。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清代以后",
+          "text": "月牙泉成为这处泉水沿用的称呼。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        },
+        {
+          "date": "1960年",
+          "text": "公开水文资料记录了当时较高的泉水水深。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        },
+        {
+          "date": "1990年代",
+          "text": "泉水萎缩问题日益明显。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        },
+        {
+          "date": "2008年",
+          "text": "应急治理工程部分投入使用。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走泉边，再决定是否上沙坡",
+          "text": "在泉岸看水和沙丘如何相接，上坡应走明示可通行的沙线。高处可看全泉，低处更能感到山沙的坡度。风沙大或腿脚不便，步道上的视角已经足够。"
+        },
+        {
+          "heading": "看夕光时预留回程",
+          "text": "日落前往往较热闹，可提前进园，先在低地等光再爬坡。同行约好集合点，太阳下山后留意沙坡下行和出园交通。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "景区外吃小份面点",
+          "text": "出园后可在月牙泉镇一带找面片汤、烤饼或清淡汤面，再搭配一份青菜。夏季补水可以和用餐分开准备。"
+        },
+        {
+          "heading": "回沙州夜市吃羊肉",
+          "text": "想吃热闹一些，可回市区找羊肉串或羊肉粉汤。几个人可分几串试味，再点主食；若怕辣，先说明撒料量。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "月牙泉",
+          "url": "https://zh.wikipedia.org/wiki/%E6%9C%88%E7%89%99%E6%B3%89"
+        },
+        {
+          "label": "Crescent Lake (Dunhuang)",
+          "url": "https://en.wikipedia.org/wiki/Crescent_Lake_(Dunhuang)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "青甘大环线行程花费分享（五日版）",
+          "author": "郭郭小可爱😎",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69fb5fc1000000003502ebce",
+          "takeaway": "作者选择在鸣沙山等日落，同时遇到了傍晚入口周边的车流。自驾前往时可以给停车和入园多留一段时间。"
+        },
+        {
+          "title": "🌟〖青甘大环线｜遇见山川湖海的的浪漫〗",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/68ca80d2000000000b011e09",
+          "takeaway": "作者将月牙泉和沙丘日落放在同一趟。若主要想看沙脊变色，可把拍天色的时间留在后半程。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/dunhuang-crescent-lake-17128629d7fa.webp",
+          "caption": "从鸣沙山沙坡看月牙泉的水面",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Crescent_Lake_from_the_Singing_Sand_Dunes_(20230918101214).jpg"
+        },
+        {
+          "src": "./media/dunhuang-crescent-lake-dc78c5284024.webp",
+          "caption": "月牙泉与两侧沙丘",
+          "author": "Alex Kwok",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:China-Crescent-Lake.jpg"
+        }
+      ]
+    },
+    {
+      "name": "敦煌市博物馆",
+      "district": "沙州镇",
+      "kind": "museum",
+      "coords": [
+        94.66041,
+        40.12863
+      ],
+      "summary": "城南的综合博物馆，在出土简牍、陶器和丝织品之间梳理敦煌通商、屯戍与日常生活。",
+      "season": "夏季正午或风沙天可优先安排展厅。若当天还有预约制石窟，先确定石窟场次。",
+      "score": "4.7",
+      "id": "dunhuang-museum",
+      "history": [
+        {
+          "heading": "本地收藏补全石窟之外的敦煌",
+          "text": "馆内收藏汉简、砖刻、铜器、陶器和丝绸等资料。汉代简牍可以读到交通、物资和传递制度，墓葬与生活器物则把观察从大遗址拉回人的日常。馆藏部分敦煌文献与莫高窟藏经洞有关。",
+          "source": "https://www.dhbwg.org.cn/DHDT/705"
+        },
+        {
+          "heading": "馆舍形态借取烽燧和城垣",
+          "text": "博物馆成立于1979年，现馆于2011年建成。建筑采用便于识别的城堡和烽燧意象，但馆舍本身为现代建筑。进门前先在广场比较两侧体量，再进展厅参照地图看遗址位置。",
+          "source": "https://www.dhbwg.org.cn/DHDT/705"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1979年",
+          "text": "敦煌市博物馆成立。",
+          "source": "https://www.dhbwg.org.cn/DHDT/705"
+        },
+        {
+          "date": "2008年",
+          "text": "进入甘肃省首批免费开放的博物馆序列。",
+          "source": "https://cul.china.com.cn/2023-08/03/content_42471250.htm"
+        },
+        {
+          "date": "2011年",
+          "text": "今址馆舍建成。",
+          "source": "https://www.dhbwg.org.cn/DHDT/705"
+        },
+        {
+          "date": "2020年",
+          "text": "被评定为第四批国家二级博物馆。",
+          "source": "https://www.dhbwg.org.cn/DHDT/480"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看简牍，再去看关城",
+          "text": "到展厅找一两件有释文的简牍，问问文书怎么写地名、日期和数量。计划去玉门关时，可把馆内地图与戈壁遗址对上。具体在展实物以展讯为准。",
+          "source": "https://www.dhbwg.org.cn/"
+        },
+        {
+          "heading": "把建筑与建筑概念分开看",
+          "text": "馆外的烽燧轮廓可以作预习，实际去关城时再辨认夯土墙厚和视野。馆内适合选一个考古主题慢看，开放及入馆手续请看官网。",
+          "source": "https://www.dhbwg.org.cn/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "鸣山路一带吃家常热食",
+          "text": "上午看完展可就近点臊子面、浆水面或面片汤，口味按店家建议挑酸香或清汤。"
+        },
+        {
+          "heading": "城内找一餐手抓羊肉",
+          "text": "多人同行可把晚餐留在城里，羊肉加一份面食或时蔬。问清称重和计价方式再点。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "Dunhuang Museum",
+          "url": "https://en.wikipedia.org/wiki/Dunhuang_Museum"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-dunhuang-museum-bc8898393548.webp",
+          "caption": "敦煌市博物馆的建筑外观",
+          "author": "Hiroki Ogawa",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dunhuang_Museum_China_%E6%95%A6%E7%85%8C%E5%8D%9A%E7%89%A9%E9%A6%86_-_panoramio_(1).jpg"
+        },
+        {
+          "src": "./media/dunhuang-dunhuang-museum-6e04b17be25c.webp",
+          "caption": "敦煌市博物馆内复原展示的一座莫高窟洞窟",
+          "author": "Laika ac from UK",
+          "license": "CC BY-SA 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dunhuang_Museum_(23344645323).jpg"
+        }
+      ]
+    },
+    {
+      "name": "白马塔",
+      "district": "七里镇",
+      "kind": "heritage",
+      "coords": [
+        94.64855,
+        40.13079
+      ],
+      "summary": "敦煌城西白马塔村的九层白塔，塔身各层轮廓不同，保留鸠摩罗什与白马的地方传说。",
+      "season": "晴天斜光下更能看清白塔各层转折。夏天可与市区馆舍组合，少在中午的开敞路段步行。",
+      "score": "4.4",
+      "id": "white-horse-pagoda",
+      "history": [
+        {
+          "heading": "译经僧人的白马留下地方传说",
+          "text": "相传鸠摩罗什从西域东行，驮经的白马病逝于敦煌，人们建塔纪念。现存实物经历过后世修葺，塔的起始年代和传说年代可以分开阅读。塔外各层从折角方形变化到莲瓣、覆钵等轮廓。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A9%AC%E5%A1%94"
+        },
+        {
+          "heading": "由低处数出九层的不同形状",
+          "text": "白塔从基座向上逐层收窄，中上部有莲瓣和轮状构件，形成与普通砖檐塔不同的轮廓。清道光年间曾重修，近现代仍进行维修。想看得细，可用现场说明对照各层的残存形制。",
+          "source": "https://www.dhbwg.org.cn/yichanyanjiu/135"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "4世纪末",
+          "text": "地方传说将始建与鸠摩罗什东行联系起来。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Pagoda%2C_Dunhuang"
+        },
+        {
+          "date": "清道光年间",
+          "text": "塔体经过重修。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Pagoda%2C_Dunhuang"
+        },
+        {
+          "date": "1992年",
+          "text": "塔再次修缮。",
+          "source": "https://en.wikipedia.org/wiki/White_Horse_Pagoda%2C_Dunhuang"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在塔前与侧面各停一次",
+          "text": "进院若开放，从能看全塔的位置数外轮廓变化，再移到一侧看塔身收分。周边有村居，拍照尽量在公共活动区。"
+        },
+        {
+          "heading": "和市博物馆安排在同一城市段",
+          "text": "从城区过去距离比西线关塞短。是否可进院及参观规则，以现场告示为准；遇到关闭可从外部看建筑轮廓。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "返城喝一碗羊肉粉汤",
+          "text": "塔周边用餐选择相对少，可回敦煌城区找羊肉粉汤加小饼，口味清淡些更适合随后步行。"
+        },
+        {
+          "heading": "出发前买水和面点",
+          "text": "如计划连着逛党河附近，建议先在城区买水、烧饼或馕，避免到遗址边临时寻找较远的店。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "白马塔",
+          "url": "https://zh.wikipedia.org/wiki/%E7%99%BD%E9%A9%AC%E5%A1%94"
+        },
+        {
+          "label": "White Horse Pagoda, Dunhuang",
+          "url": "https://en.wikipedia.org/wiki/White_Horse_Pagoda%2C_Dunhuang"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-white-horse-pagoda-a9ad200ef508.webp",
+          "caption": "敦煌白马塔近景",
+          "author": "John Hill",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:White_Horse_Pagoda%2C_Duhuang.jpg"
+        },
+        {
+          "src": "./media/dunhuang-white-horse-pagoda-3b2743f75fd4.webp",
+          "caption": "敦煌白马塔塔身的细部",
+          "author": "John Hill",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:White_Horse_Temple%2C_Dunhuang.jpg"
+        }
+      ]
+    },
+    {
+      "name": "西千佛洞",
+      "district": "城西南党河谷",
+      "kind": "heritage",
+      "coords": [
+        94.36467,
+        39.97481
+      ],
+      "summary": "敦煌西南党河北岸崖上的敦煌石窟，现地可对照河谷与洞窟开凿的位置。",
+      "season": "适合春秋无风的白天。冬季、雨雪或其他临时保护措施会影响游览，出发前查研究院通知。",
+      "score": "4.7",
+      "id": "western-thousand-buddha-caves",
+      "history": [
+        {
+          "heading": "同一片绿洲的另一面崖壁",
+          "text": "西千佛洞在鸣沙山西侧的党河北岸。现存洞窟有北魏至元代的不同时期遗迹，始凿年代尚缺决定性证据。河谷和崖壁给出的开窟条件和莫高窟相似，但两处石窟的崖面长度、布局与后世管理各有变化。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        },
+        {
+          "heading": "洞窟编号与保护比历史更晚",
+          "text": "20世纪中期西千佛洞由敦煌文物研究机构管理，1961年附莫高窟列入第一批全国重点文物保护单位。1990年代对重点窟区进行加固维修，后来又统一洞窟编号，便于持续记录保护状况。",
+          "source": "https://www.dha.ac.cn/jggk/jgsz/zssydw/xqfdwwbhyjs.htm"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "北朝起",
+          "text": "今存洞窟中可辨认北魏、西魏和北周遗存。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        },
+        {
+          "date": "1961年",
+          "text": "附属于莫高窟列入第一批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        },
+        {
+          "date": "1990年代",
+          "text": "重点石窟区开展维修和加固。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        },
+        {
+          "date": "2003年",
+          "text": "研究单位调整洞窟编号。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看公告再前往党河谷",
+          "text": "窟区距离城区较远，提前核对是否开放、接待时段和预约方式。有开放洞窟时跟随现场组织入内，并遵守馆方的摄影管理。",
+          "source": "https://dunhuangcaves.org/skxl/xqfd.htm"
+        },
+        {
+          "heading": "在公共路线上对照崖壁与河道",
+          "text": "出窟后沿允许通行的范围观察党河谷方向和洞窟开口高低。可以与阳关组合，但先把两地通勤和各自最后入场时间算清。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "先把午饭安排在能确定的镇上",
+          "text": "洞窟周边不宜依赖临时餐饮，可在城区吃面再出发，或确定阳关镇可用餐的位置。"
+        },
+        {
+          "heading": "沿西线带足便携补给",
+          "text": "车内备水、烤饼和果干，停车休息时再进食。回城可选清炖羊肉或素臊子面收尾。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西千佛洞",
+          "url": "https://zh.wikipedia.org/wiki/%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E"
+        },
+        {
+          "label": "Western Thousand Buddha Caves",
+          "url": "https://en.wikipedia.org/wiki/Western_Thousand_Buddha_Caves"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-western-thousand-buddha-caves-6d96daba8cc0.webp",
+          "caption": "党河峡谷的西千佛洞窟区",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%8D%83%E4%BD%9B%E6%B4%9E2.jpg"
+        },
+        {
+          "src": "./media/dunhuang-western-thousand-buddha-caves-30b5371b2ff0.webp",
+          "caption": "西千佛洞第7窟西壁历史图像",
+          "author": "Anonymous artist-craftsmen of the Northern Wei",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:W1000BuddhaCaves_Cave_7_w_wall_(Northern_Wei).jpg"
+        }
+      ]
+    },
+    {
+      "name": "玉门关 · 小方盘城",
+      "district": "阳关镇",
+      "kind": "heritage",
+      "coords": [
+        93.864056,
+        40.353528
+      ],
+      "summary": "疏勒河流域戈壁上的汉代关隘遗址，方形夯土城墙和远处汉长城可以一起读。",
+      "season": "春秋晴朗时适合看开阔遗址。戈壁日晒、风沙明显，冬季低温，按天气调整停留长度。",
+      "score": "4.8",
+      "id": "yumen-pass",
+      "history": [
+        {
+          "heading": "汉代关隘靠近河道和交通线",
+          "text": "汉代在敦煌以西设置军政关隘，玉门关与阳关分别联系通向西域的路径。今见小方盘城立于戈壁中，附近有疏勒河旧水系、长城段和保存粮草物资的大方盘城遗址。考古发现帮助恢复关隘、屯驻和交通之间的关系。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "唐诗的地名与汉代遗址有时间差",
+          "text": "玉门关在历史上曾因路线变化而迁移。王之涣诗中的名句使地名一直被传诵，今天沿栈道所见的小方盘城通常用来介绍汉代玉门关遗址。参观时可把诗意、后世关址和现场夯土遗存分别对照。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "汉武帝时期",
+          "text": "设置河西交通和边防体系中的玉门关。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        },
+        {
+          "date": "六朝以后",
+          "text": "交通路径变化，历史记载中的关址也有迁移。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        },
+        {
+          "date": "1988年",
+          "text": "列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        },
+        {
+          "date": "2014年",
+          "text": "作为丝路长安—天山廊道路网的一处遗产点列入世界遗产。",
+          "source": "https://whc.unesco.org/en/list/1442/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "绕城观察残墙的不同断面",
+          "text": "先看游客中心的平面图，再走近小方盘城对照开门方向、墙体厚度和地形。观景以公开步道为限，勿触碰或攀爬风化墙体。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "同一区域的汉长城和河仓城单独留时间",
+          "text": "若区间交通与开放条件允许，再去看汉长城段或河仓城，把贸易、军防和物资储存的功能放在一张图里。返程事先确认车次或司机集合地点。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        }
+      ],
+      "food": [
+        {
+          "heading": "饭点放在进戈壁前后",
+          "text": "关隘区离城远，午餐与饮水先准备，不要假定小方盘城旁能买到正餐。出发在敦煌城吃热汤面，回程再用餐。"
+        },
+        {
+          "heading": "回城吃干拌面配烤肉",
+          "text": "想吃当地风味可找干拌黄面或烤羊肉，再加一份爽口凉拌菜。司机若按时接送，点餐前先确认返程安排。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "玉门关",
+          "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        },
+        {
+          "label": "Yumen Pass",
+          "url": "https://en.wikipedia.org/wiki/Yumen_Pass"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-yumen-pass-ed49be52ecb6.webp",
+          "caption": "戈壁上的小方盘城夯土墙",
+          "author": "Popolon",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Dunhuang.yumenguan.jpg"
+        },
+        {
+          "src": "./media/dunhuang-yumen-pass-662215677000.webp",
+          "caption": "玉门关区域的大方盘城遗址",
+          "author": "N509FZ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Big_Fangpan_Castle_Site%2C_Yumenguan_(20230917111330).jpg"
+        }
+      ]
+    },
+    {
+      "name": "阳关 · 墩墩山烽燧",
+      "district": "阳关镇",
+      "kind": "heritage",
+      "coords": [
+        94.05903,
+        39.92725
+      ],
+      "summary": "敦煌西南的丝路南道关隘，丘陵上的烽燧与山下展厅对应不同的历史层次。",
+      "season": "春秋温度较合适，日照依然强。遇到沙尘或降雪，先查看景区当日通行信息。",
+      "score": "4.7",
+      "id": "yang-pass",
+      "history": [
+        {
+          "heading": "南面的关口为什么叫阳关",
+          "text": "汉代在玉门关以南设置阳关，开向西域南路。今天可辨认的遗迹中，墩墩山烽燧最醒目，关城原址与周边地表已经多有变化。应在现场地形图上确认烽燧、遗址区和后来的博物馆分别在哪里。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "一首送别诗传远了这个地名",
+          "text": "唐代王维《送元二使安西》将阳关写入告别场景，诗后来进入琴歌《阳关三叠》的传承。诗里的阳关可以帮助理解地名如何承载离别情感，真正的可见遗存还要看山上的夯土和烽燧位置。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%85%B3"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "汉武帝时期",
+          "text": "阳关进入汉代西部交通与防御体系。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%85%B3"
+        },
+        {
+          "date": "唐代",
+          "text": "王维送别诗传诵阳关这一地名。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%85%B3"
+        },
+        {
+          "date": "明代1491年",
+          "text": "现存较早的《阳关三叠》琴谱版本编入《浙音释字琴谱》。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%85%B3"
+        },
+        {
+          "date": "今日",
+          "text": "烽燧北侧台地设有阳关博物馆。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先过展厅再朝烽燧走",
+          "text": "到场先读博物馆的西域道路示意，再循现场路线到公开观景处看墩墩山。展区的仿建关城与汉代现存烽燧分在不同位置，可对照标牌辨识。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "把到访时长留给戈壁和绿洲对照",
+          "text": "有余力可在开放观景位置向远处看农田、绿洲和台地边缘。进入观景区前确认往返交通，天气压低时减少户外停留。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "回阳关镇看当季食材",
+          "text": "阳关镇绿洲有种植葡萄的环境，果品看当季。正餐可找家常面片、土豆烧肉或炒时蔬，饭点前确认营业。"
+        },
+        {
+          "heading": "去另一处遗址前补水",
+          "text": "如果还要接西千佛洞，先在镇上吃小份主食、买水，再上路。两个景点间的路途不按步行距离估算。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "阳关",
+          "url": "https://zh.wikipedia.org/wiki/%E9%98%B3%E5%85%B3"
+        },
+        {
+          "label": "Yang Pass",
+          "url": "https://en.wikipedia.org/wiki/Yang_Pass"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-yang-pass-9f3d9966a0c4.webp",
+          "caption": "阳关遗址与戈壁地貌",
+          "author": "张骐",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yangguan.jpg"
+        },
+        {
+          "src": "./media/dunhuang-yang-pass-e3384fb74243.webp",
+          "caption": "阳关墩墩山烽燧的夯土遗迹",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%98%B3%E5%85%B3%E7%83%BD%E7%87%A7%E9%81%97%E5%9D%801.jpg"
+        }
+      ]
+    },
+    {
+      "name": "敦煌汉长城遗址",
+      "district": "阳关镇",
+      "kind": "heritage",
+      "coords": [
+        93.81489,
+        40.35625
+      ],
+      "summary": "小方盘城以西的汉代长城遗存。近看断面的泥土和芦苇，远看墙线怎样跟着戈壁地形转折。",
+      "season": "春秋晴朗时有利于看清残墙纹理。戈壁昼夜变化快，入冬或大风时按当天情况安排。",
+      "score": "4.7",
+      "id": "han-great-wall",
+      "history": [
+        {
+          "heading": "就地取材留下墙体的层理",
+          "text": "汉代在河西走廊沿交通线布置墙体、烽燧和关隘。敦煌附近缺少可烧砖石料的环境，使夯土、砂砾和芦苇等地方材料成为一种选择。经长期风化后，残墙断面露出芦苇与泥土交叠的层次。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "线性防御设施和关城各有职责",
+          "text": "玉门关小方盘城为方形遗址，长城则沿地形展开。在远处看，连绵土线与孤立烽燧能反映关隘怎样与视野、道路和不同台地建立联系。今天的保护区内是残墙和地形，保存状态在各段不同。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "西汉",
+          "text": "河西长城与玉门关等关隘共同形成边防设施。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "date": "两汉时期",
+          "text": "沿长城分布的烽燧承担瞭望、警戒与传递消息。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "date": "2014年",
+          "text": "玉门关及长城烽燧遗址随长安—天山廊道路网列入世界遗产。",
+          "source": "https://whc.unesco.org/en/list/1442/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从公开步道辨认断面的层次",
+          "text": "选择景区开放的汉长城段，不把地图上所有残墙当成可到达地点。走在步道上辨认芦苇和土层，或从较远位置看一段墙怎样在戈壁延伸。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        },
+        {
+          "heading": "和小方盘城安排同一片景区作对照",
+          "text": "先查区间交通与开放次序，给遗址拍照和读说明留时间。下车或徒步只走标明可用的路线，风沙大时减少开敞场地停留。",
+          "source": "https://www.dhymg.com/sys-nr/?g=15&mid=12"
+        }
+      ],
+      "food": [
+        {
+          "heading": "随身准备简单面食和水",
+          "text": "遗址离餐饮集中区远，建议出发前买足饮水、烤饼或馕，骑行也要预先规划下一处补给。"
+        },
+        {
+          "heading": "回到城里吃碗清汤面",
+          "text": "走完开敞戈壁后可在城中找温热的羊肉汤面或素臊子面，再补一份蔬菜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "敦煌汉长城遗址",
+          "url": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%97%A8%E5%85%B3"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/dunhuang-han-great-wall-83fd486d7744.webp",
+          "caption": "敦煌西线保存的汉长城夯土残墙",
+          "author": "Kunwang1990",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%95%A6%E7%85%8C%E6%B1%89%E9%95%BF%E5%9F%8E%E9%81%97%E5%9D%80.JPG"
+        },
+        {
+          "src": "./media/dunhuang-han-great-wall-138368f93f00.webp",
+          "caption": "敦煌汉长城遗址墙体的芦苇和土层",
+          "author": "Bairuilong",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Hanmuren.JPG"
+        }
+      ]
+    }
+  ]
+}

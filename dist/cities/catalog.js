@@ -29,6 +29,16 @@ export const cities = [
   {id:'dalian', name:'大连', english:'Dalian', center:[121.632,38.914], motif:'海雾蓝与广场石色', colors:['#273a50','#376b8c','#f0f5f6','#253c50','#d4e4d7','#a6cadc']},
   {id:'lanzhou', name:'兰州', english:'Lanzhou', center:[103.797,36.066], motif:'黄河泥金与铁桥铅灰', colors:['#3c352a','#8b5a32','#f9f4e9','#3b322a','#e0e6c9','#cfbd96']},
   {id:'jingdezhen', name:'景德镇', english:'Jingdezhen', center:[117.217,29.293], minBuildingHeight:5, motif:'青花钴蓝与窑火砖红', colors:['#28394e','#3e5c85','#f8f5ed','#24364a','#dae3d0','#adcddd']},
+  {id:'yangzhou', name:'扬州', english:'Yangzhou', center:[119.435,32.397], motif:'湖柳青与园林灰砖', colors:['#304338','#4c705c','#f6f5ed','#263d32','#dce7cb','#abcacf']},
+  {id:'shaoxing', name:'绍兴', english:'Shaoxing', center:[120.585,29.995], minBuildingHeight:4, motif:'乌篷墨与鉴湖浅青', colors:['#263d42','#446d75','#f6f5ed','#23393f','#d7e5cd','#adcdd0']},
+  {id:'ningbo', name:'宁波', english:'Ningbo', center:[121.551,29.868], motif:'港城靛蓝与甬江石色', colors:['#26394c','#426b88','#f5f4ee','#223848','#d7e4cd','#a9cbd8']},
+  {id:'nanchang', name:'南昌', english:'Nanchang', center:[115.867,28.683], motif:'赣江暮蓝与滕阁丹漆', colors:['#243c51','#8a4739','#f4f5ef','#24394c','#d2e3dc','#9ebfce']},
+  {id:'hefei', name:'合肥', english:'Hefei', center:[117.278,31.857], motif:'庐州砖灰与巢湖水绿', colors:['#31423b','#426b5e','#f4f5ec','#263c39','#d6e6d2','#9cc0c7']},
+  {id:'huangshan', name:'黄山', english:'Huangshan', center:[118.256,29.859], minBuildingHeight:4, motif:'黄山松墨与徽州粉墙', colors:['#303c34','#5e6d43','#f6f5ed','#303c34','#d7e3c9','#adc9cd']},
+  {id:'shantou', name:'汕头', english:'Shantou', center:[116.686,23.358], minBuildingHeight:5, motif:'骑楼灰白与潮汐海绿', colors:['#293e3b','#33726a','#f2f4ea','#233c38','#d6e4c9','#a5cdd1']},
+  {id:'nanning', name:'南宁', english:'Nanning', center:[108.335,22.817], motif:'邕江青碧与朱槿红', colors:['#293f35','#9d493f','#f2f6ed','#254036','#d4e7c6','#acced1']},
+  {id:'dunhuang', name:'敦煌', english:'Dunhuang', center:[94.663,40.137], wideRadius:[1.04,.54], minBuildingHeight:4, motif:'沙丘暖金与壁画石青', colors:['#473829','#995137','#fbf2df','#463728','#ebdfbb','#a8c5c5']},
+  {id:'hohhot', name:'呼和浩特', english:'Hohhot', center:[111.676,40.819], minBuildingHeight:5, motif:'召庙琉璃绿与草原土金', colors:['#313a30','#637648','#f8f4e9','#29382e','#dce7cb','#aacbd0']},
 ];
 
 export const kinds = {heritage:'古迹', museum:'博物馆', nature:'自然景观', district:'街区', landmark:'城市地标'};

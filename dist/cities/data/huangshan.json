@@ -1,0 +1,929 @@
+{
+  "id": "huangshan",
+  "name": "黄山",
+  "english": "Huangshan",
+  "theme": "黄山松墨与徽州粉墙",
+  "subtitle": "从玉屏峰的花岗岩走入徽州村巷",
+  "intro": "黄山风景区看松、峰和云；下山后可去黟县读宏村水圳、西递街巷，也可去歙县看府城和成组石坊。屯溪是江边商街代表，呈坎与潜口民宅展示的是两种不同的古建保存方式。山区和各县之间留足换乘时间。",
+  "places": [
+    {
+      "id": "huangshan-yuping",
+      "name": "黄山风景区·玉屏楼与迎客松",
+      "district": "黄山区·玉屏景区",
+      "kind": "nature",
+      "score": "4.9",
+      "summary": "从玉屏索道上站走向迎客松，在同一处观景线看花岗岩峰体、石缝松和云海。",
+      "coords": [
+        118.17035,
+        30.12459
+      ],
+      "history": [
+        {
+          "heading": "花岗岩山峰与崖壁松",
+          "text": "黄山主峰区由花岗岩构成，坚硬岩体经构造抬升与风化，形成陡崖、峰体和削窄的脊线。黄山松能在岩缝间生长，枝干的方向与山风、光线及局部的空间关系密切。玉屏楼旁迎客松的侧伸长枝，适合和周围附岩生长的松一起观察。",
+          "source": "https://whc.unesco.org/en/list/547/"
+        },
+        {
+          "heading": "从黟山到诗画里的黄山",
+          "text": "古称黟山，唐代改为黄山，旧说与黄帝炼丹传说相连。历代文人和画家逐步将险峰、云雾与松树结合为山水图像。登山途中可选一处平台先看实景中峰尖、松枝的剪影，停片刻再看云层如何改变两山之间的距离感。",
+          "source": "https://zh.wikipedia.org/wiki/黄山"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "747年",
+          "text": "唐天宝年间，黟山改名为黄山。",
+          "source": "https://zh.wikipedia.org/wiki/黄山"
+        },
+        {
+          "date": "明代",
+          "text": "徐霞客两次登临黄山并记下所见。",
+          "source": "https://zh.wikipedia.org/wiki/黄山"
+        },
+        {
+          "date": "1990年",
+          "text": "黄山作为文化与自然双重遗产列入世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/547/"
+        },
+        {
+          "date": "2004年",
+          "text": "黄山入选世界地质公园。",
+          "source": "https://zh.wikipedia.org/wiki/黄山"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从汤口辨认前山上行与换乘",
+          "text": "从黄山风景区南大门方向上玉屏，先查景区公布的接驳、入口及索道情况。到玉屏索道上站后沿开放石阶步行去迎客松。山脚和山顶都很易错估时间，线路以现场指引为准。",
+          "source": "https://www.huangshan.gov.cn/English/Huangshanscenicplaces/TravelGuide/8374484.html"
+        },
+        {
+          "heading": "迎客松过后再决定继续走多远",
+          "text": "在开放平台上观察松树与花岗岩的接触面，再回望峰体。要接莲花峰、天都峰或更长线路，先确认轮休、封闭与当日下山索道，不要只按地图直线距离计算。",
+          "source": "https://www.huangshan.gov.cn/English/Huangshanscenicplaces/TravelGuide/8374484.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "汤口吃热汤和主食再上行",
+          "text": "上下山途中以水和易携带的简餐为宜。汤口的店可挑一碗徽州馄饨当早饭，完整正餐放到回镇后。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "下山尝石耳菜或毛豆腐",
+          "text": "想吃徽菜可问有没有石耳与鸡汤这类搭配，毛豆腐也可以小份先尝。不要把山顶补给是否营业当作行程依赖。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "黄山",
+          "url": "https://zh.wikipedia.org/wiki/黄山"
+        },
+        {
+          "label": "Huangshan",
+          "url": "https://en.wikipedia.org/wiki/Huangshan"
+        },
+        {
+          "label": "黄山世界文化与自然遗产",
+          "url": "https://whc.unesco.org/en/list/547/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍黄山必吃｜女大学生无广亲测",
+          "author": "小猫开罐头",
+          "likes": null,
+          "evidence": "body",
+          "source": "https://www.rednote.com/zh/discovery/item/6980da29000000001a02ca7f",
+          "takeaway": "作者下山后在汤口尝了臭鳜鱼、煎毛豆腐和甜酒酿。多人下山一起吃饭，可以先点一份鱼和一小份豆腐分着尝。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/huangshan-huangshan-yuping-18e56a8def20.webp",
+          "caption": "玉屏楼附近的黄山迎客松",
+          "author": "Wikimedia Commons",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huangshan_Yingkesong.jpg"
+        },
+        {
+          "src": "./media/huangshan-huangshan-yuping-01f613d8ddbb.webp",
+          "caption": "黄山莲花峰与玉屏峰之间的花岗岩山景",
+          "author": "De-Shao Liu (Terry850324)",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huangshan,_September_2018_35_%E8%93%AE%E8%8A%B1%E5%B3%B0%E8%88%87%E7%8E%89%E5%B1%8F%E5%B3%B0.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Huangshan Yingkesong.jpg",
+          "caption": "玉屏楼附近的黄山迎客松"
+        },
+        {
+          "article": "",
+          "file": "Huangshan, September 2018 35 蓮花峰與玉屏峰.jpg",
+          "caption": "黄山莲花峰与玉屏峰之间的花岗岩山景"
+        }
+      ],
+      "season": "春秋天气通常适合登高；雨后有云海机会，也可能一直见雾。冬季台阶结冰和索道停运信息以景区公示为准。"
+    },
+    {
+      "id": "hongcun",
+      "name": "宏村·南湖至月沼",
+      "district": "黟县·宏村镇",
+      "kind": "heritage",
+      "score": "4.9",
+      "summary": "沿村中水圳把南湖、月沼、民居天井和承志堂串起来。",
+      "coords": [
+        117.9905,
+        30.0033
+      ],
+      "history": [
+        {
+          "heading": "村里的水沿小巷到达各家",
+          "text": "宏村依雷岗山而建，村里把水从邻近河道引入水圳，经过住宅巷道，再与月沼、南湖相连。常见的牛形村落说法把山、水、树与房屋赋予不同的部位。沿水走时可以直接看它怎样转弯、进院和汇池。",
+          "source": "https://zh.wikipedia.org/wiki/宏村"
+        },
+        {
+          "heading": "清代民居是对外贸易的一种留痕",
+          "text": "宏村以汪氏为主要聚居家族。商业积累支持了村落扩建和大量民居营造，承志堂一类的老宅保留精细木雕和结构复杂的厅堂。看一户时可以先数进深和天井，再看细刻的位置，理解装饰如何出现在被客人看得到的地方。",
+          "source": "https://en.wikipedia.org/wiki/Hongcun"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1131年",
+          "text": "宏村在南宋绍兴年间创设。",
+          "source": "https://zh.wikipedia.org/wiki/宏村"
+        },
+        {
+          "date": "明永乐年间",
+          "text": "村落重理布局并引水入村。",
+          "source": "https://zh.wikipedia.org/wiki/宏村"
+        },
+        {
+          "date": "清代中期",
+          "text": "大量宅院营建，村名改为宏村。",
+          "source": "https://zh.wikipedia.org/wiki/宏村"
+        },
+        {
+          "date": "2000年",
+          "text": "与西递合列世界文化遗产。",
+          "source": "https://whc.unesco.org/en/list/1002/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "早些在南湖岸看建筑倒影",
+          "text": "在开放湖岸先看粉墙黛瓦与水线，再沿公共步道去月沼。天气晴朗风小时倒影更整，遇到人多可以换到视线更开的一侧。",
+          "source": "https://whc.unesco.org/en/list/1002/"
+        },
+        {
+          "heading": "顺水圳走进承志堂一带",
+          "text": "以水道为线索拐进小巷，经过月沼再找承志堂。开放民居可挑一处深入看看结构和雕刻，有居民居住的院落依现场标识走。",
+          "source": "https://en.wikipedia.org/wiki/Hongcun"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在村口尝一份毛豆腐",
+          "text": "毛豆腐表面的菌丝经过烹饪后与嫩豆腐形成对比。喜欢清淡口味可把蘸料放一边，先吃两块。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        },
+        {
+          "heading": "坐下来尝徽州臭鳜鱼",
+          "text": "这道菜通过腌制形成独特气味，做好后鱼肉仍成瓣。同行者口味不同先点小份并配蔬菜、米饭。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "宏村",
+          "url": "https://zh.wikipedia.org/wiki/宏村"
+        },
+        {
+          "label": "Hongcun",
+          "url": "https://en.wikipedia.org/wiki/Hongcun"
+        },
+        {
+          "label": "皖南古村落西递和宏村",
+          "url": "https://whc.unesco.org/en/list/1002/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-hongcun-c9c9d0ed3a3e.webp",
+          "caption": "宏村村中水面映出的晚间民居",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yixian_Hongcun_2016.09.09_18-17-55.jpg"
+        },
+        {
+          "src": "./media/huangshan-hongcun-dae1918dacd5.webp",
+          "caption": "贴着宏村池塘而建的粉墙民居",
+          "author": "Davidmcbride",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:China,_Anhui_Province,_Hongcun,_central_clearing.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Yixian Hongcun 2016.09.09 18-17-55.jpg",
+          "caption": "宏村村中水面映出的晚间民居"
+        },
+        {
+          "article": "",
+          "file": "China, Anhui Province, Hongcun, central clearing.jpg",
+          "caption": "贴着宏村池塘而建的粉墙民居"
+        }
+      ],
+      "season": "春秋适合在细巷里慢走，清晨南湖人少、光线柔。梅雨季注意巷中水圳和石板湿滑。"
+    },
+    {
+      "id": "xidi",
+      "name": "西递·胡文光牌坊与敬爱堂",
+      "district": "黟县·西递镇",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "从村前牌坊进密集巷道，比较祠堂前的开敞空间与高墙民居的天井。",
+      "coords": [
+        117.99111,
+        29.90556
+      ],
+      "history": [
+        {
+          "heading": "由胡氏聚落变成徽商村落",
+          "text": "西递创建于宋代，古名西川，村名与水道和驿传有关。胡氏家族明代开始经营商业，营建房屋、祠堂和道路，到清代中后期已有密集民居。联系这段历史能看懂，牌坊和祠堂有表彰与宗族用途，民居则在常住与接待之间分配空间。",
+          "source": "https://en.wikipedia.org/wiki/Xidi"
+        },
+        {
+          "heading": "为什么巷子窄、祠堂前却能停人",
+          "text": "村中有一条东西主道和数条平行街巷，狭窄巷口把街道接起来。敬爱堂、追慕堂等公共建筑前保留较大开敞面；宅里则用高墙和天井调节采光与私密性。在砖、木、石雕之间可先辨用料，再看纹饰与结构的关系。",
+          "source": "https://zh.wikipedia.org/wiki/西递村"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "11世纪",
+          "text": "西递在宋代形成。",
+          "source": "https://zh.wikipedia.org/wiki/西递村"
+        },
+        {
+          "date": "明代中后期",
+          "text": "胡氏经商发展，对民居、祠堂与公共设施营建产生影响。",
+          "source": "https://en.wikipedia.org/wiki/Xidi"
+        },
+        {
+          "date": "2000年",
+          "text": "西递与宏村合列世界文化遗产。",
+          "source": "https://whc.unesco.org/en/list/1002/"
+        },
+        {
+          "date": "2001年",
+          "text": "西递村古建筑群列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/西递村"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "村口把牌坊从正侧各看一次",
+          "text": "找胡文光牌坊，先读明它与村口的关系，再侧看石柱、石坊和檐口。进村后回看，开敞入口与小巷的尺度反差明显。",
+          "source": "https://zh.wikipedia.org/wiki/西递村"
+        },
+        {
+          "heading": "选敬爱堂或一户开放民居入内",
+          "text": "敬爱堂看祠堂厅堂与前场，开放宅院看天井与门罩。沿主街走一段就转入一条安静巷子，用两种尺度理解村落。",
+          "source": "https://en.wikipedia.org/wiki/Xidi"
+        }
+      ],
+      "food": [
+        {
+          "heading": "午间试一份黟县五黑风味",
+          "text": "黟县地方菜有以黑猪、黑鸡、黑茶等当地物产为特色的做法。问清菜单对应食材，挑一道共享。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "在村里买一只蟹壳黄烧饼",
+          "text": "徽州烧饼外皮薄酥，可买小份当路上补给。还要去宏村时，把长时间坐餐放在其中一个村即可。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "西递村",
+          "url": "https://zh.wikipedia.org/wiki/西递村"
+        },
+        {
+          "label": "Xidi",
+          "url": "https://en.wikipedia.org/wiki/Xidi"
+        },
+        {
+          "label": "皖南古村落西递和宏村",
+          "url": "https://whc.unesco.org/en/list/1002/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-xidi-637a8e66cef0.webp",
+          "caption": "西递入口附近的胡文光牌坊",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E9%80%92%E7%89%8C%E6%A5%BC.jpg"
+        },
+        {
+          "src": "./media/huangshan-xidi-6a1701030f9a.webp",
+          "caption": "西递敬爱堂内的徽派木构",
+          "author": "颐园新居",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xidi-%E6%95%AC%E7%88%B1%E5%A0%82_20141110.JPG"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "西递牌楼.jpg",
+          "caption": "西递入口附近的胡文光牌坊"
+        },
+        {
+          "article": "",
+          "file": "Xidi-敬爱堂 20141110.JPG",
+          "caption": "西递敬爱堂内的徽派木构"
+        }
+      ],
+      "season": "春秋适合步行，清晨巷子安静。雨天石板湿，站在檐下看细部即可。"
+    },
+    {
+      "id": "huizhou-ancient-city",
+      "name": "徽州古城·许国石坊",
+      "district": "歙县·徽城镇",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "在歙县古城从八脚石坊走到府衙与城门，辨认县、府同城留下的格局。",
+      "coords": [
+        118.43056,
+        29.86764
+      ],
+      "history": [
+        {
+          "heading": "一座古城里的府治与县治",
+          "text": "歙县自秦代设县，宋代歙州改称徽州，明清时这里是徽州府治。行政层次的叠加，使城墙、城门与府衙能在同一段步行中连续找到。今天的保护展示中既有旧址旧构，也包含后期整理，可以用门址与街向先理解城内关系。",
+          "source": "https://zh.wikipedia.org/wiki/徽州府"
+        },
+        {
+          "heading": "许国石坊用石材模拟木构",
+          "text": "许国石坊建于明万历年间，由相互连接的四面石坊围合，因八柱有八脚牌楼之称。石面雕出斗拱、雀替、匾额和石狮，可以近看形态和题字，再退到街口看整个结构为何不是一条平面门框。",
+          "source": "https://zh.wikipedia.org/wiki/许国石坊"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1121年",
+          "text": "歙州改称徽州。",
+          "source": "https://zh.wikipedia.org/wiki/徽州府"
+        },
+        {
+          "date": "1584年",
+          "text": "因大学士许国而建的石坊落成。",
+          "source": "https://zh.wikipedia.org/wiki/许国石坊"
+        },
+        {
+          "date": "1986年",
+          "text": "歙县获列国家历史文化名城。",
+          "source": "https://zh.wikipedia.org/wiki/歙县"
+        },
+        {
+          "date": "1988年",
+          "text": "许国石坊列全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/许国石坊"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "以许国石坊作为古城定位点",
+          "text": "从可通行的街口找石坊后先绕四面走一圈，再到东谯楼、府衙或南谯楼。看街坊轴线时可以留意道路不像现代道路一样均等展开。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221464.html"
+        },
+        {
+          "heading": "往斗山街看另一种老城尺度",
+          "text": "有余裕沿老城支路走到斗山街，比较街角与临街民居。想加渔梁坝则预留往返，不把两个独立地点当成一处院落。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221464.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "歙县餐馆找问政山贡笋或刀板香",
+          "text": "贡笋有应季性，点餐时可先问当季供应。刀板香一类腌制肉食咸香，搭清炒菜或米饭。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "走街时试本地苞芦馃",
+          "text": "能在街巷找到传统煎烤小食就买一小份。赶返程的话可选方便带走的徽州烧饼。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "歙县",
+          "url": "https://zh.wikipedia.org/wiki/歙县"
+        },
+        {
+          "label": "徽州府",
+          "url": "https://zh.wikipedia.org/wiki/徽州府"
+        },
+        {
+          "label": "许国石坊",
+          "url": "https://zh.wikipedia.org/wiki/许国石坊"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-huizhou-ancient-city-afe65152fb4d.webp",
+          "caption": "歙县古城内的许国石坊",
+          "author": "Doctoroftcm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xuguoshifang_5225.jpg"
+        },
+        {
+          "src": "./media/huangshan-huizhou-ancient-city-1ffe093a11ff.webp",
+          "caption": "徽州府衙南门",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:The_South_Gate_of_Ancient_Huizhou_Government_Office_01_2014-11.JPG"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Xuguoshifang 5225.jpg",
+          "caption": "歙县古城内的许国石坊"
+        },
+        {
+          "article": "",
+          "file": "The South Gate of Ancient Huizhou Government Office 01 2014-11.JPG",
+          "caption": "徽州府衙南门"
+        }
+      ],
+      "season": "春秋适合走巷，晴天早晨或傍晚利于看石狮投影。雨后石面更滑，跨街时注意道路通行。"
+    },
+    {
+      "id": "tunxi-old-street",
+      "name": "屯溪老街",
+      "district": "屯溪区·新安江北岸",
+      "kind": "district",
+      "score": "4.6",
+      "summary": "在江边一公里左右的老街辨木铺面、墨店与老字号，路过合适的馆舍就进去看。",
+      "coords": [
+        118.30091,
+        29.71058
+      ],
+      "history": [
+        {
+          "heading": "老街是靠水路长大的商街",
+          "text": "屯溪老街的源头可追到宋代，逐渐成为江边商业街。街两侧的徽派屋面和雕花木立面，多为明清以降延续下来的街景要素。建筑窄面临街，进深向后，走一遍主街再转去河边能更容易理解商品怎样由水路进入街区。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        },
+        {
+          "heading": "笔墨纸砚如何走进铺面",
+          "text": "老街上有书画、墨、歙砚和文房用品，也有戴震纪念场所。看墨铺时可以问是否有墨锭、模具和制作介绍，避免只在店面名字上判断年代。沿街找一处仍可辨木门与招牌的建筑，观察店铺如何在街面展示商品。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代",
+          "text": "屯溪老街开始形成。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        },
+        {
+          "date": "明清时期",
+          "text": "江边商街逐渐发展，留下成片传统铺面和民居。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        },
+        {
+          "date": "2009年",
+          "text": "屯溪老街入选中国历史文化名街。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走主街再转去江边",
+          "text": "从牌楼一侧进，先看沿街立面和坡度，挑一两家有制墨或文房陈列的店。河道与商街平行的段落适合用来理解水路关系。",
+          "source": "https://zh.wikipedia.org/wiki/屯溪老街"
+        },
+        {
+          "heading": "戴震纪念与夜间小吃作为两段",
+          "text": "开放时先看纪念馆及其展陈。沿江步行也可以留在黄昏，晚些回街上找吃的，不用把夜游路线和看馆时间挤在一起。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221464.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "找现烤的黄山烧饼",
+          "text": "小饼酥、常见的梅干菜馅带咸香，先买几只比较表皮和馅。想打包可以问烤出炉的时间。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "晚餐试刀板香配徽州菜",
+          "text": "如果在屯溪过夜，可在老街或相邻街区安排正餐。刀板香切薄片共享，再点一份清菜或汤。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "屯溪老街",
+          "url": "https://zh.wikipedia.org/wiki/屯溪老街"
+        },
+        {
+          "label": "屯溪区",
+          "url": "https://zh.wikipedia.org/wiki/屯溪区"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-tunxi-old-street-cd3a89038984.webp",
+          "caption": "屯溪老街牌楼",
+          "author": "Gisling",
+          "license": "CC BY 2.5",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+          "credit": "https://commons.wikimedia.org/wiki/File:Loujiepailou.jpg"
+        },
+        {
+          "src": "./media/huangshan-tunxi-old-street-30a0a4e59d03.webp",
+          "caption": "屯溪老街的店铺与木构立面",
+          "author": "Emitchan",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tunxi_8270.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Loujiepailou.jpg",
+          "caption": "屯溪老街牌楼"
+        },
+        {
+          "article": "",
+          "file": "Tunxi 8270.jpg",
+          "caption": "屯溪老街的店铺与木构立面"
+        }
+      ],
+      "season": "春秋傍晚适合走街，白天更容易看木构与临江走向。阴雨天在排水沟和石板旁慢些走。"
+    },
+    {
+      "id": "chengkan",
+      "name": "呈坎·罗东舒祠与老村",
+      "district": "徽州区·呈坎镇",
+      "kind": "heritage",
+      "score": "4.8",
+      "summary": "从永兴湖进潨川河边的村巷，找环秀桥和罗东舒祠，看水路如何组织聚落。",
+      "coords": [
+        118.28139,
+        29.92139
+      ],
+      "history": [
+        {
+          "heading": "四面有山的谷地怎样排村巷",
+          "text": "呈坎在山地小盆地，潨川河靠村东流过，支流进入谷地。罗氏聚居历史可追到唐末，村巷与宗祠组织出多层生活空间。被称作八卦的布局是理解古人选址的一种说法，现场先观察河、桥、转折的小巷与周边山势。",
+          "source": "https://zh.wikipedia.org/wiki/呈坎村古建筑群"
+        },
+        {
+          "heading": "罗东舒祠与普通民居承担不同功能",
+          "text": "村中祠堂、桥、店铺、学堂和民宅一起形成保护对象。罗东舒祠的礼仪空间与窄巷日常出入口相差很大。沿开放线路比较前庭、门罩和厅堂，便能看出聚族而居与公共纪念在空间上如何分工。",
+          "source": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐末",
+          "text": "罗氏迁入呈坎一带建村。",
+          "source": "https://zh.wikipedia.org/wiki/呈坎村古建筑群"
+        },
+        {
+          "date": "1996年",
+          "text": "罗东舒祠列为全国重点文物保护单位。",
+          "source": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        },
+        {
+          "date": "2001年",
+          "text": "呈坎古建筑群一批建筑列为全国重点文物保护单位。",
+          "source": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        },
+        {
+          "date": "2013年",
+          "text": "另有一批古建筑并入保护范围。",
+          "source": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走水边，再沿支巷找祠堂",
+          "text": "从村口看永兴湖与远山后，顺开放指引到河边看环秀桥。进巷子时观察墙角排水和巷道转折，别误入民宅。",
+          "source": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        },
+        {
+          "heading": "在罗东舒祠比较前后尺度",
+          "text": "进入开放祠堂后选一处能看清廊柱、彩画和天井的位置。若时间不多，保留祠堂与一段水边，从两处看祭祀与日常空间。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221464.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在村内找徽州毛豆腐",
+          "text": "现煎毛豆腐适合小份尝鲜。靠河步行后再坐一坐，若骑行或长距离换乘，清淡主食更便于补给。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        },
+        {
+          "heading": "到徽州区镇上安排正餐",
+          "text": "想吃火腿炒蕨菜或臭鳜鱼，可在村内或较大的镇上看实际菜单。两道口味复杂的菜搭青菜分吃即可。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "呈坎村古建筑群",
+          "url": "https://zh.wikipedia.org/wiki/呈坎村古建筑群"
+        },
+        {
+          "label": "呈坎镇",
+          "url": "https://zh.wikipedia.org/wiki/呈坎镇"
+        },
+        {
+          "label": "呈坎古建筑群资料",
+          "url": "https://www.huangshan.gov.cn/zwgk/grassroots/6615882/10667023.html"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-chengkan-52108629932b.webp",
+          "caption": "呈坎村水岸、石桥和周边民居",
+          "author": "TIY",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%91%88%E5%9D%8E.jpg"
+        },
+        {
+          "src": "./media/huangshan-chengkan-584eed9821d9.webp",
+          "caption": "呈坎水道上的环秀桥",
+          "author": "TIY",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E7%8E%AF%E7%A7%80%E6%A1%A5.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "呈坎.jpg",
+          "caption": "呈坎村水岸、石桥和周边民居"
+        },
+        {
+          "article": "",
+          "file": "环秀桥.jpg",
+          "caption": "呈坎水道上的环秀桥"
+        }
+      ],
+      "season": "春秋适合石巷步行，雨天有湿润山色但地滑。村内水边与石阶尽量走稳定的步道。"
+    },
+    {
+      "id": "tangyue-paifang",
+      "name": "棠樾牌坊群",
+      "district": "歙县·郑村镇棠樾村",
+      "kind": "heritage",
+      "score": "4.7",
+      "summary": "沿村口大道走过七座明清石牌坊，比较立意、题字、构造和隔壁的祠堂。",
+      "coords": [
+        118.36614,
+        29.87148
+      ],
+      "history": [
+        {
+          "heading": "七重门各自有年代与立意",
+          "text": "棠樾的石牌坊建于明清两代，沿进村大道布置。鲍氏在商业发展中积累资财，得到旌表之后相继建坊。沿路看题额，可以比较为不同人和不同事建起的坊，理解当时对家族、公益与女性的不同评价尺度。",
+          "source": "https://zh.wikipedia.org/wiki/棠樾牌坊群"
+        },
+        {
+          "heading": "牌坊之外，还有支祠和女祠",
+          "text": "成列的牌坊在露天道路展示人物名号，旁边的敦本堂、世孝祠和清懿堂则属于祭祀场所。清懿堂因祭祀女性长辈而有女祠之称，有不同的朝向与空间组织。把坊与祠堂放在一起看，更能分辨公开旌表与家族内部纪念。",
+          "source": "https://zh.wikipedia.org/wiki/清懿堂"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代",
+          "text": "陆续建立早期三座石坊。",
+          "source": "https://txhz.hsu.edu.cn/b2/c1/c1952a45761/page.htm"
+        },
+        {
+          "date": "清代",
+          "text": "增建四座石坊，形成现见的七坊组合。",
+          "source": "https://txhz.hsu.edu.cn/b2/c1/c1952a45761/page.htm"
+        },
+        {
+          "date": "1996年",
+          "text": "棠樾牌坊群列入全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/棠樾牌坊群"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从列坊一端走到另一端",
+          "text": "先在开阔处大致数清七坊的间距，沿路每隔几座停一下，对比题字、石质和牌楼层次。回头看不同牌坊怎样框住远处田地。",
+          "source": "https://txhz.hsu.edu.cn/b2/c1/c1952a45761/page.htm"
+        },
+        {
+          "heading": "进开放祠堂看材料对比",
+          "text": "若敦本堂、清懿堂开放，选一处观察结构、院门与神位布置。拿同一条路里的露天石雕和祠堂木构相比，也可和古城许国石坊区分形制。",
+          "source": "https://zh.wikipedia.org/wiki/棠樾牌坊群"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在歙县尝深渡包袱饺",
+          "text": "这种面食可当一份旅途简餐。去古城或县城后更容易安排堂食，村里只吃小份点心也可。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221456.html"
+        },
+        {
+          "heading": "买些徽州烧饼作为途中补给",
+          "text": "把酥皮烧饼带在包内，逛完牌坊后停到允许休息的地方再吃。若搭乡村班车先保证回程时间。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "棠樾牌坊群",
+          "url": "https://zh.wikipedia.org/wiki/棠樾牌坊群"
+        },
+        {
+          "label": "棠樾鲍氏",
+          "url": "https://zh.wikipedia.org/wiki/棠樾鲍氏"
+        },
+        {
+          "label": "清懿堂",
+          "url": "https://zh.wikipedia.org/wiki/清懿堂"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-tangyue-paifang-73322b9ceb6c.webp",
+          "caption": "棠樾村道上依次排列的明清石坊",
+          "author": "Doctoroftcm",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tangyue_5329.jpg"
+        },
+        {
+          "src": "./media/huangshan-tangyue-paifang-2bc4290eb621.webp",
+          "caption": "从田地间的步道走近棠樾石坊",
+          "author": "江上清风1961",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%AD%99%E5%8E%BF%E6%A3%A0%E6%A8%BE%E6%9D%91%E7%89%8C%E5%9D%8A%E7%BE%A4_-_panoramio_(2).jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Tangyue 5329.jpg",
+          "caption": "棠樾村道上依次排列的明清石坊"
+        },
+        {
+          "article": "",
+          "file": "歙县棠樾村牌坊群 - panoramio (2).jpg",
+          "caption": "从田地间的步道走近棠樾石坊"
+        }
+      ],
+      "season": "春秋晴天适合看成列石坊，正午开阔地光硬。雨后石板和田边土路湿度较高。"
+    },
+    {
+      "id": "qiankou-residences",
+      "name": "潜口民宅博物馆",
+      "district": "徽州区·潜口镇",
+      "kind": "museum",
+      "score": "4.6",
+      "summary": "在移建古宅之间逐类看门、厅、天井和梁架，理解皖南古建怎样被集中保护。",
+      "coords": [
+        118.2887,
+        29.87118
+      ],
+      "history": [
+        {
+          "heading": "从不同村镇迁来的明清建筑",
+          "text": "从二十世纪八十年代开始，古建保护工作将一些有代表性且难在原址保存的建筑按原样拆解、移建。潜口沿山势布置了从民居到祠堂、牌楼、路亭的不同类型。建筑构件保存历史形制，园区组织则反映今天的保护与展示方式。",
+          "source": "https://zh.wikipedia.org/wiki/潜口民宅"
+        },
+        {
+          "heading": "为什么这里适合横向看几户人家",
+          "text": "司谏第、诚仁堂等各有梁架、门窗和用途，可先看入口宽度，再看中厅与天井如何给深处带来光线。相比在同一村巷里只进一户民居，这里可连续比较不同时代、不同规模和用途的建筑。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11368014.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1984年起",
+          "text": "潜口展开代表性徽州建筑迁建保护。",
+          "source": "https://zh.wikipedia.org/wiki/潜口民宅"
+        },
+        {
+          "date": "1988年",
+          "text": "潜口民宅列为全国重点文物保护单位。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11368014.html"
+        },
+        {
+          "date": "1990年左右",
+          "text": "早期一批迁建工程基本完成。",
+          "source": "https://zh.wikipedia.org/wiki/潜口民宅"
+        },
+        {
+          "date": "2008年",
+          "text": "博物馆作为公共文化服务场馆免费开放。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11368014.html"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "挑两三种建筑做对照",
+          "text": "进馆后照当日指引先找明代宅院，再看清代民居或祠堂。选几个相同位置观察，如门罩、天井、梁架，较容易看出所用材料和比例的变化。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11368014.html"
+        },
+        {
+          "heading": "留意每座建筑的原址说明",
+          "text": "看展签记下原村落，再比现在馆内的相对方位。若继续去呈坎，可用馆里的分类经验对照原村道路与水系。",
+          "source": "https://www.huangshan.gov.cn/zwgk/public/6615714/11221464.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "潜口或岩寺找徽州馄饨",
+          "text": "这类汤食适合作午间简餐，赶下一站可先用小碗，搭少量烧饼。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        },
+        {
+          "heading": "回到徽州区城镇尝徽菜",
+          "text": "可问餐馆有没有毛豆腐、黄山双石或徽州腌笃鲜。不同馆子的分量差别大，看菜单后让同伴共享。",
+          "source": "https://ah.people.com.cn/n2/2022/0126/c402120-35113888.html"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "潜口民宅",
+          "url": "https://zh.wikipedia.org/wiki/潜口民宅"
+        },
+        {
+          "label": "潜口民宅博物馆介绍",
+          "url": "https://www.huangshan.gov.cn/zwgk/public/6615714/11368014.html"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/huangshan-qiankou-residences-28c70c4dddf5.webp",
+          "caption": "潜口民宅博物馆保存的一处徽州建筑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huizhou_Qiankou_Minzhai_2016.11.12_12-52-23.jpg"
+        },
+        {
+          "src": "./media/huangshan-qiankou-residences-878cade797df.webp",
+          "caption": "从池塘一侧看潜口民宅博物馆一带",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+          "credit": "https://commons.wikimedia.org/wiki/File:Huizhou_Qiankou_Minzhai_2016.11.12_12-57-45.jpg"
+        }
+      ],
+      "images": [
+        {
+          "article": "",
+          "file": "Huizhou Qiankou Minzhai 2016.11.12 12-52-23.jpg",
+          "caption": "潜口民宅博物馆保存的一处徽州建筑"
+        },
+        {
+          "article": "",
+          "file": "Huizhou Qiankou Minzhai 2016.11.12 12-57-45.jpg",
+          "caption": "从池塘一侧看潜口民宅博物馆一带"
+        }
+      ],
+      "season": "春秋室内外都适合走，夏日可优先看遮阴院落。不同厅屋开放受保护和维护情况影响。"
+    }
+  ]
+}

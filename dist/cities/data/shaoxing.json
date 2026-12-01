@@ -1,0 +1,821 @@
+{
+  "id": "shaoxing",
+  "name": "绍兴",
+  "english": "Shaoxing",
+  "theme": "乌篷墨与鉴湖浅青",
+  "subtitle": "从古城台门到会稽山水",
+  "intro": "沿老街读鲁迅、陆游和桥巷，再去城郊看兰亭、东湖、柯岩和大禹陵。水道同时连接日常交通、采石园林与书写记忆。",
+  "places": [
+    {
+      "id": "lu-xun-native-place",
+      "name": "鲁迅故里",
+      "district": "越城区",
+      "kind": "heritage",
+      "coords": [
+        120.58111,
+        29.995
+      ],
+      "score": "4.9",
+      "summary": "从周家台门穿到百草园和三味书屋，把课本中的地点连成一次绍兴老街步行。",
+      "history": [
+        {
+          "heading": "老台门与新台门的区别",
+          "text": "鲁迅祖居是周家老台门，新台门则是他出生和少年生活的故居。老式门第的前部用来接待和礼仪，居住区与后园各有进深。今天可透过不同院落看绍兴传统住宅怎样沿一条轴线安排家庭生活。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        },
+        {
+          "heading": "读书地点在河对岸",
+          "text": "三味书屋是寿家台门的读书处，与鲁迅祖居之间有一段水道。故居后园百草园与书屋分别有自由活动和私塾日课的记忆。鲁迅的文章从成年后的回望写出这一对空间，园内导览能让文字与今址相互照看。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1881年",
+          "text": "鲁迅出生于绍兴周家新台门。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        },
+        {
+          "date": "1898年",
+          "text": "鲁迅离开绍兴前往南京求学。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        },
+        {
+          "date": "1988年",
+          "text": "绍兴鲁迅故居列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先辨祖居、故居和书屋",
+          "text": "先沿鲁迅中路找三个点的相对位置，再看当日预约能进哪些院落。空间较小，可先看水道、台门外观和故居后园的先后顺序。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        },
+        {
+          "heading": "带一段作品去对照",
+          "text": "读《从百草园到三味书屋》的百草园、私塾段落再走会更有感。鲁迅纪念馆可按兴趣看原件或手稿展陈，参观以实际开放为准。",
+          "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        }
+      ],
+      "season": "春秋适合街区步行，假期先核对各入口预约。夏天把室内场馆放在日照强时。",
+      "food": [
+        {
+          "heading": "咸亨酒店一带的茴香豆",
+          "text": "在老街尝小碟茴香豆，豆子软时嚼得到调味香。想边走边吃也可选份量小的绍兴米点。",
+          "source": "https://zh.wikipedia.org/wiki/咸亨酒店"
+        },
+        {
+          "heading": "本地黄酒与佐菜",
+          "text": "对黄酒感兴趣可以小杯试甜型与干型，点糟味小菜时先问酒味。也可选无酒精饮品搭相同小菜。",
+          "source": "https://zh.wikipedia.org/wiki/紹興酒"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "鲁迅故里",
+          "url": "https://zh.wikipedia.org/wiki/鲁迅故里"
+        },
+        {
+          "label": "鲁迅",
+          "url": "https://zh.wikipedia.org/wiki/魯迅"
+        }
+      ],
+      "notes": [
+        {
+          "title": "绍兴📍两日游/不走回头路保姆版逛吃攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69d8f6540000000022002617",
+          "takeaway": "作者把故里拆成百草园、三味书屋和纪念馆三段。可以顺着课文涉及的空间慢走，再用展陈补上年代背景。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shaoxing-lu-xun-native-place-67f6a831cbf8.webp",
+          "caption": "绍兴鲁迅故里街区入口附近的墙面与广场",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Luxun_native_place.JPG"
+        },
+        {
+          "src": "./media/shaoxing-lu-xun-native-place-1c5ed119f352.webp",
+          "caption": "鲁迅祖居的周家老台门",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ancestral_home_of_Luxun.JPG"
+        }
+      ]
+    },
+    {
+      "id": "shen-garden",
+      "name": "沈园",
+      "district": "越城区",
+      "kind": "heritage",
+      "coords": [
+        120.58621,
+        29.99294
+      ],
+      "score": "4.7",
+      "summary": "在春波桥附近看池台和题词，沿陆游的南宋记忆与清代园主的记载理解这处园子。",
+      "history": [
+        {
+          "heading": "书写留住了一处园子",
+          "text": "陆游的词和诗把沈氏小园留在后人记忆里。他的重游记录把题壁和刻石相连，后世又不断重述与前妻的故事。现址与南宋沈氏园是否完全同址，研究者有不同意见，园内可以把有据的遗存、诗词和后人营建分开看。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        },
+        {
+          "heading": "今天的池台经过多期修护",
+          "text": "清代有沈氏园主购置花园并追述旧园的记载，近现代开展保护、修护与考古。院内池、井和水亭说明不同阶段园林怎样借水营景。后建展示空间则用诗词、题刻及情境串起园史。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1192年",
+          "text": "陆游诗序提到重游曾题词的沈氏小园。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        },
+        {
+          "date": "1738年前",
+          "text": "清代沈槱元已购得当时的园地。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        },
+        {
+          "date": "1963年",
+          "text": "沈园以陆游遗迹列入浙江省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先看池水和旧迹标牌",
+          "text": "从入口先找诗词展板，再沿池边看水面如何组织亭桥。路过古井和发掘遗迹，留意标牌标的年代。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        },
+        {
+          "heading": "日间园林和晚场分开看",
+          "text": "若对题词和园艺都感兴趣，白天更便于看石面和水院。对夜间演出有兴趣时，另看演出安排和入园条件。",
+          "source": "https://zh.wikipedia.org/wiki/沈园"
+        }
+      ],
+      "season": "春秋宜看池台和花木。雨天移步慢些，夜场开放以当天演出信息为准。",
+      "food": [
+        {
+          "heading": "鲁迅中路的黄酒奶茶或冰品",
+          "text": "尝地方风味创新饮品时先问酒精含量，想要无酒精明确选配方。",
+          "source": "https://zh.wikipedia.org/wiki/紹興酒"
+        },
+        {
+          "heading": "咸亨一带的酱鸭",
+          "text": "酱香热菜配清淡米饭和青菜更容易分辨滋味，卤味咸度可先尝少量。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "沈园",
+          "url": "https://zh.wikipedia.org/wiki/沈园"
+        },
+        {
+          "label": "陆游",
+          "url": "https://zh.wikipedia.org/wiki/陸游"
+        }
+      ],
+      "notes": [
+        {
+          "title": "绍兴📍两日游/不走回头路保姆版逛吃攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69d8f6540000000022002617",
+          "takeaway": "作者从鲁迅故里走到沈园，再接八字桥。想把时间多留给园林时，沈园一站可单独留一段室外步行时间。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shaoxing-shen-garden-d897975d895f.webp",
+          "caption": "春波桥畔沈园入口",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shen_Garden_in_Shaoxing_2012-07.JPG"
+        },
+        {
+          "src": "./media/shaoxing-shen-garden-67a9ae98d3dc.webp",
+          "caption": "沈园园内的宋池遗迹与石径",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20250717_Song_pond.jpg"
+        }
+      ]
+    },
+    {
+      "id": "lanting",
+      "name": "兰亭",
+      "district": "柯桥区",
+      "kind": "heritage",
+      "coords": [
+        120.49601,
+        29.92901
+      ],
+      "score": "4.8",
+      "summary": "兰渚山麓的书法园林。沿曲水、碑亭和鹅池走，分清东晋雅集与后世屡次营建。",
+      "history": [
+        {
+          "heading": "东晋的雅集写成行书名篇",
+          "text": "公元353年，王羲之等人在会稽举行修禊。宾客沿溪赋诗，王羲之为诗集写序，后世反复临摹、刻帖。理解曲水流觞先看水道如何让来客围坐，再比较书法中同一字的不同写法。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "heading": "明清营建给故事留下可走的园路",
+          "text": "现址主要承接明嘉靖年间重建后的格局，经明清及现代修葺。兰亭碑、御碑及园内其它题刻出自不同年代，可以由题款分辨作者和修建背景。园中所见碑帖也有后世摹刻，不同时代的传播方式共同塑造了兰亭形象。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "353年",
+          "text": "东晋雅集举行，《兰亭集序》写成。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "date": "1548年",
+          "text": "当地重建兰亭。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "date": "1963年",
+          "text": "兰亭遗址列为浙江省重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "date": "1979年起",
+          "text": "兰亭遗址陆续整修。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿曲水感受雅集的位置",
+          "text": "先看溪道转折及岸上的座次想象，再从鹅池走向亭碑。拍碑文宜保持距离，斜光可让刻痕更清楚。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "heading": "把碑亭留作细看的一站",
+          "text": "选一块刻有题款的碑，看朝代、作者与重修信息。想看临帖或专题展，进园后另查展馆开放。",
+          "source": "https://zh.wikipedia.org/wiki/兰亭"
+        }
+      ],
+      "season": "春季适合看溪岸，秋后适合清爽步行。雨后竹石路有积水，山区车次和回程先查。",
+      "food": [
+        {
+          "heading": "兰亭周边的绍兴米糕",
+          "text": "适合作休息时的小点。问当日口味，桂花或豆沙类与饮茶搭配简单。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        },
+        {
+          "heading": "用本地酱菜配热饭",
+          "text": "回城或在附近村镇用正餐，清蒸菜和少量酱货搭配更容易尝到菜的层次。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "兰亭",
+          "url": "https://zh.wikipedia.org/wiki/兰亭"
+        },
+        {
+          "label": "兰亭集序",
+          "url": "https://zh.wikipedia.org/wiki/蘭亭集序"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shaoxing-lanting-e08cd2366fb9.webp",
+          "caption": "兰亭碑和保护碑刻的亭廊",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240130_Lanting.jpg"
+        },
+        {
+          "src": "./media/shaoxing-lanting-9a185afcc346.webp",
+          "caption": "兰亭所存的清康熙题刻",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Kangxi_Lanting_tablet.JPG"
+        }
+      ]
+    },
+    {
+      "id": "east-lake",
+      "name": "绍兴东湖",
+      "district": "越城区",
+      "kind": "nature",
+      "coords": [
+        120.63004,
+        30.00065
+      ],
+      "score": "4.8",
+      "summary": "从水上或岸道望采石峭壁，洞天、细桥和湖岸揭示采石场怎样成为园林。",
+      "history": [
+        {
+          "heading": "古采石工留下的岩壁几何",
+          "text": "东湖所在箬山曾长期采石，取石逐渐形成高岩壁、深水与窄槽。相传隋代修城扩大量石需求。岩壁的垂直形态比自然山坡陡峭，从水面观察可看岩层与开凿面的关系。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        },
+        {
+          "heading": "清末筑堤把湖内外分开",
+          "text": "清末陶浚宣利用石宕和水面经营园林，长堤把外侧河道与内湖分开。亭桥贴着岩壁和岸线安排，几处洞口只能贴近水面看全。园林与采石遗址叠在一起，能同时读工程和观看方式。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "古代",
+          "text": "箬山曾作地方石料开采地。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        },
+        {
+          "date": "隋代",
+          "text": "相传修筑绍兴城郭进一步开采石料。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        },
+        {
+          "date": "清末",
+          "text": "陶浚宣经营园林，筑堤形成东湖景观。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿岸认洞口，再决定坐船",
+          "text": "步道能看到窄水面和几处洞外轮廓。如果想从水上接近洞口，先问当天船线、上下船处和天气停航条件。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        },
+        {
+          "heading": "用一座桥串联两边视野",
+          "text": "可在秦桥附近换一侧观察水、岩壁和桥拱的关系。遇湿路时优先平处，山道按公示开放。",
+          "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        }
+      ],
+      "season": "雨过初晴可见岩壁深浅，风雨大时查看船班。夏季避开烈日，水路按景区条件走。",
+      "food": [
+        {
+          "heading": "东湖附近清汤面",
+          "text": "游完湖先补水。若在附近用餐，可选带汤的米面，重口酱菜另点少量。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        },
+        {
+          "heading": "回城吃梅干菜烧肉",
+          "text": "干菜吸收肉汁，常配米饭。两人可分一小份荤菜，再加清淡时蔬。",
+          "source": "https://zh.wikipedia.org/wiki/梅菜扣肉"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "绍兴东湖",
+          "url": "https://zh.wikipedia.org/wiki/绍兴东湖"
+        },
+        {
+          "label": "绍兴市社会科学界联合会：东湖",
+          "url": "https://sxsk.sx.gov.cn/art/2025/7/8/art_1229811755_58722634.html"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shaoxing-east-lake-87cc8a33b53c.webp",
+          "caption": "水面上映出的东湖仙桃洞岩壁",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Immortality_Peach_Cave_of_East_Lake_02_2024-03.jpg"
+        },
+        {
+          "src": "./media/shaoxing-east-lake-468a7e69474f.webp",
+          "caption": "东湖旧石宕高耸的开采面",
+          "author": "Logan Wenger",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Donghu_Quarry_02.jpg"
+        }
+      ]
+    },
+    {
+      "id": "keyan",
+      "name": "柯岩风景区",
+      "district": "柯桥区",
+      "kind": "nature",
+      "coords": [
+        120.4691,
+        30.0483
+      ],
+      "score": "4.7",
+      "summary": "先看采石塑造的岩壁与石佛，再到鉴湖与鲁镇对照水路、石材和文学展示。",
+      "history": [
+        {
+          "heading": "石宕是人工开采留下的地形",
+          "text": "柯岩作为绍兴古石宕景观之一，岩壁、孤石和巨型石佛保留了采石与雕凿的痕迹。绍兴园林研究也把它和东湖石宕放在一起理解，可比较开采后的高低与人进入石料场的方法。",
+          "source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3000/site/attach/0/1dde746b3af84efaaa247f5acba9aecb.pdf#page=75"
+        },
+        {
+          "heading": "景区把岩、水和鲁镇并置",
+          "text": "景区分为柯岩、鉴湖、鲁镇几个部分。柯岩看岩壁与雕刻，鉴湖体验水上空间，鲁镇以鲁迅作品为灵感营造街巷和情境。游览前知道这几段性质不同，方便决定时间留给石景、行船还是展演。",
+          "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "古代",
+          "text": "柯岩一带的采石让岩壁形态逐步显露。",
+          "source": "https://sxkx.sx.gov.cn/col/col1497326/art/2026/art_b12df9f5ff6b451cb8b8d6794d887f1d.html"
+        },
+        {
+          "date": "明万历年间",
+          "text": "柯岩造像附近留下关于石像历史的摩崖题刻。",
+          "source": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3000/site/attach/0/1dde746b3af84efaaa247f5acba9aecb.pdf#page=75"
+        },
+        {
+          "date": "2000年",
+          "text": "柯岩风景区列为国家4A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从柯岩入口先看石景",
+          "text": "先在开敞位置辨认古石宕的尺度，再沿允许参观的地面步道靠近。若想拍石佛，把人行通道留出来。",
+          "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+        },
+        {
+          "heading": "鉴湖和鲁镇按交通拆开",
+          "text": "出发前确认各片区入口、船线和返程。石景和湖岸往返较长，只游一个片区也可给慢走留够时间。",
+          "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+        }
+      ],
+      "season": "春秋宜步行。强降雨后先确认临水和船线是否开放，夏日少在无遮蔽石面长停。",
+      "food": [
+        {
+          "heading": "鉴湖主题的黄酒小杯",
+          "text": "售卖黄酒处可先尝小杯问酒体，开车或不饮酒可选茶饮。",
+          "source": "https://zh.wikipedia.org/wiki/紹興酒"
+        },
+        {
+          "heading": "柯桥周边酱鸭或粉面",
+          "text": "返程经城区可在街边找小份水乡酱味或清汤面。带回程时间时优先在交通方便处吃。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "柯岩风景区",
+          "url": "https://zh.wikipedia.org/wiki/柯岩风景区"
+        },
+        {
+          "label": "绍兴石宕园林",
+          "url": "https://sxkx.sx.gov.cn/col/col1497326/art/2026/art_b12df9f5ff6b451cb8b8d6794d887f1d.html"
+        },
+        {
+          "label": "《绍兴文博》柯山石宕考察",
+          "url": "https://zjjcmspublic.oss-cn-hangzhou-zwynet-d01-a.internet.cloud.zj.gov.cn/jcms_files/jcms1/web3000/site/attach/0/1dde746b3af84efaaa247f5acba9aecb.pdf#page=75"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shaoxing-keyan-f19edcca8328.webp",
+          "caption": "水岸向柯岩石宕望去",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Keyan_Scenic_Area%2C_2021-07-17_06.jpg"
+        },
+        {
+          "src": "./media/shaoxing-keyan-2579e9554675.webp",
+          "caption": "柯岩石佛和开凿出的立面",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Keyan_Great_Buddha_04_2017-01.jpg"
+        }
+      ]
+    },
+    {
+      "id": "cangqiao-street",
+      "name": "仓桥直街",
+      "district": "越城区",
+      "kind": "district",
+      "coords": [
+        120.57351,
+        30.00032
+      ],
+      "score": "4.7",
+      "summary": "在府山东麓沿环山河找台门和石桥，沿一条仍用于生活的绍兴水巷散步。",
+      "history": [
+        {
+          "heading": "街与河并排的老城住宅",
+          "text": "仓桥直街南北向伸展，西侧环山河和它并行。石桥把河两侧接起，清末民初住宅多带台门。走街时可观察街面入口、沿河背面和跨桥换岸的位置关系。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        },
+        {
+          "heading": "保存的重点还包括住区肌理",
+          "text": "对建筑的修理和街巷保护使多处台门与石桥仍可看到。2003年街区保护获得联合国教科文组织亚太地区遗产保护奖的肯定。现在仍有居民和店铺使用，参观时应按公共范围行走。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清末民初",
+          "text": "今街两侧不少传统住宅在此时期形成。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        },
+        {
+          "date": "20世纪末至21世纪初",
+          "text": "古城街巷保护推进。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        },
+        {
+          "date": "2003年",
+          "text": "街区保护获联合国教科文组织亚太地区文化遗产保护奖肯定。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在两三座桥之间换岸",
+          "text": "从仓桥或附近公共入口开始，依步行路标找一处桥转到对岸。越过一座桥后回望台门墙线，会更清楚水路和陆路的关系。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        },
+        {
+          "heading": "留意门罩与小院进深",
+          "text": "挑几处台门观察石门框、门牌和屋檐。仍有人居住的院落不进入，堂食避开狭窄桥口。",
+          "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+        }
+      ],
+      "season": "清晨可看水乡光线和街巷生活，夜里部分街段人流密。雨后石桥有些光滑。",
+      "food": [
+        {
+          "heading": "街边臭豆腐",
+          "text": "绍兴风味多用发酵卤浸豆腐，炸好后外层脆。辣酱可单放，先尝豆腐本身的味。",
+          "source": "https://zh.wikipedia.org/wiki/臭豆腐"
+        },
+        {
+          "heading": "黄酒配几样凉菜",
+          "text": "店里若有黄酒，先选小杯。茴香豆或少量酱货适合配，之后留时间继续步行。",
+          "source": "https://zh.wikipedia.org/wiki/紹興酒"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "仓桥直街",
+          "url": "https://zh.wikipedia.org/wiki/仓桥直街"
+        }
+      ],
+      "notes": [
+        {
+          "title": "绍兴📍两日游/不走回头路保姆版逛吃攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69d8f6540000000022002617",
+          "takeaway": "作者把仓桥直街和书圣故里接在同一段古城游览中。想沿街小吃，笔记列了臭豆腐、黄酒棒冰和奶油小攀等本地口味。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shaoxing-cangqiao-street-c436d064e93c.webp",
+          "caption": "仓桥直街临河一侧的传统住宅",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cangqiao_Straight_Street_01_2012-07.jpg"
+        },
+        {
+          "src": "./media/shaoxing-cangqiao-street-cb6e5148ea4a.webp",
+          "caption": "从仓桥直街内看台门民居之间的窄街",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Cangqiao_Straight_Street_03_2012-07.jpg"
+        }
+      ]
+    },
+    {
+      "id": "bazi-bridge",
+      "name": "八字桥",
+      "district": "越城区",
+      "kind": "heritage",
+      "coords": [
+        120.587556,
+        30.002417
+      ],
+      "score": "4.7",
+      "summary": "看南宋石梁桥怎样向几个方向下坡，同时解决水路、街巷和两岸住宅通行。",
+      "history": [
+        {
+          "heading": "沿石柱铭文追到南宋重建",
+          "text": "桥的创修年代不详，南宋地方志已有记载。1958年建筑史研究者调查时，发现石柱刻有宝祐年号的重建纪年。序列上的多个年代可以用地方志、石刻和维修资料彼此对照。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "heading": "桥头为什么分叉",
+          "text": "单孔石梁跨越水道，桥东与桥西各有不同方向的桥坡。若只从一边到桥顶容易把它看成普通石桥，转到第二条下桥路观察，会见到行人向几条巷子分流，桥下还能保留通航位置。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南宋嘉泰年间",
+          "text": "地方志已载八字桥。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "date": "1256年",
+          "text": "石柱纪年表明桥在南宋宝祐年间重建。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "date": "1763年",
+          "text": "清代对桥进行大修。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "date": "2014年",
+          "text": "八字桥作为相关遗产点纳入中国大运河系列遗产。",
+          "source": "https://sxrd.sx.gov.cn/art/2019/10/21/art_1488387_39032355.html"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先站桥下看分岔再上桥",
+          "text": "在岸边公共道路找能看到两组桥坡的位置，然后从不同方向上、下桥，体会高差如何与街道对接。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "heading": "向邻近水巷延伸一小段",
+          "text": "同周边传统水巷连逛时，尽量减少在窄桥上停留挡路。早行光线好，可观察门槛和河埠。",
+          "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        }
+      ],
+      "season": "秋冬晴天常适合看石构。雨后桥面有湿滑青苔，注意路过居民和自行车。",
+      "food": [
+        {
+          "heading": "桥巷里的早点",
+          "text": "早餐可找老城摊店蒸糕、米面或豆浆，从一小份吃起。赶路时避免边下坡边吃。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        },
+        {
+          "heading": "水巷茶歇",
+          "text": "去较宽街面找可坐下的店，以茶配茴香豆，给别的支巷留步行时间。",
+          "source": "https://zh.wikipedia.org/wiki/咸亨酒店"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "八字桥",
+          "url": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+        },
+        {
+          "label": "中国大运河",
+          "url": "https://whc.unesco.org/en/list/1443/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "绍兴📍两日游/不走回头路保姆版逛吃攻略",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/69d8f6540000000022002617",
+          "takeaway": "笔记把八字桥放进沈园和仓桥直街之间的古城步行。走到此处可用它作为从园林转向水巷的一站。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shaoxing-bazi-bridge-e01bca9e8c45.webp",
+          "caption": "南侧岸边可见八字桥跨水及分岔的桥坡",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bazi_Bridge_View_from_South_2012-07.JPG"
+        },
+        {
+          "src": "./media/shaoxing-bazi-bridge-6da3b6119377.webp",
+          "caption": "靠近桥头看八字桥的石梁与桥坡",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bazi_Bridge_View_from_South_06_2012-07.JPG"
+        }
+      ]
+    },
+    {
+      "id": "yu-mausoleum",
+      "name": "大禹陵",
+      "district": "越城区",
+      "kind": "heritage",
+      "coords": [
+        120.60944,
+        29.96667
+      ],
+      "score": "4.7",
+      "summary": "会稽山下的礼仪和纪念建筑群，从禹池、碑亭走到禹庙，看治水纪念怎样被保存。",
+      "history": [
+        {
+          "heading": "会稽山与大禹的历史记忆",
+          "text": "大禹纪念传统把会稽地理与治水、祭祀相连。今天的大禹陵由陵、庙、祠与池等部分组成，属于后世长期营建和纪念的空间。沿建筑轴线可以看出不同场所的供奉、礼仪与瞻仰功能。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "heading": "现存构筑物年代不同",
+          "text": "禹庙始建时间在文献中可追至南朝，后世有多次扩建和修护。陵区保存石碑、亭以及祭祀用的主体建筑，近现代亦有重建。看碑文和展板时可把早期文献、纪念传统与现存建筑的年代分别读。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南朝梁初",
+          "text": "据记载禹庙开始营建。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "date": "1976—1981年",
+          "text": "地方开展一轮重要修护。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "date": "1981年",
+          "text": "大禹陵重新公布为浙江省重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "date": "2008年",
+          "text": "重新营建的享殿完工。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿山脚先看陵和庙",
+          "text": "先在禹池附近找陵碑方位，再走进禹庙，辨院落和轴线。想看会稽山坡则另留车程和体力。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "heading": "读现场说明时找不同构筑物年代",
+          "text": "按院落走一轮后选窆石、碑亭或享殿细看。祭礼活动期间可能调整通行，依公告办理。",
+          "source": "https://zh.wikipedia.org/wiki/大禹陵"
+        }
+      ],
+      "season": "春秋登坡舒适，暑期优先平地和阴影。遇雨避开湿滑石阶，活动期间事先查开放动线。",
+      "food": [
+        {
+          "heading": "会稽山下清茶歇脚",
+          "text": "去陵区之前备水，走完陵庙路线可以在山脚村镇找茶或米点。",
+          "source": "https://zh.wikipedia.org/wiki/紹興市"
+        },
+        {
+          "heading": "回老城点绍兴糟味",
+          "text": "山路结束后回城用餐，糟鸡或糟毛豆可选小份，搭米饭和清淡蔬菜。",
+          "source": "https://zh.wikipedia.org/wiki/紹興酒"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大禹陵",
+          "url": "https://zh.wikipedia.org/wiki/大禹陵"
+        },
+        {
+          "label": "会稽山",
+          "url": "https://zh.wikipedia.org/wiki/会稽山"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shaoxing-yu-mausoleum-e436834c1f0a.webp",
+          "caption": "大禹陵的陵碑与碑亭",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yu_the_Great_mausoleum_stele_in_Shaoxing%2C_Zhejiang%2C_China.jpg"
+        },
+        {
+          "src": "./media/shaoxing-yu-mausoleum-9e5b40739bd4.webp",
+          "caption": "大禹陵建筑群的一处祭祀殿堂",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A6%B9%E9%99%B5%2C_2020-10-31_17.jpg"
+        }
+      ]
+    }
+  ]
+}

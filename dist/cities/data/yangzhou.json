@@ -1,0 +1,814 @@
+{
+  "id": "yangzhou",
+  "name": "扬州",
+  "english": "Yangzhou",
+  "theme": "湖柳青与园林灰砖",
+  "subtitle": "从蜀冈沿水走进盐商宅园",
+  "intro": "瘦西湖与蜀冈辨地形，个园、何园和东关街读清代扬州，汉陵苑、八怪纪念馆和运河馆则把古墓、画家与水路放回各自年代。",
+  "places": [
+    {
+      "id": "slender-west-lake",
+      "name": "瘦西湖",
+      "district": "邗江区／广陵区",
+      "kind": "nature",
+      "coords": [
+        119.4175,
+        32.41
+      ],
+      "score": "4.9",
+      "summary": "沿窄长水道看五亭桥和白塔，借扬州的城市水系读懂清代沿河园林。",
+      "history": [
+        {
+          "heading": "护城河怎样成为景观长廊",
+          "text": "这道水本是扬州城北的一段河道，和唐宋城郭的水系相连。明清时盐商和士绅沿河经营园亭，原来要拐弯才能看到的河岸逐段有了各自景色。水面不宽，隔岸楼台与低堤常在同一片视野里。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        },
+        {
+          "heading": "从水上把分散园亭连起来",
+          "text": "乾隆年间园林经营达到高峰。五亭桥同时提供通行、停留和观景，白塔让视线从横长水面转向高处。李斗记述的沿湖景致包含桥、园、柳堤和寺院，显示清代扬州把日常水路经营成连续的游赏空间。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "唐宋时期",
+          "text": "旧城护城水系奠定瘦西湖的河道基础。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        },
+        {
+          "date": "明清",
+          "text": "盐商和士绅陆续在河道两岸建园，以水连成游赏带。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        },
+        {
+          "date": "2014年",
+          "text": "瘦西湖有关遗产点纳入中国大运河系列世界遗产。",
+          "source": "https://www.jsrd.gov.cn/qwfb/cwhgb/d_11451/202305/P020230509570866659508.pdf#page=96"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先走长堤，再过五亭桥",
+          "text": "由南部游线进入时先沿柳堤认水面的走向，抵达五亭桥前找一处可把桥与白塔都纳入视野的岸边。过桥后从相反方向看，亭柱和水面叠合的角度会变。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        },
+        {
+          "heading": "在二十四桥一带拆分游线",
+          "text": "若只想走一小段，先在导览图上确认主要出口。步行和游船看到的高度不同，想坐船可先核对码头区间、当天运营与回程。",
+          "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+        }
+      ],
+      "season": "春天适宜看柳树和花木，旺日宜早点到。夏天可避开正午，临水风雨时留意船班和园内石面。",
+      "food": [
+        {
+          "heading": "湖边汤包配烫干丝",
+          "text": "把汤包放勺里先开小口，再尝汤汁。干丝选较清爽的做法，能辨出细切豆干和调味的区别。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "午间一盘扬州炒饭",
+          "text": "沿景区外街巷找小份炒饭，粒散而不干比配料数量更值得留意。",
+          "source": "https://zh.wikipedia.org/wiki/扬州炒饭"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "瘦西湖",
+          "url": "https://zh.wikipedia.org/wiki/瘦西湖"
+        },
+        {
+          "label": "中国大运河",
+          "url": "https://whc.unesco.org/en/list/1443/"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍周末扬州游｜打卡景点+吃喝住行全攻略",
+          "author": "小q吃不饱",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/az8w59k0/",
+          "takeaway": "公开引述把五亭桥和二十四桥列为夜游观察点。可按当天夜游安排，留一段湖边步行时间比较桥体与水面倒影。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/yangzhou-slender-west-lake-2d145fa8adfc.webp",
+          "caption": "从湖面望向五亭桥和白塔",
+          "author": "Amarespeco",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Five_Pavilion_Bridge_and_White_Pagoda_2017.jpg"
+        },
+        {
+          "src": "./media/yangzhou-slender-west-lake-45fe48467cbd.webp",
+          "caption": "徐园前的池水和柳荫",
+          "author": "Gisling",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xu_Garden.jpg"
+        }
+      ]
+    },
+    {
+      "id": "ge-garden",
+      "name": "个园",
+      "district": "广陵区",
+      "kind": "heritage",
+      "coords": [
+        119.4381472,
+        32.4020139
+      ],
+      "score": "4.8",
+      "summary": "从竹林进清代盐商宅园，绕四季假山看石材、路径、光影怎么变。",
+      "history": [
+        {
+          "heading": "盐商住宅背后的造园",
+          "text": "嘉庆年间，两淮盐商黄至筠在旧园基础上重建个园。庭院与宅邸相接，连起来是清代商人生活和待客的空间。园名借竹叶形状与字形相似的意趣，竹子同时用来分隔视线和步行。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        },
+        {
+          "heading": "用石材讲出四个季节",
+          "text": "园子以不同形态和质感的石头做四季假山。春景借竹与尖石，夏景用湖石营出玲珑变化，秋景偏重高峻，冬景用色浅的石材。四组空间靠墙、窗和楼道串联，走进和退开时看到的层次不同。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1818年",
+          "text": "黄至筠在明代旧园遗址上重建并定园名。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        },
+        {
+          "date": "1862年前后",
+          "text": "园易主李氏，园内空间继续经营。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        },
+        {
+          "date": "1988年",
+          "text": "个园列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "逐一认出四组假山",
+          "text": "先进园看导览里的四季位置，再沿开放小路观察石纹和光线。高台和窄洞处先让同行者通过，不踩石组外侧找机位。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        },
+        {
+          "heading": "从园林走回东关街住宅",
+          "text": "挑一处漏窗从两侧各看一次，再进靠近街面的宅邸部分，对比待客、起居、赏景各自用的空间。",
+          "source": "https://zh.wikipedia.org/wiki/个园"
+        }
+      ],
+      "season": "春秋竹色、水汽和光线变化丰富。梅雨期和雨后留意窄石路，暑天优先竹林及有顶游廊。",
+      "food": [
+        {
+          "heading": "东关街藕粉圆",
+          "text": "藕粉制的外皮透明黏软，馅心常偏甜。一小碗适合走完宅园后歇脚。",
+          "source": "https://zh.wikipedia.org/wiki/扬州市"
+        },
+        {
+          "heading": "盐商宅旁的一碗面",
+          "text": "在东关街支巷找浇头面或饺面，想继续步行可少点汤包和主食的叠加份量。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "个园",
+          "url": "https://zh.wikipedia.org/wiki/个园"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍周末扬州游｜打卡景点+吃喝住行全攻略",
+          "author": "小q吃不饱",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/az8w59k0/",
+          "takeaway": "公开引述建议看园时听一段叠石讲解。到个园后可先认四季假山的材质和进出方向，再沿游线找窗框里的借景。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/yangzhou-ge-garden-80d7abf753d3.webp",
+          "caption": "个园竹林与石组",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Bamboo_Garden_in_Yangzhou.JPG"
+        },
+        {
+          "src": "./media/yangzhou-ge-garden-9d20388db6de.webp",
+          "caption": "个园一处叠石与水面",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240805_Ge_Yuan_(201008).jpg"
+        }
+      ]
+    },
+    {
+      "id": "he-garden",
+      "name": "何园",
+      "district": "广陵区",
+      "kind": "heritage",
+      "coords": [
+        119.44332,
+        32.38818806
+      ],
+      "score": "4.8",
+      "summary": "在晚清宅园走一遍双层复道，透过花窗看住宅、池水和片石山房如何相连。",
+      "history": [
+        {
+          "heading": "一处以归隐诗文命名的宅园",
+          "text": "清末何芷舠营建私园，取陶渊明诗文的意趣称寄啸山庄。宅院包括居住区、花园、祠堂和后来并入的片石山房。何园所在的南河下一带过去聚集许多带园林的住宅，可连着旧街看住宅尺度。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        },
+        {
+          "heading": "双层复道组织看景的高度",
+          "text": "檐下廊道穿过楼、厅、院，把进入住宅、绕行池塘和眺望假山分成不同楼层。夹墙有形态不一的花窗，同一池水在窗洞中只是局部，再走到上层则可看到完整院落。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1862年",
+          "text": "何氏开始营建。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        },
+        {
+          "date": "1875年",
+          "text": "寄啸山庄主体建成。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        },
+        {
+          "date": "1883年",
+          "text": "片石山房并入宅园。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        },
+        {
+          "date": "1988年",
+          "text": "何园列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在池边和二层各看一次",
+          "text": "按开放动线上楼之前先在水心亭附近辨认池岸。上楼后再看同一院子，注意亭、窗和廊的距离。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        },
+        {
+          "heading": "给片石山房留一段时间",
+          "text": "看完廊道别急着出园，可以比较片石山房的石壁和前园开阔水面。院内参观与摄影以现场开放为准。",
+          "source": "https://zh.wikipedia.org/wiki/何园"
+        }
+      ],
+      "season": "晴天适合看花窗投影。下雨也可走有顶回廊，雨后注意楼梯、门槛和石板。",
+      "food": [
+        {
+          "heading": "徐凝门一带的虾籽馄饨",
+          "text": "先尝几口清汤，再决定要不要加胡椒。东关街和南河下两处都能找到淮扬口味的简餐。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "午间清炖狮子头",
+          "text": "想坐下来吃淮扬菜，可分一份清炖狮子头，先尝原汤再配米饭或干丝。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "何园",
+          "url": "https://zh.wikipedia.org/wiki/何园"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍周末扬州游｜打卡景点+吃喝住行全攻略",
+          "author": "小q吃不饱",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/az8w59k0/",
+          "takeaway": "公开引述建议给何园的建筑细部留出时间。可带着讲解走回廊，留意楼上与地面各自能看到的院景。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/yangzhou-he-garden-36349cf1952b.webp",
+          "caption": "何园花园中的池塘、亭子与双层复道",
+          "author": "Gisling",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:He_Garden.jpg"
+        },
+        {
+          "src": "./media/yangzhou-he-garden-d338af4ce47b.webp",
+          "caption": "越过片石和池水看水心亭",
+          "author": "Nnu-11-22100527",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shuixin_paviliom.JPG"
+        }
+      ]
+    },
+    {
+      "id": "daming-temple",
+      "name": "大明寺",
+      "district": "邗江区",
+      "kind": "heritage",
+      "coords": [
+        119.40833,
+        32.42167
+      ],
+      "score": "4.8",
+      "summary": "蜀冈高处的古寺，将鉴真纪念堂、栖灵塔与山下的瘦西湖放在同一条视线上。",
+      "history": [
+        {
+          "heading": "寺名和蜀冈的历史层次",
+          "text": "寺院得名于南朝刘宋的大明年号。隋代在寺中建栖灵塔，后因火灾不存。今日重建塔可以帮助辨认寺院在蜀冈山势中的位置，辨读建筑时以现场年代说明为准。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        },
+        {
+          "heading": "从扬州寺院到跨海佛教交流",
+          "text": "唐代鉴真曾在此住持。多次东渡后抵达日本，参与戒律传播和唐招提寺营建。现在的纪念堂以院落和建筑构件讲述这段往来，寺内仍有日常礼佛活动。",
+          "source": "https://zh.wikipedia.org/wiki/鑒真"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "南朝刘宋大明年间",
+          "text": "寺院创建，后沿用大明寺名。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        },
+        {
+          "date": "601年",
+          "text": "隋代奉诏营建栖灵塔。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        },
+        {
+          "date": "8世纪中叶",
+          "text": "鉴真抵日并继续弘法。",
+          "source": "https://zh.wikipedia.org/wiki/鑒真"
+        },
+        {
+          "date": "20世纪后期",
+          "text": "寺内纪念及重建项目陆续开放。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先辨山门、纪念堂和塔",
+          "text": "上到蜀冈后先看寺区导览，从主殿进到鉴真纪念堂，再观察纪念建筑的屋檐和院落。礼佛时给香客留通道。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        },
+        {
+          "heading": "登高和看殿分开安排",
+          "text": "塔的开放与登高条件以现场为准。体力有限时可从台阶下仰看，也可在蜀冈的开放路段回望瘦西湖方向。",
+          "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+        }
+      ],
+      "season": "春秋合适走坡路。风大或雨后先走寺院地面，山区台阶别赶路。",
+      "food": [
+        {
+          "heading": "山脚一碗素面",
+          "text": "参观中若想用素食，先问寺院当日是否营业。也可下到景区外，找菌菇、青菜等清汤浇头。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "扬州早茶点两样",
+          "text": "蟹黄汤包、三丁包、大煮干丝可按同行人数分食。看寺院前留出步行缓冲。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "大明寺",
+          "url": "https://en.wikipedia.org/wiki/Daming_Temple"
+        },
+        {
+          "label": "鉴真",
+          "url": "https://zh.wikipedia.org/wiki/鑒真"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/yangzhou-daming-temple-bd5ffb62d536.webp",
+          "caption": "蜀冈大明寺的山门",
+          "author": "Gisling",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Daming_temple.JPG"
+        },
+        {
+          "src": "./media/yangzhou-daming-temple-913dbe00a2fc.webp",
+          "caption": "大明寺入口的牌坊",
+          "author": "Huangchenhai",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Archway%2C_Daming_Temple%2C_Yangzhou.jpg"
+        }
+      ]
+    },
+    {
+      "id": "grand-canal-museum",
+      "name": "中国大运河博物馆",
+      "district": "广陵区",
+      "kind": "museum",
+      "coords": [
+        119.42192,
+        32.36464
+      ],
+      "score": "4.9",
+      "summary": "在三湾看运河怎样连接城市、工艺和航运，再回到户外看看现实水道。",
+      "history": [
+        {
+          "heading": "运河的历史超过一条河道",
+          "text": "邗沟代表扬州一带较早的人工水路。历代河段不断开凿、改线，隋代统筹的运河进一步连接区域水系。运河的使用牵动漕粮运输、生产流通和沿岸城市建设。",
+          "source": "https://whc.unesco.org/en/list/1443/"
+        },
+        {
+          "heading": "三湾里的当代专题馆",
+          "text": "博物馆设在运河三湾生态文化公园，由南京博物院运营。展览以流域和多个时期为尺度，将水工、交通工具、岸边工艺和城镇生活放在一起。前后室内外对照，可以看到城市运河作为工程和公共水岸的双重面貌。",
+          "source": "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "春秋时期",
+          "text": "吴地开邗沟，沟通江淮。",
+          "source": "https://zh.wikipedia.org/wiki/邗沟"
+        },
+        {
+          "date": "隋代",
+          "text": "多段运河贯通南北相关流域。",
+          "source": "https://whc.unesco.org/en/list/1443/"
+        },
+        {
+          "date": "2014年",
+          "text": "中国大运河列入世界遗产名录。",
+          "source": "https://whc.unesco.org/en/list/1443/"
+        },
+        {
+          "date": "2021年",
+          "text": "扬州中国大运河博物馆开馆。",
+          "source": "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进馆先看总览和地图",
+          "text": "先用大运河基本展建立流域方位，再选古代水工、船舶、扬州地方主题深入看。预约、行李及特展规则以馆方为准。",
+          "source": "https://www.grandcanalmuseum.cn/visit"
+        },
+        {
+          "heading": "走到三湾看现实水系",
+          "text": "若天气合适，出馆把展板上的河道与三湾公园岸线对照。从人行道观察弯道、水位和城市边界即可。",
+          "source": "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+        }
+      ],
+      "season": "阴雨天可以把大部分时间排给馆内。假日热门，出发前确认放票时段以及公园返程交通。",
+      "food": [
+        {
+          "heading": "三湾附近的淮扬简餐",
+          "text": "时间紧可找清汤面配一小份点心。想吃家常菜，把正式用餐放到看馆之后。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "回老城尝干丝和狮子头",
+          "text": "大煮干丝与清炖狮子头都有细致的汤味，适合分着尝，再配一份青菜清口。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "中国大运河博物馆",
+          "url": "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+        },
+        {
+          "label": "中国大运河",
+          "url": "https://whc.unesco.org/en/list/1443/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/yangzhou-grand-canal-museum-c52ecdf18832.webp",
+          "caption": "三湾公园的中国大运河博物馆外观",
+          "author": "FoolPiasar",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:China_Grand_Canal_Museum.jpg"
+        },
+        {
+          "src": "./media/yangzhou-grand-canal-museum-b38c0b786bc1.webp",
+          "caption": "大运河博物馆隋代主题展中的展品",
+          "author": "章彦博",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%A4%A7%E8%BF%90%E6%B2%B3%E5%8D%9A%E7%89%A9%E9%A6%86%E9%9A%8B%E7%82%80%E5%B8%9D%E4%B8%8E%E5%A4%A7%E8%BF%90%E6%B2%B3.jpeg"
+        }
+      ]
+    },
+    {
+      "id": "dongguan-street",
+      "name": "东关街",
+      "district": "广陵区",
+      "kind": "district",
+      "coords": [
+        119.4416,
+        32.39971
+      ],
+      "score": "4.7",
+      "summary": "从东关城门走进东西向老街，沿门牌找老字号、盐商住宅与会馆。",
+      "history": [
+        {
+          "heading": "连接城门和旧城商业的街",
+          "text": "东关街向西通旧城大东门，向东到旧时的新城东关。小街虽窄，却承担商业通行功能。盐行、会馆、酱园和小店逐渐聚集，沿街门面常在背后接出更深的院落。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        },
+        {
+          "heading": "商业地段也有藏书与住宅",
+          "text": "盐商经营的住宅与园林嵌在街巷中，街南书屋一带曾供文人聚会。看会馆、宅门、商号三种门面时，可从入口宽窄和装饰读不同使用者，街道也就不只有今天的零售门店。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "清代",
+          "text": "盐商、书屋和商号分布在东关街及支巷。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        },
+        {
+          "date": "19世纪中叶",
+          "text": "小玲珑山馆在战事中毁损。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        },
+        {
+          "date": "21世纪初",
+          "text": "街区保护推进，部分历史建筑空间复建。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "由城门位置辨认街巷轴",
+          "text": "先从东侧进入，向西走一段再沿小巷绕回主街。看到山陕会馆、逸圃等标牌可站开一点，看窄街和院落边界。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        },
+        {
+          "heading": "把个园留作单独一站",
+          "text": "个园与街区相连，售检票和街巷开放属于不同线路。只想散步时，挑一两处老铺与会馆外观即可。",
+          "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        }
+      ],
+      "season": "春秋适宜步行，节庆和夜晚主街人流较密。清晨更容易看沿街门面细节。",
+      "food": [
+        {
+          "heading": "东关街的酱菜与包子",
+          "text": "四美酱菜等沿街老号可买小份带走。尝包子时先从三丁、豆沙等差异明显的馅料入手。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "桂花糖藕或甜点",
+          "text": "点心和酱菜都便于分享。先问当天制作的品种，再按照行走和存放时间买。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "东关街",
+          "url": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "📍周末扬州游｜打卡景点+吃喝住行全攻略",
+          "author": "小q吃不饱",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/az8w59k0/",
+          "takeaway": "公开引述把东关街放在傍晚散步。可以挑一段看白墙黛瓦和亮灯后的铺面，沿街吃点心，再从侧巷离开。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/yangzhou-dongguan-street-64285fd4e5eb.webp",
+          "caption": "从高处看东关街两侧的老房屋面",
+          "author": "rheins",
+          "license": "CC BY 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%9C%E5%85%B3%E8%A1%97_-_Dongguan_Street_-_2015.04_-_panoramio.jpg"
+        },
+        {
+          "src": "./media/yangzhou-dongguan-street-9ae0e99d1172.webp",
+          "caption": "东关街逸圃的砖石门面",
+          "author": "猫猫的日记本",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yi_pu_in_Dongguan_Street_2011-04.JPG"
+        }
+      ]
+    },
+    {
+      "id": "eight-eccentrics-museum",
+      "name": "扬州八怪纪念馆",
+      "district": "广陵区",
+      "kind": "museum",
+      "coords": [
+        119.42599,
+        32.40088
+      ],
+      "score": "4.6",
+      "summary": "走进西方寺旧址，沿画家寄居与交游的线索理解清代扬州的书画圈。",
+      "history": [
+        {
+          "heading": "“八怪”是一组群体称呼",
+          "text": "清代扬州书画市场活跃，金农、郑燮、汪士慎等画家在此活动。八怪并无唯一名单，纪念馆陈设多位常被归入这一传统的画家。梅、兰、竹、石和题跋，可以看出他们如何以笔墨表现不同的个性。",
+          "source": "https://zh.wikipedia.org/wiki/揚州八怪"
+        },
+        {
+          "heading": "西方寺是金农晚年落脚处",
+          "text": "纪念馆位于驼岭巷西方寺旧址，金农晚年寄居于此。寺内留存明清建筑及碑刻，把寺院空间和地方收藏连在一起。纪念馆把人的经历、笔墨和地理放在原址附近，便于理解画家在商业城市中的交游。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明代",
+          "text": "西方寺楠木大殿始建。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        },
+        {
+          "date": "1763年",
+          "text": "晚年寄居西方寺的金农去世。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        },
+        {
+          "date": "1993年",
+          "text": "扬州八怪纪念馆建成开馆。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进馆选两位画家对照",
+          "text": "可先找金农和郑燮，从字形、用墨宽窄、画面留白在展签里看差别。馆藏展品随展陈而变，留意复制品与原件的区别。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        },
+        {
+          "heading": "出展室看大殿和碑廊",
+          "text": "走到西方寺建筑段再看木构与碑廊，后续可出驼岭巷接老城街。场馆末次入场以公告为准。",
+          "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        }
+      ],
+      "season": "小型馆适合阴雨和暑日。看碑刻可选光线平稳的上午，避免研学团集中时堵在狭窄展线。",
+      "food": [
+        {
+          "heading": "汶河路附近汤面",
+          "text": "先从小份饺面或清汤面补充体力，再逛老街。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "早茶的千层油糕",
+          "text": "油糕蒸得层层分开，适合和咸口包点同吃。点之前可问甜度。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "扬州八怪纪念馆",
+          "url": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+        },
+        {
+          "label": "扬州八怪",
+          "url": "https://zh.wikipedia.org/wiki/揚州八怪"
+        },
+        {
+          "label": "西方寺大殿",
+          "url": "https://zh.wikipedia.org/wiki/西方寺大殿"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/yangzhou-eight-eccentrics-museum-917122f00d39.webp",
+          "caption": "扬州八怪纪念馆的入口",
+          "author": "huangdan2060",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Eight_Eccentrics_of_Yangzhou_1.jpg"
+        },
+        {
+          "src": "./media/yangzhou-eight-eccentrics-museum-a6afa81b9a03.webp",
+          "caption": "西方寺旧址内与书画纪念相关的匾额",
+          "author": "huangdan2060",
+          "license": "Public domain",
+          "licenseUrl": "",
+          "credit": "https://commons.wikimedia.org/wiki/File:Eight_Eccentrics_of_Yangzhou_2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "han-guangling-tomb",
+      "name": "汉广陵王墓博物馆",
+      "district": "邗江区",
+      "kind": "museum",
+      "coords": [
+        119.42492,
+        32.42655
+      ],
+      "score": "4.7",
+      "summary": "在汉陵苑看迁移保护的西汉木椁，读黄肠题凑的用料、叠砌和空间。",
+      "history": [
+        {
+          "heading": "高邮山中出土的西汉王墓",
+          "text": "墓本在高邮天山一带。发掘记录表明它与广陵王刘胥有关，木椁分层组织多个空间，用大型木构件做墓室。出土位置和今天参观的汉陵苑分属两个地方。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        },
+        {
+          "heading": "迁入扬州后可从不同高度看木作",
+          "text": "考古发掘后墓葬整体迁移保护。实物能够说明黄肠题凑怎样用木材和端头排列形成围护，也能看见工程对人力与原料的需求。参观时结合剖面图判断墓室和通道位置。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "西汉",
+          "text": "广陵地区营建王墓。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        },
+        {
+          "date": "1979年",
+          "text": "天山汉墓启动考古发掘。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        },
+        {
+          "date": "1982年",
+          "text": "天山汉墓列为江苏省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        },
+        {
+          "date": "20世纪后期",
+          "text": "发掘后迁移保护并形成扬州汉陵苑。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先读俯视图再沿参观步道",
+          "text": "比较木椁、隔墙、墓道和椁室的方向，观察木料端头在转角怎么排列。展厅内以护栏与拍摄规定为准。",
+          "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        },
+        {
+          "heading": "带上它与大运河馆的比较问题",
+          "text": "墓葬讲西汉广陵地区的资源与身份，运河馆讲通道和城市变化。先各安排半天，再把年代和地点放入同一张地图。",
+          "source": "https://whc.unesco.org/en/list/1443/"
+        }
+      ],
+      "season": "春秋参观户外部分较轻松。暑天宜先入馆，带孩子可事先读一张简单墓室平面图。",
+      "food": [
+        {
+          "heading": "蜀冈附近的茶食",
+          "text": "汉陵苑附近行程以看墓为主，点心可提前从城内准备。想坐下来可往城里找包子、蒸饺配茶。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        },
+        {
+          "heading": "扬州热汤配干丝",
+          "text": "返城用餐可选大煮干丝配清汤菜，让一顿饭保留豆制品和汤底的细味。",
+          "source": "https://zh.wikipedia.org/wiki/淮揚菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汉广陵王墓博物馆",
+          "url": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/yangzhou-han-guangling-tomb-4a8d23d5c3d6.webp",
+          "caption": "扬州汉陵苑入口",
+          "author": "User:Vmenkov",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Han_Guangling_Tomb_Museum_-_entrance_-_P1120912.JPG"
+        },
+        {
+          "src": "./media/yangzhou-han-guangling-tomb-c01f275c3866.webp",
+          "caption": "俯看广陵王刘胥墓的木椁陈列",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Liu_Xu_seen_from_above.jpg"
+        }
+      ]
+    }
+  ]
+}

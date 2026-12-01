@@ -1,0 +1,797 @@
+{
+  "id": "ningbo",
+  "name": "宁波",
+  "english": "Ningbo",
+  "theme": "港城靛蓝与甬江石色",
+  "subtitle": "从藏书楼读到三江口与海港",
+  "intro": "天一阁和鼓楼帮你找旧城，老外滩看通商沿岸，宁波博物馆串起城市史。东钱湖、保国寺、天童寺和溪口，则把湖岸、木构和近代街镇连入同一张地图。",
+  "places": [
+    {
+      "id": "tianyi-pavilion",
+      "name": "天一阁",
+      "district": "海曙区",
+      "kind": "museum",
+      "coords": [
+        121.53583,
+        29.87361
+      ],
+      "score": "4.9",
+      "summary": "从月湖西侧进明代藏书楼，看藏书、防火与园林分区怎样同时运作。",
+      "history": [
+        {
+          "heading": "范钦给典籍找了一座专用楼",
+          "text": "明嘉靖年间，范钦营建私家藏书楼。藏书中特别多地方志、政书与科举资料，有些来源于他的任职经历。楼前水池用于防火，书库布局与楼名都关联以水防火的观念。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        },
+        {
+          "heading": "从范氏家藏到公共文化机构",
+          "text": "范氏后代以分持钥匙和书籍不轻易出阁等规矩维持藏书。清代学者黄宗羲入阁查阅并编目。典籍近代经历散失和迁藏，后来通过征集、回收和整理进入公共博物馆的管理与展陈。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1561—1566年",
+          "text": "范钦营建天一阁藏书楼。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        },
+        {
+          "date": "17世纪后期",
+          "text": "黄宗羲获准登楼查阅并整理书目。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        },
+        {
+          "date": "1982年",
+          "text": "天一阁列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先找藏书楼与水池",
+          "text": "在院里看楼的位置、池岸和防火间距，再去展馆读地方志和旧书版式。册页容易受光，展览陈设依馆方安排。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        },
+        {
+          "heading": "从藏书区拐到园林和尊经阁",
+          "text": "沿公共动线比较书楼紧凑的立面和相邻园林。时间充足可出馆走月湖西侧，看看私家文化建筑与城市水系的距离。",
+          "source": "https://zh.wikipedia.org/wiki/天一阁"
+        }
+      ],
+      "season": "春秋园林宜慢走，阴雨时适合看藏书主题。遇假日先核对预约和走入的门区。",
+      "food": [
+        {
+          "heading": "月湖附近的宁波汤圆",
+          "text": "猪油芝麻馅香浓，点几只和清茶搭配。上桌先稍等，避免热馅烫口。",
+          "source": "https://www.ihningbo.cn/directory/show/60"
+        },
+        {
+          "heading": "老城热面配年糕",
+          "text": "想吃咸口可在柳汀街周边找年糕汤，先尝米香和汤底再加咸菜。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天一阁",
+          "url": "https://zh.wikipedia.org/wiki/天一阁"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🌊宁波周末特种兵出行攻略",
+          "author": "新垣结衣",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/en/discovery/item/6970e4ae0000000022009440",
+          "takeaway": "笔记的月湖段推荐观察红墙与竹影。游天一阁后，可以接月湖水边和绿荫步道，再向市中心安排下一站。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/ningbo-tianyi-pavilion-cba137ccd791.webp",
+          "caption": "天一阁博物院的门楼",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240827_Tianyige_Bowuyuan_(145324).jpg"
+        },
+        {
+          "src": "./media/ningbo-tianyi-pavilion-74965ed4388f.webp",
+          "caption": "天一阁内的水池、园石与树木",
+          "author": "Mx. Granger",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tianyi_Pavilion%2C_Ningbo.jpg"
+        }
+      ]
+    },
+    {
+      "id": "drum-tower",
+      "name": "宁波鼓楼",
+      "district": "海曙区",
+      "kind": "landmark",
+      "coords": [
+        121.542361,
+        29.876306
+      ],
+      "score": "4.7",
+      "summary": "沿中山路走到唐代子城南门位置，从清代楼身和民国时钟读叠加的城市功能。",
+      "history": [
+        {
+          "heading": "州治迁到三江口留下南门",
+          "text": "唐代明州移治后，在今鼓楼附近营建官署和子城。所在门楼为南门，其后以不同名称反复重建。钟鼓与刻漏起计时和提示的作用，门楼也参加城市管理。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        },
+        {
+          "heading": "楼体上的西式报时构件",
+          "text": "今天下部城门和传统屋顶主体以晚清重建为主。民国时增设钟台，与传统楼檐同处一个立面。看四面表盘，可从报时技术理解一座旧城楼怎样被持续使用。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "821年",
+          "text": "唐代明州迁治后营建子城南门。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        },
+        {
+          "date": "1855年",
+          "text": "清代重建，形成现今楼体的主要格局。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        },
+        {
+          "date": "1930年",
+          "text": "民国增设自鸣钟。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        },
+        {
+          "date": "2011年",
+          "text": "宁波鼓楼列为浙江省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在两侧各看一次屋顶",
+          "text": "先从中山路侧看门洞、檐口和钟台，再穿城门进入内侧步行街，从北侧看匾额。上下楼以场馆开放为准。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        },
+        {
+          "heading": "把鼓楼和天一阁分成两站",
+          "text": "从古城行政空间走向月湖周边文教空间。节假日人多时可在外围看城楼，再转向安静的巷道。",
+          "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        }
+      ],
+      "season": "春秋适合叠加老街步行。晚上可看对街亮灯，白天则较易辨屋面结构。",
+      "food": [
+        {
+          "heading": "鼓楼街口油赞子",
+          "text": "老城小吃形似麻花，咸口和甜口都可小份买。排队若占窄街，可以去空处吃。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "宁波汤圆与芝麻馅",
+          "text": "想坐下休息可点少量汤圆，咸口正餐后再尝便于控制份量。",
+          "source": "https://www.ihningbo.cn/directory/show/60"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "宁波鼓楼",
+          "url": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-drum-tower-f933efaf1adf.webp",
+          "caption": "中山路一侧看宁波鼓楼及其钟楼",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ningbo_Drum_Tower_1.jpg"
+        },
+        {
+          "src": "./media/ningbo-drum-tower-002ee5e4d108.webp",
+          "caption": "宁波鼓楼的文物保护碑",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ningbo_Gulou_2013.07.27_08-28-30.jpg"
+        }
+      ]
+    },
+    {
+      "id": "old-bund",
+      "name": "宁波老外滩",
+      "district": "江北区",
+      "kind": "district",
+      "coords": [
+        121.55647,
+        29.8792
+      ],
+      "score": "4.7",
+      "summary": "沿江北岸对读老关署与码头，顺三江口想象近代宁波的开埠和贸易。",
+      "history": [
+        {
+          "heading": "旧水路与对外通商叠在江北岸",
+          "text": "三江口长期有船运和商品交换。十九世纪宁波开埠后，江北岸开辟新的码头，逐步形成外商及领事、海关、教堂等相关建筑分布。观察浙海关旧址与岸线的距离，能理清通商建筑往来水陆两端的方式。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "heading": "港口功能变化后街区更新",
+          "text": "二十世纪江北岸的航运与商业地位经历变化，后来修理并改造为滨水公共街区。今天步道同时经过较早的旧址和新开的店面，逛时可从门牌、材料和建筑位置分辨早期遗存。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1842年",
+          "text": "宁波被列为通商口岸之一。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "date": "1844年",
+          "text": "宁波正式开埠，江北岸形成新的通商空间。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "date": "1927年",
+          "text": "当时政府收回江北岸部分行政管理权。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "date": "2002年起",
+          "text": "街区进入一轮旅游与商业改造。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿水看三江口，再转进街里",
+          "text": "留意江北岸与对岸城市天际线，走到街内再找教堂、关署和旧宅门牌。未对公众开放的建筑可以从街面看。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "heading": "把日间看构件和夜景分开",
+          "text": "白天拍砖石和老窗更清楚，黄昏可回到水边看桥与两岸灯光。江风较大时不需停太久。",
+          "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        }
+      ],
+      "season": "春秋傍晚适合沿江步行。台风及强风天气看官方预警和栈道开放情况。",
+      "food": [
+        {
+          "heading": "江北一带的咸鲜海味",
+          "text": "正餐可找本地海鲜做法，雪菜海鱼保留咸香，按时令选鲜品并确认计价。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "宁波年糕做宵夜",
+          "text": "看完江景可找份炒年糕或清汤年糕。清淡口味可请店家少放雪菜。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "宁波老外滩",
+          "url": "https://zh.wikipedia.org/wiki/宁波老外滩"
+        },
+        {
+          "label": "三江口",
+          "url": "https://zh.wikipedia.org/wiki/三江口_(宁波)"
+        }
+      ],
+      "notes": [
+        {
+          "title": "🌊宁波周末特种兵出行攻略",
+          "author": "新垣结衣",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/en/discovery/item/6970e4ae0000000022009440",
+          "takeaway": "作者把老外滩留到傍晚沿江走，等街区亮灯后再看夜景。想看水岸和老楼两种光线，可在日落前到达。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/ningbo-old-bund-33554790cecd.webp",
+          "caption": "宁波老外滩的入口和街面",
+          "author": "钉钉",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ningbo_Old_Bund.jpg"
+        },
+        {
+          "src": "./media/ningbo-old-bund-d4d1948f0c5a.webp",
+          "caption": "江北岸保留的浙海关旧址",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Zhejiang_Custom_Site_in_Ningbo_20161001_(1).jpg"
+        }
+      ]
+    },
+    {
+      "id": "ningbo-museum",
+      "name": "宁波博物馆",
+      "district": "鄞州区",
+      "kind": "museum",
+      "coords": [
+        121.541222,
+        29.817389
+      ],
+      "score": "4.9",
+      "summary": "在王澍设计的山形建筑里看宁波历史，再到外墙近读回收砖瓦和竹纹混凝土。",
+      "history": [
+        {
+          "heading": "两种施工材料留住地方工艺",
+          "text": "建筑外部采用瓦爿墙和竹模板混凝土。拆迁收集的旧砖瓦、缸片等重新拼入高墙，竹模板拆掉后留在混凝土上的纹路则来自另一种工序。站近辨材料、退开辨山形，能把地方传统和当代建造放在一起。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        },
+        {
+          "heading": "展厅以水路把城市史串起来",
+          "text": "馆内的宁波历史及民俗展覆盖史前文化、城市发展、对外贸易和近代生活。看商贸部分可联系旧城三江口的位置，也可把海岸线、航路与展品流通方向一起读。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2004年",
+          "text": "宁波博物馆新馆获批立项并选址鄞州。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        },
+        {
+          "date": "2008年",
+          "text": "王澍设计的新馆开馆。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        },
+        {
+          "date": "2012年",
+          "text": "宁波博物馆评为国家一级博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进馆前看墙面和台阶",
+          "text": "从允许行走的室外步道靠近瓦爿墙，对照砖瓦、缸片和混凝土纹理。再退一段看外檐不平整的转折。",
+          "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        },
+        {
+          "heading": "按一个主题进展厅",
+          "text": "首次参观可以选港口贸易、河姆渡或地方民俗作主线，再查看当前特展。开放时段、预约及临时闭厅以馆方公告为准。",
+          "source": "https://www.nbmuseum.cn/"
+        }
+      ],
+      "season": "暑热或雨日可以先看常设展，光线温和时再看外墙。假日先核对馆方预约信息。",
+      "food": [
+        {
+          "heading": "鄞州用餐选雪菜年糕",
+          "text": "参观后可在附近找宁波年糕汤，想吃清口先问雪菜和调味是否可另加。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "小份汤圆或灰汁团",
+          "text": "把米制点心作为餐后小份，甜味和糯度各异。带走前确认适合常温携带的时间。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "宁波博物馆",
+          "url": "https://zh.wikipedia.org/wiki/宁波博物馆"
+        },
+        {
+          "label": "宁波博物院",
+          "url": "https://www.nbmuseum.cn/"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-ningbo-museum-ab69c2e33291.webp",
+          "caption": "王澍设计的宁波博物馆外立面",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:South_Gate_of_Ningbo_Museum.jpg"
+        },
+        {
+          "src": "./media/ningbo-ningbo-museum-7eff2c9c9eae.webp",
+          "caption": "从宁波博物馆上部通道望向城市",
+          "author": "中文：​Siyuwj，建筑由王澍设计English: Siyuwj, building designed by Wang Shu",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Top_rift_of_Ningbo_Museum_for_urban_view.JPG"
+        }
+      ]
+    },
+    {
+      "id": "dongqian-lake",
+      "name": "东钱湖",
+      "district": "鄞州区",
+      "kind": "nature",
+      "coords": [
+        121.6571306,
+        29.7693361
+      ],
+      "score": "4.8",
+      "summary": "绕湖岸看堤、山与水面。湖泊既是宁波水源，也是连接沿岸寺祠与乡村的风景。",
+      "history": [
+        {
+          "heading": "天然湖泊与历代水利共同作用",
+          "text": "东钱湖在宁波东南，地质史上与海岸变化有关。古代筑堤和疏治改变了湖泊面积与用水条件，令湖水服务灌溉和城郊活动。今天岸线、平低岸地与山体之间仍有不同用途。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖"
+        },
+        {
+          "heading": "湖边石刻留下另一条历史线",
+          "text": "东钱湖周边分布宋元以来的墓道石刻。若从湖面风景延伸到遗产主题，可结合具体开放点观察人物、动物石像与墓道的位置关系。湖岸景区、聚落及石刻点不全在同一入口。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖石刻"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "西晋时期",
+          "text": "相关文字记载已涉及湖泊。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖"
+        },
+        {
+          "date": "唐代",
+          "text": "当地修堤开展水利建设。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖"
+        },
+        {
+          "date": "宋元时期",
+          "text": "东钱湖周边形成部分墓道石刻遗存。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖石刻"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "选一段湖岸步行或骑行",
+          "text": "想慢走可先认一处换岸和回程位置，再去小普陀附近看湖堤与山色。骑行前确认连续路段，部分位置需下车或让行。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖"
+        },
+        {
+          "heading": "专程看石刻时另定目的地",
+          "text": "想辨墓道雕刻可查东钱湖石刻开放点，先看展图，再到户外比对位置。勿跨越围护踩到构件。",
+          "source": "https://zh.wikipedia.org/wiki/东钱湖石刻"
+        }
+      ],
+      "season": "春秋较适合骑行，冬日水面风大。夏日暴晒和汛期阵雨时缩短无遮蔽路段。",
+      "food": [
+        {
+          "heading": "湖边时鲜",
+          "text": "若湖边用餐可以选当时供应的新鲜水产，先问来源、份量和计价。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "宁波咸菜配米饭",
+          "text": "咸菜用于汤年糕或鱼菜时香气明显。想清淡可按口味少加，再搭时蔬。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "东钱湖",
+          "url": "https://zh.wikipedia.org/wiki/东钱湖"
+        },
+        {
+          "label": "东钱湖石刻",
+          "url": "https://zh.wikipedia.org/wiki/东钱湖石刻"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-dongqian-lake-5f9b682d7a69.webp",
+          "caption": "东钱湖岸边的荷叶、湖面和远山",
+          "author": "Yumeto",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20240730_Dongqian_Hu.jpg"
+        },
+        {
+          "src": "./media/ningbo-dongqian-lake-5880db860a46.webp",
+          "caption": "东钱湖小普陀景区的水上观音",
+          "author": "Ljq513",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiaoputuo_Shuishangguanyin_1.jpg"
+        }
+      ]
+    },
+    {
+      "id": "tiantong-temple",
+      "name": "天童寺",
+      "district": "鄞州区",
+      "kind": "heritage",
+      "coords": [
+        121.79083,
+        29.80667
+      ],
+      "score": "4.8",
+      "summary": "在太白山麓沿殿堂层层上行，理解一所禅寺与宋代中日佛教交流的关系。",
+      "history": [
+        {
+          "heading": "寺院兴衰留下不同时期的殿堂",
+          "text": "寺传创建可追述至西晋，唐代逐步迁到今址。现有殿堂历经兴废，明代洪水之后重建奠定今天格局。在寺外山道远望屋脊和层层殿宇，有助于理解山谷地形怎样限制又组织空间。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        },
+        {
+          "heading": "天童与日本曹洞宗",
+          "text": "南宋时期天童寺列为重要禅院。日本僧人道元在寺中向如净学习，归日后创立日本曹洞宗，寺院由此成为跨海宗教交流的重要地点。了解这一段关系后，山门与殿堂就可放回海上交通和文化联系的背景。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "8世纪",
+          "text": "唐代寺院迁至今日太白山麓一带。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        },
+        {
+          "date": "13世纪",
+          "text": "日本僧人道元在天童寺师从如净。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        },
+        {
+          "date": "1631年起",
+          "text": "僧人密云主持明末重建。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        },
+        {
+          "date": "2006年",
+          "text": "天童寺列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿山道留意外山门和殿堂高度",
+          "text": "先在山道确认入寺路线，再看从入口到主殿的层层升高。遇到法务活动以现场指引为准。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        },
+        {
+          "heading": "把步行和回程算在路线里",
+          "text": "山外换乘到寺院需留缓冲，游完优先走开放的公共主路。体力较好、有时间才按公示延伸山道。",
+          "source": "https://zh.wikipedia.org/wiki/天童寺"
+        }
+      ],
+      "season": "春秋寺外温度较宜，雨季石阶容易滑。山间气温较城里低，回程天色宜留余量。",
+      "food": [
+        {
+          "heading": "入山前准备清淡餐食",
+          "text": "山中就餐供应随时段变化。可先在城镇吃碗素面或备简餐，寺门内按场所要求。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "返程试宁波小菜",
+          "text": "回东吴镇或鄞州城区时可选少量咸鲜小菜配米饭。喜欢软糯口感再点年糕。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "天童寺",
+          "url": "https://zh.wikipedia.org/wiki/天童寺"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-tiantong-temple-1b588d17a37c.webp",
+          "caption": "天童寺前院与殿宇",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tiantong_Temple%2C_2018-09-25_08.jpg"
+        },
+        {
+          "src": "./media/ningbo-tiantong-temple-78e98681df1c.webp",
+          "caption": "天童寺一处门殿和石狮",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Tiantong_Temple%2C_2018-09-25_22.jpg"
+        }
+      ]
+    },
+    {
+      "id": "baoguo-temple",
+      "name": "保国寺",
+      "district": "江北区",
+      "kind": "heritage",
+      "coords": [
+        121.51611,
+        29.9825
+      ],
+      "score": "4.8",
+      "summary": "登灵山香道看北宋木构大殿，在斗栱、藻井和外围清代结构中辨时代。",
+      "history": [
+        {
+          "heading": "北宋构件仍能看到",
+          "text": "大殿核心建于北宋大中祥符年间，保留木构、斗栱等组成。它是南方少见的北宋木构实例，可用实际柱网和木件理解早期木工如何承重，并对照《营造法式》里写下的工艺。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        },
+        {
+          "heading": "清代扩建包围了更早的大殿",
+          "text": "康熙年间对大殿外圈扩建并加檐，使外观和清代江南殿堂较相近。进殿辨内外结构时，先找早期核心柱网和梁架，再看外围柱廊。部分构件有不同年代的修缮记录。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "880年",
+          "text": "唐代重建时赐名保国寺。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        },
+        {
+          "date": "1013年",
+          "text": "北宋大殿核心建成。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        },
+        {
+          "date": "1684年",
+          "text": "清代扩建大殿外圈和屋檐。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        },
+        {
+          "date": "1961年",
+          "text": "保国寺列为首批全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先读布局图再抬头认斗栱",
+          "text": "沿香道上到各院后，从建筑示意图判断宋代核心和后扩建区。进入殿内别急着拍，用眼睛找柱头层层伸出的木件。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        },
+        {
+          "heading": "看展品模型再看原构",
+          "text": "对木构陌生可先用展陈模型理解柱、梁、铺作的关系。实例与模型的视角不同，随开放游线对照最方便。",
+          "source": "https://zh.wikipedia.org/wiki/保国寺"
+        }
+      ],
+      "season": "春秋较适合走长香道。阵雨后注意台阶及溪面，入山前看馆方闭园与返程安排。",
+      "food": [
+        {
+          "heading": "洪塘镇小份热汤",
+          "text": "上山前吃一份米面简餐会比到山上找店从容。清汤和咸菜可分开点。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        },
+        {
+          "heading": "回城尝宁波风味小菜",
+          "text": "若把用餐安排到市区，可点按当季供应的海鲜或雪菜配饭，按份量选择。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "保国寺",
+          "url": "https://zh.wikipedia.org/wiki/保国寺"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-baoguo-temple-25f391fd2c30.webp",
+          "caption": "从水池一侧看保国寺大殿",
+          "author": "Zhangzhugang",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Ningbo_Baoguo_Si_2013.07.27_10-24-13.jpg"
+        },
+        {
+          "src": "./media/ningbo-baoguo-temple-a28f79e28b7f.webp",
+          "caption": "保国寺大殿的木构藻井细部",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:A_Zaojing_in_Baoguo_Temple_2.jpg"
+        }
+      ]
+    },
+    {
+      "id": "xikou",
+      "name": "溪口蒋氏故居",
+      "district": "奉化区",
+      "kind": "heritage",
+      "coords": [
+        121.2788778,
+        29.6844028
+      ],
+      "score": "4.7",
+      "summary": "走剡溪岸边的盐铺和宅院，再进小洋房，按建筑位置梳理溪口的近代家族史。",
+      "history": [
+        {
+          "heading": "镇上的店铺和家宅功能不同",
+          "text": "玉泰盐铺与蒋中正出生相关。丰镐房原有清代房屋，后来扩大院落和住宅规模。沿镇街和河边看两个地点，能比较沿街营商的房屋与家族仪礼、居住用的宅院。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "heading": "近代动荡留下损毁、修复和重建",
+          "text": "小洋房、文昌阁与溪口家族迁居、来往和近代事件有关。其中部分建筑战时受损，今天有重建或修复的部分。逛展时可把事件发生的年代与现建筑的营建年代分开读。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1887年",
+          "text": "蒋中正出生于玉泰盐铺。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "date": "20世纪20年代",
+          "text": "丰镐房扩建。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "date": "1937年",
+          "text": "蒋经国回国后曾居于小洋房。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "date": "1996年",
+          "text": "蒋氏故居列为全国重点文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "沿街找玉泰盐铺和丰镐房",
+          "text": "走到镇区先核对各入口、套票与现场动线。可从沿街小铺看平面，再到祖宅比较院落的进深。",
+          "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "heading": "镇区与雪窦山分开留时间",
+          "text": "小洋房、文昌阁可以在镇区安排步行。雪窦山是另一条山地游线，需另外核对接驳、开放区间和体力。",
+          "source": "https://zh.wikipedia.org/wiki/溪口鎮"
+        }
+      ],
+      "season": "春秋适合沿剡溪走，梅雨时段宜穿防滑鞋。假日及时核对镇区与山地的返程交通。",
+      "food": [
+        {
+          "heading": "溪口千层饼",
+          "text": "烤到酥脆的薄层点心有海苔等风味，先试小包，再决定是否带走。",
+          "source": "https://zh.wikipedia.org/wiki/溪口鎮"
+        },
+        {
+          "heading": "奉化芋艿头",
+          "text": "芋头热熟后粉糯，可问当季供应。配当日清菜和米饭不用点太多。",
+          "source": "https://zh.wikipedia.org/wiki/宁波菜"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "溪口蒋氏故居",
+          "url": "https://zh.wikipedia.org/wiki/蒋氏故居"
+        },
+        {
+          "label": "溪口镇",
+          "url": "https://zh.wikipedia.org/wiki/溪口鎮"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/ningbo-xikou-ef57d81c93e8.webp",
+          "caption": "溪口丰镐房的宅院建筑",
+          "author": "Shizhao",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%B0%E9%95%90%E6%88%BF.jpg"
+        },
+        {
+          "src": "./media/ningbo-xikou-7d3b831e89fe.webp",
+          "caption": "剡溪岸边的溪口小洋房",
+          "author": "Siyuwj",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Small_Villa%2C_Xikou%2C_2019-04-13_20.jpg"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,752 @@
+{
+  "id": "shantou",
+  "name": "汕头",
+  "english": "Shantou",
+  "theme": "骑楼灰白与潮汐海绿",
+  "subtitle": "从开埠骑楼走向海岛",
+  "intro": "小公园的骑楼从中山纪念亭向外展开，礐石山隔着内海湾望回老城。沿海还有妈屿岛和达濠古城，再往东过南澳大桥，能看见深澳旧官署与青澳湾。",
+  "places": [
+    {
+      "name": "小公园开埠区",
+      "district": "金平区",
+      "kind": "district",
+      "coords": [
+        116.669512,
+        23.357959
+      ],
+      "summary": "从中山纪念亭向外走，扇形路网上的骑楼串起老百货、戏院和开埠文化陈列馆。",
+      "season": "秋冬到初春较适合长走。清早更容易看清骑楼形制，傍晚可看相邻街道开灯后的照明变化。",
+      "score": "4.9",
+      "id": "xiaogongyuan",
+      "history": [
+        {
+          "heading": "骑楼开向一圈商铺",
+          "text": "1860年汕头开埠后，金平区老城发展成重要商埠。20世纪20年代的市政改造推动了这一带的街道修建。几条主路朝亭子所在的街口会合，骑楼下的连续廊道遮雨遮阳，楼上住人，沿街经营，建筑后部可作仓储。",
+          "source": "https://daj.shantou.gov.cn/daj/zdlyxx/202304/4cf64425a82248d392934f9e1041c397.shtml"
+        },
+        {
+          "heading": "眼前木亭经历过几次重建",
+          "text": "小公园这个名字指代亭子周围大片街区。1934年第一代中山纪念亭建成，后来曾被拆除。1997年建过水泥结构亭，2016年启动按旧资料恢复木结构的工程。夹在几条街之间的亭子至今仍是人走到岔路口时的方向参照。",
+          "source": "https://rd.shantou.gov.cn/rd/zjshmst/201908/47c40c0d7330415ebce0ad7613e7a08f.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1860年",
+          "text": "汕头正式开埠。",
+          "source": "https://daj.shantou.gov.cn/daj/zdlyxx/202304/8011fe4bb3f346b98ef9d5ff18b0201c.shtml"
+        },
+        {
+          "date": "1920年代",
+          "text": "市政计划推动道路与商铺建设。",
+          "source": "https://daj.shantou.gov.cn/daj/zdlyxx/202304/4cf64425a82248d392934f9e1041c397.shtml"
+        },
+        {
+          "date": "1934年",
+          "text": "第一代中山纪念亭建成。",
+          "source": "https://rd.shantou.gov.cn/rd/zjshmst/201908/47c40c0d7330415ebce0ad7613e7a08f.shtml"
+        },
+        {
+          "date": "2016年",
+          "text": "启动恢复木结构纪念亭工程。",
+          "source": "https://rd.shantou.gov.cn/rd/zjshmst/201908/47c40c0d7330415ebce0ad7613e7a08f.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从纪念亭顺两条不同街走出去",
+          "text": "从亭边分别看安平路、升平路和国平路的远端，再择一条往海平路或镇邦路走。观察同一列骑楼的檐口、立柱和挂招怎样朝向行人。",
+          "source": "https://daj.shantou.gov.cn/daj/zdlyxx/202304/4cf64425a82248d392934f9e1041c397.shtml"
+        },
+        {
+          "heading": "留一段给商埠资料",
+          "text": "开埠文化陈列馆、侨批文物馆与老店散在街区周围。先核对开闭时间和各入口，阴雨时选能进的馆和廊下步行。",
+          "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "吃小份粿品和菜头粿",
+          "text": "沿镇邦路或老街周边找现煎菜头粿、鲎粿等。几人先分一份，口感和蘸料会因店而异。"
+        },
+        {
+          "heading": "走到老街外吃一碗粿条",
+          "text": "想吃热汤可点牛肉粿条，加牛肉丸或时蔬。喜欢清汤就把沙茶分开放，照顾同行不同的口味。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汕头市",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82"
+        }
+      ],
+      "notes": [
+        {
+          "title": "汕头探店｜春梅里卤鹅馆｜与刘卜卤鹅各有千秋",
+          "author": "作者未核实",
+          "likes": null,
+          "evidence": "preview",
+          "source": "https://www.rednote.com/zh/discovery/item/696db9bd000000000a02b394",
+          "takeaway": "作者在市区龙眼南路一带尝了卤鹅拼盘，鹅肉、鹅脖和鹅肝可以一起体验。由老城转去市区用餐时，可点小份和清淡配菜分着吃。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/shantou-xiaogongyuan-008c5ab2f65e.webp",
+          "caption": "小公园开埠区的中山纪念亭与骑楼",
+          "author": "Sgnpkd",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Xiaogongyuan.jpg"
+        },
+        {
+          "src": "./media/shantou-xiaogongyuan-a42101f8e463.webp",
+          "caption": "汕头开埠文化陈列馆所在的老建筑",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230206_Shantou_Opening_Port_Culture_Exhibition_Hall.jpg"
+        }
+      ]
+    },
+    {
+      "name": "礐石风景区 · 塔山",
+      "district": "濠江区",
+      "kind": "nature",
+      "coords": [
+        116.676335,
+        23.335922
+      ],
+      "summary": "内海湾南岸的花岗岩丘陵，塔山步道与飘然亭能看见海湾、桥梁和对岸市区。",
+      "season": "秋冬和早春的能见度与步行温度较合适。台阶雨后湿滑，雾或强风时在低处看海湾也可以。",
+      "score": "4.7",
+      "id": "queshi",
+      "history": [
+        {
+          "heading": "风化花岗岩塑造山路",
+          "text": "礐石的花岗岩经风化形成层叠岩块、石缝与突出的坡面。登塔山时，石阶会绕开部分巨石，天然岩面与人工路之间的界线容易辨认。看海湾时回头再看花岗岩山脊，能找到上山的坡路如何转折。",
+          "source": "https://www.rddl.com.cn/CN/10.13284/j.cnki.rddl.003801"
+        },
+        {
+          "heading": "山下也留下开埠时期的建筑",
+          "text": "汕头1860年开埠后，内海湾南岸的礐石村陆续有教堂、领事机构及学校。部分近代建筑仍可在山脚公共道路一带观察。塔山南峰的飘然亭建于20世纪80年代，给隔海眺望提供了后来加入的制高点。",
+          "source": "https://www.haojiang.gov.cn/hj/ztzl/hjsz/zrcl/content/post_2015997.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1860年后",
+          "text": "开埠后，礐石村陆续建设近代机构和建筑。",
+          "source": "https://www.haojiang.gov.cn/hj/ztzl/hjsz/zrcl/content/post_2015997.html"
+        },
+        {
+          "date": "1985年",
+          "text": "塔山南峰建飘然亭。",
+          "source": "https://rd.shantou.gov.cn/rd/zjshmst/201907/6749948c18e041c4968cbeceed4208c4.shtml"
+        },
+        {
+          "date": "1993年",
+          "text": "礐石风景名胜区总体规划获批准。",
+          "source": "https://rd.shantou.gov.cn/rd/cwhhy/201008/3df700c43ed243d98e6b9034bba71b6e.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "把塔山和滨海段分开走",
+          "text": "想登高先认准塔山片区入口，按天气和体力登至可用观景点。若只想看海湾，可以选择低处的海旁路附近停留。",
+          "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+        },
+        {
+          "heading": "找一处高点对照旧城方向",
+          "text": "向北看汕头内海湾和老城，注意桥梁的走向。天气好还可在山下公共路段看近代建筑外观，现场有管理的院内不要穿行。",
+          "source": "https://www.haojiang.gov.cn/hj/ztzl/hjsz/zrcl/content/post_2015997.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "在南滨路沿线补一顿热粿条",
+          "text": "下山后可回到南滨路或濠江城区找粿条汤与肉丸，先问清步行可达的店铺再下坡。"
+        },
+        {
+          "heading": "回北岸尝牛肉火锅",
+          "text": "若回老城聚餐，可点少量牛肉、豆腐与青菜。在意口感的不同部位分批涮，保留一碗清汤作收尾。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汕头市",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-queshi-9aeac7f34a29.webp",
+          "caption": "隔汕头内海湾可见礐石山地",
+          "author": "Ixioini",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%95%E5%A4%B4%E9%87%91%E4%B8%AD1.jpg"
+        },
+        {
+          "src": "./media/shantou-queshi-b313243c575e.webp",
+          "caption": "礐石大桥和汕头内海湾",
+          "author": "Sinya Lee from Swatow, China",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Queshi_Bridge_in_Shantou.jpg"
+        }
+      ]
+    },
+    {
+      "name": "陈慈黉故居",
+      "district": "澄海区",
+      "kind": "heritage",
+      "coords": [
+        116.741496,
+        23.570094
+      ],
+      "summary": "澄海前美村的华侨宅院，用传统潮汕院落组织生活，又加入洋楼、通廊和外来材料。",
+      "season": "春秋与晴冬适合看院落，夏季可选有廊荫的时段。阴天也方便观察外墙纹样。",
+      "score": "4.8",
+      "id": "chen-residence",
+      "history": [
+        {
+          "heading": "侨商家族在前美村营建大宅",
+          "text": "陈慈黉一家经营海外商业，回乡后修建多个宅院。现称陈慈黉故居的主要是20世纪初起兴建的善居堂、郎中第、寿康里与三庐书斋。不同家支先后施工，宅院用精细的装饰、宽阔厅堂与可贯通的外围廊道组织活动。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        },
+        {
+          "heading": "走廊里既有潮汕纹样也有西式窗",
+          "text": "前三座宅第在潮汕传统院落布局外加建洋楼与通廊，形成内侧较低、外围较高的轮廓。细看门廊，可看到嵌瓷、木石雕与西式泥塑相邻。同一视角里的构件差别，比笼统说中西合璧更容易辨认。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1910年",
+          "text": "郎中第开始营建。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        },
+        {
+          "date": "1922年",
+          "text": "善居堂与寿康里相继兴建。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        },
+        {
+          "date": "1999年",
+          "text": "修复后面向公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        },
+        {
+          "date": "2002年",
+          "text": "列入广东省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先选一座院落看完整轴线",
+          "text": "第一次可先看开放中的一座主院，从外门、厅堂走到侧廊，找出内低外高的院落轮廓。院内说明有助于区分家支与用途。"
+        },
+        {
+          "heading": "在允许停留处看瓷与雕刻",
+          "text": "观察门窗上嵌瓷、花鸟和拱形图案。部分地面、楼梯及房间可能不开放，按馆方当天路线游览。",
+          "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+        }
+      ],
+      "food": [
+        {
+          "heading": "澄海乡镇找咸粥和粿点",
+          "text": "前美村周边餐馆按当日营业选择，可点咸粥、汤面和小份粿品。"
+        },
+        {
+          "heading": "回澄海城区尝卤味",
+          "text": "想吃完整一餐，可回城区找狮头鹅卤味，几人分享小份卤鹅与豆腐，再添白粥或米饭。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "陈慈黉故居",
+          "url": "https://zh.wikipedia.org/wiki/%E9%99%88%E6%85%88%E9%BB%89%E6%95%85%E5%B1%85"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-chen-residence-a0df071c3ebd.webp",
+          "caption": "澄海前美村陈慈黉故居的院落实景",
+          "author": "Alexchen4836",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Former_residence_of_Chen_Ci-Hong.jpg"
+        },
+        {
+          "src": "./media/shantou-chen-residence-57d32385f675.webp",
+          "caption": "工艺参考：图为汕头市博物馆藏潮州金漆木雕馔盒",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%BC%86%E6%9C%A8%E9%9B%95%E4%B8%89%E7%BE%8A%E5%BC%80%E6%B3%B0%E9%A6%94%E7%9B%92.jpg"
+        }
+      ]
+    },
+    {
+      "name": "青澳湾",
+      "district": "南澳县",
+      "kind": "nature",
+      "coords": [
+        117.1332,
+        23.4342
+      ],
+      "summary": "南澳岛东端的弧形沙湾，自然之门在海滩附近标识北回归线。",
+      "season": "日出时可见海面光线变化，春秋较适合长走。大风与台风期间随景区公告调整。",
+      "score": "4.8",
+      "id": "qingao-bay",
+      "history": [
+        {
+          "heading": "湾口朝外海，近岸弯成浅滩",
+          "text": "青澳湾的沙岸向外海弯曲，与一侧岩岸形成对照。湾名与青澳村位置有关，地方另有形似白马的称呼。1990年后，县内把部分海滩开发为游览和海水浴场。看海时两端的岸形比沙滩中段变化更多。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        },
+        {
+          "heading": "北回归线与海洋公园同时入图",
+          "text": "以北回归线为主题的自然之门在沙滩一侧，可以和弧形岸线连走。青澳湾也是国家级海洋公园，保护范围内包含岩石岸和沙质岸。想亲水应按现场标示，许多区域适合作为远观海岸与鸟类活动的地点。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1990年",
+          "text": "开始开发部分沙滩作为海水浴场。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        },
+        {
+          "date": "2014年",
+          "text": "青澳湾获批设立国家级海洋公园。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        },
+        {
+          "date": "当代",
+          "text": "自然之门成为湾区辨识北回归线的公共地标。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "看海先从自然之门辨方向",
+          "text": "从自然之门看沙地向两侧弯曲，再去开敞岸线。若海况合适可沿公共沙滩走，岸边潮湿或有风浪时保持在标明开放区域。"
+        },
+        {
+          "heading": "住岛或当天返程先看时间",
+          "text": "青澳湾在岛东，和出岛大桥之间仍有公路距离。节假日预留行车和停车时间。早起看海时也确认酒店或车辆能正常抵达。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "青澳一带吃熟制海鲜",
+          "text": "可点蒸鱼、海贝或紫菜汤。先问重量和计价单位，几人点两道分享后再加。"
+        },
+        {
+          "heading": "海边短停吃一碗小海鲜汤",
+          "text": "想轻食可找鱼丸汤或海鲜粿条。对海产过敏的同行可先核对汤底和配料，再选素面。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青澳湾",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E6%BE%B3%E6%B9%BE"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-qingao-bay-875ea6b87ba0.webp",
+          "caption": "青澳湾近岸的礁石和海水",
+          "author": "燕难飞",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BE%B3%E9%9D%92%E6%BE%B3%E6%B9%BE_-_panoramio_(1).jpg"
+        },
+        {
+          "src": "./media/shantou-qingao-bay-dd7e61a6ed29.webp",
+          "caption": "青澳湾自然之门北回归线标志",
+          "author": "Dust Chan 塵寞賢",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BE%B3%E5%B3%B6%E8%87%AA%E7%84%B6%E4%B9%8B%E9%96%80%EF%BC%88%E5%8C%97%E8%BF%B4%E6%AD%B8%E7%B7%9A%E6%A8%99%E8%AA%8C%EF%BC%89_Gate_of_Nature%2C_Nan'ao_Island.jpg"
+        }
+      ]
+    },
+    {
+      "name": "南澳总兵府",
+      "district": "南澳县",
+      "kind": "heritage",
+      "coords": [
+        117.09705,
+        23.454506
+      ],
+      "summary": "深澳镇大衙口的复建总兵府院落，可以由史料陈列理解明清海防与闽粤管辖沿革。",
+      "season": "秋冬适合逛深澳街巷，夏季可在院内外分别缩短暴晒时间。夜间岛内转场先确认交通。",
+      "score": "4.6",
+      "id": "nanao-headquarters",
+      "history": [
+        {
+          "heading": "岛上官署的工作关系到闽粤近海",
+          "text": "明万历初期设总兵府，南澳位于闽粤海域交界附近，官署处理海上驻防和岛内事务。今天的门殿与院墙多为后世复建，史料与复建院落可以相互参照。",
+          "source": "https://english.shantou.gov.cn/english/livingtourism/touristresorts/spots/content/post_784394.html"
+        },
+        {
+          "heading": "复建后的院子承担展览",
+          "text": "1983年有重建，今日在院内能看文献、陈列说明和相关建筑外观。想把官署放回岛的地理背景，进门前可先看深澳镇内街道、附近坡地和湾口的方向。",
+          "source": "https://daj.shantou.gov.cn/daj/0500/202010/b3fbd420347448cf81b78e095c03777e.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1576年",
+          "text": "据汕头市政府资料，南澳总兵府始建。",
+          "source": "https://english.shantou.gov.cn/english/livingtourism/touristresorts/spots/content/post_784394.html"
+        },
+        {
+          "date": "1983年",
+          "text": "在原有历史基础上重建。",
+          "source": "https://english.shantou.gov.cn/english/livingtourism/touristresorts/spots/content/post_784394.html"
+        },
+        {
+          "date": "2014年",
+          "text": "成为广东省反腐倡廉教育基地。",
+          "source": "https://daj.shantou.gov.cn/daj/0500/202010/b3fbd420347448cf81b78e095c03777e.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "用院外地形串起来",
+          "text": "沿大衙口找到总兵府，先从门前读建筑指示。进院后着重看闽粤南澳镇总兵史料，比较图上的海防位置与实际岛形。",
+          "source": "https://english.shantou.gov.cn/english/livingtourism/touristresorts/spots/content/post_784394.html"
+        },
+        {
+          "heading": "把深澳和青澳分成两次停靠",
+          "text": "总兵府在深澳，青澳湾在岛东。到岛后按道路状况顺路串联，开闭馆和门票以现场公示为准。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "深澳镇吃家常鱼与时蔬",
+          "text": "可在当地营业食店点清蒸鱼、蛋炒紫菜或汤粉。点海产先看规格、称重或询当日价。"
+        },
+        {
+          "heading": "和青澳湾错开饭点",
+          "text": "如果随后去青澳玩水或散步，可在深澳先吃粉面和热汤，晚餐再回县城或驻地安排海鲜。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汕头市",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-nanao-headquarters-9e934481ce49.webp",
+          "caption": "南澳深澳总兵府院落入口",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230204_Nan'ao_General_Headquarters_01.jpg"
+        },
+        {
+          "src": "./media/shantou-nanao-headquarters-690be30f3666.webp",
+          "caption": "南澳总兵府院内的塑像与建筑",
+          "author": "Windmemories",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:20230204_Nan'ao_General_Headquater_03.jpg"
+        }
+      ]
+    },
+    {
+      "name": "妈屿岛",
+      "district": "龙湖区",
+      "kind": "nature",
+      "coords": [
+        116.74694,
+        23.3375
+      ],
+      "summary": "汕头港口的近岸小岛，沿湾能看大桥与岸线，岛上还有妈祖庙和早期海关遗存线索。",
+      "season": "春秋晨间或傍晚适合看湾景。台风、雨季和大风时以过桥及景区实时公告为准。",
+      "score": "4.6",
+      "id": "mayu-island",
+      "history": [
+        {
+          "heading": "港口航道中的小岛为何有两座庙",
+          "text": "妈屿在汕头港通船水路附近，新、老两座妈祖宫都与渔航习俗有关。地方传说里来祭祀的渔民曾放生鸡，岛也称放鸡山。路过庙宇时可观察庙前空间如何接近水岸。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A6%88%E5%B1%BF%E5%B2%9B"
+        },
+        {
+          "heading": "从常关到通商口岸的海关",
+          "text": "1853年岛上设潮州新关，1860年汕头开埠又在妈屿设潮海关。如今在岛上找码头与海湾位置，可据地方史料辨认口岸历史；岛的桥梁、步道与公园设施有更多现代用途。",
+          "source": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2349539.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1853年",
+          "text": "设潮州新关，亦称常关。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A6%88%E5%B1%BF%E5%B2%9B"
+        },
+        {
+          "date": "1860年",
+          "text": "岛上设潮海关，汕头正式开埠。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A6%88%E5%B1%BF%E5%B2%9B"
+        },
+        {
+          "date": "1979年",
+          "text": "汕头市将妈屿岛列为游览区。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%A6%88%E5%B1%BF%E5%B2%9B"
+        },
+        {
+          "date": "2020年",
+          "text": "妈屿岛获评国家3A级旅游景区。",
+          "source": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2349539.html"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在岛上先找主岸景",
+          "text": "沿公共岸线走到能同时看海湾与海湾大桥的位置，再择近走庙外或观海亭。桥上道路和游览步道各有通行规则，导航用指定的上岛路线。",
+          "source": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2349539.html"
+        },
+        {
+          "heading": "把港口历史和海边散步连起来",
+          "text": "若现场开放，可从公共空间读潮海关和妈祖庙的说明。海风大或涌浪上岸时别下礁石，在有护栏的路段看港口。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "岛上点小份海味",
+          "text": "可找营业中的面食或家常海鲜店，先尝一碗鱼丸汤或紫菜汤。风大时选择有室内座位的地方。"
+        },
+        {
+          "heading": "返市区再吃粿条",
+          "text": "午后从岛回龙湖，路上择近找汤粿条和一份时蔬，若晚餐重口，可把这里的一餐点得清淡。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "妈屿岛",
+          "url": "https://zh.wikipedia.org/wiki/%E5%A6%88%E5%B1%BF%E5%B2%9B"
+        },
+        {
+          "label": "Mayu Island",
+          "url": "https://en.wikipedia.org/wiki/Mayu_Island"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-mayu-island-7469512c12a9.webp",
+          "caption": "历史照片里的汕头港口与妈屿",
+          "author": ".mw-parser-output .commons-creator-table{background-color:#f0f0ff;box-sizing:border-box;font-size:95%;text-align:start;color:inherit}.mw-parser-output .commons-creator-table>tbody>tr{vertical-align:top}.mw-parser-output .commons-creator-table>tbody>tr>th{background-color:var(--background-color-neutral,#e0e0ee);font-weight:bold;text-align:start;color:inherit}.mw-parser-output .mw-collapsible-toggle-expanded.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-expanded .mw-collapsible-arrowtoggle{padding-left:20px!important;background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/10/MediaWiki_Vector_skin_action_arrow.png\");background-repeat:no-repeat;background-position:left center}.mw-parser-output .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{padding-left:20px!important;background-repeat:no-repeat}.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"ltr\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/4/41/MediaWiki_Vector_skin_right_arrow.png\");background-position:left center}.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed.mw-collapsible-arrowtoggle,.mw-parser-output .commons-creator-table[dir=\"rtl\"] .mw-collapsible-toggle-collapsed .mw-collapsible-arrowtoggle{background-image:url(\"https://upload.wikimedia.org/wikipedia/commons/1/1e/MediaWiki_Vector_skin_left_arrow.png\");background-position:right center}@media(max-width:719px){.mw-parser-output .commons-creator-table,.mw-parser-output .commons-creator-table>tbody{box-sizing:border-box;display:block;width:100%}.mw-parser-output .commons-creator-table>tbody{border-right:1px solid var(--border-color-base,#aaa);border-bottom:1px solid var(--border-color-base,#aaa)}.mw-parser-output .commons-creator-table>tbody>tr{border-top:1px solid var(--border-color-base,#aaa);display:flex;flex-wrap:wrap}.mw-parser-output .commons-creator-table>tbody>tr>th{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1 100%}.mw-parser-output .commons-creator-table>tbody>tr>td{border-left:1px solid var(--border-color-base,#aaa);padding:2px;flex:1 1}}@media(min-width:720px){.mw-parser-output .commons-creator-table{border:1px solid var(--border-color-base,#aaa);border-collapse:collapse;border-spacing:0;padding:5px}.mw-parser-output .commons-creator-table>tbody>tr>th,.mw-parser-output .commons-creator-table>tbody>tr>td{border:1px solid var(--border-color-base,#aaa);padding:2px}.mw-parser-output .commons-creator-table>tbody>tr>.halfwidth{max-width:10em}.mw-parser-output .commons-creator-table>tbody>tr>.fullwidth{max-width:20em}}@media screen{html.skin-theme-clientpref-night .mw-parser-output .commons-creator-table{background-color:#0c0b19}}@media screen and (prefers-color-scheme:dark){html.skin-theme-clientpref-os .mw-parser-output .commons-creator-table{background-color:#0c0b19}} Lai Afong (1839–1890)",
+          "license": "Public domain",
+          "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Double_Island%2C_Entrance_to_Swatow_Harbor.jpg"
+        },
+        {
+          "src": "./media/shantou-mayu-island-49637083ccef.webp",
+          "caption": "经过妈屿一带的汕头海湾大桥",
+          "author": "董辰兴",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%95%E5%A4%B4%E6%B5%B7%E6%B9%BE%E5%A4%A7%E6%A1%A5.jpg"
+        }
+      ]
+    },
+    {
+      "name": "达濠古城",
+      "district": "濠江区",
+      "kind": "heritage",
+      "coords": [
+        116.721055,
+        23.281746
+      ],
+      "summary": "紧贴居民街巷的清代小城墙，达善门、西濠门及夯筑残墙反映海防据点的紧凑尺度。",
+      "season": "晴朗的上午或斜光时段较容易观察砖石纹理。夏天在街巷中选有遮阴的路段。",
+      "score": "4.6",
+      "id": "dahao-old-town",
+      "history": [
+        {
+          "heading": "小城靠船港承担地方防务",
+          "text": "清康熙五十六年建达濠城。城内有驻军、地方官署和设备库，城外则是商渔船可停靠的港湾。和城门外今天的居民街巷对照，能发现旧城范围紧凑，军事建筑直接接着当年沿岸的居民生活空间。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        },
+        {
+          "heading": "石块和贝灰在墙面留下层次",
+          "text": "城墙底部以条石垒砌，上部主要用贝灰等材料夯筑，东、西两门之间留有不同程度的旧墙和修复段。1980年代曾修补坍塌部分。看近景时关注墙体材料，不要离开开放地面攀上旧墙。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1717年",
+          "text": "达濠古城建成，设驻军及地方官署。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        },
+        {
+          "date": "1982年",
+          "text": "地方政府修理部分城墙和城垛。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        },
+        {
+          "date": "1988年",
+          "text": "城墙列入汕头市文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        },
+        {
+          "date": "2010年",
+          "text": "列入广东省文物保护单位。",
+          "source": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从有匾额的门开始确认方向",
+          "text": "在新兴街附近找达善门，再按公开街路绕向另一侧。抬头看城门拱顶和城垛，低头看条石与街道路面怎么贴在一起。"
+        },
+        {
+          "heading": "逛城门后沿濠江街道看居民区",
+          "text": "城周许多区域仍为日常街巷，行走时留出出入口，参观局限在公开路线。若想看现代滨水，另择可进入的沿江步道。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "达濠鱼丸是就地可试的味道",
+          "text": "点鱼丸汤或鱼丸粿条，观察弹性与汤底的清鲜。还想吃小吃时可加一份鱼饼或时蔬。"
+        },
+        {
+          "heading": "找一碗海石花作甜口",
+          "text": "天气热可尝少量海石花甜汤或凉粉。想买回去时先看保存温度与保质期。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "达濠古城",
+          "url": "https://zh.wikipedia.org/wiki/%E8%BE%BE%E6%BF%A0%E5%8F%A4%E5%9F%8E"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-dahao-old-town-0cb9a3e8b209.webp",
+          "caption": "达濠古城东门达善门",
+          "author": "Ixioini",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E8%BE%BE%E6%BF%A0%E5%9F%8E%E4%B8%9C%E9%97%A8.jpg"
+        },
+        {
+          "src": "./media/shantou-dahao-old-town-6cdd0eb1d360.webp",
+          "caption": "达濠古城墙体砌筑细部",
+          "author": "Ixioini",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Stone_masonry_in_China.jpg"
+        }
+      ]
+    },
+    {
+      "name": "汕头市博物馆",
+      "district": "金平区",
+      "kind": "museum",
+      "coords": [
+        116.676739,
+        23.365309
+      ],
+      "summary": "中山公园西北角的综合博物馆，馆藏有地方工艺、书画与潮汕金漆木雕。",
+      "season": "雨天或高温时可把室内馆作为主线，天气合适再连着走月眉路与中山公园。",
+      "score": "4.6",
+      "id": "shantou-museum",
+      "history": [
+        {
+          "heading": "馆舍从局部开放走向全面使用",
+          "text": "汕头市博物馆新馆于20世纪90年代在中山公园西北角规划，主体落成之后先开放部分楼层。工程2013年全面验收，2014年起完整面向公众。馆名由画家刘海粟在1982年题写。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "木雕和小型摆件能读出地方技法",
+          "text": "馆藏潮州金漆木雕展示层叠雕刻与髹漆工艺，其他藏品有书画、陶瓷及紫砂。陈鸣远的紫砂摆件以果实和小虫的姿态取胜，适合留意小材料能怎样表现触感。到馆所见以展览安排为准。",
+          "source": "https://stgsl.shantou.gov.cn/stgsl/zjshm/201907/1fb9a5d978104679b0ea8f847c8a2213.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1982年",
+          "text": "刘海粟题写馆名。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1997年",
+          "text": "新馆主体建筑落成。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2004年",
+          "text": "新馆部分楼层投入使用。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2014年",
+          "text": "新馆全面对公众开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在月眉路定位正确馆舍",
+          "text": "市博物馆在中山公园西北角，与小公园里的开埠文化陈列馆并非同一个场地。先看参观安排与临展信息。",
+          "source": "https://stgsl.shantou.gov.cn/stgsl/zjshm/201907/1fb9a5d978104679b0ea8f847c8a2213.shtml"
+        },
+        {
+          "heading": "看馆后去相邻中山公园",
+          "text": "尽量选木雕或书画一类专题深入看，出馆后可沿中山公园开放步道散步，将室内与室外时间接起来。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "月眉路附近吃卤肉与粥",
+          "text": "离馆后若想清淡些，可就近找白粥、卤豆腐或一小碟鹅肉。量大时按同行人数点一两样。"
+        },
+        {
+          "heading": "回小公园片区吃粿品",
+          "text": "若还有开埠区行程，可去老街找粿条、咸粿或甜汤，作为回程前的短停。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "汕头市博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E6%B1%95%E5%A4%B4%E5%B8%82%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/shantou-shantou-museum-fc72517171a5.webp",
+          "caption": "汕头市博物馆外观",
+          "author": "Kbseah",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Shantou_Museum.jpg"
+        },
+        {
+          "src": "./media/shantou-shantou-museum-b0094500f380.webp",
+          "caption": "汕头市博物馆藏金漆木雕通雕鱼藻蓼花纹花板",
+          "author": "三猎",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%BC%86%E6%9C%A8%E9%9B%95%E9%80%9A%E9%9B%95%E9%B1%BC%E8%97%BB%E8%93%BC%E8%8A%B1%E7%BA%B9%E8%8A%B1%E6%9D%BF.jpg"
+        }
+      ]
+    }
+  ]
+}

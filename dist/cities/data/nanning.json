@@ -1,0 +1,757 @@
+{
+  "id": "nanning",
+  "name": "南宁",
+  "english": "Nanning",
+  "theme": "邕江青碧与朱槿红",
+  "subtitle": "沿邕江走过老街与绿城",
+  "intro": "老城的巷子靠着邕江，城东的南湖和青秀山留出大片绿地，两座博物馆分别讲地方考古与生活传统。想走远一点，西边的扬美是旧河埠，武鸣的伊岭岩可以沿洞内步道看喀斯特。",
+  "places": [
+    {
+      "name": "青秀山",
+      "district": "青秀区",
+      "kind": "nature",
+      "coords": [
+        108.383,
+        22.783
+      ],
+      "summary": "邕江边连成片的丘陵绿地，龙象塔、植物园与山脊观景点可以按体力取舍。",
+      "season": "春秋更便于爬坡。夏季上午可观园林，遇闷热或强降雨缩短斜坡段，关注园方通告。",
+      "score": "4.9",
+      "id": "qingxiu-mountain",
+      "history": [
+        {
+          "heading": "一片山岭曾是城郊林场",
+          "text": "青秀山位于邕江岸边，由青山岭、凤凰岭等多座山岭组成。20世纪前半叶，这里分属不同时期的农林场。1980年代启动风景区重建后，保留部分山林，同时增种观花木、棕榈和本地植物，山道逐步形成可游览的园区。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        },
+        {
+          "heading": "龙象塔帮人读清山与江",
+          "text": "塔和寺院占据容易从山脊辨认的位置。走到开阔点，能看见邕江绕山而过，城市建筑沿河岸和山脚分布。现今园内还有苏铁等专类植物与后建小园，适合把一次游览分成登高与看植物两段。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1913年",
+          "text": "青山一带设立经营性林场。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        },
+        {
+          "date": "1986年",
+          "text": "开始重建青秀山风景区。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        },
+        {
+          "date": "1987年",
+          "text": "重建后的风景区正式开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        },
+        {
+          "date": "2014年",
+          "text": "获评国家5A级旅游景区。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先选山脊还是植物专类园",
+          "text": "第一次到访可把龙象塔附近与一处植物园作为主线。园内路线长，按坡度、巡游车服务和当日园门安排折返，不用把整片山一次走完。",
+          "source": "https://qxsfjq.com/"
+        },
+        {
+          "heading": "到视野开阔处辨认邕江",
+          "text": "在公共观景点找山脚江面和对岸楼群，返程在有树荫的下坡路看高低不同的植物群落。雷雨时转至有避雨设施的地点。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "青环路一带吃午餐",
+          "text": "游园后可选一份老友粉或生榨米粉。在意酸辣程度可先问配菜、辣椒和酸笋的用量。"
+        },
+        {
+          "heading": "轻简补给带进山",
+          "text": "计划走较长山道就先备水和便携面点。游程结束再到青秀区找现做卷筒粉或一碗清汤粉。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "青秀山",
+          "url": "https://zh.wikipedia.org/wiki/%E9%9D%92%E7%A7%80%E5%B1%B1"
+        }
+      ],
+      "notes": [
+        {
+          "title": "广西南宁青秀山亲子游玩路线（北门进）",
+          "author": "是卡卡呀",
+          "likes": null,
+          "evidence": "repost",
+          "source": "https://post.smzdm.com/p/azz2p2or/",
+          "takeaway": "这则亲子路线从青秀山北门出发，用园内接驳串联植物区与儿童活动区。带小朋友去，可以先挑两三处想看的点，再按当天开放信息选接驳。"
+        }
+      ],
+      "photos": [
+        {
+          "src": "./media/nanning-qingxiu-mountain-5c852373b24b.webp",
+          "caption": "从邕江一侧看青秀山与南宁孔庙",
+          "author": "HMGiovanniV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Nanning_Confucian_Temple_and_Mount_Qingxiu_Shan%2C_June_2023.jpg"
+        },
+        {
+          "src": "./media/nanning-qingxiu-mountain-cf1b401987ee.webp",
+          "caption": "青秀山观音禅寺",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E9%9D%92%E7%A7%80%E5%B1%B1%E8%A7%82%E9%9F%B3%E7%A6%85%E5%AF%BA.jpg"
+        }
+      ]
+    },
+    {
+      "name": "广西民族博物馆",
+      "district": "青秀区",
+      "kind": "museum",
+      "coords": [
+        108.397745,
+        22.777138
+      ],
+      "summary": "青环路上的民族文化专题馆，室内看器物，室外展示园能对照不同地区的民居结构。",
+      "season": "室内适合炎热或短时阵雨天气。要同时走室外展示园，春秋和较凉爽的上午更舒适。",
+      "score": "4.8",
+      "id": "guangxi-ethnic-museum",
+      "history": [
+        {
+          "heading": "从调查和收藏建起专题馆",
+          "text": "广西2001年决定建设这座博物馆。项目随后在全区开展民族文物调查和征集，2008年举行开馆仪式，次年正式对公众免费开放。和民族广场旁偏重区域考古的广西博物馆相比，这里更集中展示生计、节庆、工艺和民居。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "heading": "把铜鼓、织物和村落放在一起看",
+          "text": "展览经常把器物和它原本的生活场景并置。可从铜鼓声音背后的仪式、织物纹样和制作工序、不同民居的防潮通风方式三条线里选两条。馆外的展示园也能帮助理解屋顶、柱架与社区公共空间。",
+          "source": "https://www.neac.gov.cn/seac/c103547/201311/1012239.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "2001年",
+          "text": "决定建设广西民族博物馆。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2006年",
+          "text": "主体建设工程开工。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2008年",
+          "text": "举行开馆仪式。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2009年",
+          "text": "正式向公众免费开放。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从两座馆的地址开始区分",
+          "text": "这里在青环路，和民族大道旁的自治区博物馆是不同场馆。先查馆方开放信息，在现场挑铜鼓、服饰或传统工艺中的一条线深入看。",
+          "source": "https://www.neac.gov.cn/seac/c103547/201311/1012239.shtml"
+        },
+        {
+          "heading": "室外民居按天气取舍",
+          "text": "若室外展示开放，可到走廊或屋前看看房屋的架空方式。雨天优先室内，和青秀山、孔庙串游时预留进出园时间。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "逛完就近吃米粉",
+          "text": "青环路沿线可按当天营业寻找米粉、粥或小份时蔬。想吃带发酵香气的口味，可试生榨米粉。"
+        },
+        {
+          "heading": "返城吃酸嘢和蒸点",
+          "text": "市区找当季果蔬做的酸嘢，小份试味即可，正餐再加卷筒粉或汤粉。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "广西民族博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E6%B0%91%E6%97%8F%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-guangxi-ethnic-museum-8fd2c794fa91.webp",
+          "caption": "广西民族博物馆馆舍外观",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Anthropology_Museum_of_Guangxi.jpg"
+        },
+        {
+          "src": "./media/nanning-guangxi-ethnic-museum-4a4916595fa2.webp",
+          "caption": "广西民族博物馆展厅中的传统建筑展示",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Anthropology_Museum_of_Guangxi_1.jpg"
+        }
+      ]
+    },
+    {
+      "name": "广西壮族自治区博物馆",
+      "district": "青秀区",
+      "kind": "museum",
+      "coords": [
+        108.33106,
+        22.81508
+      ],
+      "summary": "民族广场东侧的综合性博物馆，有广西考古发现、青铜器、陶瓷与书画。",
+      "season": "夏日午间、雨天都适合看展。希望细读说明可在平日上午到馆。",
+      "score": "4.8",
+      "id": "guangxi-museum",
+      "history": [
+        {
+          "heading": "从广西省立博物馆到桂博",
+          "text": "机构创立于1934年，藏品在战争中经历转移与损失，1956年建成馆舍。随着广西壮族自治区设立更名，馆藏又不断补入本地考古发掘获得的材料。改扩建后的场馆于2022年重新开馆。",
+          "source": "https://epaper.gxrb.com.cn/gxrb2/html/2022-11/29/content_1892236.htm"
+        },
+        {
+          "heading": "一面铜鼓怎样留下地方信息",
+          "text": "桂博藏品包括有广西地方文化特点的铜鼓与陶器。观察鼓面可关注纹样和边缘立饰，看展签的出土地和年代，再对比它和普通容器的用途。馆内也有来自不同地区的陶瓷书画，适合另挑一组材料看工艺。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1934年",
+          "text": "广西省立博物馆在南宁成立。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1956年",
+          "text": "新的馆舍建成。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "1958年后",
+          "text": "随着广西壮族自治区成立改用今名。",
+          "source": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        },
+        {
+          "date": "2022年",
+          "text": "改扩建后的新馆开馆。",
+          "source": "https://epaper.gxrb.com.cn/gxrb2/html/2022-11/29/content_1892236.htm"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从一件有来历的器物走起",
+          "text": "找到广西历史或地域考古相关陈列，给一两件铜鼓、陶器或金属器留观察时间。展厅中的同类器物可以按年代和出土地对照。"
+        },
+        {
+          "heading": "按馆方公告看具体展品",
+          "text": "开放与入馆安排以馆方为准。文化资源集中在民族广场与民族大道一带，想连着去南湖可先按当天地图选择短程公交或步行段。",
+          "source": "https://epaper.gxrb.com.cn/gxrb2/html/2022-11/29/content_1892236.htm"
+        }
+      ],
+      "food": [
+        {
+          "heading": "民族大道附近点个老友粉",
+          "text": "想吃酸辣口味可以点老友粉，加一份青菜或卤蛋。先让店家按口味调整酸笋和辣椒。"
+        },
+        {
+          "heading": "去园湖路一带吃便餐",
+          "text": "计划下半天去南湖时，可沿园湖路一带安排卷筒粉、粥或套餐，给湖边散步留下充足时间。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "广西壮族自治区博物馆",
+          "url": "https://zh.wikipedia.org/wiki/%E5%B9%BF%E8%A5%BF%E5%A3%AE%E6%97%8F%E8%87%AA%E6%B2%BB%E5%8C%BA%E5%8D%9A%E7%89%A9%E9%A6%86"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-guangxi-museum-98b2f1a2a81e.webp",
+          "caption": "民族广场旁的广西壮族自治区博物馆",
+          "author": "EditQ",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Guangxi_Museum.jpg"
+        },
+        {
+          "src": "./media/nanning-guangxi-museum-67db88d262a0.webp",
+          "caption": "广西博物馆藏西汉翔鹭纹铜鼓",
+          "author": "Gary Todd",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Western_Han_Bronze_Drum_with_Flying_Egret_Pattern_1a.jpg"
+        }
+      ]
+    },
+    {
+      "name": "三街两巷",
+      "district": "兴宁区",
+      "kind": "district",
+      "coords": [
+        108.31645,
+        22.81645
+      ],
+      "summary": "靠近邕江的传统街区，金狮巷、银狮巷与近代商业街保留了不同尺度的门面与院落。",
+      "season": "日常早上适合观察建筑，傍晚更有市井气。天气闷热时可把室外段拆开，先选一两条巷子。",
+      "score": "4.7",
+      "id": "three-streets-two-alleys",
+      "history": [
+        {
+          "heading": "河埠边逐步形成商住街巷",
+          "text": "三街两巷在老南宁的邕江北岸。传统巷道较窄，沿街常见临巷门墙和往内延伸的院落。近代商业街更重视临街店面的连续性。把步行线从巷内转到民生路或解放路，可直观对照两种街屋怎么用。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        },
+        {
+          "heading": "修缮与新生活叠加在一起",
+          "text": "近年街区做保护修缮，历史建筑、展示馆和新业态并置。城隍庙、李家大院与邓颖超纪念馆的入口各不相同。现场可先读保护标牌再进院，避免把不同阶段修复的立面统一当成同一年代。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "明清时期",
+          "text": "邕江北岸逐渐形成早期街市与传统巷道。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        },
+        {
+          "date": "近代",
+          "text": "临街商铺与骑楼成为老城商业空间的一部分。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        },
+        {
+          "date": "2010年代后期",
+          "text": "历史文化街区陆续修缮并启用。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        },
+        {
+          "date": "2020年",
+          "text": "南宁市公布首批历史建筑保护名录。",
+          "source": "https://www.gxnews.com.cn/staticpages/20201029/newgx5f9a0e8d-19907593.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在金狮巷和银狮巷慢走一遍",
+          "text": "从宽街进入小巷，先记录门头高度、院落进深和廊檐。几处展馆开放方式不同，想进馆先读门口公告。",
+          "source": "https://guangxi.china.com.cn/2022-03/07/content_41895473.html"
+        },
+        {
+          "heading": "从老街接一小段邕江岸",
+          "text": "逛完沿主路转到民生广场一侧看邕江，短程就能看出街巷靠近旧渡口的区位。节日街区人多时可在窄巷外短暂停步。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "巷口找邕城老友味",
+          "text": "试一份加酸笋、豆豉和猪肉的老友粉。几个人可分点不同粉型，比较米粉和切粉的口感。"
+        },
+        {
+          "heading": "甜口和酸嘢分开尝",
+          "text": "老城可以分着买一小杯冰糖水和一份酸嘢。酸嘢多带酸甜或辣，先各试一点再决定补哪样。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南宁市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%81%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-three-streets-two-alleys-358ac59f820d.webp",
+          "caption": "南宁三街两巷的近代街屋和门楼",
+          "author": "MspreilsCN",
+          "license": "CC0",
+          "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%B8%A4%E5%B7%B7.jpg"
+        },
+        {
+          "src": "./media/nanning-three-streets-two-alleys-29b9f73d58d5.webp",
+          "caption": "三街两巷的南宁城隍庙",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%B8%89%E8%A1%97%E4%BA%8C%E5%B7%B7_-_%E5%9F%8E%E9%9A%8D%E5%BA%99_-_2023-07-17.jpg"
+        }
+      ]
+    },
+    {
+      "name": "南宁市人民公园",
+      "district": "兴宁区",
+      "kind": "nature",
+      "coords": [
+        108.33056,
+        22.82722
+      ],
+      "summary": "老城里的白龙湖、望仙坡与镇宁炮台，湖岸平缓，上坡步道能连到近代遗存。",
+      "season": "秋冬适合轻松散步，夏天可在树荫较多的早晚游园。",
+      "score": "4.6",
+      "id": "peoples-park",
+      "history": [
+        {
+          "heading": "望仙坡的地势给炮台选址",
+          "text": "望仙坡在老城地势较高的位置，登坡能见部分城市方向。镇宁炮台于民国初年兴建，石墙和台地至今可见。这里同时保留过更早的地方纪念传统，可在炮台外看说明了解现场空间的转换。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%95%87%E5%AE%81%E7%82%AE%E5%8F%B0"
+        },
+        {
+          "heading": "白龙湖与后来开辟的公园",
+          "text": "人民公园开辟后，白龙湖、石阶和园林成为日常散步空间。湖中的小岛通过桥与岸边相接，望仙坡另成较高的地形。两段景观在短距离内并置，适合分开选择强度。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_(Nanning)"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1917年",
+          "text": "镇宁炮台建成。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%95%87%E5%AE%81%E7%82%AE%E5%8F%B0"
+        },
+        {
+          "date": "1951年",
+          "text": "人民公园建成并开放。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_(Nanning)"
+        },
+        {
+          "date": "当代",
+          "text": "白龙湖与望仙坡成为公园的主要游览空间。",
+          "source": "https://en.wikipedia.org/wiki/People%27s_Park_(Nanning)"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "先沿白龙湖走平路",
+          "text": "入园后可先走湖旁，看小岛、桥和树荫。和老人孩子同行，选近岸的一段就能折回，不必登长阶。"
+        },
+        {
+          "heading": "循石阶去望仙坡看炮台",
+          "text": "上坡看台地位置、石墙和入口，雨后留意石阶。碑刻或室内展区开闭可能变化，以现场公告为准。",
+          "source": "https://zh.wikipedia.org/wiki/%E9%95%87%E5%AE%81%E7%82%AE%E5%8F%B0"
+        }
+      ],
+      "food": [
+        {
+          "heading": "人民东路吃早午餐",
+          "text": "公园出来可往人民东路一带找汤粉或粥。想补蛋白质可加猪肉或一份蒸点。"
+        },
+        {
+          "heading": "朝阳商圈找简餐",
+          "text": "后面还计划去三街两巷，可以到朝阳商圈一带找平价便餐，吃完再走老街。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "People's Park (Nanning)",
+          "url": "https://en.wikipedia.org/wiki/People%27s_Park_(Nanning)"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-peoples-park-d423a364d345.webp",
+          "caption": "南宁人民公园正门",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD_-_%E6%AD%A3%E9%97%A8_-_2023-07-17_10.jpg"
+        },
+        {
+          "src": "./media/nanning-peoples-park-9283336de7f3.webp",
+          "caption": "望仙坡上的镇宁炮台",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%AE%81%E4%BA%BA%E6%B0%91%E5%85%AC%E5%9B%AD_-_%E9%95%87%E5%AE%81%E7%82%AE%E5%8F%B0_-_2023-07-17_03.jpg"
+        }
+      ]
+    },
+    {
+      "name": "扬美古镇",
+      "district": "江南区",
+      "kind": "heritage",
+      "coords": [
+        108.0615,
+        22.844
+      ],
+      "summary": "左江南岸河湾里的旧商埠，青砖民居、石板路和码头遗址沿河展开。",
+      "season": "春末或初秋适合走古街。雨季看水位，江岸有围护时仅在开放范围停留。",
+      "score": "4.7",
+      "id": "yangmei-old-town",
+      "history": [
+        {
+          "heading": "左江河湾养出了一个旧商埠",
+          "text": "扬美位在左江拐弯处。地方和百科资料把古镇的起始追到宋代，明清时期水路交通带动商贸发展。古镇旧码头接近水面，街巷从河边伸进居住区，今天仍能辨认沿江和沿街的联系。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%89%AC%E7%BE%8E%E5%8F%A4%E9%95%87"
+        },
+        {
+          "heading": "从石路和屋脊看古镇使用方式",
+          "text": "现存民居多属明清，以清代居多。沿街可看门楼、石板路与较深的院落，近岸则能找到原有码头的位置。明代徐霞客沿左江记录过这一带的江石景观，现场地形能帮助读懂他为何反复记下河岸变化。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw_192475/qhrk/t27979522.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代",
+          "text": "古镇形成，逐渐开发沿江埠头。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%89%AC%E7%BE%8E%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "明代",
+          "text": "徐霞客经过左江附近，对扬美河段风景留下游记。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%89%AC%E7%BE%8E%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "清嘉庆年间",
+          "text": "部分旧码头重修。",
+          "source": "https://zh.wikipedia.org/wiki/%E6%89%AC%E7%BE%8E%E5%8F%A4%E9%95%87"
+        },
+        {
+          "date": "明清时期",
+          "text": "多处保存至今的民居与街巷陆续形成。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw_192475/qhrk/t27979522.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "从老街顺坡走向江边",
+          "text": "进村先走开放街巷，看铺面、青砖门楼再去河岸，从高低两处判断当年码头与商街的关系。河岸阶石湿滑时停在高处。",
+          "source": "https://byte.gxnews.com.cn/www.gxzf.gov.cn/mlgxi/gxrw_192475/qhrk/t27979522.shtml"
+        },
+        {
+          "heading": "把交通和文保建筑开放一并核对",
+          "text": "古镇离中心城区较远，提前确认去返交通。居住中的屋院不随意进入，想看具体展馆先看现场开放信息。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "扬美当地先问三宝",
+          "text": "当地常提到梅菜、豆豉与酸菜，可在有试吃的小店少量比较，带走前看包装和保存方式。"
+        },
+        {
+          "heading": "村里吃一碗热面",
+          "text": "回城较晚时可在村中公开营业食店点家常粉面、河鲜或素菜，先确认当天原料和计价。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "扬美古镇",
+          "url": "https://zh.wikipedia.org/wiki/%E6%89%AC%E7%BE%8E%E5%8F%A4%E9%95%87"
+        },
+        {
+          "label": "Yangmei Ancient Town",
+          "url": "https://en.wikipedia.org/wiki/Yangmei_Ancient_Town"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-yangmei-old-town-26502d508a4e.webp",
+          "caption": "扬美古镇的石门与台阶",
+          "author": "kiwi family",
+          "license": "CC BY 2.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Yangmeigate.jpg"
+        },
+        {
+          "src": "./media/nanning-yangmei-old-town-35b37d205805.webp",
+          "caption": "扬美古镇的街巷与民居",
+          "author": "Rolfmueller",
+          "license": "CC BY-SA 3.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Old_street_yangmei.jpg"
+        }
+      ]
+    },
+    {
+      "name": "南宁孔庙",
+      "district": "青秀区",
+      "kind": "heritage",
+      "coords": [
+        108.389433,
+        22.780638
+      ],
+      "summary": "青秀山东南麓临邕江的孔庙建筑群，院落中轴连起门楼、泮池与大成殿。",
+      "season": "晴朗的上午适合沿院落走看。雨后台阶和石板较滑，宁可从开放低处看建筑。",
+      "score": "4.6",
+      "id": "confucian-temple",
+      "history": [
+        {
+          "heading": "地方文庙随城市历史几经变化",
+          "text": "南宁的地方孔庙沿革可追溯至宋代，旧址曾经历迁建和损毁。今天可以入内参观的是青秀山旁的迁建建筑群。复建遵循传统文庙布局，空间从外部广场经过门楼与泮池进入礼仪院落。",
+          "source": "https://qxsfjq.com/"
+        },
+        {
+          "heading": "把门、池、殿看作一条中轴",
+          "text": "现址附近地形向邕江下落。沿中线走时，观察门楼与院墙如何把视线收束到大成殿。遇到礼仪展演或节庆活动，现场开放范围可能调整，外部视角可以先看清整体山水关系。",
+          "source": "https://qxsfjq.com/"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "宋代",
+          "text": "南宁地方文庙的历史可回溯至宋代。",
+          "source": "https://qxsfjq.com/"
+        },
+        {
+          "date": "近代",
+          "text": "旧址经历战火、迁建与城市变化。",
+          "source": "https://qxsfjq.com/"
+        },
+        {
+          "date": "2010年代初",
+          "text": "青秀山旁现址开始作为公共文化空间使用。",
+          "source": "https://qxsfjq.com/"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "进入院落前先看整体",
+          "text": "在公开广场辨认门楼和山坡关系，再沿开放中轴看泮池和大成殿。若大殿关闭，走外部台阶和回廊仍能读出格局。",
+          "source": "https://qxsfjq.com/"
+        },
+        {
+          "heading": "独立确认孔庙与青秀山入口",
+          "text": "孔庙在青环路沿线，附近几个园区的入口不同。计划连走时按当前地图核对步行距离和开闭时间。",
+          "source": "https://qxsfjq.com/"
+        }
+      ],
+      "food": [
+        {
+          "heading": "从青环路去吃粉",
+          "text": "孔庙附近可择营业中的粉店，试卷筒粉或猪肉米粉，搭汤和蔬菜。"
+        },
+        {
+          "heading": "青秀区吃一份广西家常菜",
+          "text": "正餐可点酸笋炒肉、清炒时蔬和米饭，先问份量与辣度，多人共享一两道即可。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南宁市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%81%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-confucian-temple-0124caf7598c.webp",
+          "caption": "南宁孔庙的门楼",
+          "author": "HMGiovanniV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Gate_at_Nanning_Confucian_Temple%2C_June_2023.jpg"
+        },
+        {
+          "src": "./media/nanning-confucian-temple-2125621ab267.webp",
+          "caption": "南宁孔庙院落中轴上的大成门",
+          "author": "HMGiovanniV",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Da_Cheng_Men%2C_Nanning_Confucian_Temple%2C_June_2023.jpg"
+        }
+      ]
+    },
+    {
+      "name": "南湖公园",
+      "district": "青秀区",
+      "kind": "nature",
+      "coords": [
+        108.343391,
+        22.809931
+      ],
+      "summary": "城市中心偏东的开敞湖岸，南湖桥与九拱桥将视角从树荫切换到更宽的水面。",
+      "season": "傍晚有树荫且能看湖面光线，春秋更适合长走。夏天出发前看雷雨预报。",
+      "score": "4.6",
+      "id": "nanhu-park",
+      "history": [
+        {
+          "heading": "苗圃与渔场变成城市公园",
+          "text": "南湖旧有苗圃与渔场，20世纪60年代逐步合并为风景区，1973年定名为南湖公园。园内继续建设盆景、兰花等专类展示，游客散步时可在湖岸与种植区之间切换，而广场和桥提供不同方向的视野。",
+          "source": "https://culture.gxnews.com.cn/staticpages/20170911/newgx59b5e4e6-16514663.shtml"
+        },
+        {
+          "heading": "湖岸修复与城市道路建设同时发生",
+          "text": "南湖大桥接通民族大道东段后，湖水仍保持大面积开敞。随后有面向水质和湖岸驳岸的整治，步道、观景空间与绿地持续更新。散步时可以把桥、鸟类与岸边树冠放在一起看。",
+          "source": "https://news.gxnews.com.cn/staticpages/20241002/newgx66fd1a73-21635446.shtml"
+        }
+      ],
+      "timeline": [
+        {
+          "date": "1973年",
+          "text": "正式定名为南湖公园。",
+          "source": "https://culture.gxnews.com.cn/staticpages/20170911/newgx59b5e4e6-16514663.shtml"
+        },
+        {
+          "date": "1978年",
+          "text": "园内专类盆景园建成开放。",
+          "source": "https://culture.gxnews.com.cn/staticpages/20170911/newgx59b5e4e6-16514663.shtml"
+        },
+        {
+          "date": "1993年",
+          "text": "南湖大桥建成并连接民族大道东段。",
+          "source": "https://news.gxnews.com.cn/staticpages/20241002/newgx66fd1a73-21635446.shtml"
+        },
+        {
+          "date": "2002年",
+          "text": "公园全面免费开放。",
+          "source": "https://culture.gxnews.com.cn/staticpages/20170911/newgx59b5e4e6-16514663.shtml"
+        }
+      ],
+      "visit": [
+        {
+          "heading": "在树荫和开敞水面间挑一段",
+          "text": "从园湖南路一侧进园，先沿湖岸走一段看桥与倒影。行程紧可以在下一个可出园的节点折回，大圈不必一次走完。"
+        },
+        {
+          "heading": "观鸟时沿步道轻走",
+          "text": "晴天的清晨可在宽阔岸边寻找水鸟，带小望远镜比走近惊动鸟更合适。如果还想看名树或专类区，提前从导览图选择靠近的入口。"
+        }
+      ],
+      "food": [
+        {
+          "heading": "双拥路附近喝糖水",
+          "text": "散步后可找糖水铺点绿豆沙、木薯糖水或凉粉，小份即可。"
+        },
+        {
+          "heading": "园湖路吃早饭",
+          "text": "若从清晨开始，可先在园湖路一带吃卷筒粉或粥并加一份蒸点，再到湖边走。"
+        }
+      ],
+      "wiki": [
+        {
+          "label": "南宁市",
+          "url": "https://zh.wikipedia.org/wiki/%E5%8D%97%E5%AE%81%E5%B8%82"
+        }
+      ],
+      "notes": [],
+      "photos": [
+        {
+          "src": "./media/nanning-nanhu-park-36436daa5a79.webp",
+          "caption": "南宁南湖公园的航拍视角",
+          "author": "瑞丽江的河水",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%B9%96%E5%85%AC%E5%9B%AD_-_%E8%88%AA%E6%8B%8D_-_2025-10-28.jpg"
+        },
+        {
+          "src": "./media/nanning-nanhu-park-1b407000bf3f.webp",
+          "caption": "南湖岸边水景",
+          "author": "鹿苑",
+          "license": "CC BY-SA 4.0",
+          "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+          "credit": "https://commons.wikimedia.org/wiki/File:Scenery_of_Nanhu_Lake.jpg"
+        }
+      ]
+    }
+  ]
+}

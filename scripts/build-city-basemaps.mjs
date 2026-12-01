@@ -141,7 +141,8 @@ for (const city of selected) {
   const wide = {};
   const urban = {};
   const buildings = [];
-  await processTiles(tileBox(city.center,.60,.49,10),(tile,key)=>mapPaths(tile,key,project,wide));
+  const [wideLongitude,wideLatitude] = city.wideRadius ?? [.60,.49];
+  await processTiles(tileBox(city.center,wideLongitude,wideLatitude,10),(tile,key)=>mapPaths(tile,key,project,wide));
   await processTiles(tileBox(city.center,.20,.15,12),(tile,key)=>mapPaths(tile,key,project,urban));
   await processTiles(tileBox(city.center,.032,.025,14),(tile,key)=>buildingsFrom(tile,key,project,buildings,city.minBuildingHeight ?? 17));
   if (!wide.main || !urban.main) throw new Error(`Incomplete basemap: ${city.id}`);
