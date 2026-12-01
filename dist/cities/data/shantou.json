@@ -107,7 +107,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20230206_Shantou_Opening_Port_Culture_Exhibition_Hall.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 1.5–2.5 小时，街巷平缓",
+        "start": "中山纪念亭",
+        "route": [
+          {
+            "heading": "从纪念亭顺两条不同街走出去",
+            "text": "从亭边分别看安平路、升平路和国平路的远端，再择一条往海平路或镇邦路走。观察同一列骑楼的檐口、立柱和挂招怎样朝向行人。",
+            "source": "https://daj.shantou.gov.cn/daj/zdlyxx/202304/4cf64425a82248d392934f9e1041c397.shtml"
+          },
+          {
+            "heading": "留一段给商埠资料",
+            "text": "开埠文化陈列馆、侨批文物馆与老店散在街区周围。先核对开闭时间和各入口，阴雨时选能进的馆和廊下步行。",
+            "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+          },
+          {
+            "heading": "走到南生百货退看骑楼转角",
+            "text": "沿升平路找到旧百货建筑，从转角外的安全人行位置回望。先看低处连续拱廊，再找楼上高出一截的装饰，把街角店铺和普通街面放在一起比较。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "快走 45 分钟，慢走多看一馆",
+            "text": "仅有 45 分钟可从亭子走国平路、海平路回环。想读侨乡商贸史，加开埠文化陈列馆或一处侨批专题展，逛完再去海边。"
+          }
+        ],
+        "practical": [
+          "这片老城仍有居民和车辆通行，遇窄处到下一处门洞再停拍。提前单独查每个小馆的开放安排。"
+        ],
+        "foodPlan": "在骑楼街段试一份粿，正餐走到街区外围坐下吃汤粿条。若想聚餐，留些胃口到晚饭吃牛肉火锅。"
+      }
     },
     {
       "name": "礐石风景区 · 塔山",
@@ -196,7 +226,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Queshi_Bridge_in_Shantou.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 2–3 小时，登山多石阶",
+        "start": "塔山景区石牌楼",
+        "route": [
+          {
+            "heading": "把塔山和滨海段分开走",
+            "text": "想登高先认准塔山片区入口，按天气和体力登至可用观景点。若只想看海湾，可以选择低处的海旁路附近停留。",
+            "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+          },
+          {
+            "heading": "找一处高点对照旧城方向",
+            "text": "向北看汕头内海湾和老城，注意桥梁的走向。天气好还可在山下公共路段看近代建筑外观，现场有管理的院内不要穿行。",
+            "source": "https://www.haojiang.gov.cn/hj/ztzl/hjsz/zrcl/content/post_2015997.html"
+          },
+          {
+            "heading": "回到低处再找开埠建筑",
+            "text": "从塔山下来后择公路公开路段看礐石村近代教堂等建筑外侧，找出石墙、廊柱与台地的组合。二者入口和管理范围不同，看外观时勿进未开放院子。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "海旁短线或登高长线",
+            "text": "不爬山可在海旁路走到能同时看到湾水与市区的地方。体力足可上塔山南峰，途中分别停一次比较岩壁和对岸视野。"
+          }
+        ],
+        "practical": [
+          "若准备乘摆渡或景区交通，出发前核对具体码头和当天运营。游两个片区不要按地图直线算步行。"
+        ],
+        "foodPlan": "先备水再上山。回到濠江或对岸老城，选清汤粿条加丸子或青菜，人数多再分一道当地卤味。"
+      }
     },
     {
       "name": "陈慈黉故居",
@@ -289,7 +349,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%BC%86%E6%9C%A8%E9%9B%95%E4%B8%89%E7%BE%8A%E5%BC%80%E6%B3%B0%E9%A6%94%E7%9B%92.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 1–2 小时，跨门槛与旧楼梯",
+        "start": "前美村竹宅路的故居开放入口",
+        "route": [
+          {
+            "heading": "先选一座院落看完整轴线",
+            "text": "第一次可先看开放中的一座主院，从外门、厅堂走到侧廊，找出内低外高的院落轮廓。院内说明有助于区分家支与用途。"
+          },
+          {
+            "heading": "在允许停留处看瓷与雕刻",
+            "text": "观察门窗上嵌瓷、花鸟和拱形图案。部分地面、楼梯及房间可能不开放，按馆方当天路线游览。",
+            "source": "https://www.shantou.gov.cn/cnst/yxst/cszn/content/post_2546255.html"
+          },
+          {
+            "heading": "把一扇门和一条廊道看透",
+            "text": "找一扇公开区域里能细看的拱形窗或嵌瓷门楣，再沿同院走廊看一处传统木雕。比对造型、材质和光线，比盘点院落数量有收获。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看善居堂或跨院比较",
+            "text": "赶时间可在开放时先看善居堂正院与侧廊。时间多时再去郎中第或寿康里，比较台阶、房屋高度和院子比例。"
+          }
+        ],
+        "practical": [
+          "院门之间会穿过村中生活道路，导航确认竹宅路入口，旧楼或待修缮区域按现场提示止步。"
+        ],
+        "foodPlan": "出院先在前美村吃小份咸粥或粿点，返澄海城内再点狮头鹅拼盘，配卤豆腐和白粥。"
+      }
     },
     {
       "name": "青澳湾",
@@ -376,7 +465,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E6%BE%B3%E5%B3%B6%E8%87%AA%E7%84%B6%E4%B9%8B%E9%96%80%EF%BC%88%E5%8C%97%E8%BF%B4%E6%AD%B8%E7%B7%9A%E6%A8%99%E8%AA%8C%EF%BC%89_Gate_of_Nature%2C_Nan'ao_Island.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 1–2 小时，沙地与海边广场",
+        "start": "北回归线广场的自然之门",
+        "route": [
+          {
+            "heading": "看海先从自然之门辨方向",
+            "text": "从自然之门看沙地向两侧弯曲，再去开敞岸线。若海况合适可沿公共沙滩走，岸边潮湿或有风浪时保持在标明开放区域。"
+          },
+          {
+            "heading": "住岛或当天返程先看时间",
+            "text": "青澳湾在岛东，和出岛大桥之间仍有公路距离。节假日预留行车和停车时间。早起看海时也确认酒店或车辆能正常抵达。"
+          },
+          {
+            "heading": "用沙滩中段与两端比较岸形",
+            "text": "从自然之门附近走到开放沙滩中段看弧线，再从公共道路侧看一侧露出岩石的岸。两种岸形在同湾并存，风浪大时在干地远看。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "半小时看湾或留一段等光",
+            "text": "若停靠短，留在自然之门与临沙滩的开口看湾。想看日出则找可从住处步行抵达的公开海岸，提前确认天光和退路。"
+          }
+        ],
+        "practical": [
+          "节假日进出南澳大桥预留拥堵时间。涉水、船只活动和海边设施均以气象和景区当日公示为准。"
+        ],
+        "foodPlan": "海边先点鱼丸汤或紫菜汤，聚餐再选清蒸鱼和海贝，问清斤两和加工费后决定数量。"
+      }
     },
     {
       "name": "南澳总兵府",
@@ -464,7 +581,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20230204_Nan'ao_General_Headquater_03.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 45–90 分钟，院落与镇街短行",
+        "start": "深澳镇光明路总兵府入口",
+        "route": [
+          {
+            "heading": "用院外地形串起来",
+            "text": "沿大衙口找到总兵府，先从门前读建筑指示。进院后着重看闽粤南澳镇总兵史料，比较图上的海防位置与实际岛形。",
+            "source": "https://english.shantou.gov.cn/english/livingtourism/touristresorts/spots/content/post_784394.html"
+          },
+          {
+            "heading": "把深澳和青澳分成两次停靠",
+            "text": "总兵府在深澳，青澳湾在岛东。到岛后按道路状况顺路串联，开闭馆和门票以现场公示为准。"
+          },
+          {
+            "heading": "看完陈列到大衙口辨认道路",
+            "text": "出馆留十几分钟走一段镇街，找院门方向、山体和港边道路的联系。用院内展图核对历史驻防区域，不沿管理道路进入未开放院区。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看展览或加一段深澳步行",
+            "text": "停留短看史料陈列及正院。想把海防史放回岛上环境，可在正门外接深澳公开街巷，再安排赴青澳湾的公路行程。"
+          }
+        ],
+        "practical": [
+          "深澳总兵府和老城达濠古城分在岛内与汕头城区南侧。不要以名称相似估算两地车程。"
+        ],
+        "foodPlan": "先在深澳吃一份汤粉，若计划到青澳湾吃海鲜，深澳段加一小份当地紫菜或时蔬即可。"
+      }
     },
     {
       "name": "妈屿岛",
@@ -561,7 +707,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%95%E5%A4%B4%E6%B5%B7%E6%B9%BE%E5%A4%A7%E6%A1%A5.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 60–90 分钟，海岸步行",
+        "start": "妈屿岛游览区公开入口",
+        "route": [
+          {
+            "heading": "在岛上先找主岸景",
+            "text": "沿公共岸线走到能同时看海湾与海湾大桥的位置，再择近走庙外或观海亭。桥上道路和游览步道各有通行规则，导航用指定的上岛路线。",
+            "source": "https://www.shantou.gov.cn/cnst/ywdt/styw/content/post_2349539.html"
+          },
+          {
+            "heading": "把港口历史和海边散步连起来",
+            "text": "若现场开放，可从公共空间读潮海关和妈祖庙的说明。海风大或涌浪上岸时别下礁石，在有护栏的路段看港口。"
+          },
+          {
+            "heading": "找桥下或沿湾能看出进港方向的位置",
+            "text": "在有护栏、可停步的岸段向外看航道，再转身看岛内寺庙与岸线之间的高差。看过航道后，再在岛内读地方说明牌辨认旧海关的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "步道轻走或加庙宇与遗址",
+            "text": "海风过大时只走避风的岸段和公开街巷。天气好可另看妈祖庙外观、海关历史说明以及面湾停留点。"
+          }
+        ],
+        "practical": [
+          "通过指定匝道或公共路线向岛内游览区，不在大桥机动车道步行停拍。回程时间提前确认。"
+        ],
+        "foodPlan": "岛上有合适店铺可喝小份紫菜汤或吃粿条。若要正餐，回龙湖城区点一份砂锅粥供应更稳定。"
+      }
     },
     {
       "name": "达濠古城",
@@ -653,7 +828,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Stone_masonry_in_China.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 45–80 分钟，老街石路",
+        "start": "新兴街、永濠街间的达善门",
+        "route": [
+          {
+            "heading": "从有匾额的门开始确认方向",
+            "text": "在新兴街附近找达善门，再按公开街路绕向另一侧。抬头看城门拱顶和城垛，低头看条石与街道路面怎么贴在一起。"
+          },
+          {
+            "heading": "逛城门后沿濠江街道看居民区",
+            "text": "城周许多区域仍为日常街巷，行走时留出出入口，参观局限在公开路线。若想看现代滨水，另择可进入的沿江步道。"
+          },
+          {
+            "heading": "用通行的外侧路线看墙基",
+            "text": "在靠近另一座城门前，选择公开的墙脚街巷，找条石垒砌与上部夯土交接的位置，再回看拱券如何把车街和老街连起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "短走两门，慢走加传统鱼丸铺",
+            "text": "仅看古城可以达善门和西濠门作两端。想看居民街巷，留一段从门外往餐饮小街，观察城墙与沿街店铺贴得有多近。"
+          }
+        ],
+        "practical": [
+          "老城道路短窄，不依赖门前能停车。旧墙不攀登，入店和停拍让出居民通道。"
+        ],
+        "foodPlan": "用鱼丸清汤开头，鱼丸粿条作主食。想解腻可在沿街再试海石花或一小份酸味配菜。"
+      }
     },
     {
       "name": "汕头市博物馆",
@@ -746,7 +949,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%91%E6%BC%86%E6%9C%A8%E9%9B%95%E9%80%9A%E9%9B%95%E9%B1%BC%E8%97%BB%E8%93%BC%E8%8A%B1%E7%BA%B9%E8%8A%B1%E6%9D%BF.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "约 1–2 小时，室内看展",
+        "start": "月眉路与韩堤路相交的市博物馆",
+        "route": [
+          {
+            "heading": "在月眉路定位正确馆舍",
+            "text": "市博物馆在中山公园西北角，与小公园里的开埠文化陈列馆并非同一个场地。先看参观安排与临展信息。",
+            "source": "https://stgsl.shantou.gov.cn/stgsl/zjshm/201907/1fb9a5d978104679b0ea8f847c8a2213.shtml"
+          },
+          {
+            "heading": "看馆后去相邻中山公园",
+            "text": "尽量选木雕或书画一类专题深入看，出馆后可沿中山公园开放步道散步，将室内与室外时间接起来。"
+          },
+          {
+            "heading": "用一件金漆木雕找刻法与用途",
+            "text": "留意展签上的用途、纹样和技法。有空可选雕板或神龛仔细看层次，从侧向视角判断哪些图案浮在前面。展品随展期变化，读馆藏目录后仍需确认在展情况。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只走一展或联游中山公园",
+            "text": "赶时间只查当日在展的一类地方工艺。天气允许可在出馆后到邻近中山公园步行，对照博物馆现代体量和园内尺度。"
+          }
+        ],
+        "practical": [
+          "同一机构还管理开埠文化陈列馆，两处地址不同。搜索时加“月眉路”定位这一馆舍。"
+        ],
+        "foodPlan": "馆后先就近吃白粥和卤豆腐，若下一站是小公园，再沿途尝粿品和甜汤。"
+      }
     }
   ]
 }

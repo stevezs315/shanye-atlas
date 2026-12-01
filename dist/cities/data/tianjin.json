@@ -134,7 +134,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%BA%86%E7%8E%8B%E5%BA%9C.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从民园广场入街区，拿成都道、大理道和睦南道做定位。",
+        "route": [
+          {
+            "heading": "先在民园辨认体育场格局",
+            "text": "从重庆道一侧到民园广场，沿外圈看连续的拱廊，再找一处能望进中央场地的位置，回看草坪、环形跑道与看台的关系。",
+            "source": "https://zh.wikipedia.org/wiki/民园广场"
+          },
+          {
+            "heading": "用门牌串起三条路",
+            "text": "先到重庆道55号看庆王府旧址，再走到大理道48号看陈光远旧居。从大理道折向平行的睦南道，比较临街门楼、院墙和主楼之间留出的距离。住宅从公共人行道看即可。",
+            "source": "https://zh.wikipedia.org/wiki/五大道"
+          },
+          {
+            "heading": "在两个转角看院落如何面街",
+            "text": "选一处能看完整院墙的住宅，再看转角门楼。把门牌、门与院中建筑放在同一视线里。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "民园小环或加睦南道",
+            "text": "只有一小时可从民园走一段大理道折返。时间够再把睦南道纳入散步，回到成都道吃饭。"
+          }
+        ],
+        "practical": [
+          "不少院落仍有日常用途，拍门楼和标牌在公共路面进行。"
+        ],
+        "foodPlan": "到成都道点黑蒜子牛肉粒，配一份清口的菜。只走短线可回民园一带用咖啡作停歇。"
+      }
     },
     {
       "id": "italian-style-town",
@@ -264,7 +294,37 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%84%8F%E5%BC%8F%E9%A3%8E%E6%83%85%E5%8C%BA%E8%A1%97%E6%99%AF.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "往民族路和自由道交会的广场走，先从四角辨位。",
+        "route": [
+          {
+            "heading": "从民族路走到纪念柱",
+            "text": "从建国道与民族路路口向马可波罗广场走，到自由道交会处看纪念柱。绕广场经过不同街角，比较别墅角楼的圆拱、阳台和窗形。",
+            "source": "https://zh.wikipedia.org/wiki/马可波罗广场"
+          },
+          {
+            "heading": "去民族路看饮冰室",
+            "text": "从广场走到民族路44号和46号，对照梁启超旧居的两部分。原住宅是两层楼，旁边的饮冰室是他后期读书、著述的书斋。沿外侧先辨认两座建筑，入内参观以现场信息为准。",
+            "source": "https://zh.wikipedia.org/wiki/天津梁启超旧居"
+          },
+          {
+            "heading": "选一条支路回头对比",
+            "text": "看过角楼和饮冰室外部后，在民族路附近换条支路回来，对照广场视野与旧住宅沿街尺度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "广场短线或加饮冰室",
+            "text": "只走一小时就围广场和附近街口看建筑。想看人物史给饮冰室留时间，室内以当天可参观情况为准。"
+          }
+        ],
+        "practical": [
+          "道路兼有车辆通行，观立面或拍全景先站到人行道宽处。"
+        ],
+        "foodPlan": "可以在民族路点一份意式主食。想把一餐留给津菜，去传统小馆点一盘老爆三配米饭。"
+      }
     },
     {
       "id": "tianjin-eye",
@@ -390,7 +450,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E4%B9%8B%E7%9C%BCfrom%E9%87%91%E5%88%9A%E6%A1%A5.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟，乘坐另留时间",
+        "start": "以金钢桥一侧的公共人行区作起点，在沿河散步前选好观轮角度。",
+        "route": [
+          {
+            "heading": "先从金钢桥看整轮",
+            "text": "在金钢桥人行道往上游看，适合把摩天轮外缘、永乐桥和一段海河放在同一画面。想看倒影，可走下桥，在开放的沿河步道换低一点的视角。",
+            "source": "https://commons.wikimedia.org/wiki/File:天津之眼from金刚桥.jpg"
+          },
+          {
+            "heading": "走近永乐桥看轮架",
+            "text": "沿河北区一侧的沿河步道往李公祠大街方向走，靠近永乐桥时看斜向钢支架、桥面和河道之间的关系。打算登轮或在附近乘船，可先查当日运营与天气，遇调整便在岸边观景。",
+            "source": "https://www.tjl.tj.cn/ArticleContent.aspx?ChannelId=241&ID=25268"
+          },
+          {
+            "heading": "从河面反光找完整圆弧",
+            "text": "先在远处取整轮，再走到永乐桥附近看支架落点。返回开阔岸边时留意摩天轮和河面灯影是否能同框。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看外景或另做乘坐安排",
+            "text": "赶时间留在河岸拍轮廓。明确想乘坐就先查该场安排，散步放在前后。"
+          }
+        ],
+        "practical": [
+          "桥上风大且量感容易被遮挡，长停与架相机尽量移到宽的公共步行区。"
+        ],
+        "foodPlan": "早上搭配西北角锅巴菜与烧饼。大饼卷圈适合点作另一份主食，两个人可以各点一种分享。"
+      }
     },
     {
       "id": "ancient-culture-street",
@@ -520,7 +610,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%A4%A9%E5%90%8E%E5%AE%AB%E6%AD%A3%E6%AE%BF2021_(2).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从古文化街北口沿宫北大街找天后宫。",
+        "route": [
+          {
+            "heading": "从北口走到天后宫",
+            "text": "从通北路一侧的“沽上艺苑”牌坊走进宫北大街，沿步行街到天后宫前。先在广场上看东侧戏楼与西侧山门的相对位置，再找山门前一对高长的幡杆。",
+            "source": "https://www.tj.gov.cn/sq/yztj/jqjs/202005/t20200520_2467964.html"
+          },
+          {
+            "heading": "从殿宇转入民艺店铺",
+            "text": "若殿院开放，沿山门、前殿、正殿看妈祖祭祀的空间次序。出庙再看沿街的年画、泥塑和风筝，挑同一题材在年画和泥塑之间比一比，便能看出不同媒介如何处理人物表情。",
+            "source": "https://zh.wikipedia.org/wiki/古文化街"
+          },
+          {
+            "heading": "站在山门外把庙与戏楼连起来看",
+            "text": "先辨认幡杆和戏楼的位置，再选一家年画或泥塑店细看作品，留意传统题材在同一条街上的不同用途。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "天后宫短线或留给民艺",
+            "text": "时间紧看山门、戏楼和一段主街。有兴趣进店可比较两张年画的版式，再沿宫南街折返。"
+          }
+        ],
+        "practical": [
+          "节日人流密时先过天后宫口再停留，当天能否进入殿宇看现场。"
+        ],
+        "foodPlan": "路过可分一块耳朵眼炸糕趁热吃。津式饽饽更适合买少量带走，两样都想试可以把分量减半。"
+      }
     },
     {
       "id": "porcelain-house",
@@ -641,7 +761,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E7%93%B7%E6%88%BF%E5%AD%90.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "先在赤峰道的公共路段确认住宅轮廓和进门方向。",
+        "route": [
+          {
+            "heading": "在赤峰道先认洋楼轮廓",
+            "text": "从赤峰道七十二号门前的步道找全景，先沿窗洞和外廊看出楼层，再凑近观察碎瓷怎样围合窗框、整件瓷瓶怎样重复排列。人多时可先沿街看外墙。",
+            "source": "https://zh.wikipedia.org/wiki/黄荣良故居"
+          },
+          {
+            "heading": "进屋看陈设，出门看街区",
+            "text": "若室内开放，按现场动线看古家具和陶瓷陈设，把注意力从墙面的拼贴转到器物本身。出门沿赤峰道经过张学良旧居一带，比较同一条街上洋楼的外廊、窗形和近年的装饰。",
+            "source": "https://www.tj.gov.cn/sy/zwdt/bmdt/202602/t20260224_7248399.html"
+          },
+          {
+            "heading": "选一面墙读瓷片的拼法",
+            "text": "从远处看到整幅图案，再靠近观察釉色、器底或瓷盘排列，回到街对面安全处看纹样如何顺窗转折。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "外墙短线或进屋连周边",
+            "text": "路过可专看沿街立面。进屋细看后，还能沿赤峰道走一段，把密集贴饰与其他街宅外墙比较。"
+          }
+        ],
+        "practical": [
+          "赤峰道有人车混行，等候和取景均在公共步行区域。"
+        ],
+        "foodPlan": "和平路可点包子和一碗清汤作正餐。想带走伴手味，再到糕点店少量挑京八件。"
+      }
     },
     {
       "id": "jingyuan",
@@ -767,7 +917,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20230220_Jing_Yuan_(122746).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从鞍山道进院后在开阔位置先认主楼和附属空间。",
+        "route": [
+          {
+            "heading": "先在院里看主楼",
+            "text": "从鞍山道七十号入园后，先在院中看主楼的西班牙式外观，再走近看二层住宅与廊道的关系。从街道、院门走到楼前，能体会旧租界宅院如何安排内外空间。",
+            "source": "https://zh.wikipedia.org/wiki/静园"
+          },
+          {
+            "heading": "按房间用途读陈列",
+            "text": "如主楼开放，先看一楼会客与用餐的空间，再按现场动线看楼上寝居陈列。留意展签中乾园、迁居、离津的时间，把房间用途与溥仪在天津的经历对应起来。",
+            "source": "https://zh.wikipedia.org/wiki/静园"
+          },
+          {
+            "heading": "对照房间与人物动线",
+            "text": "选一间会客空间和一间生活空间读说明，随后回院子比较两个区域的朝向，理解这座近代宅院怎么使用。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "主楼短线或沿鞍山道续走",
+            "text": "时间紧把主时间给溥仪旧居陈列。对近代建筑有兴趣，出园沿鞍山道走一小段看街宅关系。"
+          }
+        ],
+        "practical": [
+          "馆内房间尺度小，团体经过时可退到局部宽处等一等。"
+        ],
+        "foodPlan": "鞍山道附近吃早饭可选煎饼馃子，锅巴菜配烧饼适合坐下来吃，两人各点一种。"
+      }
     },
     {
       "id": "tianjin-museum",
@@ -893,7 +1073,43 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E5%8D%9A%E7%89%A9%E9%A6%86%E4%B8%AD%E5%8D%8E%E7%99%BE%E5%B9%B4%E7%9C%8B%E5%A4%A9%E6%B4%A5.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "到平江道天津文化中心先看当日展览导览。",
+        "route": [
+          {
+            "heading": "先看天津的近代史",
+            "text": "到馆先核对当天展览导览。若「中华百年看天津」展出，可以从租界界碑和工业机械入手，留意碑上的地界标识，再看展厅如何呈现海河港口、铁路与工厂。",
+            "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+          },
+          {
+            "heading": "在精品展里选两件细看",
+            "text": "如遇太保鼎展出，绕到侧面观察四足与足上的圆盘。看隋代白釉龙柄双联传瓶时，留意两个瓶腹如何连成一器，以及双龙柄怎样从肩部探向瓶口。",
+            "source": "https://zh.wikipedia.org/wiki/天津博物馆"
+          },
+          {
+            "heading": "把界碑和两件器物记成三张卡片",
+            "text": "从界碑照片或实物找街区名，再选一件青铜器和一件白瓷，各从展签记住年代、用途和一项工艺。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "近代史短线或加精品展",
+            "text": "时间紧只走近代史，跟后续的海河街区搭配。想看工艺可留时间给馆藏，每类只选一件细看。"
+          }
+        ],
+        "practical": [
+          "馆舍展厅分布较广，提前核对场馆安排与当日展出，入馆先记回程出口。"
+        ],
+        "foodPlan": "上午看展前可到南楼吃煎饼馃子。看完如要坐下吃，在乐园道一带解决正餐更便于衔接下一站。",
+        "refs": [
+          {
+            "label": "天津博物馆参观须知",
+            "url": "https://www.tjbwg.cn/cn/Notice.aspx"
+          }
+        ]
+      }
     },
     {
       "id": "jiefang-north-road",
@@ -1032,7 +1248,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A9%E6%B4%A5%E6%B1%87%E4%B8%B0%E9%93%B6%E8%A1%8C%E5%A4%A7%E6%A5%BC.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2 小时",
+        "start": "从海河边的解放桥起步，沿解放北路向老邮局走。",
+        "route": [
+          {
+            "heading": "从解放桥进街区",
+            "text": "由天津站一侧过解放桥，先看钢桁架和可以向上翻起的中跨，再从津湾广场这一侧进入解放北路。走一遍桥面，再到岸边看桁架的侧面，更容易看清桥的结构。",
+            "source": "https://zh.wikipedia.org/wiki/解放桥_(天津)"
+          },
+          {
+            "heading": "在营口道路口找青砖与砖雕",
+            "text": "到解放北路103至111号，看大清邮政津局旧址的八角转角楼、拱窗和青砖雕花。转角两面的窗列连续排开，找一扇窗细看砖雕如何嵌进窗间墙。",
+            "source": "https://zh.wikipedia.org/wiki/大清邮政津局大楼"
+          },
+          {
+            "heading": "在大同道看汇丰旧楼的柱式",
+            "text": "到解放北路82至86号，从大同道转角看建筑的两面。先找石台基上的高台阶，再认爱奥尼克式柱头上卷起的涡纹。",
+            "source": "https://zh.wikipedia.org/wiki/滙豐銀行大樓_(天津)"
+          },
+          {
+            "heading": "在转角读银行与邮政门面",
+            "text": "到老邮局后看转角和沿街窗列，再与前面银行旧楼的柱廊对照，理解金融与邮政建筑如何面向街道。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "桥到邮局短线或步行到小白楼",
+            "text": "紧凑走法只挑桥、一个银行门面和老邮局。想多看街区可向小白楼续走，遇路口便顺便回望。"
+          }
+        ],
+        "practical": [
+          "建筑多靠沿街观察，骑行路口和窄人行道避免停久。"
+        ],
+        "foodPlan": "到小白楼可选罐焖牛肉做正餐。同行爱津菜时点八珍豆腐配米饭，适合多人分盘。"
+      }
     }
   ]
 }

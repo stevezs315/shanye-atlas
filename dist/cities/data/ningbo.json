@@ -104,7 +104,37 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Tianyi_Pavilion%2C_Ningbo.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 90 至 120 分钟，给展板和书样留时间",
+        "start": "从月湖西侧博物院入口开始，先辨范氏藏书楼与池塘的相对位置。",
+        "route": [
+          {
+            "heading": "先找藏书楼与水池",
+            "text": "在院里看楼的位置、池岸和防火间距，再去展馆读地方志和旧书版式。册页容易受光，展览陈设依馆方安排。",
+            "source": "https://zh.wikipedia.org/wiki/天一阁"
+          },
+          {
+            "heading": "从藏书区拐到园林和尊经阁",
+            "text": "沿公共动线比较书楼紧凑的立面和相邻园林。时间充足可出馆走月湖西侧，看看私家文化建筑与城市水系的距离。",
+            "source": "https://zh.wikipedia.org/wiki/天一阁"
+          },
+          {
+            "heading": "找眼前的防火线索",
+            "text": "从院里看水池到书楼的距离和院墙开口，再进展室寻书橱、锁扣和书的保存说明。书楼和展厅看的对象不同，可以先建筑后书样。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "藏书主线或加月湖",
+            "text": "只看藏书选宝书楼外观和古籍陈列，以防火和藏书规矩为两个问题。还有时间就绕过相邻园林出馆，沿月湖湖岸散步。"
+          }
+        ],
+        "practical": [
+          "开放的院落和展品可能调整。室内看册页要避开人流，镜头不开补光。"
+        ],
+        "foodPlan": "看完馆选两三只猪油芝麻汤圆搭清茶。想吃正餐，就去月湖周边找汤年糕和清爽小菜。"
+      }
     },
     {
       "id": "drum-tower",
@@ -200,7 +230,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Ningbo_Gulou_2013.07.27_08-28-30.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 45 至 75 分钟，含附近老街",
+        "start": "先站在中山路一侧找海曙楼的门洞和钟面，再顺着公共步道过楼。",
+        "route": [
+          {
+            "heading": "在两侧各看一次屋顶",
+            "text": "先从中山路侧看门洞、檐口和钟台，再穿城门进入内侧步行街，从北侧看匾额。上下楼以场馆开放为准。",
+            "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+          },
+          {
+            "heading": "把鼓楼和天一阁分成两站",
+            "text": "从古城行政空间走向月湖周边文教空间。节假日人多时可在外围看城楼，再转向安静的巷道。",
+            "source": "https://zh.wikipedia.org/wiki/宁波鼓楼"
+          },
+          {
+            "heading": "用门洞看旧城内外",
+            "text": "入门前看楼台前沿，走到另一侧回身，比较匾额与中间通道的朝向。到街巷里试着顺着这条旧城轴走一小段。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "原地观察或串月湖",
+            "text": "打卡可只在两侧安全位置看，登楼以公告为准。想了解旧城如何由行政空间转到文教空间，可从鼓楼步行往月湖和天一阁。"
+          }
+        ],
+        "practical": [
+          "中山路车流多，拍整楼选择正式人行区。进步行街时把队伍留在铺门外侧，别堵门洞。"
+        ],
+        "foodPlan": "从街口买小份油赞子，甜咸分开吃。再坐下点汤圆或热面作茶歇，避免拿热汤走窄路。"
+      }
     },
     {
       "id": "old-bund",
@@ -309,7 +369,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Zhejiang_Custom_Site_in_Ningbo_20161001_(1).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 70 至 105 分钟。跨江往返另算",
+        "start": "从江北岸的步行入口沿水走，再由一处明显街口拐到旧建筑面前。",
+        "route": [
+          {
+            "heading": "沿水看三江口，再转进街里",
+            "text": "留意江北岸与对岸城市天际线，走到街内再找教堂、关署和旧宅门牌。未对公众开放的建筑可以从街面看。",
+            "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+          },
+          {
+            "heading": "把日间看构件和夜景分开",
+            "text": "白天拍砖石和老窗更清楚，黄昏可回到水边看桥与两岸灯光。江风较大时不需停太久。",
+            "source": "https://zh.wikipedia.org/wiki/宁波老外滩"
+          },
+          {
+            "heading": "站在关署前追物流路线",
+            "text": "看浙海关旧址或历史建筑的门牌，从街面观察层高、窗和入口，再步行回江边，估算货物和办事人如何在岸、街之间切换。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "建筑短线或留到蓝调",
+            "text": "白天优先看教堂、邮政和关署的不同外墙。黄昏可留一段江岸，从开阔处看三江口和桥灯，时间不够就二选一。"
+          }
+        ],
+        "practical": [
+          "江风强、雨天或有台风信号时以沿江开放提示为准。不要跨河岸隔离，室内旧址查当天开放。"
+        ],
+        "foodPlan": "可以在江北选一家宁波菜点时令鱼类，按菜单计价。夜游结束再用小份炒年糕，不用把每个小店都排进路线。"
+      }
     },
     {
       "id": "ningbo-museum",
@@ -404,7 +494,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Top_rift_of_Ningbo_Museum_for_urban_view.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，建筑外观与常设展都看",
+        "start": "按馆方公布的入馆口到首南中路一侧，先把当天展览分为常设和临时。",
+        "route": [
+          {
+            "heading": "进馆前看墙面和台阶",
+            "text": "从允许行走的室外步道靠近瓦爿墙，对照砖瓦、缸片和混凝土纹理。再退一段看外檐不平整的转折。",
+            "source": "https://zh.wikipedia.org/wiki/宁波博物馆"
+          },
+          {
+            "heading": "按一个主题进展厅",
+            "text": "首次参观可以选港口贸易、河姆渡或地方民俗作主线，再查看当前特展。开放时段、预约及临时闭厅以馆方公告为准。",
+            "source": "https://www.nbmuseum.cn/"
+          },
+          {
+            "heading": "先找一层瓦爿墙再上展层",
+            "text": "从外立面找旧砖、瓦片和缸片夹砌的地方，换到混凝土墙找竹条纹。沿公共路线进入较高处后，回望建筑像山体被切开的形状。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "港口贸易线或家庭民俗线",
+            "text": "想读城市史可从海贸和三江口的资料切入。带孩子可选民俗用具、舟船或展品背后的用途，每个展厅留一个问题就好。"
+          }
+        ],
+        "practical": [
+          "展览开放、预约和摄影规则以宁波博物院公告为准。外墙附近不攀围栏取景。"
+        ],
+        "foodPlan": "看完馆到鄞州周边找一碗汤年糕，雪菜适量。想吃甜点再分几只汤圆，别压缩休息时间。"
+      }
     },
     {
       "id": "dongqian-lake",
@@ -499,7 +619,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Xiaoputuo_Shuishangguanyin_1.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时只走一段湖岸，骑行另算",
+        "start": "先确定小普陀片区或其他湖岸的上下车点，从近处看到岸、湖、低山的层次。",
+        "route": [
+          {
+            "heading": "选一段湖岸步行或骑行",
+            "text": "想慢走可先认一处换岸和回程位置，再去小普陀附近看湖堤与山色。骑行前确认连续路段，部分位置需下车或让行。",
+            "source": "https://zh.wikipedia.org/wiki/东钱湖"
+          },
+          {
+            "heading": "专程看石刻时另定目的地",
+            "text": "想辨墓道雕刻可查东钱湖石刻开放点，先看展图，再到户外比对位置。勿跨越围护踩到构件。",
+            "source": "https://zh.wikipedia.org/wiki/东钱湖石刻"
+          },
+          {
+            "heading": "沿堤找一处换方向停留点",
+            "text": "在通行区辨认湖堤如何把两侧水面连起来，走到能回望村落或山脊的位置再折返。沿路看不同岸段为什么不适合都停在车道上。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "水岸线或东钱湖石刻线",
+            "text": "主要想散步可沿单段堤岸来回。想同时看石刻，把开放点单独定为下一站，给路程和一段读展签的时间。"
+          }
+        ],
+        "practical": [
+          "骑行前查询沿路是否可推行或换道。盛夏带水和防晒，突发风浪时尽快离开临水空旷段。"
+        ],
+        "foodPlan": "湖边用餐可选当日时鲜水产，点前问来路、份量及价格。回城前也可用一份清汤年糕补充体力。"
+      }
     },
     {
       "id": "tiantong-temple",
@@ -595,7 +745,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Tiantong_Temple%2C_2018-09-25_22.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 80 至 120 分钟，另算进山路程",
+        "start": "到太白山麓按当日可通行的参观路径入寺，先看外山门与中轴的地势。",
+        "route": [
+          {
+            "heading": "沿山道留意外山门和殿堂高度",
+            "text": "先在山道确认入寺路线，再看从入口到主殿的层层升高。遇到法务活动以现场指引为准。",
+            "source": "https://zh.wikipedia.org/wiki/天童寺"
+          },
+          {
+            "heading": "把步行和回程算在路线里",
+            "text": "山外换乘到寺院需留缓冲，游完优先走开放的公共主路。体力较好、有时间才按公示延伸山道。",
+            "source": "https://zh.wikipedia.org/wiki/天童寺"
+          },
+          {
+            "heading": "从下院仰看殿堂如何向上排",
+            "text": "停在中轴外侧可同时看前后屋檐。换到主殿一侧再问为什么平台与台阶这么多，把高差同寺院所处的山谷联系起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "礼佛环境或加短山行",
+            "text": "紧凑游走主殿和开放庭院即可。想散步可沿准入山道走一小段，确保还能按原路在天黑前返回。"
+          }
+        ],
+        "practical": [
+          "注意往返城区的接驳。遇法务活动勿横穿，转山路前确认是否开放和可走的出口。"
+        ],
+        "foodPlan": "在进山前准备水和一份素面。等返到乡镇或城区再看本地年糕和咸鲜家常菜，不把晚饭压在末班车前。"
+      }
     },
     {
       "id": "baoguo-temple",
@@ -691,7 +871,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:A_Zaojing_in_Baoguo_Temple_2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 90 至 130 分钟，含香道上下坡",
+        "start": "由灵山山脚开放入口沿香道上行，先在馆区平面图区分大殿、净土池和后部建筑。",
+        "route": [
+          {
+            "heading": "先读布局图再抬头认斗栱",
+            "text": "沿香道上到各院后，从建筑示意图判断宋代核心和后扩建区。进入殿内别急着拍，用眼睛找柱头层层伸出的木件。",
+            "source": "https://zh.wikipedia.org/wiki/保国寺"
+          },
+          {
+            "heading": "看展品模型再看原构",
+            "text": "对木构陌生可先用展陈模型理解柱、梁、铺作的关系。实例与模型的视角不同，随开放游线对照最方便。",
+            "source": "https://zh.wikipedia.org/wiki/保国寺"
+          },
+          {
+            "heading": "把同一座殿分成两圈看",
+            "text": "从池边看檐口和柱廊，再进可参观处找宋代核心木架。观察同一柱头的斗栱层级与更外侧立柱，区分结构和后来扩建。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "木构细读或无长走备选",
+            "text": "想看工艺可先对照模型、再看大殿藻井。体力有限可以只走开放主线，到了大殿后休息够再下坡。"
+          }
+        ],
+        "practical": [
+          "香道较长，雨后台阶略滑。古构件请离手，室内细节用常规观看和无闪光拍摄。"
+        ],
+        "foodPlan": "山脚先吃一份暖胃米面，带水上坡。回洪塘或老城后用雪菜、清蒸菜配饭，口重的调味单放。"
+      }
     },
     {
       "id": "xikou",
@@ -791,7 +1001,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Small_Villa%2C_Xikou%2C_2019-04-13_20.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时逛镇区，雪窦山单独安排",
+        "start": "从剡溪岸边的镇区入口开始，先核对丰镐房、盐铺、小洋房分别能否入内。",
+        "route": [
+          {
+            "heading": "沿街找玉泰盐铺和丰镐房",
+            "text": "走到镇区先核对各入口、套票与现场动线。可从沿街小铺看平面，再到祖宅比较院落的进深。",
+            "source": "https://zh.wikipedia.org/wiki/蒋氏故居"
+          },
+          {
+            "heading": "镇区与雪窦山分开留时间",
+            "text": "小洋房、文昌阁可以在镇区安排步行。雪窦山是另一条山地游线，需另外核对接驳、开放区间和体力。",
+            "source": "https://zh.wikipedia.org/wiki/溪口鎮"
+          },
+          {
+            "heading": "对比临街铺面和面水住宅",
+            "text": "先看玉泰盐铺如何朝向街道，走到丰镐房再看多进院落在哪里拉开空间。去小洋房的一段可沿剡溪看近代住宅如何借山临水。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一条镇区线或另走雪窦山",
+            "text": "只有半日先走镇区和剡溪公共岸线。真想看雪窦山，选另一个天气窗口，并单独核对接驳和山地导览。"
+          }
+        ],
+        "practical": [
+          "老街、文昌阁和山景点并非同一个进场口。赶返程先到镇区主路再叫车，雨后多层台阶要扶栏。"
+        ],
+        "foodPlan": "溪口千层饼适合买小包装试海苔或原味，想吃正餐再点当季奉化芋艿头，搭时鲜与米饭。"
+      }
     }
   ]
 }

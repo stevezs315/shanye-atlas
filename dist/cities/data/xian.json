@@ -135,7 +135,48 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Terracotta_Army_Pit_1_-_2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "先到临潼兵马俑博物馆入口，把三座俑坑和丽山园的位置分开看。",
+        "route": [
+          {
+            "heading": "一号坑先看整队，再沿侧边看陶马",
+            "text": "在坑前先辨认前锋与后方纵列，再移到侧边，顺着夯土隔梁找战车陶马所在的位置。同一个坑里，正面和侧面最值得看的细节不同。",
+            "source": "https://www.bmy.com.cn/guide/scenic.html?tid=2"
+          },
+          {
+            "heading": "二、三号坑对照不同任务",
+            "text": "到二号坑先看曲尺形的布局，分辨弩兵、骑兵与战车的编组。再看三号坑小得多的空间与车马组合，考古解释通常把它看作军阵的指挥部。",
+            "source": "https://www.bmy.com.cn/guide/scenic.html?tid=2"
+          },
+          {
+            "heading": "铜车马另看丽山园",
+            "text": "若主要想看秦陵铜车马，把秦始皇陵考古遗址公园一并标记。官方把铜车马博物馆列在丽山园，三个俑坑则在兵马俑博物馆，两处宜分别留出参观时间。",
+            "source": "https://bmy.com.cn/relic.html"
+          },
+          {
+            "heading": "找同一兵种的两个细节",
+            "text": "在看得清的展品处比较甲片、发式与手势，再回想一号坑侧边同类俑在队列中的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "以三坑为主或增加丽山园",
+            "text": "只留一段以一号坑加两处对比为主。想看铜车马则另留跨区接驳和入馆时间。"
+          }
+        ],
+        "practical": [
+          "拥挤时在展台边移动观察，跨区前查园区接驳和当日入园规则。"
+        ],
+        "foodPlan": "临潼石子馍适合分着吃，逛完室内坑馆再买。石榴有季节差别，先问果品与产地。",
+        "refs": [
+          {
+            "label": "秦始皇帝陵博物院导览",
+            "url": "https://www.bmy.com.cn/guide/"
+          }
+        ]
+      }
     },
     {
       "id": "xian-city-wall",
@@ -275,7 +316,37 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Xi%27an_-_City_wall_-_014.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时",
+        "start": "从永宁门城外广场看吊桥和门楼，再决定步行登墙的线。",
+        "route": [
+          {
+            "heading": "永宁门先从城外看纵深",
+            "text": "地图定位在永宁门。从南门广场沿中轴看吊桥、闸楼和箭楼的前后次序，再进瓮城回望高墙，体会门道怎样把入城路径收窄。",
+            "source": "https://zh.wikipedia.org/wiki/%E6%B0%B8%E5%AE%81%E9%97%A8"
+          },
+          {
+            "heading": "上墙后在一段里看里外两面",
+            "text": "登墙后可沿南墙向东走到文昌门附近。隔一段回望永宁门，朝外找护城河，朝内看老城街巷，留意伸出墙面的马面如何多给守军一个观察角度。",
+            "source": "https://en.wikipedia.org/wiki/Fortifications_of_Xi%27an"
+          },
+          {
+            "heading": "沿城墙找一次内外对照",
+            "text": "登城后先看里侧街道齐整的走向，再跨到外侧看护城河，如遇角楼或马面留意它向外凸出的方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一段上墙或分门延伸",
+            "text": "第一次只需顺一段城垣往返。打算走远或骑行，先确认开放方向和可下墙门洞。"
+          }
+        ],
+        "practical": [
+          "城墙不同入口相隔较远，风大日晒时先留回到地面后的休息补水。"
+        ],
+        "foodPlan": "近永兴坊时可分小份陕西小吃。选牛羊肉泡馍做正餐，碎馍大小和糖蒜辣酱按口味调。"
+      }
     },
     {
       "id": "bell-drum-towers",
@@ -405,7 +476,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:2023-10-09_Drum_Tower_of_Xi%27an_(%E8%A5%BF%E5%AE%89%E9%BC%93%E6%A8%93)_01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从西大街与钟楼交会口定位，优先用正规跨街通道。",
+        "route": [
+          {
+            "heading": "先在西大街认四条街的交点",
+            "text": "地图定位在钟楼，鼓楼在广场西侧。先从钟鼓楼广场东侧看钟楼，留意方形砖台和四条大街的交会。想走近钟楼，可沿地下通道的钟楼指引。",
+            "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1794984167304376322.html"
+          },
+          {
+            "heading": "走到鼓楼南侧再绕向北院门",
+            "text": "在广场从南面看「文武盛地」匾额和鼓楼的砖台轮廓，再绕到北院门一侧看「声闻于天」。若登楼，留意南北两侧鼓面上写的节气名。",
+            "source": "https://en.wikipedia.org/wiki/Drum_Tower_of_Xi%27an"
+          },
+          {
+            "heading": "看两座楼的方位再读门洞",
+            "text": "在能同时理解东西向街道的位置比较钟楼和鼓楼。到鼓楼下看门洞怎样接进北院门。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "外观快走或挑一楼进",
+            "text": "四向巷口外观就能读出楼的位置。想看构件选一座开放楼进入，不必两座都排。"
+          }
+        ],
+        "practical": [
+          "开放时段和入楼口以公告为准。路口车多，楼体照片可用后退而不是横穿换角度。"
+        ],
+        "foodPlan": "先分一只腊牛羊肉夹馍找肉与馍的口感，留肚子时再坐下来掰泡馍。"
+      }
     },
     {
       "id": "giant-wild-goose-pagoda",
@@ -539,7 +640,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Giant_Wild_Goose_Pagoda,_Xi%27an,_May,_2018-2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2 小时",
+        "start": "从大慈恩寺南面看塔轴线，把广场游览与寺内参观分开。",
+        "route": [
+          {
+            "heading": "从南广场看塔的轴线",
+            "text": "先到南广场，在玄奘像前朝北看塔。到大慈恩寺内再沿山门和大雄宝殿的方向靠近，从低处数七层塔檐，留意塔身逐层收窄，以及砖砌柱、枋怎样仿出木构的轮廓。",
+            "source": "https://xadfz.xa.gov.cn/xadq/rwxa/1821383069511815170.html"
+          },
+          {
+            "heading": "把目光放到塔底的碑和门楣",
+            "text": "先找底层南门两侧的石碑，一方是唐太宗为玄奘译经写的序，一方是唐高宗写的序记，两方均为褚遂良书写。再看西门青石门楣上的阿弥陀佛说法图，比较刻线表现佛像与衣纹的方式。",
+            "source": "https://en.wikipedia.org/wiki/Giant_Wild_Goose_Pagoda#Structures"
+          },
+          {
+            "heading": "先数塔层，再看底层线刻",
+            "text": "从开阔处数檐口和窄窗，再在允许观察的塔基处读碑与门楣，把建筑比例和文字联系起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "塔外为主或入寺读碑",
+            "text": "时间少可先看南广场和塔身。对玄奘与佛经有兴趣，再安排进寺并留时间读碑。"
+          }
+        ],
+        "practical": [
+          "塔身、塔内、寺院与广场开放可能独立，想登塔先核对入口说明。"
+        ],
+        "foodPlan": "外面走完想吃轻些点秦镇米皮。需要一碗热主食就点油泼扯面，辣油按口味少拌。"
+      }
     },
     {
       "id": "shaanxi-history-museum",
@@ -660,7 +791,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Sancai_musicians_on_camel,_front.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3.5 小时",
+        "start": "认清小寨东路本馆，再看预约时段与当日可用展厅。",
+        "route": [
+          {
+            "heading": "先确认小寨本馆，再按朝代看",
+            "text": "前往小寨东路的本馆时，预约页面也选本馆。进展厅后沿「陕西古代文明」的顺序走，从周代青铜器看到秦俑，再找唐三彩俑像，比较三类器物的用途和工艺。",
+            "source": "https://www.sxhm.com/about.html"
+          },
+          {
+            "heading": "给唐代专题留出时间",
+            "text": "看何家村专题时，找银壶腹部的舞马和马口衔着的杯子。对墓室图像感兴趣，则优先安排唐代壁画专题，去前用官网导览核对当期预约及展陈。",
+            "source": "https://www.sxhm.com/guide.html"
+          },
+          {
+            "heading": "给一件器物做两次对照",
+            "text": "先在一件秦汉器物的展签找用途，再找唐器比较材质和纹样。别把专题展品位置当成常设。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "朝代主线或唐代专题",
+            "text": "第一次先挑周秦汉唐的两三个单元。偏好织物、壁画、金银器等专题就给一项多留时间。"
+          }
+        ],
+        "practical": [
+          "本馆与秦汉馆相距远，截图留存馆名地址，专题预约不要混在本馆入场安排里。"
+        ],
+        "foodPlan": "小寨出馆后选一只腊汁肉夹馍做快餐。想坐下可选一碗油泼宽面，自己控制辣度。"
+      }
     },
     {
       "id": "tang-paradise",
@@ -781,7 +942,37 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:FRY_Ziyun.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "进园沿芙蓉湖定方位，先挑一段面向紫云楼的岸线。",
+        "route": [
+          {
+            "heading": "先隔湖定方位，再走近紫云楼",
+            "text": "到湖边先找园区主楼紫云楼，在对岸看多重屋檐和沿湖建筑的关系，再顺湖岸走近看台基和檐下细节。比起贴着楼拍，隔水更容易把建筑和倒影收进一张照片。",
+            "source": "https://www.tangparadise.cn/map.html"
+          },
+          {
+            "heading": "给唐诗峡或湖景留出时间",
+            "text": "想看园子如何讲唐代诗歌，循园区导览找唐诗峡，走近看石壁上的诗文。偏爱园林，可把时间留给彩霞长廊，沿廊换几个角度看湖面和楼阁，天黑前后各看一次。",
+            "source": "https://www.tangparadise.cn/its.html?id=753"
+          },
+          {
+            "heading": "沿湖找倒影变化",
+            "text": "到廊桥或岸边换一处高度，比较紫云楼实物和倒影怎么被近景遮住，夜晚则留意水面光带。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看一岸或加一段唐诗峡",
+            "text": "时间少只走一段湖边和紫云楼外侧。有余力再走唐诗峡或择当天演出，其与园门时段分开核实。"
+          }
+        ],
+        "practical": [
+          "环湖有夜间人群，进园前想清出口在哪一侧。"
+        ],
+        "foodPlan": "同行者多可分吃葫芦鸡配青菜。一人逛园后选一份岐山臊子面作热餐。"
+      }
     },
     {
       "id": "beilin-museum",
@@ -907,7 +1098,37 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Nestorian_Stone,_781_AD_(9913306745).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从三学街进文庙旧址，先在馆内图找可看的碑与展线。",
+        "route": [
+          {
+            "heading": "在文庙旧址辨识府学格局",
+            "text": "到三学街后，先看文庙院落里的棂星门和泮池，再找《开成石经》。沿成列石板读一段经文，留意密排文字如何把一部大书摊在石面上。",
+            "source": "https://en.xa.gov.cn/CultureTravel/Attractions/1691691503913127938.html"
+          },
+          {
+            "heading": "选两块碑比较笔画与文字",
+            "text": "优先找《曹全碑》和颜真卿《颜氏家庙碑》，从横画收笔辨认汉隶与唐楷。再看景教碑上部的十字纹样，以及碑上两种文字各占的位置。",
+            "source": "https://en.wikipedia.org/wiki/Stele_Forest"
+          },
+          {
+            "heading": "在同一块碑上对照刻法",
+            "text": "先看字的间距和排面，再看刀口的方圆。若有拓片解说，比较拓本和原石的反差。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "书法或文字史",
+            "text": "想看名家书法选两件放一起比。喜欢多文字史则给石经与跨语言碑文留时间。"
+          }
+        ],
+        "practical": [
+          "古碑附近多是窄通道，慢读时站在不使后方拥堵的位置。以开放展区为准。"
+        ],
+        "foodPlan": "从馆向南院门走时选葫芦头泡馍，咸汤先尝。只想填一点在街口吃油茶和麻花。"
+      }
     },
     {
       "id": "huaqing-palace",
@@ -1037,7 +1258,37 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Hua-Qing-Chi-Lian-Hua-Tang.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "进骊山脚下宫苑前先分清御汤遗址和五间厅所在的参观区。",
+        "route": [
+          {
+            "heading": "御汤遗址先比池形",
+            "text": "先看唐御汤遗址中的莲花汤与贵妃汤。对照馆内说明找池壁和踏步，再去九龙湖边把御汤遗址、湖畔殿宇和背后的骊山放进同一视野。",
+            "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35090"
+          },
+          {
+            "heading": "转到五间厅，换一段时间线",
+            "text": "到五间厅先辨房间分布，再读西安事变的说明，按人物和地点理清当夜经过。若还想走骊山，给上坡与折返另留时间。",
+            "source": "https://sjfw.mct.gov.cn/site/dataservice/culdetails?curId=10&id=35090"
+          },
+          {
+            "heading": "用池形和建筑标注辨时间",
+            "text": "选两个不同浴池比较位置与池壁，再看近代旧址的门窗、走廊。两个年代的叙事可以分开读。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "温泉宫苑或再看近代旧址",
+            "text": "主要看遗址先走御汤。时间足才加五间厅，想上骊山另算体力与下山。"
+          }
+        ],
+        "practical": [
+          "想看当日演出或登骊山，先分别核对票务与回城区交通。"
+        ],
+        "foodPlan": "回临潼街面买小份铁炉油馍趁热吃。火晶柿子应季再买，软果与油馍分开带。"
+      }
     }
   ]
 }

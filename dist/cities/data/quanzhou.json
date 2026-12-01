@@ -115,7 +115,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Renshou_Pagoda_of_Kaiyuan_Temple_(Quanzhou)_20170727.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从西街入寺，进院先找东西塔位置。",
+        "route": [
+          {
+            "heading": "先站在院中央认两塔",
+            "text": "山门进来先看大殿和双塔的位置，再沿一座塔绕行，从塔基、龛像到檐角逐层观察。拍塔时从院子退开比仰拍更容易看清体量。",
+            "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+          },
+          {
+            "heading": "殿后看柱子，再回西街",
+            "text": "走到大雄宝殿后檐可找印度教题材石柱。遇到礼佛活动给通行让位，庙里看完后由西街走向钟楼，可以用双塔重新辨认方向。",
+            "source": "https://zh.wikipedia.org/wiki/泉州开元寺"
+          },
+          {
+            "heading": "先比较塔，再追一根石柱的细节",
+            "text": "在双塔间各挑一个适合观察层檐的角度，到大殿后找柱身纹样，回西街前回看寺院与街面如何贴近。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "院塔短线或重点读柱雕",
+            "text": "时间紧把步行留给两塔与大殿外。愿意慢看可在殿后比两根柱子的纹样，再从西街出去。"
+          }
+        ],
+        "practical": [
+          "宗教活动与游客使用并存，拍摄与参观动线尊重告示，给香客留路。"
+        ],
+        "foodPlan": "早上西街点面线糊时挑一两种配料即可，花生汤与油条可以同伴分着尝。"
+      }
     },
     {
       "id": "qingjing-mosque",
@@ -215,7 +245,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Qingjing_Si_20120229-07.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–75 分钟",
+        "start": "先在涂门街公共步道上看青石拱门，再按开放入口进院。",
+        "route": [
+          {
+            "heading": "从街对面看门楼再进院",
+            "text": "在涂门街注意看两种颜色的石材和向内收缩的拱券。入内转到奉天坛，观察门楼与礼拜殿的方位变化。",
+            "source": "https://zh.wikipedia.org/wiki/清净寺"
+          },
+          {
+            "heading": "在碑刻前对照时间线",
+            "text": "祝圣亭里有重修记录，逛时可先看年号再辨不同文字。现仍为宗教场所，参观按现场着装和拍摄要求。",
+            "source": "https://zh.wikipedia.org/wiki/清净寺"
+          },
+          {
+            "heading": "比较遗构与现存建筑的材料",
+            "text": "从露天礼拜殿看留下的墙与柱，再读明善堂周边的说明。任选一道拱比门外与院内的尺度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "拱门短线或加碑记与文庙",
+            "text": "时间紧看拱门和礼拜殿遗构。想了解城内不同宗教或教育空间，再读碑刻并步行到文庙。"
+          }
+        ],
+        "practical": [
+          "因宗教使用留意着装、摄影和入内范围，涂门街拍门楼先把人车通行考虑进去。"
+        ],
+        "foodPlan": "中午在近处吃一碗泉州咸饭，可搭一份汤。中山路的润饼适合两人分点作后续小吃。"
+      }
     },
     {
       "id": "tianhou-temple",
@@ -330,7 +390,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B3%89%E5%B7%9E%E5%A4%A9%E5%90%8E%E5%AE%AB%E5%A4%A7%E6%AE%BF3.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从宫前广场先站在能看正殿屋脊的位置。",
+        "route": [
+          {
+            "heading": "去门外找正殿屋脊的轮廓",
+            "text": "先隔一段距离看山门和脊饰，再进院把注意力放在正殿石构件、屋檐与两侧廊房。香期现场以参拜动线为先。",
+            "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+          },
+          {
+            "heading": "过广场接德济门",
+            "text": "出山门即可向南到德济门遗址。先看宫庙正面对着哪里，再从遗址读古城边界，连续理解两处空间的位置关系。",
+            "source": "https://zh.wikipedia.org/wiki/泉州天后宫"
+          },
+          {
+            "heading": "把三个院落停点接成一线",
+            "text": "依照照壁、山门、正殿方向走，进深处按开放安排看寝殿，出来后再向南看德济门基址的方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看宫院或接德济门",
+            "text": "赶时间看屋脊和主庭院就能理解轴线。多留半小时就越过广场把宫与城门联系起来。"
+          }
+        ],
+        "practical": [
+          "正殿和寝殿的开放、拍摄要求以现场为准，遇祭祀活动保持通道畅通。"
+        ],
+        "foodPlan": "天后路先点一小碗四果汤，饭点另来一只烧肉粽。想分尝可以请店家先切开。"
+      }
     },
     {
       "id": "confucian-temple",
@@ -441,7 +531,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Wenmiao_20120229-04.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从涂门街进府文庙，先认泮池和向两条轴线走的方向。",
+        "route": [
+          {
+            "heading": "用两座池子找两条轴",
+            "text": "从大成门往里看泮池与大成殿，再转去明伦堂对应的学池，辨认祭孔与府学各自的主道。",
+            "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+          },
+          {
+            "heading": "和清净寺一起读涂门街",
+            "text": "两处相隔不远。先在文庙看祭祀和教学，再走到清净寺对照建筑材料、入口高度和院落铺排。",
+            "source": "https://zh.wikipedia.org/wiki/泉州府文庙"
+          },
+          {
+            "heading": "从石柱走到讲学空间",
+            "text": "在祭祀一侧看盘龙柱和殿前的尺度，再到明伦堂附近看府学布局，比较两段路为何各有一座池。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "泮池短线或联看清净寺",
+            "text": "时间紧挑祭礼或府学其中一条，想把涂门街读完整，可和清净寺边走边对照。"
+          }
+        ],
+        "practical": [
+          "遇活动或展陈调整可在外部看两条轴的关系，雨天过池桥注意脚下。"
+        ],
+        "foodPlan": "涂门街可点一小袋炸醋肉趁热分食，下段走中山路时用石花膏作甜口。"
+      }
     },
     {
       "id": "luoyang-bridge",
@@ -541,7 +661,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Luoyang_Bridge_North_side_20170727.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从南岸起步先定位蔡襄相关遗迹，再上桥看迎水一侧。",
+        "route": [
+          {
+            "heading": "南岸先看蔡襄相关遗迹",
+            "text": "由洛江区一侧上桥可先读万安桥故事，再走到中洲看塔与亭。低潮时从岸上侧看容易辨认迎水尖和滩面。",
+            "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+          },
+          {
+            "heading": "走到北岸回拍桥面",
+            "text": "回望长石梁与桥栏在水面上形成的线条。桥面无遮蔽，出发前看天气，水边不离开通行步道。",
+            "source": "https://zh.wikipedia.org/wiki/洛阳桥"
+          },
+          {
+            "heading": "到中洲比较桥墩和石梁",
+            "text": "找开放位置对照水流与船形桥墩，把中洲石塔作中途停点，北岸拍完再按所选方向过桥或接车。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "南岸到中洲短线或全桥往返",
+            "text": "不想走长就到中洲折回南岸。时间多可走到北端再回望桥面，返程另留等候。"
+          }
+        ],
+        "practical": [
+          "石梁遇潮湿容易滑，跨桥风大。取景时让出桥面，人和车沿当日指引。"
+        ],
+        "foodPlan": "洛阳镇的海蛎煎适合刚出锅分着吃，搭清汤。只走短线也能在桥头吃简餐后离开。"
+      }
     },
     {
       "id": "laojun-rock",
@@ -636,7 +786,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Laozi_002.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时，登山另计",
+        "start": "先把导航或接驳终点设在清源山南麓老君岩入口。",
+        "route": [
+          {
+            "heading": "把老君岩作为短线起点",
+            "text": "从清源山老君岩一侧入口进山，先绕看石像正面和侧面，再决定沿步道续行。只看造像、继续上山和车行上山是不同长度的安排。",
+            "source": "https://zh.wikipedia.org/wiki/清源山"
+          },
+          {
+            "heading": "上山前看回程与路况",
+            "text": "打算走多段石阶时，先看开放线路、返程出口和当天天气。石面雨后易滑，穿能抓地的鞋，拍照不要踏进围护区。",
+            "source": "https://zh.wikipedia.org/wiki/清源山"
+          },
+          {
+            "heading": "沿开放边线换到石像侧后",
+            "text": "先读正面表情，再到侧面找衣纹和原岩衔接，从侧后能看雕刻保留了多大体块。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "老君岩短线或另排山上步道",
+            "text": "只看石像可以从山脚原路返回。想上山，把可走的目标和折返点提前选好。"
+          }
+        ],
+        "practical": [
+          "清源山范围大，先辨老君岩和上山路。雨湿石阶按实际路况尽早折返。"
+        ],
+        "foodPlan": "山脚吃一碗米粉汤作为主食，想缓一缓可到泉州老茶铺点一壶乌龙。"
+      }
     },
     {
       "id": "jiuri-mountain",
@@ -731,7 +911,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Jiuri_Shan_20120301-01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从山脚导览处先找祈风石刻集中在什么方向，再走开放步道。",
+        "route": [
+          {
+            "heading": "先读解说牌再找山壁",
+            "text": "先在入口认祈风祭祀与季风方向，再循开放栈道找石刻。侧光下看浅凿笔画更分明，勿触摸文字表面。",
+            "source": "https://zh.wikipedia.org/wiki/九日山"
+          },
+          {
+            "heading": "和泉州的桥渡遗存对照",
+            "text": "九日山在旧城之外，预留往返。走完山后若想串联海路主题，可另排洛阳桥，比较仪式记录与工程遗存。",
+            "source": "https://zh.wikipedia.org/wiki/九日山"
+          },
+          {
+            "heading": "挑两方题刻对照发生时间",
+            "text": "把解说牌上的年代、官职和祈风时节对应到岩面，天气昏暗就先用说明阅读，再找能辨的字形。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一处石壁短线或对照两处",
+            "text": "时间紧挑带清晰解说的石刻。想理解港口季风，可多看另一处年代不同的题记，日后看桥渡遗存时再作对照。"
+          }
+        ],
+        "practical": [
+          "山道与岩面遇雨湿滑，贴近看字从带围护处，勿描摹或触碰遗刻。"
+        ],
+        "foodPlan": "到丰州可吃一碗面线糊，转去南安方向若赶路可将小碗咸粥和配菜一起点。"
+      }
     },
     {
       "id": "deji-gate",
@@ -842,7 +1052,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Quanzhou_Dejimen_Yizhi_20120229-3.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–75 分钟",
+        "start": "从天后宫南侧到遗址外缘，先找能俯看墙体平面的位置。",
+        "route": [
+          {
+            "heading": "沿外围找石墙转折的位置",
+            "text": "先读遗址示意图，再沿允许参观的边缘寻找城门中轴与瓮城转角。由天后宫南望，视线较容易对上古城出入口。",
+            "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+          },
+          {
+            "heading": "把遗址放回港口方向",
+            "text": "从广场向古城街巷回看门址，想象货物在水路和城内街道之间的转换。遗迹较低，建议在天色转暗前看。",
+            "source": "https://zh.wikipedia.org/wiki/德济门遗址"
+          },
+          {
+            "heading": "沿石线找城门进出方向",
+            "text": "看见墙线转角后辨认城门、瓮城与护城河的大致关系，再朝港口方向想象城货会经过的路径。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "外缘短线或与天后宫连走",
+            "text": "赶时间从外侧挑两个视角看基址。若宫院也开放，可留一段时间对读港口入口与妈祖信仰。"
+          }
+        ],
+        "practical": [
+          "保留墙体多位于地表以下，观察从公共栏外进行，跟着官方标识分辨各段。"
+        ],
+        "foodPlan": "南门喝四果汤解渴，再把涂门街润饼留给下一段步行。吃过肉粽就换小份更适合。"
+      }
     }
   ]
 }

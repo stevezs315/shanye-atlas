@@ -64,18 +64,6 @@ svg { display: block; }
 
 .atlas { padding: 26px 0 0; scroll-margin-top: 12px; }
 .references-section { display: grid; grid-template-columns: minmax(0,.88fr) minmax(0,3fr); gap: clamp(14px, 3vw, 38px); padding: 39px 0 48px; }
-.city-atlases { padding: 34px 0 5px; scroll-margin-top: 14px; }
-.city-atlas-links { display: grid; grid-template-columns: repeat(auto-fit,minmax(min(176px,100%),1fr)); gap: 9px; margin-top: 13px; }
-.city-atlas-link { display: flex; flex-direction: column; min-width: 0; overflow: hidden; border: 1px solid #dfcbbb; border-radius: 6px; background: #fff9ef; }
-.city-atlas-link:hover { border-color: #9b5945; }
-.city-atlas-link img { width: 100%; height: auto; aspect-ratio: 2.05; object-fit: cover; }
-.city-atlas-link span { display: grid; gap: 1px; padding: 7px 9px; }
-.city-atlas-link strong { color: var(--city-ink); font: 800 1.2rem/1.12 var(--serif); }
-.city-atlas-link small { color: #654a3f; font-size: .82rem; }
-#city-selection { margin-top: 11px; color: #654a3f; font-size: .88rem; }
-#city-selection summary { cursor: pointer; }
-#city-selection p { margin: 5px 0 0; }
-#city-selection ul { margin: 4px 0 0; padding-left: 18px; }
 .photo-spots { padding-top: 33px; }
 .photo-spots .section-head h2 { margin-bottom: 12px; }
 .photo-spots-grid { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: 9px; }

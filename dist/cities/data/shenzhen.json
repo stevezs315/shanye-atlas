@@ -130,7 +130,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:2011_%E6%B7%B1%E5%9C%B3_%E8%8E%B2%E8%8A%B1%E5%B1%B1%E9%A1%B6%EF%BC%8D%E9%82%93%E5%B0%8F%E5%B9%B3%E5%A4%B4%E5%83%8F_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2 小时",
+        "start": "少年宫一侧进园，先走开阔草坪再上山。",
+        "route": [
+          {
+            "heading": "从少年宫走到风筝草坪",
+            "text": "在少年宫站下车，认准红荔路一侧的莲花山公园南门。先到山脚风筝草坪，再沿园内指示上山。想少走台阶就选坡道，带小孩也可只在草坪和山脚走一圈。",
+            "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+          },
+          {
+            "heading": "到南侧栏杆找中轴线",
+            "text": "登上广场先看邓小平铜像，随后走到南侧栏杆，从近处树冠一路辨认市民中心的大屋顶和福田楼群。能见度好时，再向西南找深圳湾。",
+            "source": "https://zh.wikipedia.org/wiki/莲花山_(深圳)"
+          },
+          {
+            "heading": "下山读市民中心",
+            "text": "从观景台辨出市民中心的翼形屋顶，下山后走到中心书城一侧，从地面回看刚才的山顶。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看城市中轴或多走草坪",
+            "text": "时间紧直上铜像广场。带孩子可留出草坪活动时间，把市民中心外场放到下山后。"
+          }
+        ],
+        "practical": [
+          "上坡前确认步道照明，夜景后选较好辨认的宽路下山。"
+        ],
+        "foodPlan": "早上到中心书城一带吃肠粉，爬山后再点虾饺或烧卖等广府点心，分着吃更容易多尝几样。"
+      }
     },
     {
       "id": "shenzhen-museum-history-folk-culture",
@@ -266,7 +296,52 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:SZ_%E6%B7%B1%E5%9C%B3%E5%8D%9A%E7%89%A9%E9%A4%A8_Shenzhen_Museum_lobby_hall_interior_transparent_ceiling_Aug-2010.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "把导航终点设在市民中心东翼的历史民俗馆，按现场导览选展厅。",
+        "route": [
+          {
+            "heading": "到市民中心东翼的金田路馆",
+            "text": "地图里搜索金田路馆（历史民俗），认准市民中心A区。到二楼可先走古代深圳、再看近代深圳，留意古代展里的海防和移民线索，以及近代展的老照片和生活场景。",
+            "source": "https://www.shenzhenmuseum.com/exhibitiondetail?clazzName=CmsExhibition&resId=1c131aeac07542cfb10de015a5a94e08&type=1"
+          },
+          {
+            "heading": "在二楼民俗展里看村落和沿海生活",
+            "text": "接着进同层的深圳民俗文化展，先比较广府祠堂和客家围屋，再到海洋习俗部分看天后祭祀场景，留意过去出海和归航的人怎样祈福与还愿。",
+            "source": "https://cdn1.shenzhenmuseum.com/userfiles/uploadFile/20230427170621.pdf"
+          },
+          {
+            "heading": "到福中路184号接着看改革开放史",
+            "text": "金田路馆原设在三楼的改革开放史展自2026年6月1日起闭展改造。想接着看这段历史，可前往福中路184号的深圳改革开放展览馆，出发前查《大潮起珠江》的展讯。",
+            "source": "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=087391b6b943465cb63ec99134e4c1b5&type=2"
+          },
+          {
+            "heading": "把街市复原和实物对照",
+            "text": "在民俗展挑一处复原店铺，再回看临近展柜的生活器具，留意展签写明的用途和使用地区。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "民俗短线或改革开放史联看",
+            "text": "时间紧留给广府、客家和沿海民俗。想串起城史，离馆后先核对福中路深圳改革开放展览馆的展讯，另排时间参观。"
+          }
+        ],
+        "practical": [
+          "金田路馆和福中路展览馆是两处场馆。分别查看当日展讯与开放状态，尤其留意金田路馆相关展览的改造公告。"
+        ],
+        "foodPlan": "两人午餐可把客家盐焗鸡和清淡时蔬搭配。想吃沙井蚝时选经营者明确标注产地的熟制蚝菜。",
+        "refs": [
+          {
+            "label": "深圳博物馆分馆与展览",
+            "url": "https://www.shenzhenmuseum.com/exhibition"
+          },
+          {
+            "label": "金田路馆改革开放史展改造公告",
+            "url": "https://www.shenzhenmuseum.com/newsDetail?clazzName=CmsInformation&from=1&resId=087391b6b943465cb63ec99134e4c1b5&type=2"
+          }
+        ]
+      }
     },
     {
       "id": "shenzhen-bay-park",
@@ -392,7 +467,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%8D%97%E5%B1%B1_%E6%B7%B1%E5%9C%B3%E6%B9%BE%E5%85%AC%E5%9B%AD%E5%B2%B8%E8%BE%B9%E7%9A%84%E6%B9%BF%E5%9C%B0.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2.5 小时",
+        "start": "先决定看水鸟还是看后海，按主题选择岸线入口。",
+        "route": [
+          {
+            "heading": "东段沿潮线找水鸟",
+            "text": "从地铁深圳湾公园站到海边，朝红树林海滨生态公园方向走。出发前查潮汐，退潮时站在步道上用望远镜看滩涂上的水鸟觅食，留在岸上并保持距离。",
+            "source": "https://www.forestry.gov.cn/c/www/dfdt/653719.jhtml"
+          },
+          {
+            "heading": "西段挑一处看湾景",
+            "text": "想看开阔水面，可单独走日出剧场一段。顺着滨海步道往婚庆广场与观海栈桥方向走，到栈桥把视线转向深圳湾大桥。若主要想拍城市楼群，可以改走大沙河入海口一带。",
+            "source": "https://www.sz.gov.cn/szzt2010/gysz/csgy/content/post_10826612.html"
+          },
+          {
+            "heading": "在同一栏杆观察水线",
+            "text": "停几分钟看潮水和鸟的活动，也回身观察楼群与树冠相接的位置。天气好可拍岸线、桥和远楼三层。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一段折返或分两段走",
+            "text": "只有一小时，选东段或西段折返。想兼看红树林和海天一线，分段接驳，把步行时间放在临水处。"
+          }
+        ],
+        "practical": [
+          "东段观鸟受潮位影响，西段无遮阴处多。准备水和防晒，骑行与步行按现场指引。"
+        ],
+        "foodPlan": "从西段回后海，可点一份蒜蓉蒸蚝加清菜做正餐。只想歇脚时在深圳湾万象城点港式简餐。"
+      }
     },
     {
       "id": "oct-loft",
@@ -513,7 +618,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:OCT_LOFT,_SHENZHEN_(47).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "以恩平街作主轴，从南区开始，预留回走时间。",
+        "route": [
+          {
+            "heading": "先看南区仓库的跨度",
+            "text": "从侨城东站一侧接入恩平街，先找南区F2栋OCAT。看旧仓库的大开间如何容纳展览，再绕到相邻厂房的巷子里比较门窗和外墙。想进展厅，可先核对当天展讯。",
+            "source": "https://drc.sz.gov.cn/ywb/szfj/whys/content/post_8857778.html"
+          },
+          {
+            "heading": "沿恩平街走向北区",
+            "text": "到文昌街一侧找北区B10，看旧厂房改为展览和演出空间后保留的建筑体量。想看当代艺术，可以先查展览是在南区F2还是北区B10。",
+            "source": "https://www.trueart.com/news/661786.html"
+          },
+          {
+            "heading": "对比两种空间改造",
+            "text": "选一间仍能看见仓库梁架的开放空间，再去北区找临街的小门面，看厂房尺度如何服务不同活动。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "空间散步或留一场活动",
+            "text": "时间紧以南北两区各一处为主。有明确想看的展览时，从场馆所在区进，散步放在观展后。"
+          }
+        ],
+        "practical": [
+          "厂房外侧能看格局，室内公共开放和活动安排以各空间为准。"
+        ],
+        "foodPlan": "下午可在旧天堂书店一带喝咖啡，饭点再到美食街分一锅潮汕砂锅粥，配青菜即可。"
+      }
     },
     {
       "id": "nantou-ancient-city",
@@ -643,7 +778,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:20210124-%E5%8D%97%E5%A4%B4%E5%9F%8E%E5%8C%97%E5%9F%8E%E5%A2%99.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从南城门进城，沿中山南街走进十字主街。",
+        "route": [
+          {
+            "heading": "从南城门读「宁南」",
+            "text": "由深南大道一侧从牌坊走向南城门，抬头找拱券上小篆阴刻的「宁南」石额，再看门前遗址一带的城垣。若古城博物馆开放，可在入城前先进去看老县城的沿革。",
+            "source": "https://www.nantoucity.com/index.php/building.html"
+          },
+          {
+            "heading": "从东莞会馆走到东街宗祠",
+            "text": "沿中山南街看东莞会馆，辨认「宝安公所」石匾。到十字路口转入中山东街，找信国公文氏祠，比较会馆和宗祠两类建筑的门面及各自用途。",
+            "source": "https://www.nantoucity.com/index.php/building.html"
+          },
+          {
+            "heading": "把古城门和身边的店面分开看",
+            "text": "过十字街后回望门楼，再看会馆、宗祠与改造店面各自怎么朝街开口。挑临近小巷回到主路。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "城门会馆短线或多看一条横街",
+            "text": "时间紧走南门、十字街和东莞会馆建筑外观。想看肌理，再进东街看宗祠并绕回中山南街。"
+          }
+        ],
+        "practical": [
+          "市集和居民巷交错，进院先看是否开放，窄巷留出通道。"
+        ],
+        "foodPlan": "先在正街吃一碗潮汕粿条汤，留点胃口给中山南街的广式糖水，适合两段散步之间停歇。"
+      }
     },
     {
       "id": "window-of-the-world",
@@ -769,7 +934,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:WINDOWS_OF_THE_WORLD_SHENZHEN_(36).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "3–5 小时",
+        "start": "从深南大道侧到入口，在世界广场按各洲分区选路线。",
+        "route": [
+          {
+            "heading": "从广场找准铁塔方向",
+            "text": "出世界之窗站先看入口附近的玻璃金字塔。入园从世界广场看108米高的铁塔复制品，站远一点便能把塔身和广场同框。",
+            "source": "https://en.wikipedia.org/wiki/Window_of_the_World"
+          },
+          {
+            "heading": "沿各洲分区挑三处看",
+            "text": "可依次挑亚洲的吴哥窟、非洲的吉萨金字塔、欧洲的凯旋门。分别留意层层收起的塔群、金字塔的几何轮廓和凯旋门的拱洞比例。想加室内滑雪，可先查看当天运营安排。",
+            "source": "https://zh.wikipedia.org/wiki/世界之窗_(深圳)"
+          },
+          {
+            "heading": "比较三种缩尺做法",
+            "text": "就铁塔、吴哥窟和吉萨金字塔各取正面和斜侧角度，分别看结构、装饰细节和体块轮廓。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "三处地标短线或安排演出",
+            "text": "时间紧以一条连续分区路线串起三处模型。想看演出时先核对场次，把邻近分区排在前后。"
+          }
+        ],
+        "practical": [
+          "园区步行量大，先选一个主环线。项目、演出和摄影限制按当天指引。"
+        ],
+        "foodPlan": "饭点可到白石洲选热干面快速补餐，想吃甜口再找一碗潮州五果汤，留到离园后慢慢吃。"
+      }
     },
     {
       "id": "oct-harbour",
@@ -894,7 +1089,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:OCT_%E5%88%9B%E6%84%8F%E5%B1%95%E7%A4%BA%E4%B8%AD%E5%BF%83_OCT_Creative_Exhibition_Center_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从曲水湾进场，先在水巷找通向心湖的桥。",
+        "route": [
+          {
+            "heading": "沿曲水湾看灰砖与小桥",
+            "text": "由深圳湾公园站往滨海大道北侧的欢乐海岸方向走，穿过广场进入曲水湾。沿窄水道走到小桥上，留意两三层高的灰砖铺面怎样顺着水道转弯。",
+            "source": "https://www.szns.gov.cn/english/travel/dining/content/post_9576867.html"
+          },
+          {
+            "heading": "绕到心湖看另一种岸线",
+            "text": "走出曲水湾，沿开阔的心湖步道找创意展示中心，再回看片区里低层街铺和大型商场在水边次第展开。傍晚可以等一等湖面倒影。",
+            "source": "https://www.laguardalow.com/zh-hans/oct-bay-master-plan/"
+          },
+          {
+            "heading": "到开阔处回望低层水巷",
+            "text": "选一处能同时看到坡屋顶和湖面的位置，再沿展示中心外侧换个角度看建筑在心湖中的倒影。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "水巷短线或坐下来吃晚饭",
+            "text": "紧凑走法走一段曲水湾并到心湖折返。想拍入夜两种岸线，可先逛再吃饭。"
+          }
+        ],
+        "practical": [
+          "周末餐时与演出散场会影响步行节奏，保留一段较开阔的回程。"
+        ],
+        "foodPlan": "多人可在曲水湾点潮汕牛肉锅，先从嫩牛与蔬菜尝起。想在室内用餐可到购物中心合点烤鸭。"
+      }
     },
     {
       "id": "wutong-mountain",
@@ -1020,7 +1245,37 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Yantian_District_seen_from_Wutong_Mountain.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "3–5 小时，依折返点",
+        "start": "从梧桐山北门接上山路线，出发前先选山腰或山顶目标。",
+        "route": [
+          {
+            "heading": "北门沿公路到凤凰台",
+            "text": "从北门牌坊走梧桐山北路，想少走陡阶可沿盘山公路到凤凰台。体力允许再向万花屏、杜鹃谷走一段，并预留原路下山的时间。",
+            "source": "https://wtl.sz.gov.cn/lyfw/lyxw/content/post_11198156.html"
+          },
+          {
+            "heading": "看涧水或登顶，按路况选择",
+            "text": "泰山涧步道开放时，可从北门入谷沿溪看石潭与叠泉。打算登上大梧桐，预留足够下撤时间。可循景区指示从北路接好汉坡，上到峰顶先朝东南辨认盐田港。",
+            "source": "https://cgj.sz.gov.cn/xsmh/gysz/twf/dgwy/content/post_10841220.html"
+          },
+          {
+            "heading": "上升时分三次看视线变化",
+            "text": "从林间到凤凰台一带停一停，再按体力决定走向山脊。能见度好时在开阔处辨认城区和盐田港方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "溪谷短线或有余力再登顶",
+            "text": "带家人以可开放的溪谷或山腰折返为主。走大梧桐把上下山当成主活动，别把折返时间留到天晚。"
+          }
+        ],
+        "practical": [
+          "山上风、雨和雾变化快，按当天步道通报选路，鞋底防滑，自备饮水。"
+        ],
+        "foodPlan": "下山后在梧桐山村点酿豆腐配米饭。想加肉菜可两三人分一份盐焗鸡，热食留到下山后。"
+      }
     }
   ]
 }

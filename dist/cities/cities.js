@@ -1,5 +1,6 @@
 import {cities,kinds} from './catalog.js';
-import {mountCityMap} from './city-map.js?v=2';
+import {mountCityMap} from './city-map.js?v=3';
+import {itineraries} from './itineraries.js';
 
 const $ = selector => document.querySelector(selector);
 const html = value => String(value??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
@@ -13,10 +14,10 @@ const slug = new URLSearchParams(location.search).get('city');
 const theme = cities.find(city=>city.id===slug) || cities[0];
 const evidenceLabels = {body:'正文摘要',preview:'公开预览整理',repost:'公开引述整理'};
 const controls = [
-  ['history','景点名片'], ['visit','怎么玩'], ['travel-notes','小红书笔记'],
-  ['food','附近吃什么'], ['photos','实景相册'], ['sources','维基百科来源'],
+  ['history','景点名片'], ['visit','怎么玩'], ['arrival','位置与参观'],
+  ['food','附近吃什么'], ['photos','实景相册'], ['travel-notes','小红书笔记'], ['sources','资料来源'],
 ];
-const state = {kind:'all',selected:'',guideOrigin:'',images:[],imageIndex:0};
+const state = {kind:'all',selected:'',guideOrigin:'',images:[],imageIndex:0,routeIndex:0,mapRoute:[],focusAfterGuide:''};
 let city;
 let map;
 let guideTrigger;
@@ -58,6 +59,24 @@ function photoCredit(photo) {
   return `${external(photo.credit,creator)} · ${license}`;
 }
 
+function renderItinerary() {
+  const routes=itineraries[city.id];
+  if (!routes?.length) return;
+  const route=routes[state.routeIndex];
+  const stops=route.stops.map(id=>city.places.find(place=>place.id===id)).filter(Boolean);
+  const cover=stops.find(place=>place.photos?.length)?.photos[0];
+  for (const button of $('#route-picker').children) {
+    button.setAttribute('aria-pressed',String(Number(button.dataset.route)===state.routeIndex));
+  }
+  $('#route-content').innerHTML=`<article class="itinerary">${cover?'<figure class="itinerary-cover">'+photoTile(cover)+
+    '<figcaption>'+html(cover.caption)+' · '+photoCredit(cover)+'</figcaption></figure>':''}
+    <div class="itinerary-body"><h3>${html(route.title)}</h3><p>${html(route.description)}</p>
+    <ol>${stops.map(place=>`<li><button type="button" data-open="${place.id}">${html(place.name)}</button></li>`).join('')}</ol>
+    <button type="button" class="text-button itinerary-map" data-route-map>在地图上查看景点</button></div>
+  </article>`;
+  $('#itineraries').hidden=false;
+}
+
 function populateCity() {
   $('#subtitle').textContent=city.subtitle;
   $('#intro').textContent=city.intro;
@@ -70,12 +89,8 @@ function populateCity() {
   const filterKinds=Object.entries(kinds).filter(([kind])=>city.places.some(place=>place.kind===kind));
   $('#filters').innerHTML=[['all','全部景点'],...filterKinds].map(([value,label])=>
     `<button type="button" data-kind="${value}" aria-pressed="${value==='all'}">${label}</button>`).join('');
-  const withPhotos=city.places.filter(place=>place.photos?.length);
-  if (withPhotos.length) {
-    $('#highlight-tiles').innerHTML=withPhotos.slice(0,6).map(place=>`<button type="button" data-open="${place.id}">
-      ${photoTile(place.photos[0])}<span><strong>${html(place.name)}</strong><small>${html(place.district)}</small></span></button>`).join('');
-    $('#highlights').hidden=false;
-  }
+  $('#route-picker').innerHTML=(itineraries[city.id]||[]).map((route,index)=>`<button type="button" data-route="${index}">${html(route.title)}</button>`).join('');
+  renderItinerary();
   renderPlaces();
 }
 
@@ -84,12 +99,23 @@ function renderPlaces() {
   const places=city.places.filter(place => (state.kind==='all'||place.kind===state.kind) &&
     (!query||[place.name,place.district,place.summary,kinds[place.kind]].join(' ').toLocaleLowerCase('zh-CN').includes(query)));
   $('#count').textContent=`${places.length} 个景点`;
-  $('#places').innerHTML=places.map(place=>`<button class="place-row" type="button" data-open="${place.id}">
+  $('#places').innerHTML=places.map(place=>`<button class="place-row${state.mapRoute.includes(place.id)?' itinerary-stop':''}" type="button" data-open="${place.id}">
     ${place.photos?.length?photoTile(place.photos[0]):'<span class="photo-empty" aria-hidden="true"></span>'}
     <span class="row-body"><strong>${html(place.name)}</strong><span>${html(place.district)} · ${kinds[place.kind]}</span></span>
     <span class="score" aria-label="编辑评分 ${place.score} 分">${place.score}</span>
   </button>`).join('')||'<p class="empty">没有匹配的景点。</p>';
   map.show(places);
+}
+
+function chooseKind(kind) {
+  state.kind=kind;
+  for (const control of $('#filters').children) control.setAttribute('aria-pressed',String(control.dataset.kind===kind));
+}
+
+function goToMap() {
+  history.replaceState(null,'',guideUrl()+'#explore');
+  $('#explore').scrollIntoView({block:'start'});
+  $('#map').focus({preventScroll:true});
 }
 
 function section(id,title,body) {
@@ -131,16 +157,50 @@ function photosSection(images) {
     <figcaption><strong>${html(photo.caption)}</strong><span>${photoCredit(photo)}</span></figcaption></figure>`).join('')}</div>`;
 }
 
+function visitSection(place) {
+  const experience=place.experience;
+  const steps=experience?.route || place.visit;
+  return `${experience?`<div class="visit-overview"><div><h4>建议留多久</h4><p>${html(experience.pace)}</p></div>
+    <div><h4>从哪开始</h4><p>${html(experience.start)}</p></div></div>`:''}
+    <ol class="visit-route">${steps.map(({heading,text,source})=>`<li><div><h4>${html(heading)}</h4><p>${html(text)}</p>
+      ${source?external(source,'资料出处','guide-ref'):''}</div></li>`).join('')}</ol>
+    ${experience?.options?.length?`<div class="visit-options">${blocks(experience.options,'visit-alternatives')}</div>`:''}
+    <div class="season"><h4>什么时候去</h4><p>${html(place.season)}</p></div>`;
+}
+
+function arrivalSection(place, amap, google) {
+  const {practical=[],refs=[]}=place.experience || {};
+  return `<div class="arrival-details"><div><h4>位置与入口</h4><p>${html(place.district)} · ${html(place.name)}</p>
+    <div class="action-row">${external(amap,'高德地图','text-button')}${external(google,'Google Maps','text-button')}</div></div>
+    ${practical.length||refs.length?`<div><h4>出发前核对</h4><ul>${practical.map(item=>`<li>${html(item)}</li>`).join('')}
+      ${refs.map(({label,url})=>`<li>${external(url,label,'guide-ref')}</li>`).join('')}</ul></div>`:''}</div>`;
+}
+
+function foodSection(place) {
+  return `${place.experience?.foodPlan?`<p class="food-plan">${html(place.experience.foodPlan)}</p>`:''}${blocks(place.food,'food-grid')}`;
+}
+
 function nearbyPlaces(place) {
-  const distance=other=>Math.hypot(other.coords[0]-place.coords[0],other.coords[1]-place.coords[1]);
-  return city.places.filter(other=>other!==place).sort((a,b)=>distance(a)-distance(b)).slice(0,2);
+  const rad=Math.PI/180;
+  const [lng,lat]=place.coords;
+  return city.places.filter(other=>other!==place).map(other=>{
+    const [east,north]=other.coords;
+    const y=Math.sin((north-lat)*rad/2);
+    const x=Math.sin((east-lng)*rad/2);
+    return {place:other,km:12742*Math.asin(Math.min(1,Math.sqrt(y*y+x*x*Math.cos(lat*rad)*Math.cos(north*rad))))};
+  }).sort((a,b)=>a.km-b.km).slice(0,2);
+}
+
+function distanceLabel(km) {
+  return km<1 ? `${Math.round(km*1000/10)*10} 米` : `${km.toFixed(km<10?1:0)} 公里`;
 }
 
 function openGuide(id,trigger) {
   const place=city.places.find(item=>item.id===id);
   if (!place) return;
   if (!guide.open) {
-    state.guideOrigin=location.hash==='#explore' ? '#explore' : '';
+    state.guideOrigin=trigger?.closest('#itineraries') ? '#itineraries' :
+      ['#explore','#itineraries'].includes(location.hash) ? location.hash : '';
     guideTrigger=trigger;
   }
   state.selected=id;
@@ -160,14 +220,16 @@ function openGuide(id,trigger) {
     </header>
     <div class="guide-inner">
       <div class="guide-facts"><span>编辑评分 <strong>${place.score} / 5</strong></span><span>历史资料 · 维基百科</span></div>
-      <div class="action-row">${external(amap,'高德地图','text-button')}${external(google,'Google Maps','text-button')}<button type="button" id="copy-guide">复制攻略链接</button></div>
+      <div class="action-row"><button type="button" data-map-focus="${place.id}">在地图上定位</button><button type="button" id="copy-guide">复制攻略链接</button></div>
       ${section('history','景点名片',historyCard(place))}
-      ${section('visit','怎么玩',`${blocks(place.visit,'visit-steps')}<div class="season"><h4>什么时候去</h4><p>${html(place.season)}</p></div>`)}
-      ${section('food','附近吃什么',blocks(place.food,'food-grid'))}
+      ${section('visit','怎么玩',visitSection(place))}
+      ${section('arrival','位置与参观',arrivalSection(place,amap,google))}
+      ${section('food','附近吃什么',foodSection(place))}
       ${cover?section('photos','实景相册',photosSection(state.images)):''}
       ${section('travel-notes','小红书笔记参考',travelNotes(place.notes))}
       ${section('sources','维基百科来源',`<p class="source-note">历史名片译写自维基百科。词条作者见修订记录，译写文本采用 ${external('https://creativecommons.org/licenses/by-sa/4.0/','CC BY-SA 4.0')} 授权。</p><ul class="source-links">${place.wiki.map(ref=>`<li>${external(ref.url,ref.label)}</li>`).join('')}</ul>`)}
-      ${section('nearby','顺路景点',`<div class="action-row">${nearbyPlaces(place).map(other=>`<button type="button" data-open="${other.id}">${html(other.name)}</button>`).join('')}</div>`)}
+      ${section('nearby','周边景点',`<div class="nearby-places">${nearbyPlaces(place).map(({place:other,km})=>`<button type="button" data-open="${other.id}">
+        <strong>${html(other.name)}</strong><span>直线约 ${distanceLabel(km)}</span></button>`).join('')}</div>`)}
     </div></article>`;
   history.replaceState(null,'',guideUrl(id));
   if (!guide.open) guide.showModal();
@@ -213,9 +275,24 @@ document.addEventListener('click',async event=>{
   if (!button) return;
   const {kind,open,jump,expand,image,imageStep,close,export:format}=button.dataset;
   if (kind && city) {
-    state.kind=kind;
-    for (const control of $('#filters').children) control.setAttribute('aria-pressed',String(control===button));
+    chooseKind(kind);
     renderPlaces();
+  }
+  if (button.dataset.route!==undefined && city) {
+    state.routeIndex=Number(button.dataset.route);
+    renderItinerary();
+  }
+  if (button.dataset.routeMap!==undefined && city) {
+    const route=itineraries[city.id][state.routeIndex];
+    chooseKind('all');
+    $('#search').value='';
+    renderPlaces();
+    map.fit(route.stops,route.title);
+    goToMap();
+  }
+  if (button.dataset.mapFocus && guide.open) {
+    state.focusAfterGuide=button.dataset.mapFocus;
+    guide.close();
   }
   if (open && city) openGuide(open,button);
   if (jump) document.getElementById(jump)?.scrollIntoView({block:'start'});
@@ -242,10 +319,20 @@ document.addEventListener('click',async event=>{
 
 $('#search').addEventListener('input',()=>{if (city) renderPlaces();});
 guide.addEventListener('close',()=>{
+  const focus=state.focusAfterGuide;
+  state.focusAfterGuide='';
   if (location.hash===`#${state.selected}`) history.replaceState(null,'',guideUrl()+state.guideOrigin);
-  map.select('');
+  map.select(focus);
   guide.classList.remove('expanded');
   $('[data-expand]').textContent='全屏阅读';
+  if (focus) {
+    chooseKind('all');
+    $('#search').value='';
+    renderPlaces();
+    map.focus(focus);
+    goToMap();
+    return;
+  }
   guideTrigger?.focus({preventScroll:true});
 });
 viewer.addEventListener('keydown',event=>{
@@ -260,10 +347,13 @@ addEventListener('hashchange',()=>{
 });
 
 const basemapRequest=readJson(`./maps/${theme.id}.json`).catch(()=>null);
-const cityData=await readJson(`./data/${theme.id}.json`).catch(()=>null);
+const cityData=await readJson(`./data/${theme.id}.json?v=3`).catch(()=>null);
 if (cityData?.places?.length) {
   city={...cityData,center:theme.center};
-  map=mountCityMap($('#map'),city,null,id=>openGuide(id,document.activeElement));
+  map=mountCityMap($('#map'),city,null,id=>openGuide(id,document.activeElement),ids=>{
+    state.mapRoute=ids;
+    for (const row of $('#places').querySelectorAll('.place-row')) row.classList.toggle('itinerary-stop',ids.includes(row.dataset.open));
+  });
   populateCity();
   const id=location.hash.slice(1);
   if (id) openGuide(id);

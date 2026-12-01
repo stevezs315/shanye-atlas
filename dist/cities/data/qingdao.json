@@ -133,7 +133,36 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%A4%AA%E5%B9%B3%E8%B7%AF%E7%AC%AC%E4%BA%8C%E6%AC%A1%E6%97%A5%E6%8D%AE%E6%97%B6%E6%9C%9F.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "从太平路沿岸找桥侧轮廓，再从北端确认回澜阁方向。",
+        "route": [
+          {
+            "heading": "先沿太平路看桥的侧影",
+            "text": "从中山路南端到太平路，先沿岸走几步，找一个能同时看到桥身和八角阁的侧面。桥身、半圆防波堤和楼阁从这个角度容易分辨，近处的石堤也能与伸向海中的桥段形成对照。"
+          },
+          {
+            "heading": "从桥北端看向小青岛",
+            "text": "2026年10月13日起，回澜阁及周边在修缮期间封闭，桥上可走范围以现场为准。遇到围挡，可回太平路岸边远看回澜阁，再把视线移向东南侧，找小青岛的白色灯塔。",
+            "source": "https://www.qingdao.gov.cn/ywdt/zwyw/202610/t20261006_10746545.shtml"
+          },
+          {
+            "heading": "在桥身前后各停一眼",
+            "text": "向海读回澜阁和对岸小青岛，回身看中山路与湾岸接到桥的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看岸线或走到阁前",
+            "text": "浪风大就从岸边远看。桥上开放且风浪小再走远，返程沿原人行通道。"
+          }
+        ],
+        "practical": [
+          "临海石阶潮湿时避开，停拍不要靠近涌浪的低平台。"
+        ],
+        "foodPlan": "想找热食可在中山路分香酥鸡。去劈柴院则点几只三鲜锅贴当轻餐。"
+      }
     },
     {
       "id": "badaguan",
@@ -263,7 +292,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E5%85%AB%E5%A4%A7%E8%A7%82%E8%A1%97%E6%99%AF.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从韶关路转到安静的林荫街，把花石楼当靠海方向的定位点。",
+        "route": [
+          {
+            "heading": "从韶关路走进林荫街",
+            "text": "由香港西路拐进韶关路，再沿正阳关路横向走一段。韶关路看碧桃，正阳关路认紫薇。换街时留意各家围墙、窗形和屋顶坡度的变化，从人行道上就能比较。",
+            "source": "https://zh.wikipedia.org/wiki/%E5%85%AB%E5%A4%A7%E5%85%B3"
+          },
+          {
+            "heading": "沿山海关路走到花石楼",
+            "text": "下到山海关路后向黄海路方向走，一侧是第二海水浴场，另一侧可按门牌辨认老别墅。到海岬看花石楼临海的石砌外墙和塔楼，再回看太平湾的弧线。",
+            "source": "https://zh.wikipedia.org/wiki/%E5%B1%B1%E6%B5%B7%E5%85%B3%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+          },
+          {
+            "heading": "用院墙高低读别墅顺坡关系",
+            "text": "沿街选两处建筑看屋顶和院墙，走到海边后换角度把礁石、坡路同时看见。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "林荫路或加花石楼与海",
+            "text": "时间少走两段带林荫街并折返。喜欢海岸才沿山海关路下行。"
+          }
+        ],
+        "practical": [
+          "部分建筑有人使用，拍外立面时不要进未开放庭院。"
+        ],
+        "foodPlan": "坐餐分大虾烧白菜再配米饭，饭前可先尝石花菜凉粉，辣汁少拌。"
+      }
     },
     {
       "id": "xiaoyushan",
@@ -384,7 +443,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%B0%8F%E9%B1%BC%E5%B1%B1%E5%85%AC%E5%9B%AD%E2%80%94%E2%80%94%E8%A7%88%E6%BD%AE%E9%98%81.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "沿开放登山口上览潮阁附近，先找汇泉湾方向。",
+        "route": [
+          {
+            "heading": "上山先看汇泉湾",
+            "text": "从鱼山路往福山支路走，循公园坡道上山。到览潮阁所在的平台先朝东南看，脚下是第一海水浴场，顺着沙岸的弧线可看到汇泉角。阁内若有开放，再上楼换一个视角。",
+            "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520364.shtml"
+          },
+          {
+            "heading": "找曲廊壁画，再看红瓦",
+            "text": "绕览潮阁到东侧曲廊看《八仙过海》《蒲松龄宇宙》瓷板壁画，再转到另一侧看老城坡屋顶。下山可沿鱼山路往大学路走，从街面看老宅和院落。",
+            "source": "https://shandong-chorography.org/database/b2/section/44/article/60/"
+          },
+          {
+            "heading": "先认岛湾弧线再看瓦屋坡面",
+            "text": "在高处看沙滩和岬角，再换到面对鱼山路一侧辨红瓦如何顺坡展开。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "坡顶视野或只走半坡",
+            "text": "云低时留壁画和红瓦街巷。天清才在高处多停一轮看湾。"
+          }
+        ],
+        "practical": [
+          "坡阶和阁边风大时注意地面，返程先按原坡下行。"
+        ],
+        "foodPlan": "下山尝鲅鱼水饺先吃原馅，再蘸醋。要热汤可换芸豆蛤蜊面。"
+      }
     },
     {
       "id": "signal-hill",
@@ -514,7 +603,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%B2%9B%E4%BF%A1%E5%8F%B7%E5%B1%B1%E5%85%AC%E5%9B%AD%E2%80%94%E2%80%94%E6%97%8B%E8%BD%AC%E8%A7%82%E6%99%AF%E6%A5%BC.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "从龙山路找登山口，开阔处先找三座蘑菇楼方向。",
+        "route": [
+          {
+            "heading": "沿龙山路找登山口",
+            "text": "从龙山路往公园门走，先看沿坡转折的街道和挡土墙。入园后按步道指示向红顶楼走，雨后留意石阶上的湿叶。",
+            "source": "https://zh.wikipedia.org/wiki/%E9%BE%99%E5%B1%B1%E8%B7%AF_(%E9%9D%92%E5%B2%9B)"
+          },
+          {
+            "heading": "先在室外认清老城方向",
+            "text": "到踏浪观景台先找南侧迎宾馆的折线屋顶，再把视线移向远处的青岛湾。想看更高角度，再根据现场安排决定是否登旋转观景楼。",
+            "source": "https://www.qingdaonews.com/app/content/2026-05/06/content_23732510.htm"
+          },
+          {
+            "heading": "用红顶和白浪定位老城",
+            "text": "找近处红瓦老屋，也向远处找青岛湾港口，想换角度就在可达平台移动几步。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "露天看城或加观景楼",
+            "text": "轻松走在室外平台就足够。天气清且开放再进楼上看。"
+          }
+        ],
+        "practical": [
+          "路面和楼梯分段估体力，别把入园与观景楼当同一检票。"
+        ],
+        "foodPlan": "回大学路可喝一杯咖啡。要午饭就点海鲜卤面，卤不过量先看鲜味。"
+      }
     },
     {
       "id": "tsingtao-beer-museum",
@@ -640,7 +759,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Tsingtau_Germania-Brauerei_(1911).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从登州路红砖厂门进入，先找老厂房和生产展线。",
+        "route": [
+          {
+            "heading": "先看厂门两边的红砖楼",
+            "text": "在登州路认出原厂门，从街面观察两侧近似的红砖立面、花岗岩墙脚和坡屋顶，再进历史展区对照老照片里办公与酿造空间的位置。",
+            "source": "https://zh.wikipedia.org/wiki/%E9%9D%92%E5%B2%9B%E5%95%A4%E9%85%92%E5%8D%9A%E7%89%A9%E9%A6%86"
+          },
+          {
+            "heading": "顺着生产工序看设备",
+            "text": "从糖化设备读到老发酵池，分清麦芽怎样变成麦汁、麦汁怎样经发酵变成啤酒，有余裕再看过滤和包装展示。想体验品饮可先查看现场安排。",
+            "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqbwzg/202009/t20200910_520368.shtml"
+          },
+          {
+            "heading": "把工序和厂房高度对应",
+            "text": "选糖化、发酵或装瓶一站读说明，留意哪一步需要更高的容器或管路。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看厂史或加酿造线",
+            "text": "时间少先逛红砖旧楼与一组旧包装，想学流程才完整走设备线。"
+          }
+        ],
+        "practical": [
+          "现场购票和品尝规定不同。饮酒后安排公共交通。"
+        ],
+        "foodPlan": "想试鲜啤小杯慢饮，搭一个台东烤炉包。不喝酒可只尝炉包或其他小点。"
+      }
     },
     {
       "id": "may-fourth-square",
@@ -766,7 +915,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:May_Wind.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从市政轴线走到浮山湾红色钢雕，先认海岸向东的折返点。",
+        "route": [
+          {
+            "heading": "从草坪走到红色钢雕",
+            "text": "由东海西路北侧的草坪起步，沿指定过街通道走进南区。到观海迎月台先绕看一圈，近处能看清螺旋钢构的层次，退到海边再回望雕塑和市政大楼的相对位置。",
+            "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqgy/202009/t20200903_520360.shtml"
+          },
+          {
+            "heading": "沿浮山湾岸线往东",
+            "text": "从雕塑旁接上海滨步道，沿湾往奥帆中心一侧走，途中回看红雕塑如何落在新城区楼群之间。想拍湾面就留到入暮，光线尚未完全暗下时，水面和建筑轮廓都容易辨认。",
+            "source": "https://zh.wikipedia.org/wiki/五四广场"
+          },
+          {
+            "heading": "对照草坪和亲水岸的宽度",
+            "text": "在开敞草坪看建筑轴线，到了湾边沿岸弧移动，观察同一钢雕由远至近。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "中心短走或加湾岸",
+            "text": "只看标志就走草坪至钢雕。想看海再沿浮山湾走一段。"
+          }
+        ],
+        "practical": [
+          "海风大时选背风的休息处，夜间活动和灯光以当日公告为准。"
+        ],
+        "foodPlan": "云霄路海鲜可选一份辣炒蛤蜊先问分量。葱烧海参适合分食，另点清菜。"
+      }
     },
     {
       "id": "xiaomai-island",
@@ -896,7 +1075,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Ocean_monitoring_station_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从麦岛路横桥上岛，先确认环岛步道与低草坡。",
+        "route": [
+          {
+            "heading": "从麦岛路过桥，先看岛与陆岸",
+            "text": "沿麦岛路往海边走，经2023年建成的新桥登岛。桥上视线低，能看清岛坡和两侧水面，留到上岛后的开阔处再回头拍桥。风浪明显时留意现场的通行提示。",
+            "source": "https://www.qingdao.gov.cn/zwgk/xxgk/gaj/xxgkml_551/gzxx/202312/t20231229_7751532.shtml"
+          },
+          {
+            "heading": "沿环岛路看礁岩，再上草坡",
+            "text": "岛上的环岛路建于2018年启动的生态修复一期。上岛先沿低处步道看岩岸和浪线，再走上草坡，把海平面和西侧城市轮廓收进同一片视野。礁面见浪或湿滑时，留在步道上。",
+            "source": "https://www.qingdaonews.com/app/content/2020-10/16/content_22395773.htm"
+          },
+          {
+            "heading": "认一认海洋站的位置",
+            "text": "走到南侧靠海的公共步道时，可留意临海的观测站一带。小麦岛是新中国第一座海洋波浪观测站的站址，1953年建站初期靠测波杆和罗盘配合目测记录。",
+            "source": "https://hyda.nmdis.org.cn/c/2018-09-12/42686.shtml"
+          },
+          {
+            "heading": "用同一海面观察近礁与远城",
+            "text": "先走礁石步道，在较高草坡回看城区楼影和面海时浪线的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "半圈折回或上草坡",
+            "text": "风强时只在背风一侧走到转折。晴天可上草坡找远景。"
+          }
+        ],
+        "practical": [
+          "岸礁不下水，岛上遮蔽少，返桥留足天色和体力。"
+        ],
+        "foodPlan": "麦岛市场问当天海鲜品种和计价。若只想吃小份，东海东路点几只海鲜锅贴。"
+      }
     },
     {
       "id": "german-governor-residence-museum",
@@ -1013,7 +1227,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Tsingtau_Gouverneur_Wohnhaus_ca_1900.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "在龙山路二十六号开始，先从庭院看楼体和石墙。",
+        "route": [
+          {
+            "heading": "从龙山路找迎宾馆",
+            "text": "按龙山路二十六号找馆址。走到楼前留出一点距离，先看花岗岩墙面的粗细，再沿着门廊和角部塔楼往上看屋顶的高低变化。",
+            "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqtsjz/202009/t20200910_522365.shtml"
+          },
+          {
+            "heading": "进屋找原有陈设",
+            "text": "按现场开放动线看大厅和卧室，对照展签辨认三角钢琴、落地钟一类陈设。回到庭院换一个角度，可再看两侧屋脊怎样接到同一座主楼上。",
+            "source": "https://www.qingdao.gov.cn/yfqd/qdwl/cjfw/wyqtsjz/202009/t20200910_522365.shtml"
+          },
+          {
+            "heading": "读室内陈设再到院里定位",
+            "text": "从室内选一处窗或家具读年代和用法，出楼后用窗位辨认房间大致朝向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "外看城堡轮廓或再读展品",
+            "text": "候馆人多先看院落外形。需要了解生活史，再安排入内读陈列。"
+          }
+        ],
+        "practical": [
+          "木楼梯、室内拍摄和入场安排按现场标识。"
+        ],
+        "foodPlan": "去中山路一带可分三鲜蒸饺先吃原馅。熏鲅鱼分小碟配清淡主食。"
+      }
     }
   ]
 }

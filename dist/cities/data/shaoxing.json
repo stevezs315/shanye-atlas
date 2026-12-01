@@ -108,7 +108,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Ancestral_home_of_Luxun.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 1.5 至 2.5 小时，按预约拆开各院落",
+        "start": "先在鲁迅中路确认周家祖居、新台门故居和三味书屋的进出方向。",
+        "route": [
+          {
+            "heading": "先辨祖居、故居和书屋",
+            "text": "先沿鲁迅中路找三个点的相对位置，再看当日预约能进哪些院落。空间较小，可先看水道、台门外观和故居后园的先后顺序。",
+            "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+          },
+          {
+            "heading": "带一段作品去对照",
+            "text": "读《从百草园到三味书屋》的百草园、私塾段落再走会更有感。鲁迅纪念馆可按兴趣看原件或手稿展陈，参观以实际开放为准。",
+            "source": "https://zh.wikipedia.org/wiki/鲁迅故里"
+          },
+          {
+            "heading": "用河道定位寿家和周家",
+            "text": "站在可通行的公共河岸，看三味书屋所在寿家台门与周家老台门怎样隔河相望。再进百草园时，注意后园与宅院之间的进深有多大。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "课文线或宅院线",
+            "text": "带青少年可把百草园的草木、三味书屋的书桌作为两站。更想看地方建筑，可留时间给祖居正门、天井和家庭空间，再读纪念馆展签。"
+          }
+        ],
+        "practical": [
+          "多个院落的预约和动线可能分别安排。热门时段别在窄巷排不确定的队，先核对入口。"
+        ],
+        "foodPlan": "午前可尝茴香豆或小份米点，想吃咸亨一带的正餐就留到出各馆以后。黄酒小杯试味，开车则点茶。"
+      }
     },
     {
       "id": "shen-garden",
@@ -212,7 +242,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20250717_Song_pond.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 50 至 80 分钟。晚间展演另看安排",
+        "start": "从洋河弄一侧到沈园，看当天能走哪些池台与展陈。",
+        "route": [
+          {
+            "heading": "先看池水和旧迹标牌",
+            "text": "从入口先找诗词展板，再沿池边看水面如何组织亭桥。路过古井和发掘遗迹，留意标牌标的年代。",
+            "source": "https://zh.wikipedia.org/wiki/沈园"
+          },
+          {
+            "heading": "日间园林和晚场分开看",
+            "text": "若对题词和园艺都感兴趣，白天更便于看石面和水院。对夜间演出有兴趣时，另看演出安排和入园条件。",
+            "source": "https://zh.wikipedia.org/wiki/沈园"
+          },
+          {
+            "heading": "把诗词、考古与复建走成一圈",
+            "text": "先读陆游重游的时间线，再到池、井一带找标示早期遗存的牌。最后看较晚的题壁和亭廊怎样解释那个故事。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "细读陆游或接鲁迅故里",
+            "text": "对诗词有兴趣可连读年轻与晚年的写法再走园。只想短看园林，可绕主要水院一圈后到鲁迅中路，另选独立院落。"
+          }
+        ],
+        "practical": [
+          "园桥和巷道较窄，雨后走路慢。演出与白天园林的进场规则按当天公示。"
+        ],
+        "foodPlan": "逛完可在鲁迅中路找热茶与小份黄酒风味甜点，注意问是否含酒精。正式用餐可点酱鸭配清炒蔬菜。"
+      }
     },
     {
       "id": "lanting",
@@ -312,7 +372,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Kangxi_Lanting_tablet.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 80 至 120 分钟，山麓往返另算",
+        "start": "入园先标出曲水、鹅池与御碑所在位置，决定随园路顺走还是逆走。",
+        "route": [
+          {
+            "heading": "沿曲水感受雅集的位置",
+            "text": "先看溪道转折及岸上的座次想象，再从鹅池走向亭碑。拍碑文宜保持距离，斜光可让刻痕更清楚。",
+            "source": "https://zh.wikipedia.org/wiki/兰亭"
+          },
+          {
+            "heading": "把碑亭留作细看的一站",
+            "text": "选一块刻有题款的碑，看朝代、作者与重修信息。想看临帖或专题展，进园后另查展馆开放。",
+            "source": "https://zh.wikipedia.org/wiki/兰亭"
+          },
+          {
+            "heading": "拿碑款与摹本对一下",
+            "text": "从曲水到碑亭后，留意碑文哪处刻作者和朝代。想知道一篇序怎样传播，可看展厅是否有摹本，找重复字形逐个比较。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "曲水短线或书法深线",
+            "text": "只看园林可绕鹅池、兰亭碑和曲水一圈。对书法有兴趣则加专题展厅和御碑室，给读字留整段时间。"
+          }
+        ],
+        "practical": [
+          "兰亭离古城有车程，返程车或接驳提前查。雨后岸边湿，拍照留在步道内。"
+        ],
+        "foodPlan": "园外若只需补体力，可用绍兴米糕和热茶。返回古城再选酱菜、蒸菜或米饭，避免为赶路吃得太急。"
+      }
     },
     {
       "id": "east-lake",
@@ -407,7 +497,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Donghu_Quarry_02.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 80 至 110 分钟，坐船时间看排队",
+        "start": "东湖入口先找步道、秦桥和当日游船码头，再看可走区间。",
+        "route": [
+          {
+            "heading": "先沿岸认洞口，再决定坐船",
+            "text": "步道能看到窄水面和几处洞外轮廓。如果想从水上接近洞口，先问当天船线、上下船处和天气停航条件。",
+            "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+          },
+          {
+            "heading": "用一座桥串联两边视野",
+            "text": "可在秦桥附近换一侧观察水、岩壁和桥拱的关系。遇湿路时优先平处，山道按公示开放。",
+            "source": "https://zh.wikipedia.org/wiki/绍兴东湖"
+          },
+          {
+            "heading": "在岸上和水上各看一面石壁",
+            "text": "选一处可见洞口的人行岸边看水线和岩面。如果当日船线开放，换上小船朝洞内看岩壁高度和采凿面，回来再从桥上俯瞰。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "不坐船也能看石宕",
+            "text": "排队长或天气不稳时，沿岸到秦桥和仙桃洞外缘找景。想走高处则核对开放山道和石阶状况。"
+          }
+        ],
+        "practical": [
+          "同一区域有多个洞口，船班是否靠近哪处需问清。小船不在上下船时突然站起。"
+        ],
+        "foodPlan": "先喝水再用热米面或者粥补体力。返城可分一小份霉干菜烧肉，搭米饭和清蔬。"
+      }
     },
     {
       "id": "keyan",
@@ -506,7 +626,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Keyan_Great_Buddha_04_2017-01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，可只逛石宕或加水路",
+        "start": "在柯岩入口看当日游览图，确认柯岩、鉴湖和鲁镇船线及步线路。",
+        "route": [
+          {
+            "heading": "从柯岩入口先看石景",
+            "text": "先在开敞位置辨认古石宕的尺度，再沿允许参观的地面步道靠近。若想拍石佛，把人行通道留出来。",
+            "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+          },
+          {
+            "heading": "鉴湖和鲁镇按交通拆开",
+            "text": "出发前确认各片区入口、船线和返程。石景和湖岸往返较长，只游一个片区也可给慢走留够时间。",
+            "source": "https://zh.wikipedia.org/wiki/柯岩风景区"
+          },
+          {
+            "heading": "找巨石与水塘原来如何相对",
+            "text": "在柯岩开敞水边看独石的底部和上部尺度，再走到石佛一侧看龛内外开凿的对比。经过题刻前时读年代与说明。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "石景短线或跨水扩线",
+            "text": "仅看石宕时给岩石、水面和题刻留完整时间即可。如果行程宽裕再加鉴湖游船与鲁镇，算上每段候船和回程。"
+          }
+        ],
+        "practical": [
+          "景区别名较多，打车时确认要到柯岩片区入口或其余片区。暑热和大雨时缩短户外。"
+        ],
+        "foodPlan": "挑一个片区后再安排餐食，时间紧用本地粉面。想了解黄酒可从小容量试味，乘车或驾车按个人条件决定。"
+      }
     },
     {
       "id": "cangqiao-street",
@@ -606,7 +756,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Cangqiao_Straight_Street_03_2012-07.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 45 至 80 分钟，可按桥头拆走",
+        "start": "从靠近府山的公共街口进来，记住仓桥和最近的临河小路。",
+        "route": [
+          {
+            "heading": "在两三座桥之间换岸",
+            "text": "从仓桥或附近公共入口开始，依步行路标找一处桥转到对岸。越过一座桥后回望台门墙线，会更清楚水路和陆路的关系。",
+            "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+          },
+          {
+            "heading": "留意门罩与小院进深",
+            "text": "挑几处台门观察石门框、门牌和屋檐。仍有人居住的院落不进入，堂食避开狭窄桥口。",
+            "source": "https://zh.wikipedia.org/wiki/仓桥直街"
+          },
+          {
+            "heading": "用门前和河后比住宅",
+            "text": "挑相邻两座可走的桥，在一头看台门、门罩与沿街小铺，换岸后回望房屋背面怎样贴河。让居民先过窄道。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "短街访或延伸府山",
+            "text": "时间少选仓桥附近两三个桥头，不必从头走到尾。想增加高处视角，转去府山公园公告开放的步道。"
+          }
+        ],
+        "practical": [
+          "河岸步道有窄段，移动时留意自行车和居民出入。傍晚灯亮后错开最拥挤的桥口。"
+        ],
+        "foodPlan": "可趁热尝一小份臭豆腐，辣酱另放。想坐下时再挑茶和小碟茴香豆，桌边休息比边走方便。"
+      }
     },
     {
       "id": "bazi-bridge",
@@ -715,7 +895,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Bazi_Bridge_View_from_South_06_2012-07.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 35 至 60 分钟，附近水巷自由延伸",
+        "start": "先从八字桥直街东端的公共河岸找桥身与三条步行动线。",
+        "route": [
+          {
+            "heading": "先站桥下看分岔再上桥",
+            "text": "在岸边公共道路找能看到两组桥坡的位置，然后从不同方向上、下桥，体会高差如何与街道对接。",
+            "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+          },
+          {
+            "heading": "向邻近水巷延伸一小段",
+            "text": "同周边传统水巷连逛时，尽量减少在窄桥上停留挡路。早行光线好，可观察门槛和河埠。",
+            "source": "https://zh.wikipedia.org/wiki/八字桥_(绍兴)"
+          },
+          {
+            "heading": "走两条坡道验证桥型",
+            "text": "先从近水处看石梁，再选一条坡上桥。下桥换另一坡，看看落脚点怎样分别接河岸和街巷。可结合现场铭文说明读重建年代。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看桥或步行串水巷",
+            "text": "赶时间在两岸各停一个空处即可。想读老城水系可沿相邻开放街道走到下一处石桥，比较它的跨水方式和八字桥差别。"
+          }
+        ],
+        "practical": [
+          "桥头过道和拍摄位置不是一回事，把停留留在宽处。雨后石阶和石栏附近易滑。"
+        ],
+        "foodPlan": "如果还要逛下一站，口袋里只留一份蒸糕或米点。回到较宽的道路再找清汤面和茶坐下吃。"
+      }
     },
     {
       "id": "yu-mausoleum",
@@ -815,7 +1025,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%A6%B9%E9%99%B5%2C_2020-10-31_17.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 90 至 120 分钟。山坡路线单独计时",
+        "start": "到会稽山麓先认禹池、陵碑和禹庙的相互方位，再选能串联的开放段。",
+        "route": [
+          {
+            "heading": "沿山脚先看陵和庙",
+            "text": "先在禹池附近找陵碑方位，再走进禹庙，辨院落和轴线。想看会稽山坡则另留车程和体力。",
+            "source": "https://zh.wikipedia.org/wiki/大禹陵"
+          },
+          {
+            "heading": "读现场说明时找不同构筑物年代",
+            "text": "按院落走一轮后选窆石、碑亭或享殿细看。祭礼活动期间可能调整通行，依公告办理。",
+            "source": "https://zh.wikipedia.org/wiki/大禹陵"
+          },
+          {
+            "heading": "看礼仪建筑怎样分工",
+            "text": "在池岸先看远处碑亭，走近时读碑名。进禹庙后对比门、院、主殿与享殿尺度，体会祭礼空间怎样由开敞走向集中。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "陵庙短线或会稽山延伸",
+            "text": "想少走坡就把时间留给禹池、碑亭与禹庙。想上山则先确认安全步道和返程路线，预留饮水与休息。"
+          }
+        ],
+        "practical": [
+          "祭祀或大型活动可能改变入口和游线，出门前看公告，不把登坡排在将闭园时。"
+        ],
+        "foodPlan": "先带水走山麓，结束后可到附近村镇用米点、清茶。回古城点一份糟味小菜，配清淡米饭。"
+      }
     }
   ]
 }

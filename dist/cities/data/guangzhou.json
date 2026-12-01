@@ -132,7 +132,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Chen_Clan_Academy_Wall_Carving.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从正门广场先看屋顶，进祠再沿天井和聚贤堂判断院落次序。",
+        "route": [
+          {
+            "heading": "站远看屋脊，再走近看砖雕",
+            "text": "进门前先退到空地，读出正面屋脊人物与亭台的高低层次。进门后对照两侧砖雕的浅浮雕与厅堂木件的通透感。",
+            "source": "https://www.gzcjc.com.cn/"
+          },
+          {
+            "heading": "用聚贤堂和天井找空间秩序",
+            "text": "沿中轴走到聚贤堂，再折向两侧展室。抬头看梁架，回到天井看光线怎样照进门廊。出发前在馆方入口核对开放和购票。",
+            "source": "https://www.gzcjc.com.cn/"
+          },
+          {
+            "heading": "分三种距离看雕刻",
+            "text": "远处辨屋脊整组人物，走近读砖雕与石柱，进厅才看精细木雕，避免一进门只看展柜。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "精看一进或穿三进",
+            "text": "只来短停先看正门和前两进。喜欢工艺再给厅堂、廊道各留一段。"
+          }
+        ],
+        "practical": [
+          "预约入场与现场展陈以馆方为准，馆内遮雨不等于院子可全程避雨。"
+        ],
+        "foodPlan": "西关点肠粉时淋酱少一些，之后按口味点艇仔粥或及第粥配油条。"
+      }
     },
     {
       "id": "nanyue-king-tomb",
@@ -255,7 +285,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:View_of_Mausoleum_of_the_Nanyue_King.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "导航到解放北路王墓展区，认清它与北京路王宫展区分处两地。",
+        "route": [
+          {
+            "heading": "导航到解放北路的王墓馆",
+            "text": "订票或查地图时选择王墓展区。北京路附近还有另一处王宫展区，两处参观入口分开。想进入墓室下层，先查馆方是否需要另行预约。",
+            "source": "https://www.nywmuseum.org.cn/News/VisitIndex/Visit-0"
+          },
+          {
+            "heading": "先看墓室平面，再按器物找出处",
+            "text": "看原址前把前室、主棺室、库藏空间对应到平面图。回到展厅，从金印、玉衣和角形玉杯三件东西读身份、礼仪和工艺。",
+            "source": "https://www.nywmuseum.org.cn/Exhibition/BDetails/jbcl?nid=7647"
+          },
+          {
+            "heading": "在平面图上给玉衣和金印定位",
+            "text": "进展厅先看墓室图，记下两件器物位置，再去墓室开放段对照石墙与通道尺度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "展柜或原址兼看",
+            "text": "不便下台阶可专看展柜和复原图。想看实物空间再留时间给墓室。"
+          }
+        ],
+        "practical": [
+          "原址通道狭窄，馆内导流、出口与开放段以现场为准。"
+        ],
+        "foodPlan": "逛完坐下喝茶，先点虾饺或烧卖其中一种做一盅两件。赶路可换清汤云吞面。"
+      }
     },
     {
       "id": "shamian",
@@ -377,7 +437,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
           "credit": "https://commons.wikimedia.org/wiki/File:Former_Building_of_Poste_Francaise,_Shamian_Island_20220119.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2 小时",
+        "start": "从桥进岛先辨并行街道，走一段主街再拐向江边。",
+        "route": [
+          {
+            "heading": "从桥认岛，再进平行街巷",
+            "text": "从黄沙一侧步行过桥，沿沙面大街走一段，再挑南街或横街折回。用桥、水道和珠江边界记住岛的方向。"
+          },
+          {
+            "heading": "用外廊看三种立面",
+            "text": "选旧领事馆、露德圣母堂与普通洋楼各一处，对照窗、柱、檐与建筑用途。门牌能帮助定位，仍在使用的建筑以外部观察为主。"
+          },
+          {
+            "heading": "用一处转角看三种建筑细节",
+            "text": "把柱廊、台阶和屋檐投影放在同一视角，随后从岸边回看岛与主城的分隔。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "榕荫街巷或再加水岸",
+            "text": "高温时以树荫街巷为主。能多走就绕江边回桥，不必每条横巷都走。"
+          }
+        ],
+        "practical": [
+          "多数历史楼用于办公或经营，跟开放标识走，别从门廊直接进院。"
+        ],
+        "foodPlan": "转多宝路点少量老式点心。想吃得清爽，鱼皮和一碗粥或粉搭配吃。"
+      }
     },
     {
       "id": "canton-tower",
@@ -500,7 +588,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Canton_Tower,_sunset_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2.5 小时",
+        "start": "先在珠江边确认天气与能见度，再决定跨岸拍摄还是进塔。",
+        "route": [
+          {
+            "heading": "上塔之前，先看云底与能见度",
+            "text": "登高想看城市轮廓，先查天气和各观景设施的开放情况。下过雨但低云仍多时，可把上塔留给天气更通透的一天。",
+            "source": "https://www.cantontower.com/"
+          },
+          {
+            "heading": "不上塔也有两种视角",
+            "text": "南岸塔脚适合读斜柱、金属节点与垂直尺度。换到北岸花城广场或海心沙，隔江看整塔和城市天际线。想步行过海心桥，先看当日通行安排。"
+          },
+          {
+            "heading": "隔江和近看各留一个角度",
+            "text": "近岸看塔身弯曲与立柱，另一岸以开阔点找珠江新城轴线，登塔时顺势回认两岸地标。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "不上塔或加高处视野",
+            "text": "云低时留在岸上走一段。清朗想看全城才给安检、候梯和观景多留时间。"
+          }
+        ],
+        "practical": [
+          "高处项目与普通观景可能分开票务，先看当日公告。雷雨时移到遮蔽处。"
+        ],
+        "foodPlan": "沿江走前用一碟烧味饭，酱汁可少淋。夜间回城再分一份干炒牛河。"
+      }
     },
     {
       "id": "yuexiu-park",
@@ -617,7 +734,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Ancient_Buildings_in_Yuexiu_Park_20220403-02.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从开放入口看地图，选一条能串五羊、古城墙与镇海楼的坡路。",
+        "route": [
+          {
+            "heading": "沿山势串五羊、城墙和镇海楼",
+            "text": "先按公园导览找到五羊石像，再往镇海楼与明城墙方向走。石像周边适合观察雕塑姿态，城墙边能读出早期防御设施怎样顺着山体布置。"
+          },
+          {
+            "heading": "短线看一高一低",
+            "text": "不想连爬台阶，可从湖边或平缓园道开始，再只选一个高处点位。镇海楼如遇开放调整，可在外部看轮廓并沿城墙走一段。"
+          },
+          {
+            "heading": "在城墙上找高低差",
+            "text": "走到镇海楼附近，回看城墙顺山脊转折的位置，再下到低处找五羊石像视角。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "短线或连走镇海楼",
+            "text": "不想连续爬坡就取五羊和半段城墙。要读城防才继续走到镇海楼。"
+          }
+        ],
+        "practical": [
+          "山里出入口不在同一高度，离园前先找离下一站最顺的一个门。"
+        ],
+        "foodPlan": "流花路茶点点一笼点心再加白茶或普洱。走山久了回城可先喝炖汤。"
+      }
     },
     {
       "id": "sacred-heart-cathedral",
@@ -734,7 +879,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Aerial_View,_Sacred_Heart_Cathedral,_Guangzhou_20230722-A.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "40–90 分钟",
+        "start": "从一德路南侧走到能同时看见双塔和玫瑰窗的空地。",
+        "route": [
+          {
+            "heading": "先在南面看双塔和玫瑰窗",
+            "text": "一德路附近街巷窄，站在允许停留且不挡路的地方退远看正面。再看尖拱门与窗的石材纹理，近看比只拍门面更清楚。"
+          },
+          {
+            "heading": "把进堂视为可选的一段",
+            "text": "到访前核对针对游客的开放时段。若遇礼仪活动，以现场指引为准，保持安静。关门时绕到许可通行的街巷看外部石柱与侧窗。"
+          },
+          {
+            "heading": "沿正面到侧面读石材",
+            "text": "先看尖拱和玫瑰窗，绕可通行一侧再看花岗岩纹理和窗洞如何排列。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看外面或安静入堂",
+            "text": "只想拍建筑不用等开门。堂内开放时按规则短停，留心礼拜活动。"
+          }
+        ],
+        "practical": [
+          "宗教场所进堂时留意穿着、拍照与礼拜提示，夜间不必等开门。"
+        ],
+        "foodPlan": "在一德路找小碗粥，清淡一口再继续走。到海珠广场附近可分一碗粤式糖水。"
+      }
     },
     {
       "id": "guangdong-museum",
@@ -865,7 +1038,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Guangdong_Museum_-_1F(Look_down).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3.5 小时",
+        "start": "从花城广场一侧到馆外，先确认开放主题再进。",
+        "route": [
+          {
+            "heading": "用一主一副两主题安排体力",
+            "text": "第一次进馆可把广东历史文化作为主线，再在潮州木雕、陶瓷或自然资源中选一个。看多层展厅前先查馆方当天楼层图及预约。",
+            "source": "https://www.gdmuseum.org.cn/"
+          },
+          {
+            "heading": "离开前把建筑放回广场",
+            "text": "在馆内读中庭和楼层动线，出馆到花城广场退后看深色方形外壳、镂空纹样与南侧江岸方向。天气好还可步行到海心沙。"
+          },
+          {
+            "heading": "用相同一件细节比较材质",
+            "text": "在两件潮州木雕上找层次，转陶瓷厅则找釉面内外差别。自然厅只选一段读图。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一主题走细或两类对照",
+            "text": "带小朋友可优先一个自然单元。更想看器物就木雕与陶瓷二选一做深看。"
+          }
+        ],
+        "practical": [
+          "展馆楼层间往返长，常设与临展开放以馆方当日信息为准。"
+        ],
+        "foodPlan": "珠江新城用餐尽量分一碟粤菜和清爽蔬食。无心正餐就点一壶茶、两样轻食。",
+        "refs": [
+          {
+            "label": "广东省博物馆参观指南",
+            "url": "https://www.gdmuseum.org.cn/col843/"
+          }
+        ]
+      }
     },
     {
       "id": "six-banyans",
@@ -983,7 +1191,35 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Shanmen,_Temple_of_the_Six_Banyan_Trees,_in_2017.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "40–80 分钟",
+        "start": "从六榕路找山门，进院先确认花塔四周开放的步道。",
+        "route": [
+          {
+            "heading": "转过山门再仰望花塔",
+            "text": "站开一些数塔面和檐角，找出塔身由下往上逐层收分的位置。随后把塔和旁边殿宇的屋顶并看，辨认建筑尺度与用途的差别。"
+          },
+          {
+            "heading": "给寺院和街巷各留一段",
+            "text": "先安静走完开放院落，在题额处看「六榕」字样。离开时走六榕路看寺墙如何贴着老城尺度，想连逛可继续去中山路一带。"
+          },
+          {
+            "heading": "绕塔一小段看叠檐",
+            "text": "第一眼先数塔身层次，换到可达一侧找花塔和寺院院落的朝向差异。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "塔为主或加老街",
+            "text": "只想看建筑就留一圈院内。有时间再沿中山路走一段城里日常。"
+          }
+        ],
+        "practical": [
+          "塔与礼拜区域开放分开，以入口提示为准。停留不要挡住院门。"
+        ],
+        "foodPlan": "一份布拉肠先佐清淡酱汁，走到中山路后再找陈皮甜汤。"
+      }
     }
   ]
 }

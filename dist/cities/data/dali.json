@@ -134,7 +134,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Dali_Ancient_Town_20260220-2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时",
+        "start": "从古城南门接复兴路，认五华楼和北门距离再选走法。",
+        "route": [
+          {
+            "heading": "从南门进入复兴路",
+            "text": "先在城门外看城楼与砖石城台的比例，再沿复兴路向北走。元帅府旧址和五华楼相距不远，时间紧可先看这段。",
+            "source": "https://zh.wikipedia.org/wiki/大理古城#現狀"
+          },
+          {
+            "heading": "从五华楼往文庙走",
+            "text": "继续向北认一认文庙和城隍庙，再拐入护国路。主街看街市，两侧巷口适合留意白墙上的彩绘、瓦檐和门楼。",
+            "source": "https://zh.wikipedia.org/wiki/大理古城#現狀"
+          },
+          {
+            "heading": "从府城主街拐回居民巷",
+            "text": "过五华楼后选一条可通行的支巷看白墙、瓦面和门楼，把文庙附近的街尺度和复兴路比一比。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "南门至文庙短线或走到北门菜市",
+            "text": "想看骨架就沿复兴路到文庙折返。时间足多留一段到北门，将菜市小吃放在结尾。"
+          }
+        ],
+        "practical": [
+          "巷内民居与店铺交错，拍门楼站公共路面，古建入口按现场开放。"
+        ],
+        "foodPlan": "北门找一份烤乳扇先尝。烧饵块点一只切分，按口味选馅，边走吃更方便。"
+      }
     },
     {
       "id": "chongsheng-three-pagodas",
@@ -255,7 +285,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:The_Three_Pagodas_of_the_Chongsheng_Temple_in_1930s.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "入园后先把三塔观景面和聚影池方向找清。",
+        "route": [
+          {
+            "heading": "先正看，再侧看三塔",
+            "text": "从东面看高低相衬的三塔，再沿塔区步道换侧面角度，比较千寻塔的密檐与小塔的八角轮廓，顺带辨认塔基东侧的石照壁。",
+            "source": "https://zh.wikipedia.org/wiki/崇圣寺三塔#结构"
+          },
+          {
+            "heading": "到聚影池看水面与塔影",
+            "text": "从塔区移步聚影池，沿池岸找能同时收入三座塔的角度。风大时可把苍松和砖塔作为前后景，等水面平静再拍倒影。",
+            "source": "https://www.dalisanta.com/content/read/32.html"
+          },
+          {
+            "heading": "换到斜侧看塔身收分",
+            "text": "在正面认方塔与两座八角塔，再向侧面走一段看三塔距离和塔檐变化。最后用聚影池复核视角。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看双视角或接寺院中轴",
+            "text": "紧凑走法看三塔前面和聚影池。想读佛寺建筑就再循院落中轴走一段，留足返程。"
+          }
+        ],
+        "practical": [
+          "池边倒影随风变化，光线不好时把时间用于侧面观察，步行路线按现场走。"
+        ],
+        "foodPlan": "回古城北门方向可点酸辣鱼配米饭。只想吃快一点，用凉鸡米线结束半日线路。"
+      }
     },
     {
       "id": "xizhou",
@@ -390,7 +450,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Rice_fields_and_the_town_of_Xizhou.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从四方街先找严家大院，出门往东安门方向走。",
+        "route": [
+          {
+            "heading": "从四方街进严家大院",
+            "text": "先在四方街看几条街巷如何汇到镇中心。若院落开放，再进严家大院，从门楼走到庭心，抬头辨认正房、厢房和照壁的位置。",
+            "source": "https://zhuanti.mct.gov.cn/fymstslvxlzs/xl_detail/9701.html"
+          },
+          {
+            "heading": "从东安门看田和镇",
+            "text": "从镇中心穿巷向东安门，走到田边后沿公共小路停一停，回头看从白墙、瓦顶到大片田地的过渡，把田埂留给耕作的人。",
+            "source": "https://www.yndali.gov.cn/dlsrmzf/c106753/2018963858960453632/4AxcMQDG.pdf"
+          },
+          {
+            "heading": "从门楼转去看田和屋顶",
+            "text": "读院落后去田边公开步行处回望，比较靠街门面与临田民居的高低，体会古镇如何贴着田野。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "四方街短线或加东安门田边",
+            "text": "时间紧留给一座白族院落和四方街。田边光线好可加半小时再回来吃粑粑。"
+          }
+        ],
+        "practical": [
+          "田埂与农田是生产空间，拍照站在公共通道，雨后选硬路。"
+        ],
+        "foodPlan": "一只破酥粑粑适合分着尝，现烤口感更清楚。想体验白族茶礼可找饮茶空间坐下来尝三道茶。"
+      }
     },
     {
       "id": "longkan-wharf",
@@ -515,7 +605,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B2%B8%E8%BE%B9_-_panoramio_-_%E6%B1%9F%E4%B8%8A%E6%B8%85%E9%A3%8E1961.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "以龙下登村古渡照壁作入口线索，先辨古渡与新观景台。",
+        "route": [
+          {
+            "heading": "先找古渡，再转水杉观景台",
+            "text": "从龙下登村走到龙龛古渡牌坊，留意青石码头遗迹，再沿生态廊道走到图钉所标的水杉观景台。看日出可先找一段面朝东岸、能同时看到开阔水面和岸树的步道，停留时给人车留出通行空间。",
+            "source": "https://rbhrc.pku.edu.cn/info/1160/2526.htm"
+          },
+          {
+            "heading": "回村看海晏庵的照壁",
+            "text": "从古渡往村内走，在大青树附近找海晏庵。若院门开放，可看彩绘照壁、梁枋和金漆龙纹，把庵堂与渡口放在一起看。若打算乘船，另向运营方核对当日实际发船点和班次。",
+            "source": "https://dalidaily.dlzrm.cn/202511/26/content_75961.html"
+          },
+          {
+            "heading": "把第一次看水面和最后一次看村口分开",
+            "text": "先沿栈道找能看东岸的小段，回村前停在远离拥堵的临水处。到海晏庵外看照壁把渡口与村道接起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看水杉或补一段古渡村巷",
+            "text": "清晨只看湖可到观景台后折返。时间够回村看古渡照壁和海晏庵外部。"
+          }
+        ],
+        "practical": [
+          "骑行绿道与步行相交，日出前辨路后再取景，岸边停留听从管理。"
+        ],
+        "foodPlan": "短走后用一块烤乳扇当点心。到饭点再找酸辣鱼和米饭，能吃辣的话从少量加起。"
+      }
     },
     {
       "id": "caicun",
@@ -650,7 +770,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E7%90%86%E6%89%8D%E6%9D%91%E7%9A%84%E6%B4%B1%E6%B5%B7_01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从才村村巷走向码头，再确定北侧村落的步行方向。",
+        "route": [
+          {
+            "heading": "从村巷出到才村码头",
+            "text": "进村后步行到才村码头，先看村道怎样接上湖岸。想多走一段，可沿生态廊道向北，留意近处的湖滨植被与远处东岸之间的开阔水面。打算乘船时，向运营方核对是否从才村发航。",
+            "source": "https://www.ctgii.com/scenic/holiday/967"
+          },
+          {
+            "heading": "去龙凤村辨认两种屋顶",
+            "text": "从才村码头往北走到龙凤村，另以“洱水神祠”定位。院门开放时，先看大殿两端折下来的歇山屋面，再转向一旁的北厢房，比较平直抵到山墙的硬山屋面。遇村民祭祀时给仪式留出空间。",
+            "source": "https://zh.wikipedia.org/wiki/洱水神祠#建筑"
+          },
+          {
+            "heading": "往回看码头怎样接村巷",
+            "text": "先在岸边辨认开阔水面和村边屋顶，入龙凤村看看祠庙屋顶的两套做法，补齐湖边与聚落的关系。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "码头短线或加洱水神祠外观",
+            "text": "想看水面就在码头一带折返。想看本主庙可加龙凤村，给村巷步行留时间。"
+          }
+        ],
+        "practical": [
+          "村内路窄且有居民车辆，边走边找方向。洱水神祠的开放看现场。"
+        ],
+        "foodPlan": "凉鸡米线适合步行前后快速吃一碗，饭点可加温热的海菜芋头汤。"
+      }
     },
     {
       "id": "shuanglang",
@@ -775,7 +925,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%8F%8C%E5%BB%8A%E5%8F%A4%E9%95%87_Shuanglang_Town_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时",
+        "start": "从魁星阁入主街，沿民族文化街找通向洱海的支巷。",
+        "route": [
+          {
+            "heading": "从魁星阁转进主街",
+            "text": "地图标在双廊村魁星阁。先在阁外抬头看叠檐，再沿民族文化街往南走，留意两侧青瓦白墙、门楼和伸向湖岸的短巷。",
+            "source": "https://zh.wikipedia.org/wiki/大理市各级文物保护单位列表"
+          },
+          {
+            "heading": "在玉几岛一带看岸线",
+            "text": "到玉几岛一带的公共水边，回望沿湖排开的村屋，再隔水看南诏风情岛。想乘船时到码头确认当天班次和风浪，岸边也有完整的看湖视角。",
+            "source": "https://www.rddl.com.cn/CN/abstract/article/1001-5221/54031"
+          },
+          {
+            "heading": "从临水处辨远山与院墙",
+            "text": "去玉几岛一带停在公共岸线，分别观察近处院墙、长岸和隔湖苍山，再从上层街面回看岸线。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "主街短线或补大建旁村",
+            "text": "时间紧走魁星阁至一处临水巷。想边走边吃可继续走到大建旁村，往返接驳另留时间。"
+          }
+        ],
+        "practical": [
+          "临水通道有公共与经营空间之分，沿开放步行道行走。"
+        ],
+        "foodPlan": "主街先吃烤乳扇。大建旁村若选瓦片烤五花，可与蔬菜分点，适合多人逐样尝。"
+      }
     },
     {
       "id": "little-putuo",
@@ -891,7 +1071,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B4%B1%E6%B5%B7%E5%B0%8F%E6%99%AE%E9%99%80_04.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟，登岛另计",
+        "start": "先到挖色海印村的湖岸找小普陀观音阁正面。",
+        "route": [
+          {
+            "heading": "先在海印村岸边看全岛",
+            "text": "从环海东路到海印村临湖处，在公共岸边找一处正对小岛的视角。先看岛下石礁，再看两层屋檐与栏杆。沿岸走几步，远山与楼阁的叠合会随视角变化。",
+            "source": "https://zh.wikipedia.org/wiki/小普陀"
+          },
+          {
+            "heading": "按当天条件决定是否登岛",
+            "text": "想近看阁前大理石栏杆，先到岸边确认是否有合规船只和登岛安排，再按现场指引行动。遇到风浪或暂停登岛时，留在岸边看阁与湖面即可。"
+          },
+          {
+            "heading": "沿湖岸换第二个观看角度",
+            "text": "从整岛最易辨的位置看石栏和两层屋檐，再沿岸换一段，看岛礁与苍山是否能同时入眼。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "岸上观景或遇合适条件再登岛",
+            "text": "时间紧走两处岸线角度足够。船务、天气和开放情况合适，可另留等候与往返时间。"
+          }
+        ],
+        "practical": [
+          "岸边风浪时离低处石岸远一些，乘船只能按当地可运营安排。"
+        ],
+        "foodPlan": "留在海印或挖色岸边找酸辣鱼，搭清口的海菜花汤。小份更好控制用餐时间。"
+      }
     },
     {
       "id": "gantong-qingbixi",
@@ -1007,7 +1216,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%84%9F%E9%80%9A%E7%B4%A2%E9%81%93%E4%B8%8B%E7%AB%99%E7%AB%99%E6%88%BF.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "从感通寺旁定位索道下站，先核对上站与清碧溪步道。",
+        "route": [
+          {
+            "heading": "到感通寺旁的索道下站",
+            "text": "导航认准感通索道下站。市发改部门资料记载这段索道于1999年建成，从寺旁升到清碧溪景区。当天若运行，上山前先问末班下行时间和可走的步道。",
+            "source": "https://www.yndali.gov.cn/dlsrmzf/c106727/1983766502048894976/PIid6PJf.pdf"
+          },
+          {
+            "heading": "到溪谷看潭水和崖壁",
+            "text": "上站出来先按指示走清碧溪方向，在开放的观景点看水如何顺岩坎落入潭中。玉带云游路若开放，再沿山腰走一段，预留原路回站的时间。",
+            "source": "https://www.dalitravel.cn/content/read/119.html"
+          },
+          {
+            "heading": "选一个不同高度看叠潭",
+            "text": "到可通行的临溪处找潭口、岩壁和树冠三层，留意水声随步道高差改变，完成后按可开放路线回程。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "山脚短线或加清碧溪步道",
+            "text": "索道不合适时留在感通寺周边公共区域。计划去溪谷时把上下行和实际步行都算进去。"
+          }
+        ],
+        "practical": [
+          "山风和降雨可能影响索道或溪边步道，按现场调整，不在湿石边近水停留。"
+        ],
+        "foodPlan": "苍山脚下喝一杯感通茶歇脚，回古城可吃热烧饵块，把正餐和山上步行分开。"
+      }
     }
   ]
 }

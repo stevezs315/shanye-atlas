@@ -142,7 +142,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:20231125_Wuhan_Yangtze_River_Bridge_seen_from_the_Yellow_Crane_Tower.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "到蛇山先看导览上的主楼、白云阁和上山入口，再选折返方向。",
+        "route": [
+          {
+            "heading": "楼下看重檐，楼上认江岸",
+            "text": "先退到主楼前看逐层收分的屋檐，登楼后到朝江的一侧，从近处的武昌桥头沿桥面看到对岸龟山。江面起雾时，沿桥的钢梁往远处找，比直接找对岸楼群容易。",
+            "source": "https://ylj.wuhan.gov.cn/zwgk/zwxxgkzl_12298/jggk_12304/xsdwszjzz_12308/202001/t20200110_726398.shtml"
+          },
+          {
+            "heading": "留一段给白云阁和碑廊",
+            "text": "看完主楼，顺着园内山脊找白云阁与碑廊。读完崔颢写汉阳树和鹦鹉洲的两句，再回望楼阁和江岸，能把诗里的视线和实际地势对起来。",
+            "source": "https://www.wuchang.gov.cn/zjwc/wcly/you/zmjd/202005/t20200507_1241541.html"
+          },
+          {
+            "heading": "楼上认两岸与桥的关系",
+            "text": "站在可达楼层找大桥桥头和对岸龟山，回到楼外再看塔檐如何从蛇山树线中露出。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "上楼或山上短线",
+            "text": "只想看轮廓可走楼前和碑廊。登高候队顺利才把长江远景放在楼上。"
+          }
+        ],
+        "practical": [
+          "楼层通行与等候受客流影响，雨雾时近处匾额和碑廊仍可看。"
+        ],
+        "foodPlan": "下山去粮道街可分一个油饼包烧麦，油饼趁热。想坐下则去大成路吃枯豆丝。"
+      }
     },
     {
       "id": "hubei-provincial-museum",
@@ -291,7 +321,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B9%96%E5%8C%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86%E7%9A%84%E5%8D%97%E9%A6%86%E5%A4%A7%E5%8E%85.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "从东湖西岸进入省博园区，先查入馆预约与编钟、楚文化等展厅所在。",
+        "route": [
+          {
+            "heading": "沿钟架看钟的尺寸",
+            "text": "先在曾侯乙展厅看曲尺形钟架的全貌，再沿三层钟架找出上层小钟和下层大钟的大小差别。有空读铭文说明，留意钟面在不同位置受击时怎样发出两个音。",
+            "source": "https://www.hbww.org.cn/xwdt/p/6909.html"
+          },
+          {
+            "heading": "在剑格附近找鸟篆",
+            "text": "看越王勾践剑时，先辨剑身的菱形暗纹，再顺着刃身往剑柄看，铭文就在剑格附近。接着进《楚国八百年》展，留意漆木器的颜色和纹样，和刚看的青铜器对照。",
+            "source": "https://hbsbwg.cjyun.org/fzgh/p/9256.html"
+          },
+          {
+            "heading": "用两个墓葬标签做对照",
+            "text": "看曾侯乙编钟时分辨尺寸与层位。看吴越剑器时找铭文与出土地点，避免把两件名器当成同墓。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "文物重点或展线长走",
+            "text": "时间少选编钟与剑。想理解音乐和礼仪再给附近相关器物留仔细读签时间。"
+          }
+        ],
+        "practical": [
+          "编钟演出与展柜参观是不同安排，想看演出以馆方场次为准。"
+        ],
+        "foodPlan": "出馆吃热干面先拌芝麻酱，再加少量咸菜。豆皮若现煎可分半块趁热吃。"
+      }
     },
     {
       "id": "east-lake",
@@ -421,7 +481,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Donghu_Lake_at_dusk.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–4 小时",
+        "start": "先定听涛步行或绿道湖中道为主线，再去对应入口。",
+        "route": [
+          {
+            "heading": "步行读听涛的湖岸",
+            "text": "从长天楼沿水边走，经碧潭观鱼、濒湖画廊到行吟阁。先看池塘与开阔湖面在步道两侧怎样交替，再从连阁的堤上回望，湖湾的轮廓更清楚。",
+            "source": "https://www.whdonghu.gov.cn/xwzx_6309/dhyw/202403/t20240321_2375830.shtml"
+          },
+          {
+            "heading": "挑一段湖中道骑行",
+            "text": "从梨园一带的湖光序曲进入湖中道，向湖心归沐走，重点看堤两侧水面的开合。短游可在驿站折返，想接着看山和花园，再往磨山揽翠方向骑。",
+            "source": "https://www.whdonghu.gov.cn/xwzx_6309/tzgg_6311/201711/P020191212695821713813.pdf"
+          },
+          {
+            "heading": "在湖湾和开阔段各停一次",
+            "text": "听涛处看树荫与小湾。到湖中道再找低处水面，比较同一湖岸蓝绿空间的尺度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "步行短段或加骑行",
+            "text": "不骑车就走听涛一段。想去湖中道再依体力骑到能返回的地点。"
+          }
+        ],
+        "practical": [
+          "大湖各入口相隔远，看清自行车还车点和回程方向再出发。"
+        ],
+        "foodPlan": "湖畔正餐可分一条清蒸武昌鱼，先问鱼重与计价。冷天可加小份排骨煨藕汤。"
+      }
     },
     {
       "id": "wuhan-yangtze-river-bridge",
@@ -560,7 +650,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Wuhan_-_First_Bridge_seen_from_a_ferry_-_P1050115.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "以武昌桥头为起点，先找人行道上桥口和回到岸边的路。",
+        "route": [
+          {
+            "heading": "从武昌桥头走进钢桁架",
+            "text": "从蛇山西端的桥头接上上层人行道。过桥途中留意栏杆上的孔雀等雕花，听下层列车驶过时的声响，再沿桥向汉阳龟山方向走。",
+            "source": "https://www.wuhan.gov.cn/sy/whyw/202410/t20241015_2468836.shtml"
+          },
+          {
+            "heading": "换到岸边看清双层桥身",
+            "text": "若主要想看结构，可把停留时间留给武昌岸中华路城市阳台。从侧面看，桥墩、下层铁路线和上层公路的相对位置更清楚，远处龟山为桥身提供了尺度参照。",
+            "source": "https://www.wuhan.gov.cn/sy/whyw/202603/t20260315_2739956.shtml"
+          },
+          {
+            "heading": "先上桥再回岸观察结构",
+            "text": "桥面看桁架和江流方向，回到岸边选平稳处看上下两层。留意桥墩和铁路通过时的视角差别。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "短段往返或走到汉阳",
+            "text": "只体验长江尺度从桥头走一段再回。想跨江则提前认对岸下桥口。"
+          }
+        ],
+        "practical": [
+          "桥面风大、车流近，拍照给步行留足宽度，恶劣天气可只走岸线。"
+        ],
+        "foodPlan": "武昌出桥可喝鲜鱼糊汤粉。走到汉阳钟家村再买一份牛肉锅贴，先尝脆底。"
+      }
     },
     {
       "id": "hankou-riverfront",
@@ -698,7 +818,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B1%89%E5%8F%A3%E6%B1%9F%E6%BB%A9_-_Hankou_River_Beach_Park_-_2016.04_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2.5 小时",
+        "start": "沿江大道从江汉门进，先记下进入的防洪闸口名称。",
+        "route": [
+          {
+            "heading": "从江汉门入园，沿江往下游走",
+            "text": "把江汉门作为上游起点，顺江向三阳门方向走。先上高处看防洪墙与沿江大道的位置，再沿较低的观江步道看船只和对岸。遇汛期按现场导向选走高处步道。",
+            "source": "https://swj.wuhan.gov.cn/tzdt/jcss/202007/t20200710_1399461.html"
+          },
+          {
+            "heading": "在防汛纪念碑看抢险浮雕",
+            "text": "走到纪念碑前先看朝江一面的碑身，再绕到两侧辨认抬运、抢险的人物场面。回看堤内外的高差，能理解2002年开放的一期江滩为什么保留了分层观景平台。",
+            "source": "https://swj.wuhan.gov.cn/tzdt/jcss/202211/t20221122_2100766.html"
+          },
+          {
+            "heading": "用堤岸分开城市和江面",
+            "text": "在江滩低处看货船和水线，回到闸外再看沿江历史楼的正面。两个方向互为前景与背景。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "午后岸边或连看老楼",
+            "text": "只想走平路就在滩内折返。想读开埠史再加沿江大道一段。"
+          }
+        ],
+        "practical": [
+          "汛期低滩开放以现场为准，临水段横越时走有指引的安全通道。"
+        ],
+        "foodPlan": "山海关路可分排骨藕汤，先吃一块藕再喝汤。糊米酒适合作小份甜口。"
+      }
     },
     {
       "id": "gude-temple",
@@ -833,7 +983,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%9C%86%E9%80%9A%E6%AE%BF%E5%8C%97_20240105.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "50–90 分钟",
+        "start": "从工农兵路进，先经过天王殿，再在圆通宝殿前退远些。",
+        "route": [
+          {
+            "heading": "先看天王殿，再退到广场看塔",
+            "text": "从工农兵路进入，先看天王殿的坡屋顶与飞檐，再站到圆通宝殿正前方稍远处，顺着中轴看居中的尖塔和两侧逐渐降低的塔群。",
+            "source": "https://www.wuhan.gov.cn/zjwh/whly/202506/t20250628_2602209.shtml"
+          },
+          {
+            "heading": "转到侧面看窗和柱",
+            "text": "沿宝殿外侧走一段，侧光下更容易看清一层柱廊、上层尖券窗和墙面花饰的深浅。堂内若遇诵经，在廊下放轻脚步，把观察重点留给外墙。",
+            "source": "https://www.wuhan.gov.cn/zjwh/whly/202506/t20250628_2602209.shtml"
+          },
+          {
+            "heading": "从柱间再看一次尖券",
+            "text": "看了正面塔群后绕到可走一侧，找窗洞、柱与高低塔的重复节奏。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "侧重外观或寺院访问",
+            "text": "人多时只看开阔处外部。若礼拜区开放，再依规入内看中式院落衔接。"
+          }
+        ],
+        "practical": [
+          "寺内部分区域有礼仪与拍摄规范，到现场先读入口说明。"
+        ],
+        "foodPlan": "从二七北路吃小份热干面作早午餐，想添甜口再买为群社区手工糍粑。"
+      }
     },
     {
       "id": "qingchuan-pavilion",
@@ -973,7 +1153,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Yuji_Palace_2017.jpeg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从龟山东麓进入，先定位铁门关、禹稷行宫和临江阁。",
+        "route": [
+          {
+            "heading": "从铁门关读治水，再看行宫",
+            "text": "先在铁门关看大禹治水陈列，留意展陈怎样从传说讲到近现代治水。进院后看禹稷行宫和旁边禹碑亭，把展板上的祭禹传统和眼前的建筑对上。",
+            "source": "https://3g.wuhan.gov.cn/zjwh/whly/202603/t20260310_2737818.shtml"
+          },
+          {
+            "heading": "在临江一面认对岸地标",
+            "text": "走到晴川楼临江一侧，先找横过江面的武汉长江大桥，再看武昌岸的蛇山和黄鹤楼。回身沿回廊看晴川楼的重檐，会更清楚它如何贴着山脚、抬到江岸之上。",
+            "source": "https://www.hanyang.gov.cn/mlhy/fjms/202509/t20250923_2651436.shtml"
+          },
+          {
+            "heading": "与黄鹤楼隔江对照",
+            "text": "天清时从临江一侧先找黄鹤楼和大桥，再移到院内读两处人工山水关系。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看江景或补行宫",
+            "text": "快速停留在临江一面即可。想读治水纪念就进可达的行宫，再回到关口。"
+          }
+        ],
+        "practical": [
+          "出入口与武汉长江大桥步行上下口有高差，别按地图直线估路。"
+        ],
+        "foodPlan": "往西大街可点小份三鲜豆皮。更需要一碗热汤时到阳新路选腰花面，先确认口味。"
+      }
     },
     {
       "id": "jianghan-road",
@@ -1117,7 +1327,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/1.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Jianghan_Road_by_Night.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从江汉关钟楼出发，把沿江入口和中山大道交会口当两个地标。",
+        "route": [
+          {
+            "heading": "从江汉关往中山大道认楼",
+            "text": "在沿江大道路口先抬头找江汉关钟面，再沿步行街往里走，到中山大道口看中行汉口分行对称的临街立面。站到街对面，能把门洞、窗框和现代店招一起看清。",
+            "source": "https://jrj.wuhan.gov.cn/ynzx_57/whhsh/202001/t20200117_887533.shtml"
+          },
+          {
+            "heading": "在汉口水塔转一个弯",
+            "text": "想看主街旁的市井一面，可在中山大道向前进五路走，先认出砖红色的汉口水塔，再转进水塔美食街。只想看建筑，可以从这个路口折回主街，继续向循礼门方向走。",
+            "source": "https://www.wuhan.gov.cn/ztzl/23zt/yxcsxzc/jhq/xwbd/202311/t20231110_2298826.shtml"
+          },
+          {
+            "heading": "读店招上方的老立面",
+            "text": "停在不挡通行的一侧向上看窗列、转角和石饰，再找背街水塔作为转向线索。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "建筑快走或巷里逛吃",
+            "text": "为看楼就走钟楼至中山大道。想停一会儿再拐水塔街或吉庆街。"
+          }
+        ],
+        "practical": [
+          "步行街部分路口需要过机动车道，别只顾看上面错过过街信号。"
+        ],
+        "foodPlan": "水塔街酥饺先分一只。去吉庆街再点豆皮，煎香和糯米口感趁热比较。"
+      }
     }
   ]
 }

@@ -1,12 +1,12 @@
 # 山野中国 · 旅行地图
 
-按省探索中国旅行目的地。地图支持点选、键盘、下拉选择、缩放与拖动。攻略可搜索、收藏及通过链接打开，按景点、季节与食住行组织。
+按省探索中国旅行目的地，也可从全国 3D 地图选城。地图支持点选、键盘、下拉选择、缩放与拖动。攻略可搜索、收藏及通过链接打开，按景点、路线、季节与食住行组织。
 
 ## GitHub Pages
 
 - [全国旅行地图](https://stevezs315.github.io/shanye-atlas/)
 - [北京深度地图](https://stevezs315.github.io/shanye-atlas/beijing/)
-- [四十城旅行地图入口](https://stevezs315.github.io/shanye-atlas/beijing/#city-atlases)
+- [四十城旅行地图入口](https://stevezs315.github.io/shanye-atlas/#city-atlases)
 
 站点采用静态发布。GitHub 仓库的 **Settings → Pages → Source** 选择 **GitHub Actions** 后，推送到 `main` 会发布 `dist/`，并为北京地图导出文件生成对应站点地址。
 
@@ -48,8 +48,8 @@
 
 ## 城市旅行地图
 
-由北京页的「城市旅行地图」浏览四十座城市。每城可分享独立链接，景点链接在城市参数后加景点 ID，例如 `cities/?city=guangzhou#chen-clan-academy`。
+从全国页的「城市旅行地图」浏览四十座城市。按地区筛选或搜索城市，点选省界图上的城市标记可以预览照片并打开对应地图。全国及城市地图支持缩放、平移与 2D／3D 切换。每城可分享独立链接，景点链接在城市参数后加景点 ID，例如 `cities/?city=guangzhou#chen-clan-academy`。
 
-- `dist/cities/catalog.js` 保存城市配色、底图中心坐标和选城出处。`dist/cities/data/` 保存各城景点、百科名片、时间线、攻略、笔记及照片授权。
-- `scripts/build-city-basemaps.mjs` 以 OpenFreeMap 切片生成本地矢量底图和建筑轮廓。运行前需要 `@mapbox/vector-tile` 和 `pbf`。传入城市 ID 可只刷新一城。切片数据署名见各城市地图。
+- `dist/cities/catalog.js` 保存城市配色、底图中心坐标和选城出处。`dist/cities/data/` 保存各城景点、百科名片、时间线、攻略、笔记及照片授权。320 份攻略补充了建议时长、入口、游览顺序、替代玩法、参观提醒及用餐安排。`dist/cities/itineraries.js` 保存每城两条由景点串联的游玩路线，可以把相关景点框选到地图上。
+- `scripts/build-city-basemaps.mjs` 以 OpenFreeMap 切片生成本地矢量底图，并以 z14 切片生成 `dist/cities/maps/detail/` 中的街道、水系、公共交通站点、地名与建筑轮廓。城市全览可切换到景点周边，细节随缩放显示。建筑高度为示意，覆盖度取决于底图数据。运行前需要 `@mapbox/vector-tile` 和 `pbf`，传入城市 ID 可只刷新一城，`--detail-only` 只更新细节文件。切片数据署名见各城市地图。
 - 各城市的「地图工具」可下载包含攻略链接的 KML 和 GeoJSON。图文攻略及小红书笔记可在页面内阅读。

@@ -143,7 +143,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Hongya_Cave_20180520(2).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "先确认自己到的是沧白路的上方入口，还是嘉滨路的江岸层。",
+        "route": [
+          {
+            "heading": "在沧白路先看江岸高差",
+            "text": "从沧白路一侧到城市阳台，先认清嘉滨路在崖脚、千厮门大桥在身旁。想看建筑细节，再沿现场导向走到临江楼层，留意木色廊柱、挑出的屋檐，以及楼层随山势错开的关系。",
+            "source": "https://www.ccqctg.com/m/html/1356290314453135360/h5/content_1356290314453135360.html"
+          },
+          {
+            "heading": "留一站给江北嘴的远景",
+            "text": "想看完整立面，可到江北嘴江滩公园靠千厮门大桥的观景点回望。把桥塔、吊脚楼和江面放进同一个画面，视角比从崖脚仰拍舒展。",
+            "source": "https://cgj.cq.gov.cn/zwgk_173/zfxxgkml/mtkd/202103/t20210309_8976784.html"
+          },
+          {
+            "heading": "给对岸视角留时间",
+            "text": "崖脚看楼层叠在一起，走到江北嘴再把整段嘉陵江与千厮门大桥放进同一视野。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "近看楼层或退远看灯",
+            "text": "不想穿楼层就从对岸看全景。要走楼内，选一两层后从实际出口离开。"
+          }
+        ],
+        "practical": [
+          "导航同一个景点可能送到另一层。傍晚人多时先核对桥面和楼内通行安排。"
+        ],
+        "foodPlan": "四楼吃小份麻辣豆干作尝味。需要正餐可沿戴家巷找火锅，先点两三样再加菜。"
+      }
     },
     {
       "id": "jiefangbei",
@@ -287,7 +317,37 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Jiefangbei_square_in_Chongqing_in_1988.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "40–80 分钟",
+        "start": "从步行街交会处走到圆形基座一侧，先看四个路口怎么汇到碑前。",
+        "route": [
+          {
+            "heading": "绕圆形基座读碑身",
+            "text": "先在路口找准碑身题字，再绕圆形基座走一圈，抬头看钟盘与八角塔身的转折。从街口退开几步，还能看清纪念碑在几条道路交会处的位置。",
+            "source": "https://en.wikipedia.org/wiki/Liberation_Monument_in_Chongqing"
+          },
+          {
+            "heading": "从广场转入八一路",
+            "text": "看完碑身，从主广场往八一路好吃街走，观察围绕纪念碑的大开间商场如何过渡到紧挨的小吃档口。傍晚可以从街口回望，把钟盘与商圈灯牌放在同一视野里。",
+            "source": "https://en.wikipedia.org/wiki/Jiefangbei_CBD"
+          },
+          {
+            "heading": "对照碑身和车水马龙",
+            "text": "绕一小圈看四面钟盘和碑额，再在街口找现代高楼，把不同建筑尺度放在一起看。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看广场或进八一路",
+            "text": "想认识城市坐标就在碑附近绕一圈。若喜欢小吃再走八一路，不必沿每条商业街重复逛。"
+          }
+        ],
+        "practical": [
+          "尖峰时段过街跟导流，等人或拍照站基座外开敞处。"
+        ],
+        "foodPlan": "八一路酸辣粉可以点小份先试两口汤。一碗小汤圆留在最后，和同伴分着吃。"
+      }
     },
     {
       "id": "liziba",
@@ -412,7 +472,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Westbound_platform_of_Liziba_Station_(20180217190624).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "想在地面看穿楼，先找李子坝正街观景一侧，不要直接进地铁站排队。",
+        "route": [
+          {
+            "heading": "到江边平台看轨道接入楼身",
+            "text": "下车后顺着李子坝正街和观景平台的标识走，过街按现场导向。取景时稍微退后，把楼洞和洞外弯轨都留在画面里，等一趟车驶进或驶出，能看清列车的完整走向。",
+            "source": "https://zh.wikipedia.org/wiki/李子坝站"
+          },
+          {
+            "heading": "坐向牛角沱，看单轨贴江走",
+            "text": "看完外景可回站搭乘开往较场口方向的2号线，在下一站牛角沱下车。沿途留意行进方向左侧的嘉陵江，以及轨道在楼群和岸线之间的位置。",
+            "source": "https://en.wikipedia.org/wiki/Line_2_(Chongqing_Rail_Transit)"
+          },
+          {
+            "heading": "从近远两个距离看一趟列车",
+            "text": "正对楼看列车进出，再沿安全步道后退找轨道和山坡连线。乘一站可体会地形转折。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "观景平台或乘一站",
+            "text": "只想拍照留下地面平台即可。想体会坡地交通再往牛角沱方向乘车。"
+          }
+        ],
+        "practical": [
+          "车站出口与江边平台之间有高差，拍照使用开放平台，避开车道。"
+        ],
+        "foodPlan": "沿李子坝街区想吃正餐可点梁山鸡，加青菜配饭。短暂停留可往桂花园找凉面凉粉。"
+      }
     },
     {
       "id": "yangtze-river-cableway",
@@ -542,7 +632,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%87%8D%E5%BA%86%E5%B8%82%E9%95%BF%E6%B1%9F%E7%B4%A2%E9%81%93%E4%BD%8D%E4%BA%8E%E5%8D%97%E5%B2%B8%E5%8C%BA%E9%BE%99%E9%97%A8%E6%B5%A9%E7%9A%84%E7%B4%A2%E9%81%93%E7%AB%99.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–120 分钟",
+        "start": "先决定要在渝中或南岸继续游，按下车要去的方向选上车站。",
+        "route": [
+          {
+            "heading": "按下车后的去向选上车站",
+            "text": "地图标的是新华路北站。准备逛龙门浩老街，就从新华路过江，到南岸上新街下车。打算去解放碑，则从上新街乘往新华路，出站后留在渝中半岛。",
+            "source": "https://www.cqsuodao.com/"
+          },
+          {
+            "heading": "车厢里先看坡，再看江",
+            "text": "离站时看紧贴崖坡的街巷和建筑，到了江心再把视线转向东水门长江大桥一侧，可把桥面、江岸与渝中的高楼依次辨出来。到南站后可沿上新街走向龙门浩老街，在岸上回看刚跨过的江面。",
+            "source": "https://commons.wikimedia.org/wiki/Category:Yangtze_River_Cableway"
+          },
+          {
+            "heading": "把江心视角和岸上视角配成一对",
+            "text": "上车后留意渝中高楼怎样密集、南岸坡屋怎样散开。下车到开放岸线后回看同一段索道。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "单程过江，或只在岸上看",
+            "text": "排队长时可改走岸上，等候时间有余再搭一程。若另一岸还要游，不用订往返。"
+          }
+        ],
+        "practical": [
+          "排队与检票实际时长随客流，索道运行及入口以现场公告为准。"
+        ],
+        "foodPlan": "上新街选牛杂面补一餐，肥肠、牛肚先按喜好点。要吃火锅再去南滨路一带找座位。"
+      }
     },
     {
       "id": "ciqikou",
@@ -686,7 +806,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E7%A3%81%E5%99%A8%E5%8F%A3%E5%8F%A4%E9%95%87-%E8%BF%8E%E9%BE%99%E9%97%A8.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从磁器口正街进，找沿坡转向横街和迎龙门的方向。",
+        "route": [
+          {
+            "heading": "从正街转进横街",
+            "text": "沿正街走过石板铺面，在横街往宝轮寺方向上坡。进巷时留意两旁檐口和门槛怎样随台阶起伏。想仔细看院落，就在镇内地图上找钟家院，看看沿街铺面与内院的空间差别。",
+            "source": "https://www.mct.gov.cn/whzx/qgwhxxlb/cq/202409/t20240919_955331.htm"
+          },
+          {
+            "heading": "下到迎龙门看码头",
+            "text": "从镇内顺着往迎龙门的下坡路走向嘉陵江。到江边回头看门楼上方的屋顶，再沿岸辨清码头与街巷的高差，理解货物上岸后为什么要沿坡往镇里搬。",
+            "source": "https://jda.cq.gov.cn/web/article/web/content_1461428176682713088.html"
+          },
+          {
+            "heading": "走到江边回望镇子的纵深",
+            "text": "下到码头后从水边找房屋与坡道的层次。返程走一条横街，比较铺面天井和临江民居。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只逛坡街或加码头",
+            "text": "不走陡坎可从正街拐一段横巷。想读水陆交通再加码头，回程留一点爬坡时间。"
+          }
+        ],
+        "practical": [
+          "雨后石板容易滑，买完伴手礼再下坡会增加负担，回程再取。"
+        ],
+        "foodPlan": "陈麻花先试口味再买大袋。毛血旺宜几人分食，点菜时先问底料辣度。"
+      }
     },
     {
       "id": "three-gorges-museum",
@@ -807,7 +957,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Three_Gorges_gallery_display_in_the_Three_Gorges_Museum.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "从人民广场西侧到馆前先核对当日的开放展厅。",
+        "route": [
+          {
+            "heading": "先从《壮丽三峡》认地名",
+            "text": "先看峡谷地形，再找「历史长卷」里大溪文化的展品，留意展签上的出土地和年代。把展品放回巫山及附近江段的位置看，更容易把库区考古与三峡地理连起来。",
+            "source": "https://www.3gmuseum.cn/web/article/1430008514442502144/web/content_1430008514442502144.html"
+          },
+          {
+            "heading": "接着看《抗战岁月》里的城市",
+            "text": "接着可转到《抗战岁月》，找一九三九年重庆“五四”大轰炸留下的弹片，结合捐赠者来信读这件文物。出馆后回到人民广场中央，看大礼堂与馆舍怎样分据广场两端。",
+            "source": "https://www.3gmuseum.cn/web/article/web/content_1458186904088215552.html"
+          },
+          {
+            "heading": "用一张旧照读城市变化",
+            "text": "在与三峡或抗战有关的展厅选一张照片，对照地名和标注年代，再用地图找现在的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "峡江重点或城市历史线",
+            "text": "时间少只读一组峡江资料。想读城市，再加巴渝古物或抗战重庆的主题。"
+          }
+        ],
+        "practical": [
+          "公共广场与入馆安检分开估时，雨大的时候可先保室内一段。"
+        ],
+        "foodPlan": "出馆近上清寺可点一碗豌杂面，先拌一半酱让豌豆和杂酱留出差别。想清一点改抄手。"
+      }
     },
     {
       "id": "eling-park",
@@ -945,7 +1125,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Panorama_of_Chongqing_from_tower_in_Eling_park.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从鹅岭正街进园先找礼园池、石绳桥和瞰胜楼的不同高度。",
+        "route": [
+          {
+            "heading": "先沿池边读礼园",
+            "text": "地图标在园内鹅项山庄。从鹅岭正街进园，先找榕湖边的石绳桥，再循指示走到飞阁和澳大利亚公使馆旧址，比较中式飞檐与砖木别墅的外立面。",
+            "source": "https://app.cqrb.cn/news/2022-02-12/1189934_pc.html"
+          },
+          {
+            "heading": "到瞰胜楼辨认两条江",
+            "text": "接着往山脊高处走到瞰胜楼。先看北侧贴着山脚的嘉陵江，再转向南侧找长江和菜园坝大桥。能见度好时，沿江岸追一段，看道路和桥面各落在哪层坡上。",
+            "source": "https://app.cqrb.cn/news/2022-02-12/1189934_pc.html"
+          },
+          {
+            "heading": "沿脊线换两面看江",
+            "text": "在高处先认近岸地形，再换到临另一条江的方向看山脊的落差。雾厚时看近处石桥与叠地更稳。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "低处园林或高处视野",
+            "text": "爬坡不便就围着礼园池走一圈。能登高才加瞰胜楼和两江视角。"
+          }
+        ],
+        "practical": [
+          "山间台阶湿时慢走，离开前确认下一站是顺山脊还是要下坡。"
+        ],
+        "foodPlan": "在鹅岭正街先试一碗咸油茶，薄脆分次加。往两路口可吃小面，辣油先少放。"
+      }
     },
     {
       "id": "nanshan-yikeshu",
@@ -1056,7 +1266,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:A_night_view_of_Yuzhong_peninsula,Chongqing.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "先确认南山观景台接驳和下山方向，日落前站到能看清渝中半岛的位置。",
+        "route": [
+          {
+            "heading": "趁天光还在认半岛",
+            "text": "导航选龙黄公路的一棵树观景园。到露台后，先看近处的南岸坡地，再把视线移过长江，顺着对岸楼群找朝天门方向。入夜前，江弯和渝中半岛的轮廓更容易认。",
+            "source": "https://www.cqna.gov.cn/zjna/ns/hlns/nsjd/202601/t20260129_15363050.html"
+          },
+          {
+            "heading": "等桥灯亮起再看同一处",
+            "text": "记住露台上同一个视角，天暗后再看桥灯、沿江道路和半山楼群怎样分层。想拍出江面留白，可用广角把近岸坡地带进画面；回程若要叫车，先记下龙黄公路的上车点。",
+            "source": "https://cgj.cq.gov.cn/cgyw/zqzm/yjsp/202506/t20250617_14718197.html"
+          },
+          {
+            "heading": "灯亮前后各做一次定位",
+            "text": "先认长江弯道和大桥，再在桥灯亮起时对照坡地灯带怎样拉开前后。能见度差就观察近岸。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看暮色或早下山",
+            "text": "天色好可等一轮入夜。下雨或雾大无需原地等灯，改去相邻可到的餐饮区域。"
+          }
+        ],
+        "practical": [
+          "山路夜间候车易延长，最晚回程方式出发前先想好。"
+        ],
+        "foodPlan": "在南山吃泉水鸡时几人分锅，配青菜。想简单下山前后找一份豆花饭，蘸水可单放。"
+      }
     }
   ]
 }

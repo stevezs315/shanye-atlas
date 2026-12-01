@@ -121,7 +121,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:35911-Chengdu_(49067699918).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从武侯祠大街进，先确认昭烈庙和惠陵的位置。",
+        "route": [
+          {
+            "heading": "先读人物，再看庭院",
+            "text": "在刘备殿前看文臣武将廊的排列，进诸葛亮殿时留意碑刻和塑像各自讲了什么。祠堂的人物关系比依次拍门匾更容易记住。"
+          },
+          {
+            "heading": "把陵园留到后面",
+            "text": "从惠陵一带看院墙、柏树与陵墓地形。逛完再接锦里，能把纪念空间和商业街区分开体验。"
+          },
+          {
+            "heading": "在惠陵外围回看礼制路径",
+            "text": "由祠堂转到陵寝时留意门墙尺度变化，把祠内的蜀汉君臣形象与陵寝的纪念功能联系起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "人物线或陵园线",
+            "text": "只走祠堂就选诸葛亮与刘备相关两处。想补足空间关系，再看惠陵前后道路。"
+          }
+        ],
+        "practical": [
+          "锦里是相邻街区，把进祠和逛商街分成两段安排。"
+        ],
+        "foodPlan": "锦里的小吃先分着尝，想正经吃一餐就回武侯祠大街，按同桌的辣度点两样菜。"
+      }
     },
     {
       "id": "du-fu-cottage",
@@ -238,7 +266,35 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Cottage_-_Du_Fu_Thatched_Cottage_-_Chengdu,_Sichuan,_China_-_DSC04953.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "进草堂先找主要展厅、茅屋展示与园林步道的位置。",
+        "route": [
+          {
+            "heading": "从展厅找一首读过的诗",
+            "text": "先看杜甫迁徙与寓居年表，再读一首写到眼前景物的诗。沿花径走到茅屋时便能把诗里的屋舍和溪流对应起来。"
+          },
+          {
+            "heading": "留半段散步给浣花溪",
+            "text": "在工部祠与茅屋之间留意水面、竹林和借景；出园若想继续走，可接到浣花溪公园散步。"
+          },
+          {
+            "heading": "把诗里的地名还给园林",
+            "text": "展厅里选一首和成都水岸、春雨有关的诗，再到溪边找桥、树影和水面这些实际可见的要素。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "诗歌或园林",
+            "text": "喜欢文本就给展厅留足时间。想散步则看茅屋展示后沿浣花溪走一小段。"
+          }
+        ],
+        "practical": [
+          "园林里岔路多，和相邻公园连走前先确认返程门的位置。"
+        ],
+        "foodPlan": "甜水面面条厚，先分小碗拌开酱汁。午饭可再加川式凉菜和清淡主食。"
+      }
     },
     {
       "id": "panda-base",
@@ -350,7 +406,41 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Chengdu_Research_Base_Eingang.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "用基地导览找与你所选入口相近的一片展区。",
+        "route": [
+          {
+            "heading": "先选一片区域",
+            "text": "场地较大，先看当日导览和开放区域，把最想看的大熊猫或小熊猫放在前面。遇热门圈舍人多，可以走到相邻区域再折回。"
+          },
+          {
+            "heading": "安静观察行为",
+            "text": "停下来辨认取食、树上休息和巡游，用长焦或手机变焦留距离。展板可以补充饲料、育幼和野外保护的背景。"
+          },
+          {
+            "heading": "在一处展区多看五分钟",
+            "text": "看熊猫何时换姿势、攀爬或取食，给它转到另一侧的时间。观察后再读说明辨认大熊猫和小熊猫的习性差别。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "集中观察或逛两区",
+            "text": "带孩子先挑步行更省力的一片。愿意多走时再加小熊猫和科普展，不用追着每个场馆跑。"
+          }
+        ],
+        "practical": [
+          "动物可见状态以现场为准，室外步道往返时间另算。"
+        ],
+        "foodPlan": "入园前先用一份成都早餐。回城后点一碗家常豆花，蘸水单放并配米饭。",
+        "refs": [
+          {
+            "label": "成都熊猫基地游客须知",
+            "url": "https://www.panda.org.cn/yd/service/notice/"
+          }
+        ]
+      }
     },
     {
       "id": "jinsha-site",
@@ -464,7 +554,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:20250515_Sun_and_immortal_birds_gold_ornament_in_the_Jinsha_Site_Museum.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "开放后约 1.5–2.5 小时",
+        "start": "出发前先查金沙馆方开放公告。闭馆阶段从官网数字展开始。",
+        "route": [
+          {
+            "heading": "闭馆期间换一种看法",
+            "text": "馆方公告综合提升期间全馆暂停开放至2027年4月30日。可先看官方云观展，或查询成都博物馆、四川博物院等场馆当期的金沙展品。出门前以各馆通知为准。",
+            "source": "https://jinshasitemuseum.hicdac.cn/info/4708"
+          },
+          {
+            "heading": "恢复开放后先遗迹、再文物",
+            "text": "重开后可按新导览先在遗迹区看地层与材料堆积，再找太阳神鸟金饰、玉器和铜器。需要了解古蜀社会时，把材质、纹样与出土位置一起看。",
+            "source": "https://en.wikipedia.org/wiki/Jinsha_site"
+          },
+          {
+            "heading": "把太阳神鸟放回遗址位置",
+            "text": "开放后看出土标注，找太阳神鸟等代表器物属于哪个区域，再用坑位示意图理解陈列中的组合关系。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "闭馆与开放两种安排",
+            "text": "闭馆时看数字展或核对其他馆的在展金沙器物。开放后把遗迹馆和陈列馆放在连贯的一次参观里。"
+          }
+        ],
+        "practical": [
+          "数字展与实体参观无需相同的出行安排。闭馆时无需去馆口等候。"
+        ],
+        "foodPlan": "若继续走金沙片区，在社区找一份肥肠粉，辣椒先少放。多人可分担一桌家常川菜。"
+      }
     },
     {
       "id": "kuanzhai-alleys",
@@ -576,7 +696,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Kuanzhaixiangzi_Alleys,_201907,_02.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "先从一端找到宽巷子、窄巷子与井巷子的平行关系。",
+        "route": [
+          {
+            "heading": "三条巷子分别走一段",
+            "text": "宽巷看街面和门楼，窄巷留意相邻院落的开口与空间尺度，井巷可看较长的墙面与小展陈。穿过横向联络口，容易比较三条街各自的氛围。"
+          },
+          {
+            "heading": "从主街走到少城街区",
+            "text": "走完商业核心后可以接周边小街。把灰砖、木门、院落入口放在一起看，会比只沿人群逛更有收获。"
+          },
+          {
+            "heading": "在横巷比较院门和店面",
+            "text": "从繁忙的主巷拐出去再回头，观察窄门、内院和新店铺的衔接。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只逛两巷或进院坐茶",
+            "text": "时间紧选宽巷和井巷做对照。愿意停留时在有开放院落的店里坐下，看门内外光线的变化。"
+          }
+        ],
+        "practical": [
+          "排队后容易来不及看第三条巷，拍照站在不挡横向通行的地方。"
+        ],
+        "foodPlan": "先分食一小份钟水饺，只添少量红油。盖碗茶适合放在走完两条巷后慢喝。"
+      }
     },
     {
       "id": "peoples-park",
@@ -689,7 +837,35 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Monument_to_the_Martyrs_of_the_Railway_Protection_Movement_-_Chengdu,_China_-_DSC05329.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "进园先用地图认保路纪念碑、湖与老茶馆所在的方向。",
+        "route": [
+          {
+            "heading": "从纪念碑走向湖边",
+            "text": "先看碑身文字、铁路装饰和四周的陈列，再沿湖挑一段步道。路程不用很长，适合和中心城区一起走。"
+          },
+          {
+            "heading": "留时间在茶馆坐一坐",
+            "text": "鹤鸣茶社一带有盖碗茶、竹椅和待客的长嘴茶壶。选择空桌坐一会，比经过拍照更能体会这里的节奏。"
+          },
+          {
+            "heading": "把茶馆座位和公园动线放在一起看",
+            "text": "湖边走完再坐茶馆，留意面水座位、临路座位与人群穿梭的区别。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "先读碑或先坐茶",
+            "text": "想看历史先看碑和说明。想感受成都闲适可只安排湖边一圈和半小时茶，逛完再走少城。"
+          }
+        ],
+        "practical": [
+          "茶馆排队时不必卡一间名店，可沿湖走完一段后再看情况。"
+        ],
+        "foodPlan": "盖碗花茶先喝清汤不急着添味，出园找少城小份点心或主食，避免大餐挤掉坐茶时间。"
+      }
     },
     {
       "id": "dujiangyan",
@@ -801,7 +977,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Dujiang_Weir.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "先在导览图找到鱼嘴、飞沙堰与宝瓶口，确认这三处相互的路程。",
+        "route": [
+          {
+            "heading": "用三个构件组织路线",
+            "text": "可先看宝瓶口与离堆，再沿内江走到飞沙堰和鱼嘴。找一张景区水系图，把上下游方向和两个江道先认清。"
+          },
+          {
+            "heading": "换一个高处观察分流",
+            "text": "如果体力允许，可沿山侧道路去较高处回看江心分水的位置。桥上看水势，岸上看断面，能获得不同角度。"
+          },
+          {
+            "heading": "从不同高度看水流",
+            "text": "临水先辨内、外江，走高处时回看分水口，再把飞沙堰与宝瓶口的功能安放到整段曲线上。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "水工重点或全流线",
+            "text": "时间紧选宝瓶口和近处可达的分流说明点。想看系统再走到鱼嘴并加一处高位回望。"
+          }
+        ],
+        "practical": [
+          "涨水和临水步道开放会变化，关注现场公告，预留离开景区返回古城的时间。"
+        ],
+        "foodPlan": "先在古城分一小盘葱葱卷，走完水利工程后点家常菜和米饭，辣凉菜请店家另放蘸料。"
+      }
     },
     {
       "id": "mount-qingcheng",
@@ -913,7 +1117,35 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:%E9%9D%92%E5%9F%8E%E5%B1%B1.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "3–5 小时",
+        "start": "导航到青城前山入口，将道观轴线和登山折返点先定下来。",
+        "route": [
+          {
+            "heading": "前山先定一个转折点",
+            "text": "以天师洞或上清宫为主要目标，根据脚力安排上下山方式。想看多座宫观，留出停下来读题刻和观察殿前景观的时间。"
+          },
+          {
+            "heading": "看清前山与后山入口",
+            "text": "前山主看道观，后山偏向溪谷和山林步道。定位时把前山入口写清，穿防滑鞋，遇湿滑台阶或大雨可以改短程。"
+          },
+          {
+            "heading": "在道观前留一分钟听山林",
+            "text": "到了天师洞或上清宫附近，回看殿阁的台基与密林山势。领取导览时先标注自己能走的最远一站。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "浅走前山或登高",
+            "text": "更在意古建可选山脚到一两座重点道观。想登高再按当日开放续走较长路线，前后山分开规划。"
+          }
+        ],
+        "practical": [
+          "上坡、湿石阶和索道候车都会拖长时间，上山前就留够下撤余量。"
+        ],
+        "foodPlan": "山脚茶店试清淡青城茶。下山若吃腊肉，和同伴分一碟并配时蔬、清汤。"
+      }
     }
   ]
 }

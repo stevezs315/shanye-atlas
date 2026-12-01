@@ -161,7 +161,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Night_View_of_Nanjing_Fuzimiao.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从贡院街进，从北岸辨认文庙与江南贡院两个入口。",
+        "route": [
+          {
+            "heading": "从棂星门把中轴看到河对岸",
+            "text": "在贡院街找到棂星门，先朝里辨认大成殿的方向，再回身沿北岸石栏看南岸照壁。白天容易看清石栏和照壁纹样，想拍两岸的关系可以稍移到桥上取斜角。",
+            "source": "https://zh.wikipedia.org/wiki/南京夫子庙"
+          },
+          {
+            "heading": "给号舍和明远楼留时间",
+            "text": "对科举感兴趣，可从贡院街走到中国科举博物馆，先用展陈弄清乡试，再对照江南贡院明远楼和号舍的尺度。若主要想看水景，把停留时间留给桥面与两岸步行。",
+            "source": "https://en.njiemuseum.com/"
+          },
+          {
+            "heading": "让贡院和河岸互相印证",
+            "text": "看完号舍后回到北岸，比较考场里被切成小格的空间与河岸面向照壁的开敞空间。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "白天读建筑，晚上看河",
+            "text": "能分两段来时，白天进科举博物馆，入夜只走一遍桥与两岸。只来一次则在棂星门和贡院中选一个入内点。"
+          }
+        ],
+        "practical": [
+          "北岸公共步道、展馆与水上游览各自安排，订展馆前先确认入口，别从对岸误入排船的队。"
+        ],
+        "foodPlan": "贡院西街先分一块鸭油酥烧饼，想坐下就再点素干丝和一小碗赤豆元宵，甜咸交替吃。"
+      }
     },
     {
       "id": "nanjing-museum",
@@ -291,7 +321,43 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Nanjing_Museum_front_door.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3.5 小时",
+        "start": "从中山门内的博物院入口到老大殿前，用院内导览确认当日开放的馆与楼层。",
+        "route": [
+          {
+            "heading": "先用历史馆读懂江苏的时间线",
+            "text": "在院内草坪一侧先看老大殿的屋顶与斗栱，再进历史馆。时间有限可以挑吴越、六朝两个单元，分别用青铜器和墓葬器物辨认不同的区域风格与时代。",
+            "source": "https://zh.wikipedia.org/wiki/南京博物院"
+          },
+          {
+            "heading": "用一馆聚焦器物或日常生活",
+            "text": "想细看器物，按当天展讯选一项瓷器、书画或其他专题，先看展厅分区再挑两三件对照。若更想看老南京街景，就下到民国馆，留意店招、橱窗和不同铺面的布置。",
+            "source": "https://www.njmuseum.com/files/nb/news/files/2020/08/24/53051e98422907625d07351f96bbe507.pdf"
+          },
+          {
+            "heading": "选一件物品带着问题看",
+            "text": "例如在六朝单元选一件器物，先看是墓中出土还是传世，再对照标签上材质、用途和年代。到另一单元找一件类似形制，比较展签提供的证据。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "通史或专题",
+            "text": "只留一次短停就选历史馆的两个年代。已熟悉江苏通史则选一个器物专题与民国馆，留意旧店铺与展柜两种叙事方式。"
+          }
+        ],
+        "practical": [
+          "馆内跨馆距离和安检、寄存都占时间，预约时给入馆留余量。要看老大殿外观可放到排队前。"
+        ],
+        "foodPlan": "想接着逛城门可在后宰门点一笼鲜肉汤包，勺托住咬个小口先尝汤。坐下来吃饭就买小份盐水鸭配清淡主食。",
+        "refs": [
+          {
+            "label": "南京博物院参观与展览",
+            "url": "https://www.njmuseum.org.cn/zh/visitIndex"
+          }
+        ]
+      }
     },
     {
       "id": "ming-xiaoling",
@@ -421,7 +487,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Ming_Xiaoling_Mausoleum_Spirit_Way.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "以神道为重点可从景区五号门方向出发，先看梅花山与石象路所在方位。",
+        "route": [
+          {
+            "heading": "沿石象路辨认六种石兽",
+            "text": "想先看神道，可以从景区五号门往石象路走。沿途看狮、獬豸、骆驼、象、麒麟和马如何成对排列，尤其留意同一种石兽的卧姿和立姿。继续走到翁仲路，石兽队列便换成文臣武将。",
+            "source": "https://zschina.nanjing.gov.cn/lyzx/202608/t20260821_5897707.html"
+          },
+          {
+            "heading": "过金水桥看陵宫如何抬高",
+            "text": "从棂星门转往金水桥，经文武方门进陵宫。先看孝陵殿遗留的石柱础，再沿内红门方向走到方城明楼，站在城台前看门洞、砖墙与背后的山体如何叠在一起。",
+            "source": "https://zschina.nanjing.gov.cn/fjms/jqjd/mxljq/"
+          },
+          {
+            "heading": "用道路转弯读陵寝",
+            "text": "石象路的转折与陵宫的直线轴线是两种空间。在方城明楼之前回看两者，比较石兽、柱础和高城台怎样提示仪礼由远而近。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只走神道，或连看陵宫",
+            "text": "腿脚紧就从石象路到翁仲路后折返。想读帝陵空间则继续经金水桥到方城，从台下看已足够理解高差。"
+          }
+        ],
+        "practical": [
+          "园内两段走路较长，先给回到交通站点留完整时间。若石阶湿，方城下方有足够的距离看墙与山体。"
+        ],
+        "foodPlan": "梅花山途中歇脚可喝杯咖啡。出园后在苜蓿园往卫岗的路上找小馄饨，让汤和薄皮小馅担任简餐。"
+      }
     },
     {
       "id": "sun-yat-sen-mausoleum",
@@ -551,7 +647,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Sun_Yat-sen_Mausoleum_Sacrificial_Hall_in_Nanjing,_Jiangsu,_China_20170520.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "在博爱牌坊外正对陵道站定，先确认当日上行和回程的公共通道。",
+        "route": [
+          {
+            "heading": "从博爱牌坊读中轴",
+            "text": "先在博爱广场正对牌坊站定，看中央的祭堂如何越过前方建筑露出屋顶。往上依次经过墓道、陵门和碑亭，到了陵门前抬头辨认“天下为公”四字。",
+            "source": "https://zschina.nanjing.gov.cn/lyzx/202504/t20250425_5135983.html"
+          },
+          {
+            "heading": "分段登阶，到祭堂前回望",
+            "text": "将392级石阶分成几段走，停在平台边换气，也顺便看祭堂从远处的蓝瓦屋顶变成完整立面。到祭堂前再朝南回望，两侧松柏和依次退下去的平台让钟山坡度一目了然。",
+            "source": "https://zschina.nanjing.gov.cn/fjms/jqjd/zsljq/jdjj/202303/t20230310_3858987.html"
+          },
+          {
+            "heading": "用两个方向看同一条中轴",
+            "text": "登到任一平台回视博爱广场，留意下方曲线林缘和笔直阶梯的对比。到顶再比较近处祭堂台面和远处城景的尺度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "选半程或全程",
+            "text": "体力不够可慢走到碑亭，观察门额、松柏与碑亭的相对高低。想要山顶回望则给分段休息留更多时间。"
+          }
+        ],
+        "practical": [
+          "台阶集中的路段人流不易超越，停留尽量靠平台边，夏天带水。"
+        ],
+        "foodPlan": "钟山走得长，出陵后先补水。去石象路用餐可分一份清炖狮子头，想吃甜口在苜蓿园再选一碗糖芋苗。"
+      }
     },
     {
       "id": "zhonghua-gate",
@@ -676,7 +802,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Nanjing-Zhonghua-Gate-inner-courtyard-3123.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从长干桥看城堡正面，过桥后先走门洞低处，再决定登城。",
+        "route": [
+          {
+            "heading": "先从长干桥看正南门",
+            "text": "从门南的长干桥回望，先看外秦淮河与城台的距离，再沿中轴穿门。到瓮城里回头数一数门券，抬头看券洞内的闸槽，能从地面理解城门怎样分层封闭。",
+            "source": "https://wlj.nanjing.gov.cn/ztzl/mcq/gzqk/202302/t20230228_3838766.html"
+          },
+          {
+            "heading": "从马道换到城台视角",
+            "text": "沿一侧坡道登城，回看城门轴线和一个接一个的院落，再找城台北壁并列的藏兵洞。若只安排这一处登城，先把瓮城上下看完整，再决定是否往雨花门方向延伸。",
+            "source": "https://dfz.nanjing.gov.cn/gzdt/202404/t20240416_4209910.html"
+          },
+          {
+            "heading": "把洞、墙和马道串起来",
+            "text": "找到马道汇入城台的位置，从台上看墙体怎么圈住瓮城。从看得见的闸槽位置向上找城砖和门顶，能对上地面与高处两个视角。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "地面或登城",
+            "text": "台阶不方便时只沿中轴穿两三道门，在每个院中回身比较开口。要登城则走开放马道，从高处读瓮城层数。"
+          }
+        ],
+        "practical": [
+          "雨后门洞和台面容易滑，碰到封闭坡道在地面折返，用桥面补看全景。"
+        ],
+        "foodPlan": "走完可转老门东点少量牛肉锅贴，趁底脆时先尝，再分一碗软糯糖藕粥。"
+      }
     },
     {
       "id": "xuanwu-lake",
@@ -818,7 +974,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:20260803_Xuanwu_Lake_and_Purple_Mountain.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2.5 小时",
+        "start": "从玄武门进湖，上翠红堤之后先留意城墙位置，方便按原门折返。",
+        "route": [
+          {
+            "heading": "玄武门进湖，走翠红堤到环洲",
+            "text": "过城门先沿翠红堤走到环洲，回望城墙与柳岸，随后沿洲边到樱桥一带。只想看湖和山时，走这一段便能看到开阔水面，可从原路折返。",
+            "source": "https://www.xuanwuhu.net/lyzn/detail.aspx?id=210"
+          },
+          {
+            "heading": "到梁洲看明代黄册",
+            "text": "想了解湖史，从环洲过桥到梁洲，找后湖黄册库遗址展馆。先看黄册怎样记录一户人家的户口与赋役，再回到岸边看水面如何把洲岛与城岸分开。",
+            "source": "https://www.xuanwuhu.net/lyzn/lyzn.aspx?mtt=51"
+          },
+          {
+            "heading": "在洲端找城墙和山的远近",
+            "text": "到了环洲湖边先找近处城墙线，再换一侧找紫金山方向。同一座湖在贴墙和面山两个视角下，湖面宽度看起来不同。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "湖边短线或黄册支线",
+            "text": "轻松走到环洲就折返。愿意读湖史时过桥进梁洲看黄册展馆，之后从岸边回望堤与城墙。"
+          }
+        ],
+        "practical": [
+          "还要继续到其他湖洲时记下桥名和回城门的方向。湖岸步行距离用导览图判断，别沿直线估时。"
+        ],
+        "foodPlan": "从玄武门回城后去湖南路吃鲜肉小汤包，先用勺接汤。想一碗吃完则点鸭血粉丝汤，按口味选鸭肠等配料。"
+      }
     },
     {
       "id": "presidential-palace",
@@ -953,7 +1139,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:The_Presidential_Building,_Nanjing,_Jan_2018_(2).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "长江路门楼是主要定位点。入内先读一遍院落图，认出中轴、煦园与回到出口的走法。",
+        "route": [
+          {
+            "heading": "沿中轴比较三种建筑",
+            "text": "从长江路门楼向里走，先看西式柱身，再到中式大堂读门额与旧址说明，最后到子超楼辨认政务办公区。这样走能把礼仪空间和日常办公空间对应起来。",
+            "source": "https://www.njztf.cn/en/scenic_spots.html?data_id=864&sid=31"
+          },
+          {
+            "heading": "转进西花园看旱船的做法",
+            "text": "看完中轴再进煦园，沿太平湖找不系舟。留意石砌船身怎样模仿木船，再从池岸另一侧回看它与亭阁的位置关系。",
+            "source": "https://en.wikipedia.org/wiki/Presidential_Palace_(Nanjing)"
+          },
+          {
+            "heading": "用一间厅堂辨历史叠层",
+            "text": "在大堂一带停一停，读展牌标注的建筑沿革，再去子超楼找办公空间。之后回想门楼的西式构件与中式正厅为何会在同一条线上。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "政务线或园林线",
+            "text": "只关心政务史可走门楼到子超楼一线。要看园林，选煦园绕太平湖一圈，把石船与池岸角度看清。"
+          }
+        ],
+        "practical": [
+          "中轴和园林之间需要走露天院落。雨天入一座开放厅前顺手找下一处檐下连线。"
+        ],
+        "foodPlan": "出府到大行宫南侧科巷先点一碗皮肚面，脆皮吸汤后再吃。时间紧就选小份藕饼或鸡蛋糕带走。"
+      }
     },
     {
       "id": "niushoushan",
@@ -1088,7 +1304,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Thousand_Buddha_Hall_of_Usnisa_Palace,_Niushoushan_20250327.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "先从当日入口地图确认到佛顶广场的上山方式，山脚路不等于佛顶宫入口。",
+        "route": [
+          {
+            "heading": "先从广场认清双穹顶和双塔",
+            "text": "登到佛顶广场，先在宫外看大小穹顶如何贴合山肩。再用塔形辨别当代新建的高大佛顶塔与尺度较小的明代弘觉寺砖塔，二者共同构成峰顶轮廓。",
+            "source": "https://www.niushoushan.net/Notify/3172.html"
+          },
+          {
+            "heading": "从卧佛走向地下千佛殿",
+            "text": "进佛顶宫先看地面层禅境大观的卧佛，再循导览下到地下千佛殿。沿环廊移动几步，留意佛龛、列柱和藻井怎样把视线引向厅心，能感到地面和地下空间的尺度变化。",
+            "source": "https://www.niushoushan.net/ScenicSpot.html"
+          },
+          {
+            "heading": "在上山和进殿之间留缓冲",
+            "text": "先在广场找两座塔与穹顶的相对位置，再进宫。到地下层后顺环廊看屋顶、柱网和佛龛三种构件，出来时回看巨大室内如何被山外轮廓遮住。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "室内重点或山顶全览",
+            "text": "只想看一处尽量留给佛顶宫。还有体力再从广场绕看弘觉寺砖塔和新建佛顶塔的差别。"
+          }
+        ],
+        "practical": [
+          "山脚、山顶广场和地下殿堂分属不同行走段，返程记得给最后一段下山和候车预留时间。"
+        ],
+        "foodPlan": "山上试素汤面和蔬食作为轻餐。若下山去东山吃江宁老鹅，几人分一份并点清淡青菜。"
+      }
     }
   ]
 }

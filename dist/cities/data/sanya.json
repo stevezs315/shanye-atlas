@@ -129,7 +129,43 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Strand_in_der_Yalong_Bay_Bucht_in_Sanya_auf_der_Insel_Hainan.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时，山上另计",
+        "start": "先从公共入口走到沙滩，沿椰林或干沙处选步行方向。",
+        "route": [
+          {
+            "heading": "沿沙滩辨认月牙形湾岸",
+            "text": "地图标在亚龙湾中心广场。可从广场附近找通往沙滩的步道，沿浪线走一段，再回身看沙滩和林带怎样随弧线展开。想下水时，先确认当天开放的泳区和现场旗示。",
+            "source": "https://www.visitsanya.com/zh/destination/亚龙湾-2"
+          },
+          {
+            "heading": "换到山上看完整湾线",
+            "text": "想看全景时，再前往湾北的热带天堂森林公园。晴天选山上海景观景点，辨认前景林冠、沙岸和湾中岛影。低云遮海时可把时间留给林下步道的板根、藤本和附生植物。",
+            "source": "https://www.visitsanya.com/zh/destination/亚龙湾热带天堂森林公园"
+          },
+          {
+            "heading": "用近水和退岸两个角度看湾线",
+            "text": "从开放岸边辨认浅水色，再退到视野开阔处，把两端山体与月牙岸线放在一起。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "海滩短线或另排山上视角",
+            "text": "只看海走一段沙滩后折返。想从高处看湾形，另给北边山岭与接驳留时间。"
+          }
+        ],
+        "practical": [
+          "海滩下水范围看浴场标识和风浪。正午无遮阴处强晒，可把散步留在上午或傍晚。"
+        ],
+        "foodPlan": "从湾区返回博后村可点海南鸡饭配清汤。多人晚餐可将椰子鸡和青菜一起点。",
+        "refs": [
+          {
+            "label": "亚龙湾旅游度假区公告",
+            "url": "https://www.syyalongbay.cn/"
+          }
+        ]
+      }
     },
     {
       "id": "tianya-haijiao",
@@ -260,7 +296,37 @@
           "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Nantianyizhu.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从景区海岸通道走到题刻石群，先找写有天涯、海角的两处。",
+        "route": [
+          {
+            "heading": "绕着主石群辨认两方题字",
+            "text": "沿海滨步道走到“天涯”石，先读东面的题字，再从步道上换一个角度找邻石高处的“海角”。风浪大时留在步道上看全景。",
+            "source": "https://zh.wikipedia.org/wiki/天涯海角"
+          },
+          {
+            "heading": "向东看立石和日月石",
+            "text": "从主石群向东沿海走，先认独立直立的“南天一柱”，再从岸上看成对的日月石。退到较开阔的沙滩取景，才容易把巨石、岸线和海平面一起拍进去。",
+            "source": "https://en.wikipedia.org/wiki/Tianya_Haijiao#Popular_tourist_attractions"
+          },
+          {
+            "heading": "站远一层读题刻和礁岸位置",
+            "text": "看过文字后退到开放步道比较各石相对水线的高低，再向东找南天一柱与日月石。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "两处题刻短线或多看东段",
+            "text": "时间紧只走主要石群和近岸观景点。想比较题字和石形，把东段立石也串起来。"
+          }
+        ],
+        "practical": [
+          "礁面受浪与潮水影响易滑，观石只在开放区域，不跨近水警戒。"
+        ],
+        "foodPlan": "到马岭黄龙街分一块热虾饼，想安排一餐可以到天涯小镇点椰子饭配一道清口菜。"
+      }
     },
     {
       "id": "nanshan-cultural-tourism-zone",
@@ -391,7 +457,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:HainanSanya2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "3–4.5 小时",
+        "start": "入园先看海上观音、南山寺和返程点的相对距离。",
+        "route": [
+          {
+            "heading": "在观音广场先看三面像的尺度",
+            "text": "入园后先到观音广场，从陆地看普济桥与海中人工岛的全景。若桥上通行正常，再沿桥向前，换角度辨认经箧、念珠与莲花。",
+            "source": "https://www.nanshan.com/www.nanshan.com/index.php/haishangguanyin/index.html"
+          },
+          {
+            "heading": "到南山寺看仿唐殿宇",
+            "text": "从观音广场回到园内道路，按指示去南山寺。由仁王门向内走，留意殿宇随山势逐重升高，回望能看见寺前的海面。",
+            "source": "https://www.nanshan.com/www.nanshan.com/index.php/nss/index.html"
+          },
+          {
+            "heading": "从两处陆上角度看观音与寺院",
+            "text": "广场上先回看观音与海面的距离，去南山寺后从殿宇前的开放空间反观山海关系，比较两块空间。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "海上观音单点或加南山寺",
+            "text": "时间紧留在观音广场和邻近滨海路线。想看宗教建筑，再给南山寺及转场单独留时间。"
+          }
+        ],
+        "practical": [
+          "园内步行跨度较大，日晒时安排补水。寺院的礼仪、摄影与可达范围按现场指引。"
+        ],
+        "foodPlan": "中午在园内吃素斋适合完整半天路线。若下一站在崖州城区，可离园后再点一碗酸粉。"
+      }
     },
     {
       "id": "luhuitou",
@@ -507,7 +603,37 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Luhuitou_Park_at_night.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从山脚入园先区分通往石雕和面海平台的路。",
+        "route": [
+          {
+            "heading": "沿山径到石雕前",
+            "text": "从鹿岭路侧的入口上山，在中途观景点先辨认河口。到石雕前沿基座周围的步道换两个角度，看鹿的回首与人物手势如何连接。",
+            "source": "https://www.visitsanya.com/zh/destination/鹿回头风景区"
+          },
+          {
+            "heading": "换到面海平台辨认海湾",
+            "text": "在朝城区的平台先找三亚河出海口和外侧的凤凰岛，再到东向观景点看大东海。想拍亮灯前后的海湾，可在天色暗下来之前先认好下山步道。",
+            "source": "https://www.visitsanya.com/zh/destination/鹿回头风景区"
+          },
+          {
+            "heading": "做一次近雕像和远城市的对照",
+            "text": "在石雕前看人物与鹿的姿势，再移向开阔平台辨三亚河口、三亚湾和大东海三处方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "石雕后折返或多等一次天色变化",
+            "text": "只走主线可在雕像附近完成俯瞰。想看黄昏就提前到平台，返程多留一段。"
+          }
+        ],
+        "practical": [
+          "晚间上下山先确认步道或接驳与返程点，湿坡和风口处放慢。"
+        ],
+        "foodPlan": "下山先吃一碗港门粉，几个人的正餐可点糟粕醋锅配海鲜或蔬菜，酸辣度按口味。"
+      }
     },
     {
       "id": "dadonghai",
@@ -623,7 +749,37 @@
           "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
           "credit": "https://commons.wikimedia.org/wiki/File:Dadonghai_Beach,_Sanya,_Hainan_Island_(10098700986).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时，亲水另计",
+        "start": "从大东海广场进去，沿椰林方向找沙滩和公共步行路线。",
+        "route": [
+          {
+            "heading": "从大东海广场沿湾向西",
+            "text": "以大东海广场临海一侧为起点，沿椰林步道往西走。先在开阔处看沙滩弧线，走到西段再回望广场和背后的城市楼群。",
+            "source": "https://www.visitsanya.com/zh/destination/大东海"
+          },
+          {
+            "heading": "看浴场标识再选亲水方式",
+            "text": "打算下水时先找开放的划线泳区和当日旗号。风浪较大或现场暂停下水时，改走沿海步道，再从广场折回榆亚路的夏日商圈。",
+            "source": "https://www.visitsanya.com/zh/30606.html"
+          },
+          {
+            "heading": "从湾中看到半岛的一侧",
+            "text": "沿岸走到能看清弧线的地点，回望广场和楼群，天气好再看半岛端与海面开口。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "海边散步或在开放处亲水",
+            "text": "风浪大就沿椰林走一段再回广场。条件合适时按浴场管理另给下水和换衣留时间。"
+          }
+        ],
+        "practical": [
+          "亲水先观察现场旗示或告知，路过海滩用防晒，海边与商圈之间接驳可步行。"
+        ],
+        "foodPlan": "饭点在广场和夏日商圈选一份轻便主食，走完再吃清补凉，想试椰奶底可少糖。"
+      }
     },
     {
       "id": "sanya-bay-coconut-dream-corridor",
@@ -749,7 +905,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Phoenix_Island_in_Sanya.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从海月广场朝西，先走椰林再挑一处开放沙岸。",
+        "route": [
+          {
+            "heading": "从海月广场向西走",
+            "text": "地图标记在海月广场。先在广场找到靠海的椰林步行道，再向金鸡岭路口方向走，从步道选有通道的地方下到沙滩。只想散步时走到方便回城的路口即可折返。",
+            "source": "https://www.visitsanya.com/destination/sanya-bay"
+          },
+          {
+            "heading": "傍晚到沙滩边看双岛",
+            "text": "在海平线无遮挡的地段向西南看，可辨认相邻的西岛、东岛。退回树下可把椰树和海湾一同收进照片，云厚时还可以沿灯光照明的步道回广场。",
+            "source": "https://en.wikipedia.org/wiki/Sanya_Bay"
+          },
+          {
+            "heading": "在海月广场沿岸看养护过的沙滩",
+            "text": "海月广场所在的三亚湾东段在2014年实施过人工补沙。沿滨海步道走时，可看看向海倾斜的沙滩如何衔接靠路一侧的植被带。",
+            "source": "https://rd.sanya.gov.cn/rdsite/dcdy/202106/266baa57ad59466abcb9e9fc5a84874d.shtml"
+          },
+          {
+            "heading": "在落日前后换一层岸线",
+            "text": "先从椰林看近处树影，再到沙滩边辨双岛和天边弧线。阴天也可停看养护沙滩与滨岸步道的过渡。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "海月广场短线或向西多走一段",
+            "text": "拍夕色可集中在海月广场附近。想拉长散步时先定一个折返点，免得天黑再长距离走回。"
+          }
+        ],
+        "practical": [
+          "长岸线沿途光照、遮阴各不同，入夜沿亮处返程，准备防晒和饮水。"
+        ],
+        "foodPlan": "与朋友可以把椰子鸡留到日落以后。若去第一市场吃海鲜，点单前对照称重、加工方式和价格。"
+      }
     },
     {
       "id": "west-island",
@@ -865,7 +1056,43 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B3%A2%E6%B5%AE%E9%9B%99%E7%8E%B3_Turtle_Islands_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "4–6 小时，船班另留余量",
+        "start": "到肖旗港按当日船务换乘，上岛先找渔村步行入口。",
+        "route": [
+          {
+            "heading": "肖旗港换船，上岛先逛渔村",
+            "text": "先看肖旗港当天的往返船班和停航通知。登岛后向西岛渔村的临海路老屋区走，留意墙体上珊瑚石的孔隙和砌法，沿村巷到渔村广场找由旧渔船改造的海上书房。",
+            "source": "https://zhuanti.mct.gov.cn/csxz2022/hainan/detail/1527.html"
+          },
+          {
+            "heading": "再走牛王岭前的海岸",
+            "text": "留足回码头的时间后再去牛王岭方向看开阔海岸。涨潮或浪大时从岸上看礁滩，别沿裸露礁面绕行。想参加涉水项目，以现场开放区域和海况为准。",
+            "source": "https://www.visitsanya.com/destination/west-island"
+          },
+          {
+            "heading": "从珊瑚屋走到能看海的公开岸段",
+            "text": "在老屋外观察石块排列和灰缝，后去牛王岭附近开放步道看近海礁岸，把聚落材料与海岸联系起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "渔村短线或加牛王岭",
+            "text": "赶船时优先渔村和邻近岸线。天气好再接牛王岭前的海岸，算好回到码头的步行时间。"
+          }
+        ],
+        "practical": [
+          "海况会影响往返，先确认回船安排。旧屋从公开巷道观察，珊瑚和潮间带遵守保护规则。"
+        ],
+        "foodPlan": "渔村点一两种熟海鲜配白饭，留点胃口给一份酱爆虾饼，避免带着难保存的海鲜候船。",
+        "refs": [
+          {
+            "label": "三亚西岛渔村导览",
+            "url": "https://www.visitsanya.com/zh/destination/%E8%A5%BF%E5%B2%9B%E6%B8%94%E6%9D%91"
+          }
+        ]
+      }
     },
     {
       "id": "wuzhizhou-island",
@@ -999,7 +1226,43 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E8%9C%88%E6%94%AF%E6%B4%B2%E5%B2%9B%E5%A6%88%E7%A5%96%E5%BA%99_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "4–6 小时，船班与项目另留余量",
+        "start": "到后海一侧码头前确认船务，上岛先找沙滩、观日岩两处方向。",
+        "route": [
+          {
+            "heading": "从后海一侧的码头上岛",
+            "text": "导航到岸上的蜈支洲岛码头，先确认当天海况、船班与末班返程，再安排岛上停留。遇停航时，可在旁边的后海村走藤海街和渔港一带。",
+            "source": "https://www.visitsanya.com/zh/destination/蜈支洲岛"
+          },
+          {
+            "heading": "白沙滩看水色，观日岩看礁岸",
+            "text": "上岛后先在白沙滩观察从浅水到外海的色带。若当天观景线路开放，再去观日岩从高处看礁岸。想体验潜水时，按当天开放水域和浪况决定，水下避开珊瑚。",
+            "source": "https://www.visitsanya.com/zh/56110.html"
+          },
+          {
+            "heading": "对比沙滩透光和朝海礁壁",
+            "text": "在白沙滩从近岸看水色，再到开放观景处辨岩石与浪线。结束前回到便于去码头的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "陆上两处观景或安排一项海上活动",
+            "text": "短线只走沙滩和一处礁岸。要玩海上项目就先问海况和时段，留够回船时间。"
+          }
+        ],
+        "practical": [
+          "入岛、返航和海上项目受海况影响，按船务和工作人员指引，陆上也走开放岸线。"
+        ],
+        "foodPlan": "回码头后可在后海村点熟海鲜。晚点走向林旺时，用一碗清补凉作散步后的甜品。",
+        "refs": [
+          {
+            "label": "三亚市旅游发展局蜈支洲岛指南",
+            "url": "https://www.visitsanya.com/zh/destination/%E8%9C%88%E6%94%AF%E6%B4%B2%E5%B2%9B"
+          }
+        ]
+      }
     }
   ]
 }

@@ -114,7 +114,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Longzhu_Pavilion.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，遗址和展厅分别安排",
+        "start": "在陶阳里找御窑遗址与博物馆各自的入口，按当天预约先确定进展厅的时间。",
+        "route": [
+          {
+            "heading": "先看遗址，再用展签补全器物",
+            "text": "留时间给珠山脚下的窑址和博物馆。进展厅前可挑一种釉色，沿展柜对比不同时期器形、底足和纹样。预约入口与开放时间以博物馆当日公告为准。",
+            "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+          },
+          {
+            "heading": "建筑在明暗交界处也有看点",
+            "text": "从允许参观的步道观察连续砖拱及露天庭院。同行者若分开拍照，可约在展厅出口会合，避免在窄拱洞内停太久。",
+            "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+          },
+          {
+            "heading": "分辨一片瓷如何成为证据",
+            "text": "从窑址开放段进展厅，选一件说明含出土层位或修复过程的瓷品。找原件颜色、补配区域和器型标注，再回到砖拱下看当代展馆如何利用窑体轮廓。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "考古实物或傍晚建筑",
+            "text": "对工艺感兴趣可围绕同一朝代看几组拼接残器。想拍砖拱和光影，按开放先看一次室外庭院，入场后再尽量把拥堵段留给快速通行。"
+          }
+        ],
+        "practical": [
+          "街区、博物馆与临时展出入不必然相同，看订票页与现场导览。狭窄砖拱内不要停太久。"
+        ],
+        "foodPlan": "珠山老街尝碱水粑、冷粉或饺子粑，点前问辣度。傍晚看光线时，把正餐放在出馆之后。"
+      }
     },
     {
       "id": "china-ceramics-museum",
@@ -219,7 +249,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Inside_Jingdezhen_China_Ceramics_Museum.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，留给宋、元和明清器物的对照",
+        "start": "从昌江区陶瓷博物馆正式入口开始，在馆内导览确认常设和当天专题。",
+        "route": [
+          {
+            "heading": "按年代走，再选一种釉色回看",
+            "text": "先用展陈梳理宋元明清，再选青白釉或釉下青花细看。可以隔着展柜观察口沿、底足和转折处的颜色，读器名之后再看断代证据。",
+            "source": "https://en.wikipedia.org/wiki/Jingdezhen_ware"
+          },
+          {
+            "heading": "用标牌区分常展与专题",
+            "text": "提前确认馆方入馆要求，从总览标牌判断当日能看的展厅。想专注器物，可优先看标有窑口、年代和出土信息的展品。",
+            "source": "https://en.wikipedia.org/wiki/Jingdezhen"
+          },
+          {
+            "heading": "拿三个口沿判断制作变化",
+            "text": "按年代找一件青白瓷、一件青花及一件彩瓷。观察釉色在口沿、足底和拐角的变化，再看展签写的烧造方法和流通用途。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "讲器物或讲工艺",
+            "text": "带儿童可挑几类器物讲用处及形状。想理解技术则只抓一种装饰，例如釉下青花，按几个年代找形制和笔触差别。"
+          }
+        ],
+        "practical": [
+          "节假日按馆方公布的放票时段预约，专题展的层数或路线可能变化。若馆内人多，先选一项细看。"
+        ],
+        "foodPlan": "看展前可在迎宾大道周围用热粉或瓦罐汤，酱辣另加。想尝米粑则选小份炒碱水粑再走。"
+      }
     },
     {
       "id": "ancient-kilns-museum",
@@ -315,7 +375,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Jingdezhen_Ming_Yuan_2014.06.14_15-54-28.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，窑屋和工艺演示都留时间",
+        "start": "在古窑路确认入口与当天演示点，再按坯、釉、烧成的顺序走。",
+        "route": [
+          {
+            "heading": "从制坯顺着工序走到窑房",
+            "text": "如果当天有工艺演示，可看陶工如何在拉坯、修坯或施釉中分工，再到镇窑看装烧空间。演示项目和烧窑时间依当日安排。",
+            "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+          },
+          {
+            "heading": "留半小时给明园、清园",
+            "text": "看过作坊后转到民居区，识别祠堂和普通住宅的不同门面。木石建筑内部注意门槛，不越过工序演示的隔离线。",
+            "source": "https://zh.wikipedia.org/wiki/景德镇古窑民俗博览区"
+          },
+          {
+            "heading": "把窑的长度与装烧过程对应",
+            "text": "在镇窑外先看窑屋朝向与坡度。用现场图理解火焰和热气怎样走，再回到作坊比较工位之间为什么要运送半成品。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "工序主线或迁建建筑线",
+            "text": "赶时间先看一道工艺和镇窑，读清用途。想看地方建筑可另外留一段去明园、清园观察院落与门楣。"
+          }
+        ],
+        "practical": [
+          "演示和复烧安排随日期而变。孩子看工位时停在围护外，进明清建筑留意高门槛。"
+        ],
+        "foodPlan": "离园后在古窑路找炒碱水粑，少辣可提前说。同行者喜汤食可另点一碗热粉一起吃。"
+      }
     },
     {
       "id": "taoxichuan",
@@ -416,7 +506,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Taoxichuan_factory_20241019.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 90 至 150 分钟，视市集或工作室开放延长",
+        "start": "从珠山大道一侧进陶溪川，先找老厂房、烟囱及停车或返程位置。",
+        "route": [
+          {
+            "heading": "先沿老厂房和烟囱辨认动线",
+            "text": "白天适合辨砖墙、屋架和不同厂房开间。去工作室时给店主留工作空间，询问后再拍摄作品。",
+            "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+          },
+          {
+            "heading": "按当天市集档期安排夜访",
+            "text": "喜欢淘手作可核对市集档期，先比几种相同用途的杯碗，再问是否可进洗碗机、能否邮寄与怎么买替换件。",
+            "source": "https://www.news.cn/2023-10/12/c_1129912539.htm"
+          },
+          {
+            "heading": "一栋厂房换两种角度",
+            "text": "沿外墙看大型开间和砖面，进公开厂房后回望屋架和墙柱。若有工作室开放，可观察旧设施如何与当代桌案、灯具分开。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看工业建筑或淘陶艺",
+            "text": "白天集中看厂房与工业遗存。若重点是手作，查当天活动和市集，从两三种同类器形里比较重量与握持再决定。"
+          }
+        ],
+        "practical": [
+          "问工作室是否允许拍摄，购买或邮寄前核对尺寸、微波炉及清洁要求。静态摊位并非每天开放。"
+        ],
+        "foodPlan": "逛街区前可在新厂方向吃炒粉或蒸粑，辣度可先说。想坐下来吃正餐可把茶点留在活动中途。"
+      }
     },
     {
       "id": "yaoli-old-town",
@@ -517,7 +637,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Yaoli_2017.12.31_11-01-48.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，留一半给沿河慢走与转角",
+        "start": "从瑶里镇中心找临河公共入口，沿一岸到桥头再回另一岸。",
+        "route": [
+          {
+            "heading": "先走河两岸的一小段",
+            "text": "沿公共街面走向桥头，比较对岸临水老屋和街内住宅的门面。进收费展点前看现场项目，未经允许勿入仍有人住的院子。",
+            "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+          },
+          {
+            "heading": "山区单点安排比跨点赶路轻松",
+            "text": "古镇与周边矿山、森林景区需另算交通，返程车时间先查。若只看建筑和水岸，慢走主要河段即可。",
+            "source": "https://zh.wikipedia.org/wiki/瑶里镇"
+          },
+          {
+            "heading": "看台门、河埠和桥如何相接",
+            "text": "在靠河的开敞位置看宅门与石阶高度，过桥后注意屋后与街面如何换向。仍在使用的院子只从公共位置看。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "水岸短游或加村镇文化点",
+            "text": "时间紧只走主河段两岸。想加茶、窑业或近代史主题时，选当日开放的一处小展点，不一次赶多个分散景区。"
+          }
+        ],
+        "practical": [
+          "返程车、包车和打车条件先确认。雨后避开临水低阶，步行不抄近路穿过居民庭院。"
+        ],
+        "foodPlan": "在古镇试一杯当季绿茶。要吃饭可先问苦竹豆腐在不在菜单，再配一份时蔬和米饭，山区车程前别拖太晚。"
+      }
     },
     {
       "id": "fuliang-yamen",
@@ -612,7 +762,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Yamen_2014.06.14_17-59-48.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 90 至 125 分钟，给县衙和红塔分别留时间",
+        "start": "到浮梁旧城先认县衙中轴与红塔方向，分别查看可进入的范围。",
+        "route": [
+          {
+            "heading": "沿中轴逐进看房间用途",
+            "text": "从中门进衙院，站在堂外先找衙署的正面结构，再到二堂和内宅。展陈中有时会复原案桌和用具，可对照建筑本身看。",
+            "source": "https://zh.wikipedia.org/wiki/浮梁古县衙"
+          },
+          {
+            "heading": "到邻近红塔走一小圈",
+            "text": "出衙院再向大圣宝塔，比较红砖塔和院落建筑不同的尺度。登塔和出入限于现场开放部分。",
+            "source": "https://zh.wikipedia.org/wiki/浮梁红塔"
+          },
+          {
+            "heading": "把不同门槛当作功能分隔",
+            "text": "走到头门、正堂和二堂时各回望一次，比较办事公共空间与日常办公空间的院落尺度。再去红塔时把两类视线叠在旧城地图上。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "县衙一条线或多看红塔",
+            "text": "只想读衙署制度可用中轴与内宅形成返路。想把旧城读深则加一段到古塔的公共步行，塔内外开放分开确认。"
+          }
+        ],
+        "practical": [
+          "景区和镇区接驳时间不同，临走前确认去市区的车。院落石地湿时放慢步子，勿踩院内陈设。"
+        ],
+        "foodPlan": "可在旧城边选一杯浮梁绿茶或红茶。午饭点炒粉和一份米粑，椒酱另放。"
+      }
     },
     {
       "id": "gaoling-kaolin-mine",
@@ -711,7 +891,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Gaoling_2018.01.01_10-36-01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 75 至 115 分钟，山路与跨村车程另计",
+        "start": "从开放的高岭古矿入口看现场标识，先定折返点，再找矿坑与溪流的位置关系。",
+        "route": [
+          {
+            "heading": "在开放步道辨认矿地与下游方向",
+            "text": "选标明遗址的开放入口看岩地、矿业遗存与河谷高差，跟着解说牌理解各处工序。不进入封闭矿洞，远离陡坡边缘。",
+            "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+          },
+          {
+            "heading": "到东埠接上运输线",
+            "text": "东埠在矿区西侧，可将两站连起来，先看原料地，再观察矿料怎样装成可搬运的货物。山区网约车供给不固定，返程预先约好。",
+            "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+          },
+          {
+            "heading": "由矿地追到矿料搬运方向",
+            "text": "只在公开路段看岩地和遗存，问解说哪些痕迹属于采、淘、运三步。看完矿区可在下游东埠公共岸线找装运一端，两站以车程接续。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看遗迹主线或只读安全平台",
+            "text": "干燥时选短线找开采与原料处理说明。下雨后留在没有滑坡风险的公开区，听看介绍即可，不进矿洞和荒坡。"
+          }
+        ],
+        "practical": [
+          "山路返程信号与叫车供给有限，提前定好回程。新雨后宁缩短线路也不切入矿区支路。"
+        ],
+        "foodPlan": "上山前带足饮水和常温点心。下坡后在附近村镇找当季茶，准备到瑶里时再安排米饭与豆制品。"
+      }
     },
     {
       "id": "dongbu-wharf",
@@ -806,7 +1016,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Fuliang_Dongbu_2018.01.01_09-10-30.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 55 至 90 分钟，留时间走公共河岸与村内",
+        "start": "到东埠村先定位古桥和水岸，水位高时优先安全的村内路面。",
+        "route": [
+          {
+            "heading": "沿可通行河岸认埠头",
+            "text": "先站在村中安全位置看古桥和水岸高差，再循公共路面找旧石阶。涨水时避开埠头下层，不从私人门前抄近路。",
+            "source": "https://commons.wikimedia.org/wiki/Category:Dongbu,_Fuliang"
+          },
+          {
+            "heading": "把东埠作为山路与水路的中间站",
+            "text": "可和附近高岭古矿连看，但与城区相隔较远。建议出发前确认去回交通，逛桥和临水街巷时留意住户通行。",
+            "source": "https://commons.wikimedia.org/wiki/Category:Relics_of_Kaolinite_mine_in_Gaoling"
+          },
+          {
+            "heading": "把船、石阶和街面串起来",
+            "text": "站在安全位置看水边老屋和石埠头，从高处比较石阶、桥面与沿河街的落差。想象瓷土从运到岸上再进船需要经过几次转手。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看码头或与高岭对照",
+            "text": "短线看古桥、河岸、主街就能理解运输。时间够则约车联系高岭古矿，把原料和外运分成两站。"
+          }
+        ],
+        "practical": [
+          "埠头下层受水位影响大，涨水和湿滑时不上旧石阶。返车预先确认，勿占住户门前。"
+        ],
+        "foodPlan": "村中若有小店可问浮梁绿茶与米食。若当天店少，备点心，去瑶里后再点蔬菜、米饭与苦竹豆腐。"
+      }
     }
   ]
 }

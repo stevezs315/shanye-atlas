@@ -139,7 +139,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Fish_Watching_Pavilion_(48591923062).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从靠下一站的一侧进园，走一道堤到湖心亭区。",
+        "route": [
+          {
+            "heading": "先走到湖心",
+            "text": "从南门沿阮堤走到海心亭，再拐上东西向的唐堤。走到桥面回望，堤、桥和亭怎样把湖水分成几片，一眼就能看清。",
+            "source": "https://zh.wikipedia.org/wiki/翠湖_(昆明)"
+          },
+          {
+            "heading": "在九龙池找泉水留下的痕迹",
+            "text": "从湖心向东北侧的九龙池走，先找泉池，再看旁边自来水历史博物馆所在的园地。想多看一面湖景，可绕到西南岛，在九曲桥上回看湖堤。",
+            "source": "https://www.yndaily.com/html/2025/yunxinwen_0925/138117.html"
+          },
+          {
+            "heading": "停在同一处看堤、桥和鸟",
+            "text": "过湖心后选一个开阔的水口看柳堤折向。冬日观察红嘴鸥时退开岸边人群，夏日可从亭旁辨荷叶分布。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "湖心短线或西侧连讲武堂",
+            "text": "时间紧走一堤看亭和水面。想连城史就从西侧出来，在同一上午安排讲武堂。"
+          }
+        ],
+        "practical": [
+          "季节和天气影响鸟、花与水面，拍照时留出堤上的通行线。"
+        ],
+        "foodPlan": "从北侧转圆西路吃豆花米线，想多休息一会儿可到文林街尝云南咖啡。"
+      }
     },
     {
       "id": "yunnan-military-academy",
@@ -274,7 +304,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E8%AC%9B%E6%AD%A6%E5%A0%82%E5%85%A7%E9%83%A8%E5%85%A8%E6%99%AF.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "到翠湖西岸校址，先进四合院看教学楼怎样围操场。",
+        "route": [
+          {
+            "heading": "进院先找阅操楼",
+            "text": "从翠湖西路看院落的黄色立面。若内操场开放，进院先找南楼中央凸出的阅操楼，再沿四边校舍辨认角上的拱门和回廊。",
+            "source": "https://www.yunnanmilitaryacademymuseum.com/"
+          },
+          {
+            "heading": "沿着一位校友读展",
+            "text": "如果校史展开放，可循朱德在此求学、留校任教的经历翻看展板，再到院中对照当年的教室和宿舍。展厅范围以馆方公告为准。",
+            "source": "https://en.wikipedia.org/wiki/Yunnan_Military_Academy"
+          },
+          {
+            "heading": "从楼梯一侧看阅操线",
+            "text": "绕半圈走廊，比较人在操场与阅操楼能看到的范围。进展厅挑一份校友经历，对照校园格局。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "建筑短线或追一条校友线",
+            "text": "只停一会儿就走院落和阅操楼。想看历史可以选一位校友读完整路径，再回翠湖。"
+          }
+        ],
+        "practical": [
+          "院落与室内开放安排可能不同，去之前查清对应入口和导览。"
+        ],
+        "foodPlan": "文林街先点一碗小锅米线，想尝甜口，两个人可以分一碗豆面汤圆。"
+      }
     },
     {
       "id": "yunnan-provincial-museum",
@@ -414,7 +474,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E4%BA%91%E5%8D%97%E7%9C%81%E5%8D%9A%E7%89%A9%E9%A6%86-%E2%80%9C%E5%A6%99%E9%A6%99%E4%BD%9B%E5%9B%BD%EF%BC%9A%E5%94%90%E5%AE%8B%E6%97%B6%E6%9C%9F%E7%9A%84%E4%BA%91%E5%8D%97%E2%80%9D%E5%B1%95%E5%8E%85_2025-09-17.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "从广福路入馆，先看古滇及南诏、大理国展厅所在层。",
+        "route": [
+          {
+            "heading": "先看古滇青铜展的器盖和器足",
+            "text": "进馆先找“文明之光”。若牛虎铜案和四牛鎏金骑士铜贮贝器正在陈列，分别看牛背怎样形成案面、贮贝器盖上的人物和牲畜，再读展签对照李家山与石寨山两个出土地。",
+            "source": "https://www.ynxc.gov.cn/html/2026/whxdjjlb_0518/3033969.html"
+          },
+          {
+            "heading": "再到“妙香佛国”看大理国造像",
+            "text": "从青铜展转去唐宋展厅，先读南诏、大理国的年代与地域说明。若展出银鎏金镶珠金翅鸟，可从正面看冠羽、翅膀与尾羽的处理，再对照同厅佛教造像的材质与题记。",
+            "source": "https://zh.wikipedia.org/wiki/云南省博物馆#展厅"
+          },
+          {
+            "heading": "离馆时从广福路一侧回看新馆",
+            "text": "在馆前退到可以看见整体轮廓的位置，比较紧凑的平面体量和外立面的纵向切面。前者借鉴云南传统民居“一颗印”，后者取意石林的风化地貌。",
+            "source": "https://zh.wikipedia.org/wiki/云南省博物馆#建筑"
+          },
+          {
+            "heading": "用三个小观察读两段历史",
+            "text": "青铜器看器盖的一组人物、器足的形态，造像看手势和背光。每件找一条能说明年代和用途的展签。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "两展精选或留半日作通史",
+            "text": "时间紧把古滇和妙香佛国各留一段。想从史前读到近现代，可以中途休息后再看剩余展厅。"
+          }
+        ],
+        "practical": [
+          "展品陈列会调整，想看某件文物先核对展讯，在广福路侧留出进出时间。"
+        ],
+        "foodPlan": "下午搭官渡古镇时，把正餐留给炒饵块。配玫瑰木瓜水，口味想清淡可提前说明。"
+      }
     },
     {
       "id": "guandu-old-town",
@@ -548,7 +643,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A6%99%E6%B9%9B%E5%AF%BA%E9%87%91%E5%88%9A%E5%A1%94_2025-09-17_22.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从牌坊沿主街走到金刚塔前广场，找寺庙支路。",
+        "route": [
+          {
+            "heading": "从牌坊走到金刚塔广场",
+            "text": "穿过古镇牌坊找金刚塔广场，绕塔座看四面贯通的券门，再抬头看台座上的一座主塔和四座角塔。面向北侧的妙湛寺，把寺内密檐砖塔的轮廓与广场上的砂石塔作对照。",
+            "source": "https://zh.wikipedia.org/wiki/妙湛寺金刚塔"
+          },
+          {
+            "heading": "由广场折向三圣宫与土主庙",
+            "text": "广场东面是三圣宫，南面是土主庙。顺路读门额和介绍牌，再回到街巷找魁星阁。把佛寺、道观、土主信俗和文运崇祀的几处遗迹连起来，便能读懂街巷为何以塔前广场为中心。",
+            "source": "https://zh.wikipedia.org/wiki/官渡古镇"
+          },
+          {
+            "heading": "从基座往上比较三座塔",
+            "text": "站在能看清整体的地方数塔层、认材料，再把石塔和旁边的砖塔放在同一视野里。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "金刚塔短线或加三圣宫、土主庙",
+            "text": "只来一会儿可做牌坊至广场折返，再买官渡粑粑。想看老建筑串起两处庙观。"
+          }
+        ],
+        "practical": [
+          "建筑仍有宗教用途，进入之前看开放提示，拍照以现场说明为准。"
+        ],
+        "foodPlan": "官渡粑粑适合趁热分食。饭点先吃一碗小锅米线，留一张粑粑边走边尝。"
+      }
     },
     {
       "id": "dianchi-haigeng-park",
@@ -678,7 +803,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B5%B7%E5%9F%82%E5%85%AC%E5%9B%AD_Hai_Geng_Gong_Yuan_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从滇池路到开阔湖岸，先辨认对面西山。",
+        "route": [
+          {
+            "heading": "从滇池路到湖边看西山",
+            "text": "导航到滇池路上的海埂公园，从草坪一带走到临湖步道。向西找当地人称作“睡美人”的山脊线，沿岸走一段，可比较树荫下与开阔湖边的视野。",
+            "source": "https://www.kunming.cn/news/c/2022-10-26/13617226.shtml"
+          },
+          {
+            "heading": "沿岸向东走到东码头",
+            "text": "按现场步道指示沿湖向东，在可通行的路段走到海埂东码头一带看沙滩与栈道。冬天可在岸边等鸥群飞过，乘船则以码头当日公告为准。",
+            "source": "https://kunming.cn/news/c/2026-11-29/14089779.shtml"
+          },
+          {
+            "heading": "停在岸线转折处对照远近",
+            "text": "从栏杆处看西山轮廓，再往东码头方向移一段，把近岸树与远山放在一起。冬天找空一点的位置看红嘴鸥贴水。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "近岸短线或走到东码头",
+            "text": "风大时走到开阔处看山后折返。天气稳就沿岸向东，留出回程。"
+          }
+        ],
+        "practical": [
+          "湖边日照和风都较强，季节性观鸟走公共岸线，船务和开放情况到现场确认。"
+        ],
+        "foodPlan": "想试云南菌味可到环湖东路正规餐饮点明熟制牛肝菌。搭一份海菜芋头，留到走完再吃。"
+      }
     },
     {
       "id": "xishan-dragon-gate",
@@ -812,7 +967,36 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%98%86%E6%98%8E%E8%A5%BF%E5%B1%B1%E9%BE%99%E9%97%A8.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时，依上下山方式",
+        "start": "先选好西山上下山方式，到龙门入口再接石窟主路。",
+        "route": [
+          {
+            "heading": "沿崖壁认出三处窟室",
+            "text": "按现场导向走石阶，旧石室先找洞口上缘的凤凰，慈云洞看送子观音，到达天阁再辨认窟内三尊原岩造像。狭窄石阶尽量随人流通过。",
+            "source": "https://zh.wikipedia.org/wiki/龙门石窟_(昆明)"
+          },
+          {
+            "heading": "走到较宽处再看滇池",
+            "text": "拍龙门门坊时把岩壁一同纳入画面，再到较宽的停留处看湖面和东岸。若想坐索道上下山或跨湖，先看当日公示，再决定如何返程。"
+          },
+          {
+            "heading": "在宽处对照刻石与崖面",
+            "text": "把台阁和凿壁分开观察，想象窄石道怎样接通窟间。从能短暂停留的平台再看滇池。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "崖壁短线或加山下茶马花街",
+            "text": "想看核心留旧石室、慈云洞和达天阁。若窄道不便通行，把停留移到开放观景点及山脚。"
+          }
+        ],
+        "practical": [
+          "石阶、崖道有高差和拥挤可能，雨天以当天安全指引为准，避免逆向停步取景。"
+        ],
+        "foodPlan": "从茶马花街吃一小份豌豆粉，再分一碗调糕藕粉，辣口与甜口都能尝到。"
+      }
     },
     {
       "id": "jinma-biji-archways",
@@ -947,7 +1131,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Kunming_Jinma_Biji_Fang_20250813_183853.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "45–90 分钟",
+        "start": "到金碧路先找正对两座牌坊的公共空间。",
+        "route": [
+          {
+            "heading": "从广场辨认东西双坊",
+            "text": "站在金碧广场开阔处先看两坊的相对位置，再走近看题额和层层挑出的檐角。面向金碧路时，抬头读题额就能分清哪一座是金马、哪一座是碧鸡。",
+            "source": "https://zh.wikipedia.org/wiki/金马碧鸡坊"
+          },
+          {
+            "heading": "顺三市街找忠爱坊",
+            "text": "看完东西双坊，沿人行过街设施往北走向三市街南端，找题着“忠爱”的第三座牌坊。回望金碧路，可以看出三坊与旧城轴线的关系。",
+            "source": "https://www.kmmuseum.com/wap/info.asp?id=1399"
+          },
+          {
+            "heading": "给三座牌坊各找一个位置关系",
+            "text": "先区分东西两坊，再沿三市街找忠爱坊，看不同朝向和街道如何把三处串起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "双坊短线或顺路到宝善街",
+            "text": "只看建筑做广场往返。想吃一顿再走，可从忠爱坊续至宝善街。"
+          }
+        ],
+        "practical": [
+          "金碧路街面车流多，取景站在广场和人行道上。"
+        ],
+        "foodPlan": "到宝善街点过桥米线，按店家示范下料。回南屏街可以买一两只玫瑰鲜花饼当点心。"
+      }
     },
     {
       "id": "dounan-flower-market",
@@ -1095,7 +1309,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%96%97%E5%8D%97%E8%8A%B1%E5%8D%89%E7%94%B5%E5%AD%90%E4%BA%A4%E6%98%93%E4%B8%AD%E5%BF%8301.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从金桂街到主场馆，先定鲜花浏览区和取货方向。",
+        "route": [
+          {
+            "heading": "从金桂街走进“花花世界”主场馆",
+            "text": "从金桂街沿导向标识走进花市，认准“花花世界”主场馆。先比较同一种花的枝长、花苞开放程度和每把支数，再决定买整把还是做混搭。",
+            "source": "https://nync.yn.gov.cn/html/2023/lvseshipin-lunbo_1206/402623.html"
+          },
+          {
+            "heading": "往花都路看交易与发货",
+            "text": "出主场馆后可沿街找花卉电子交易中心外观，回到零售区观察商户分拣和包扎。带花过夜或跨城前，先问清保水包装、发货时间和配送范围。",
+            "source": "https://nync.yn.gov.cn/html/2023/lvseshipin-lunbo_1206/402623.html"
+          },
+          {
+            "heading": "从一束花看到包装出货",
+            "text": "挑两摊看同类鲜切花如何分级，再看花束与纸箱包装的区别。决定买时先想好携带或寄送。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "零售短线或看货如何发出",
+            "text": "想买几枝从主场馆挑了即走。对经营流程感兴趣，就加花都路沿可通行区域观察周转。"
+          }
+        ],
+        "practical": [
+          "交易和车辆动线交织，站近一侧看。乘机或跨区带花前先核对包装和携带要求。"
+        ],
+        "foodPlan": "花市里挑现烤鲜花饼，逛累可喝一杯玫瑰拿铁，正餐安排在外圈走完再找。"
+      }
     }
   ]
 }

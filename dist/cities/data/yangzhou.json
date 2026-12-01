@@ -108,7 +108,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Xu_Garden.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议在岸边留约 2 至 3 小时，坐船另计",
+        "start": "从靠近大虹桥的南入口进园，先确认计划从哪个门离开。",
+        "route": [
+          {
+            "heading": "先走长堤，再过五亭桥",
+            "text": "由南部游线进入时先沿柳堤认水面的走向，抵达五亭桥前找一处可把桥与白塔都纳入视野的岸边。过桥后从相反方向看，亭柱和水面叠合的角度会变。",
+            "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+          },
+          {
+            "heading": "在二十四桥一带拆分游线",
+            "text": "若只想走一小段，先在导览图上确认主要出口。步行和游船看到的高度不同，想坐船可先核对码头区间、当天运营与回程。",
+            "source": "https://zh.wikipedia.org/wiki/瘦西湖"
+          },
+          {
+            "heading": "用四桥烟雨和钓鱼台换角度",
+            "text": "从五亭桥一带折回水边，找能远望桥和白塔同框的位置。再走到钓鱼台附近时，站在允许停留处看亭子如何用门洞框出湖面。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看精华或向北延伸",
+            "text": "时间紧沿长堤至徐园与五亭桥，走到能看清倒影处即折返。若想连逛蜀冈，可把二十四桥和北门接进路线，预留门外上坡和接驳。"
+          }
+        ],
+        "practical": [
+          "不同码头的船程与落点各异，上船前问清是否往返、终点能否从预选出口离园。"
+        ],
+        "foodPlan": "早餐可先在城里吃干丝和一只包点，走完北部再坐下吃正餐。带孩子逛湖，准备不烫嘴的点心和饮水。"
+      }
     },
     {
       "id": "ge-garden",
@@ -208,7 +238,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20240805_Ge_Yuan_(201008).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 75 至 100 分钟，含四季假山和住宅线",
+        "start": "先看入口导览，记下四季假山和东关街侧住宅所在的方向。",
+        "route": [
+          {
+            "heading": "逐一认出四组假山",
+            "text": "先进园看导览里的四季位置，再沿开放小路观察石纹和光线。高台和窄洞处先让同行者通过，不踩石组外侧找机位。",
+            "source": "https://zh.wikipedia.org/wiki/个园"
+          },
+          {
+            "heading": "从园林走回东关街住宅",
+            "text": "挑一处漏窗从两侧各看一次，再进靠近街面的宅邸部分，对比待客、起居、赏景各自用的空间。",
+            "source": "https://zh.wikipedia.org/wiki/个园"
+          },
+          {
+            "heading": "把冬山看回春山",
+            "text": "到浅色石组附近找打孔的墙面，透过孔洞看另一侧竹色。再回想刚进园时的春景，体会园子怎样把两个季节分放在一面墙两侧。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "走石路或走地面",
+            "text": "愿走窄阶可选开放的上山路，试试从高处看邻近瓦檐。腿脚不便可沿地面和廊下走，四季石组仍能从各自的开敞位置辨认。"
+          }
+        ],
+        "practical": [
+          "石阶和洞口通行窄，照片在侧边拍。雨后可提前决定不走攀登段。"
+        ],
+        "foodPlan": "由东关街一侧离开后，用小碗藕粉圆搭无糖茶。正式午饭可移到外围街巷，点饺面或清汤。"
+      }
     },
     {
       "id": "he-garden",
@@ -313,7 +373,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Shuixin_paviliom.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 80 至 110 分钟，楼上楼下各走一遍",
+        "start": "从徐凝门大街入口开始，用导览图标记复道、后花园和片石山房。",
+        "route": [
+          {
+            "heading": "在池边和二层各看一次",
+            "text": "按开放动线上楼之前先在水心亭附近辨认池岸。上楼后再看同一院子，注意亭、窗和廊的距离。",
+            "source": "https://zh.wikipedia.org/wiki/何园"
+          },
+          {
+            "heading": "给片石山房留一段时间",
+            "text": "看完廊道别急着出园，可以比较片石山房的石壁和前园开阔水面。院内参观与摄影以现场开放为准。",
+            "source": "https://zh.wikipedia.org/wiki/何园"
+          },
+          {
+            "heading": "把一段漏窗看成一排镜头",
+            "text": "在不拦路的位置沿什锦窗移几步，比较池面、对面廊边和树影如何随着窗框改变。到上层观察同一处时，能看清窗怎样分隔院落。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "雨天走廊，下雨前看池",
+            "text": "阵雨时先排双层回廊和屋檐下能看到的花窗。放晴后可回到后花园岸边，看水心亭与回廊的完整关系。"
+          }
+        ],
+        "practical": [
+          "复道有高差和转角，若上层局部关闭，用地面多走一个回头弯也能看到环廊布局。"
+        ],
+        "foodPlan": "从园门转到南河下周围找虾籽馄饨。若要慢吃一餐，清炖狮子头分着吃，再配绿叶菜和米饭。"
+      }
     },
     {
       "id": "daming-temple",
@@ -413,7 +503,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Archway%2C_Daming_Temple%2C_Yangzhou.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 75 至 110 分钟，另计登塔与上坡",
+        "start": "从蜀冈大明寺入口上行。以寺院当日开放的山门、院落为准。",
+        "route": [
+          {
+            "heading": "先辨山门、纪念堂和塔",
+            "text": "上到蜀冈后先看寺区导览，从主殿进到鉴真纪念堂，再观察纪念建筑的屋檐和院落。礼佛时给香客留通道。",
+            "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+          },
+          {
+            "heading": "登高和看殿分开安排",
+            "text": "塔的开放与登高条件以现场为准。体力有限时可从台阶下仰看，也可在蜀冈的开放路段回望瘦西湖方向。",
+            "source": "https://en.wikipedia.org/wiki/Daming_Temple"
+          },
+          {
+            "heading": "从纪念堂回看轴线",
+            "text": "出鉴真纪念堂后走向庭院允许停留的一侧，看堂前屋檐如何接向周围回廊，再与主殿的正面轮廓对照。想读鉴真东渡的路线可先看展板的航行线。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "从平地看台地或展开蜀冈",
+            "text": "时间少只走山门、主殿和鉴真纪念堂，远看塔即可。体力充足可接开放的蜀冈步道，给下坡和回程留余量。"
+          }
+        ],
+        "practical": [
+          "查寺院参观和塔开放安排。香客集中的时候避免停在门洞，登高先看当天体力。"
+        ],
+        "foodPlan": "去景区前可先吃一碗素面，走完蜀冈后再坐下品早茶风味。喜欢咸鲜时挑一份干丝配三丁包。"
+      }
     },
     {
       "id": "grand-canal-museum",
@@ -513,7 +633,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E5%A4%A7%E8%BF%90%E6%B2%B3%E5%8D%9A%E7%89%A9%E9%A6%86%E9%9A%8B%E7%82%80%E5%B8%9D%E4%B8%8E%E5%A4%A7%E8%BF%90%E6%B2%B3.jpeg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 2 至 3 小时，岸边散步另计",
+        "start": "先看预约确认和馆方展览导览，按入馆时段从三湾园区进馆。",
+        "route": [
+          {
+            "heading": "进馆先看总览和地图",
+            "text": "先用大运河基本展建立流域方位，再选古代水工、船舶、扬州地方主题深入看。预约、行李及特展规则以馆方为准。",
+            "source": "https://www.grandcanalmuseum.cn/visit"
+          },
+          {
+            "heading": "走到三湾看现实水系",
+            "text": "若天气合适，出馆把展板上的河道与三湾公园岸线对照。从人行道观察弯道、水位和城市边界即可。",
+            "source": "https://zh.wikipedia.org/wiki/扬州中国大运河博物馆"
+          },
+          {
+            "heading": "比较船是怎样服务不同河段的",
+            "text": "看运河基本展后去舟楫主题展，选两类船比较吃水、装载和靠岸方式。走到公园边时，再看面前河湾为什么能给不同交通方式留出空间。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "两条主题线",
+            "text": "亲子同行可优先船、街市和互动点。想看工程则以地图、河道和水工设施为主，挑一个与照片或场景有关的展厅收尾。"
+          }
+        ],
+        "practical": [
+          "常设展预约、体验项目和临时展览可能分开。进门先决定哪一项最想看，省去在不同展层反复排队。"
+        ],
+        "foodPlan": "入馆前备好饮水和轻便简餐，按馆方指定区域用食。出馆回老城可用清汤干丝和少量主食结束半日。"
+      }
     },
     {
       "id": "dongguan-street",
@@ -613,7 +763,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Yi_pu_in_Dongguan_Street_2011-04.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 60 至 90 分钟，进宅园另计",
+        "start": "从东关城门一侧开始向西走，先找街口全景，再转进一条宽裕的侧巷。",
+        "route": [
+          {
+            "heading": "由城门位置辨认街巷轴",
+            "text": "先从东侧进入，向西走一段再沿小巷绕回主街。看到山陕会馆、逸圃等标牌可站开一点，看窄街和院落边界。",
+            "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+          },
+          {
+            "heading": "把个园留作单独一站",
+            "text": "个园与街区相连，售检票和街巷开放属于不同线路。只想散步时，挑一两处老铺与会馆外观即可。",
+            "source": "https://zh.wikipedia.org/wiki/东关街_(扬州)"
+          },
+          {
+            "heading": "对比三种门面",
+            "text": "把酱园或香粉铺、会馆旧址和盐商住宅各停一站。看沿街招牌吸引客人的办法，也留意住宅如何用砖门楼和曲折通道维持私密。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "早晨读建筑或夜里散步",
+            "text": "清晨能慢看门面与招牌。夜里可以只选一段看灯，从城门走到方便转向的街口即折返。"
+          }
+        ],
+        "practical": [
+          "主要街道狭窄。想逛个园务必留独立时间，别把香粉铺与多个宅院的开放算成一条公共街。"
+        ],
+        "foodPlan": "每档只买一小份，试咸香酱菜、三丁包或本地藕粉点，留胃给室内正餐。伴手礼最后买，避免提着走完整条街。"
+      }
     },
     {
       "id": "eight-eccentrics-museum",
@@ -712,7 +892,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Eight_Eccentrics_of_Yangzhou_2.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 45 至 70 分钟，适合和汶河路老城步行相接",
+        "start": "由驼岭巷找西方寺旧址，先看院内平面与展厅公告。",
+        "route": [
+          {
+            "heading": "进馆选两位画家对照",
+            "text": "可先找金农和郑燮，从字形、用墨宽窄、画面留白在展签里看差别。馆藏展品随展陈而变，留意复制品与原件的区别。",
+            "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+          },
+          {
+            "heading": "出展室看大殿和碑廊",
+            "text": "走到西方寺建筑段再看木构与碑廊，后续可出驼岭巷接老城街。场馆末次入场以公告为准。",
+            "source": "https://zh.wikipedia.org/wiki/扬州八怪纪念馆"
+          },
+          {
+            "heading": "用一件作品追到画家的生活圈",
+            "text": "挑一幅竹石或梅花题材，读作者和与他相关的同辈。再走到金农寄居相关空间，拿作品尺度和居所尺度对着看。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "书画和建筑各走一条",
+            "text": "想读画先看作品、题跋和书体，想看建筑先辨楠木大殿、院落、碑刻，再进展厅。馆内现场展品与复制品并列时可读标签。"
+          }
+        ],
+        "practical": [
+          "巷口易错过，看门牌不要沿瘦西湖绕远。老建筑地面和门槛高低不同。"
+        ],
+        "foodPlan": "从驼岭巷出去可在汶河路找小份饺面。愿坐一会儿就点茶和千层油糕，咸甜用小份搭配。"
+      }
     },
     {
       "id": "han-guangling-tomb",
@@ -808,7 +1018,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Mausoleum_of_Liu_Xu_seen_from_above.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "建议 70 至 100 分钟，先留一半给墓室实物展",
+        "start": "到平山堂东路汉陵苑入口，先用展厅导览确认可以俯瞰木椁的区域。",
+        "route": [
+          {
+            "heading": "先读俯视图再沿参观步道",
+            "text": "比较木椁、隔墙、墓道和椁室的方向，观察木料端头在转角怎么排列。展厅内以护栏与拍摄规定为准。",
+            "source": "https://zh.wikipedia.org/wiki/扬州汉广陵王墓博物馆"
+          },
+          {
+            "heading": "带上它与大运河馆的比较问题",
+            "text": "墓葬讲西汉广陵地区的资源与身份，运河馆讲通道和城市变化。先各安排半天，再把年代和地点放入同一张地图。",
+            "source": "https://whc.unesco.org/en/list/1443/"
+          },
+          {
+            "heading": "从椁室外层找端木方向",
+            "text": "站在高处看四边木材怎样成列，再到平视位看木材端头朝哪边。找准内外层和通道后，更容易理解黄肠题凑的名字。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看实物主线或补同墓时代",
+            "text": "时间少只抓墓室、俯视图和木材排列三个问题。多留半小时可对照墓主、墓址及迁建时间的展牌，分清原位置与如今保护建筑。"
+          }
+        ],
+        "practical": [
+          "陈列区有暗处和高低变化，等眼睛适应后再往里走。现场拍摄、护栏和坡段以提示为准。"
+        ],
+        "foodPlan": "看完后回城再选汤包、干丝或清汤菜。午饭较晚可事先带一份常温点心，按场馆规则在馆外吃。"
+      }
     }
   ]
 }

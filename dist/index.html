@@ -4,11 +4,13 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#213930">
-  <meta name="description" content="在中国地图上寻找下一站。按省探索 102 个目的地，收藏心仪城市，查看景点、季节与在地吃住攻略。">
+  <meta name="description" content="在中国地图上寻找下一站。按省探索 102 个目的地，打开城市景点地图，查看路线、季节和在地吃住攻略。">
   <title>山野中国 · 旅行地图</title>
   <link rel="icon" href="./assets/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./styles.css">
+  <link rel="stylesheet" href="./city-explorer.css">
   <script src="./app.js" type="module"></script>
+  <script src="./city-explorer.js" type="module"></script>
 </head>
 <body>
   <header class="site-header">
@@ -18,8 +20,8 @@
         <span>山野中国<small>SHANYE ATLAS</small></span>
       </a>
       <nav class="site-nav" aria-label="主导航">
-        <a class="nav-current" href="#explore">探索地图</a>
-        <a href="#featured">城市灵感</a>
+        <a class="nav-current" href="#city-atlases">城市地图</a>
+        <a href="#explore">按省探索</a>
         <a href="./beijing/">北京深度地图</a>
       </nav>
       <div class="header-actions">
@@ -36,9 +38,71 @@
         <p class="hero-kicker"><span data-icon="compass"></span> 中国旅行地图</p>
         <h1 id="hero-title">下一站，去哪里？</h1>
         <p class="hero-copy">从一张地图出发，找到值得慢慢走的地方。</p>
-        <a class="hero-action" href="#explore"><span data-icon="map"></span> 打开旅行地图</a>
+        <a class="hero-action" href="#city-atlases"><span data-icon="map"></span> 探索城市地图</a>
       </div>
       <a class="hero-caption" href="#city=guilin" title="查看桂林攻略"><span data-icon="pin"></span> 广西 · 桂林阳朔</a>
+    </section>
+
+    <section class="wrap city-explorer" id="city-atlases" aria-labelledby="city-explorer-title">
+      <div class="section-header">
+        <div>
+          <h2 id="city-explorer-title">城市旅行地图</h2>
+          <p>在地图上选一座城，查看景点分布和旅行攻略。</p>
+        </div>
+        <a class="text-link city-explorer-beijing" href="./beijing/">北京深度地图 <span data-icon="chevron-right"></span></a>
+      </div>
+      <div class="city-explorer-shell">
+        <div class="city-explorer-toolbar">
+          <label class="city-explorer-search"><span data-icon="search"></span><span class="sr-only">搜索城市</span><input id="city-explorer-search" type="search" placeholder="搜索城市" autocomplete="off"></label>
+          <label class="city-explorer-select"><span class="sr-only">按地区筛选</span><select id="city-explorer-region"><option value="">全部地区</option></select><span data-icon="chevron-down"></span></label>
+          <label class="city-explorer-select"><span class="sr-only">选择城市</span><select id="city-explorer-picker"><option value="">选择城市</option></select><span data-icon="chevron-down"></span></label>
+          <output id="city-explorer-count" aria-live="polite"></output>
+        </div>
+        <div class="city-explorer-layout">
+          <div class="city-explorer-viewport" id="city-explorer-viewport" role="region" aria-label="中国城市交互地图" aria-describedby="city-explorer-controls-help" tabindex="0">
+            <div class="city-explorer-plane" id="city-explorer-plane" aria-hidden="true">
+              <svg class="city-explorer-layer city-explorer-layer-bottom" viewBox="0 0 760 525"><use href="#city-explorer-shapes"/></svg>
+              <svg class="city-explorer-layer city-explorer-layer-middle" viewBox="0 0 760 525"><use href="#city-explorer-shapes"/></svg>
+              <svg class="city-explorer-layer city-explorer-surface" viewBox="0 0 760 525" id="city-explorer-surface">
+                <defs>
+                  <linearGradient id="city-explorer-map-fill" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#5b8272"/><stop offset="1" stop-color="#2f564c"/></linearGradient>
+                  <linearGradient id="city-explorer-specific-fill" x1="0" x2="0" y1="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#85a087"/><stop offset="1" stop-color="#526f59"/></linearGradient>
+                </defs>
+                <g id="city-explorer-shapes"></g>
+                <g id="city-explorer-inset"></g>
+              </svg>
+            </div>
+            <div class="city-explorer-pins" id="city-explorer-pins"></div>
+            <div class="city-explorer-view" role="group" aria-label="地图视角">
+              <button type="button" data-city-view="flat" aria-pressed="false" aria-label="2D 平面视角">2D</button>
+              <button type="button" data-city-view="tilted" aria-pressed="true" aria-label="3D 倾斜视角">3D</button>
+            </div>
+            <div class="city-explorer-navigation" role="group" aria-label="调整地图">
+              <button type="button" id="city-explorer-north" aria-label="回到正北" title="回到正北"><span class="city-explorer-needle" aria-hidden="true">N<svg viewBox="0 0 16 18" fill="currentColor"><path d="M8 1 14.5 16 8 12.2 1.5 16z"/></svg></span></button>
+              <button type="button" data-city-camera="in" aria-label="放大地图" title="放大地图" data-icon="plus"></button>
+              <button type="button" data-city-camera="out" aria-label="缩小地图" title="缩小地图" data-icon="minus"></button>
+              <button type="button" data-city-camera="reset" aria-label="重置地图视角" title="重置地图视角" data-icon="reset"></button>
+            </div>
+            <p id="city-explorer-controls-help" class="sr-only">鼠标拖动或使用方向键平移。按住 Shift 拖动或使用 Shift 加方向键旋转和倾斜。加号和减号缩放，Home 键复位。触屏可双指缩放和旋转。</p>
+            <p class="city-explorer-gestures" aria-hidden="true"><span class="city-explorer-desktop-gesture">拖动平移 · Shift 拖动旋转 · 捏合缩放</span><span class="city-explorer-touch-gesture">双指缩放和旋转</span></p>
+            <p class="city-explorer-map-status" id="city-explorer-map-status" role="status" hidden></p>
+          </div>
+          <article class="city-explorer-preview" id="city-explorer-preview" aria-labelledby="city-explorer-selected" hidden>
+            <img id="city-explorer-photo" src="./assets/atlas-chongqing-yuzhong.webp" alt="" decoding="async" loading="lazy">
+            <div class="city-explorer-preview-body">
+              <p class="city-explorer-place" id="city-explorer-place"></p>
+              <h3 id="city-explorer-selected"></h3>
+              <p class="city-explorer-summary" id="city-explorer-summary"></p>
+              <a id="city-explorer-open" href="./cities/"><span>打开城市地图</span><span data-icon="chevron-right"></span></a>
+            </div>
+          </article>
+        </div>
+        <div class="city-explorer-footer">
+          <a href="https://datav.aliyun.com/portal/school/atlas/area_selector" target="_blank" rel="noopener noreferrer">底图 · DataV GeoAtlas</a>
+          <details class="city-explorer-sources"><summary>选城依据</summary><p>城市地图参考节假日出游数据与各地旅行特色选编。北京另有独立深度地图。</p><ul id="city-explorer-sources"></ul></details>
+        </div>
+        <noscript><p class="city-explorer-noscript">请启用 JavaScript 以选择城市和操作地图。</p></noscript>
+      </div>
     </section>
 
     <section class="wrap explorer" id="explore" aria-labelledby="explore-title">

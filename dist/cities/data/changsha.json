@@ -125,7 +125,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Orange_Isle_2021122626.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时",
+        "start": "先从洲中段确认洲头方向和返程站点，再沿水边向南。",
+        "route": [
+          {
+            "heading": "从洲中段往南走",
+            "text": "以橘子洲站为起点，先看导览图确定洲头和回程方向。只想看雕塑和江景，就把步行集中在往南的一段，沿途可轮流从东西两侧看对岸。",
+            "source": "https://en.wikipedia.org/wiki/Orange_Isle#Transportation"
+          },
+          {
+            "heading": "再往前走到问天台",
+            "text": "在雕塑前看正面，到侧边留意发梢与山石相接的轮廓。继续到南端问天台，面向湘江上游，可从同一个位置分辨江流绕过洲头的两侧。",
+            "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403826.html"
+          },
+          {
+            "heading": "在问天台找长沙的东西横断面",
+            "text": "先辨西岸岳麓山的坡线，再转去看东岸楼群。同一水边位置的两岸高度很不一样。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "走洲头或中段折返",
+            "text": "不想把时间全花在往返，就选中段岸线和一处观江点。想完整看洲头时再留接驳时间。"
+          }
+        ],
+        "practical": [
+          "洲身长，盛夏这段步行日晒明显，提前想好回站方式。"
+        ],
+        "foodPlan": "返城去坡子街，可分两只咸甜姊妹团子。想吃主食再点小份猪油拌粉，配菜分次加。"
+      }
     },
     {
       "id": "yuelu-mountain",
@@ -259,7 +289,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Autumn-Admiring_Pavilion_in_Changsha_20230904.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–4 小时",
+        "start": "从能接到清风峡的一侧开始，把爱晚亭与山脊当成两个高度。",
+        "route": [
+          {
+            "heading": "先走清风峡，再决定爬多高",
+            "text": "从登高路南门一带往爱晚亭走，隔溪看亭子在谷地里的位置，再走近看重檐、红柱和匾额。带长辈或想少爬坡，可在清风峡折返。",
+            "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403750.html"
+          },
+          {
+            "heading": "由麓山寺上山脊",
+            "text": "想爬山就沿指示上行至麓山寺，看山门和院里的古树，再择路往云麓宫。晴天经过观景处时，向东找湘江和江中的橘子洲。",
+            "source": "https://en.wikipedia.org/wiki/Yuelu_Mountain#Scenic_Spots_on_Yuelu_Mountain"
+          },
+          {
+            "heading": "沿坡交替看林和城",
+            "text": "清风峡先看亭子与近林，到高处再找湘江和城东地标。雾大时就留在低处看树冠和石径。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "低处短线或登脊",
+            "text": "体力一般到爱晚亭后折返。继续登高才接麓山寺与可达山脊。"
+          }
+        ],
+        "practical": [
+          "雨后石坡滑，先选回到城市街面的方向，别到了山顶才决定。"
+        ],
+        "foodPlan": "麓山南路的糖油粑粑趁热分几个。爬山后需要正餐，可去登高路点一碗扁粉。"
+      }
     },
     {
       "id": "yuelu-academy",
@@ -389,7 +449,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Lecture_Hall_of_Yuelu_Academy_20251018.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "过赫曦台先从正门楹联认出书院中轴。",
+        "route": [
+          {
+            "heading": "从赫曦台沿中轴走进讲堂",
+            "text": "先在赫曦台看面向书院的台口，再回身读大门两侧“惟楚有材，于斯为盛”。穿过二门到讲堂，先抬头找“实事求是”匾，再看厅内张栻《岳麓书院记》，把门联、匾额与办学宗旨对照着读。",
+            "source": "https://ltxc.hnu.edu.cn/info/1008/2928.htm"
+          },
+          {
+            "heading": "在御书楼和文庙看两种空间",
+            "text": "从讲堂继续往中轴深处走，御书楼的层高和院落里的低廊形成对比。留出时间再绕到讲堂旁的文庙，看大成殿与讲堂各占哪条轴线，体会祭祀、讲学、藏书怎样各有其所。",
+            "source": "https://www.hunan.gov.cn/hnszf/jxxx/hslv/c101474/202108/t20210827_20403698.html"
+          },
+          {
+            "heading": "从门额读到座位",
+            "text": "进讲堂读题额与座位朝向，再比较御书楼和文庙的出入路径。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "讲学线或再看文庙",
+            "text": "短访只抓大门、讲堂、御书楼。对礼仪有兴趣再加相邻文庙。"
+          }
+        ],
+        "practical": [
+          "从书院接岳麓山的步行另外计划，进书院也先查当日开放安排。"
+        ],
+        "foodPlan": "小份兰花干子适合赏景后先吃。坐下来点辣椒炒肉配饭，辣椒与肉按喜好分。"
+      }
     },
     {
       "id": "hunan-museum",
@@ -532,7 +622,48 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Mawangdui_painted_silk_funeral_banner.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "从东风路入馆前核对馆名、预约与马王堆展线。",
+        "route": [
+          {
+            "heading": "按新馆名查找展厅与预约",
+            "text": "在官方渠道搜“湖南省博物馆”，地址认东风路50号。旧版攻略常写“湖南博物院”，馆方于2025年更回现名。出发前核对馆方当天的展厅公告和预约安排。",
+            "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/gzdt/202510/t20251013_33823787.html"
+          },
+          {
+            "heading": "沿墓葬线索看马王堆",
+            "text": "先在“长沙马王堆汉墓陈列”看发掘示意，认清一号墓和三号墓，再沿展柜从漆器走到简帛。遇到一号墓T形帛画的展示时，可顺着画面的上下分区辨认天上、人间与地下。",
+            "source": "https://wwj.hunan.gov.cn/wwj/c100310/c100311/202505/t20250527_33683535.html"
+          },
+          {
+            "heading": "把视线从长沙国转向三湘",
+            "text": "看完汉墓再转到“湖南人——三湘历史文化陈列”。选几件史前陶器和商周青铜器，对照展签上的出土地名，看看馆藏怎样从长沙一个墓地延展到湖南各地。",
+            "source": "https://wwj.hunan.gov.cn/wwj/c100310/c100313/202605/t20260518_33979286.html"
+          },
+          {
+            "heading": "选同一墓葬两件材料",
+            "text": "把帛画与漆器的用途、纹饰放在一起读，再用组合图确认入葬位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "马王堆或三湘通史",
+            "text": "只能看一项优先挑最想了解的展线。两边都看也只从通史择两个时代。"
+          }
+        ],
+        "practical": [
+          "多层与分展厅需留安检及寄存时间，临展开放以馆方为准。"
+        ],
+        "foodPlan": "出馆想吃快就点肉丝扁粉，先试汤底。同伴多可分一份发丝牛百叶，旁搭清淡主食。",
+        "refs": [
+          {
+            "label": "湖南博物院参观预约",
+            "url": "https://yuyues.hnmuseum.com/w/home?stack-key=18330477"
+          }
+        ]
+      }
     },
     {
       "id": "tianxin-pavilion",
@@ -644,7 +775,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Tianxin_Pavilion_in_1912.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从墙脚先进可走的开敞处，看长沙旧城的高地朝向。",
+        "route": [
+          {
+            "heading": "从墙脚仰看城台",
+            "text": "沿天心公园里靠城墙的步道先从下方看墙身，比较砖墙上缘和红柱楼阁的高度。走近可观察排砖与转角，再退开看主阁与两座附阁怎样用游廊接在一起。",
+            "source": "https://whhlyt.hunan.gov.cn/whhlyt/news/sxxw/201909/t20190910_5475088.html"
+          },
+          {
+            "heading": "绕到崇烈门看近代纪念建筑",
+            "text": "看过阁楼，再找崇烈门与附近的崇烈亭。花岗岩门柱上刻有楹联，亭子是多边形木构，两处和城墙并置，能把古城防御遗迹和抗战纪念空间放在一起看。",
+            "source": "https://en.wikipedia.org/wiki/Tianxin_Pavilion#Architecture"
+          },
+          {
+            "heading": "从崇烈门回读城墙",
+            "text": "看过主阁与附阁后回到低处，把近代纪念建筑和更早的墙体分开辨认。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看城墙或登阁",
+            "text": "不便登阶留在城台下比较石墙与门洞。可登时再看游廊如何连两侧。"
+          }
+        ],
+        "practical": [
+          "砖石雨后易滑，阁楼靠台阶处不久停。"
+        ],
+        "foodPlan": "转南门口尝一只葱油粑粑，油香和软芯趁热。想坐下点一小碗甜酒冲蛋。"
+      }
     },
     {
       "id": "taiping-old-street",
@@ -769,7 +930,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Taiping_Street_at_night,_Changsha.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从解放西路一端进，先由南端定位贾谊故居和麻石主街。",
+        "route": [
+          {
+            "heading": "从解放西路看南端",
+            "text": "从解放西路拐进主街，先认太平街28号的贾谊故居门面。若能入内，可先找院北的长怀井，再看太傅殿，留意建筑题额如何称呼贾谊。",
+            "source": "https://www.hunan.gov.cn/hnszf/c101474/202108/t20210827_20403812.html"
+          },
+          {
+            "heading": "沿横巷辨认街区格局",
+            "text": "沿主街往五一大道走，拐进金线街看麻石路，再从孚嘉巷口回望主街。沿途可留意乾益升粮栈、利生盐号等旧址的标牌，过去买卖粮盐的店铺就开在这片鱼骨状街巷里。",
+            "source": "https://zh.wikipedia.org/wiki/太平街历史文化街区"
+          },
+          {
+            "heading": "从横巷回看老街外沿",
+            "text": "在金线街或孚嘉巷选一条拐入，再回主街对照铺面与居住巷的宽度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "逛老屋或只走一段市街",
+            "text": "偏历史先看可开的故居。只散步从主巷取一条横巷就能看到两种尺度。"
+          }
+        ],
+        "practical": [
+          "晚间人流集中，想看门面建议白天，湿麻石处慢走。"
+        ],
+        "foodPlan": "臭豆腐点少量先尝原味，再加汤汁。糖油粑粑当甜口分几个即可。"
+      }
     },
     {
       "id": "du-fu-river-pavilion",
@@ -898,7 +1089,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
           "credit": "https://commons.wikimedia.org/wiki/File:Xiangjiang_River_and_Du_Fu_Pavilion,_Changsha,_China.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从西湖桥周边找湘江东岸的阁和临水平台。",
+        "route": [
+          {
+            "heading": "从西湖桥一带看四层飞檐",
+            "text": "先到西湖路与湘江中路交会一带的滨江步道，退开取全景，再靠近看朱柱、格栅窗和云纹石栏。转身朝西，在江面上辨认近处的橘子洲和远处的岳麓山。",
+            "source": "https://zh.wikipedia.org/wiki/杜甫江阁"
+          },
+          {
+            "heading": "进阁先看杜甫纪念厅",
+            "text": "如当日可入阁，先找杜甫纪念厅，从中央塑像看到介绍生平的墙面。时间有限就看完纪念厅，出楼到江边换一个角度看高台与水岸。",
+            "source": "https://en.wikipedia.org/wiki/Du_Fu_River_Pavilion"
+          },
+          {
+            "heading": "读完杜甫再贴岸远望",
+            "text": "从纪念厅出来退到江边，找四层飞檐与江面光带。看清纪念楼与诗人时代的关系。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "外观短停或入阁",
+            "text": "只来拍楼阁就在临江步道停。想看诗人与长沙联系再安排进厅，亮灯等待另计。"
+          }
+        ],
+        "practical": [
+          "江岸风大时可先看室内，阁楼与岸边开放安排分开判断。"
+        ],
+        "foodPlan": "时间富余可吃一份口味虾共同剥，选辣度配饭。紫苏桃子姜只买小份压口味。"
+      }
     },
     {
       "id": "kaifu-temple",
@@ -1019,7 +1240,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Kai_Fu_Temple_1.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从城北的山门进，按照场内顺序走中轴。",
+        "route": [
+          {
+            "heading": "从山门沿中轴看殿宇",
+            "text": "先在山门外认横匾上的“古开福寺”，看门前的石狮与石象。入内循中轴经过三圣殿，到大雄宝殿，再回望前后几重院落的对称关系。",
+            "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+          },
+          {
+            "heading": "看钟鼓楼，再往湖边走",
+            "text": "离开中轴后留意两侧钟鼓楼的相对位置，再找碧浪湖和回步桥。遇到礼佛或诵经，可沿院侧慢走，给殿门和中央通道留出空间。",
+            "source": "https://zh.wikipedia.org/wiki/开福寺_(长沙)"
+          },
+          {
+            "heading": "到湖边回看钟鼓楼高度",
+            "text": "穿过正殿后回看两侧楼的位置，再到碧浪湖对照寺院轴线和自然水面。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "主殿为主或加湖",
+            "text": "人多时先留山门至正殿。想放慢再加湖边短段，别在礼拜处停拍。"
+          }
+        ],
+        "practical": [
+          "入殿和水岸开放可能各异，照现场牌示行走。"
+        ],
+        "foodPlan": "寺前素面先尝原汤，有蔬食就配一小份。想吃家常正餐回城点豆豉蒸排骨。"
+      }
     }
   ]
 }

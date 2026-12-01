@@ -148,7 +148,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%9D%AD%E5%B7%9E.%E6%9B%B2%E9%99%A2%E9%A3%8E%E8%8D%B7%EF%BC%88%E8%8D%B7%E8%8A%B1%E5%B1%95%EF%BC%89_-_panoramio_(1).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3.5 小时",
+        "start": "从北山街去跨虹桥，先辨外湖与曲院荷塘。",
+        "route": [
+          {
+            "heading": "北口先认两边水面",
+            "text": "地图点落在苏堤北口一带。由北山街往南走到跨虹桥，东侧是开阔的外西湖，西侧是岳湖方向的曲院水面。想走短程，可看过东浦桥便折返。",
+            "source": "https://mapcarta.com/N4427429072"
+          },
+          {
+            "heading": "跨虹桥西侧转入曲院",
+            "text": "先找跨虹桥畔的曲院风荷御碑，再沿岳湖向玉带桥走。从桥头平视，荷叶、拱桥和远处山峦会依次叠在一起。",
+            "source": "https://wbdl.hzwbzx.cn/house?id=113"
+          },
+          {
+            "heading": "全程走到映波桥",
+            "text": "想走完约二点八公里长堤，就从北口继续向南，在压堤桥畔找苏堤春晓御碑，再经过望山、锁澜、映波三桥，从花港观鱼一侧收尾。",
+            "source": "https://zh.wikipedia.org/wiki/苏堤"
+          },
+          {
+            "heading": "过两座桥回看堤线",
+            "text": "先站低处看两侧水宽，登桥再观察长堤在两岸山体间的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "北段短走或贯通南岸",
+            "text": "只想看荷塘和一两座桥可回北口。有余力再走全堤至映波桥。"
+          }
+        ],
+        "practical": [
+          "全苏堤较长，盛夏傍晚走更凉快，南北两端交通分开计划。"
+        ],
+        "foodPlan": "孤山用餐时点小份西湖醋鱼先尝酸甜，藕粉适合作散步后的小点。"
+      }
     },
     {
       "id": "lingyin-temple",
@@ -274,7 +309,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E6%B5%99%E6%B1%9F%E7%9C%81%E6%9D%AD%E5%B7%9E%E5%B8%82%E7%81%B5%E9%9A%90%E5%AF%BA%E7%9F%B3%E7%AA%9F%E4%BD%9B%E5%83%8F%E9%9B%95%E5%88%BB.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "进飞来峰游线先沿冷泉溪找岩壁，认清灵隐寺入口。",
+        "route": [
+          {
+            "heading": "先沿冷泉溪辨认石龛",
+            "text": "顺溪走到飞来峰岩壁，先找青林洞一带的早期三尊像，再找溪边袒腹微笑的布袋弥勒与环绕其旁的罗汉。观察洞口光线如何照出浮雕的层次。",
+            "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+          },
+          {
+            "heading": "入寺后沿中轴抬头看",
+            "text": "先辨认天王殿东西两侧刻有经文和浮雕的经幢，再沿中轴穿过庭院，到院中抬头数大雄宝殿的三重屋檐。遇礼佛或诵经人群，在两侧停步观察。",
+            "source": "https://en.wikipedia.org/wiki/Lingyin_Temple"
+          },
+          {
+            "heading": "对照岩龛与寺院尺度",
+            "text": "沿溪选一尊石像观察崖面方向，后来到大雄宝殿前读殿高和院落开敞程度。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看石佛或再看殿宇",
+            "text": "时间紧只看冷泉溪主要龛位。想读两种佛教营建再加寺院中轴。"
+          }
+        ],
+        "practical": [
+          "内外景区的开放和票务可能不同，临水石阶雨后滑。"
+        ],
+        "foodPlan": "在寺边选一份罗汉面尝素浇头。继续往下走可带一只灵隐菜包。"
+      }
     },
     {
       "id": "leifeng-pagoda",
@@ -400,7 +465,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Leifeng_Pagoda_and_Willow_Tree_across_West_Lake.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "先从夕照山脚看塔口与湖边方向，再决定从塔底遗址上行。",
+        "route": [
+          {
+            "heading": "先读旧塔遗址",
+            "text": "到塔底先看遗址展示，从石砌底座与残砖辨认原塔范围，再看地宫和出土文物的说明，理清脚下的古塔与头顶的新塔各是什么年代。",
+            "source": "https://wbdl.hzwbzx.cn/house?id=85"
+          },
+          {
+            "heading": "从栏边辨认西湖地形",
+            "text": "登高远看时，先从西侧认苏堤的狭长轮廓，再找外湖的岛和北边宝石山上的保俶塔。想把塔本身收入湖景，可以走到南山路长桥公园，从水边回望。",
+            "source": "https://en.wikipedia.org/wiki/West_Lake"
+          },
+          {
+            "heading": "把旧基址和新塔框景接起来",
+            "text": "先看石座与留存砖段，登高后沿栏边认苏堤、岛和山脊，用不同窗向重读湖形。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "遗址短线或高层看湖",
+            "text": "雾大或拥挤时先保塔底。能见度好才给楼上找方位留时间。"
+          }
+        ],
+        "practical": [
+          "塔内垂直交通与排队另算，想看日落先确认实际下塔时间。"
+        ],
+        "foodPlan": "南山路坐下可分一碗宋嫂鱼羹，尝酸香后再选莼菜汤作清口。"
+      }
     },
     {
       "id": "xixi-wetland",
@@ -548,7 +643,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Zhoujiacun_Entrance_of_Xixi_National_Wetland_Park_20250125.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2.5–4 小时",
+        "start": "偏水上从周家村找开放船线，偏陆路从福堤一带找适合的入口。",
+        "route": [
+          {
+            "heading": "想贴近水面，从周家村起步",
+            "text": "从周家村往烟水渔庄和深潭口走，也可选择坐船看这两个点。在烟水渔庄附近留意塘埂怎样分隔水面，抵达深潭口再看开阔河汊，顺路往蒋村集市与河渚街走。",
+            "source": "https://acv.zju.edu.cn/site/bgxw_view.html?id=2658"
+          },
+          {
+            "heading": "想步行，从福堤北端走",
+            "text": "从文二西路一侧上福堤，先往河渚街找河渚塔和古戏台，再沿堤南走一段。走上带“福”字的桥，回头看左右两侧河港和鱼塘的形状。",
+            "source": "https://www.eco.gov.cn/news_info/40310.html"
+          },
+          {
+            "heading": "到深潭口读水村的高度",
+            "text": "沿塘边看围埂怎么划出水面，到深潭口再看岸、桥与龙舟活动区所占空间。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "走福堤或坐船",
+            "text": "不赶闭环就沿福堤走一段。想贴近芦苇和鱼塘，再挑一条接得上返程的船线。"
+          }
+        ],
+        "practical": [
+          "各片区入口与上船点分散，预约、候船和回城交通要独立估时。"
+        ],
+        "foodPlan": "想试米酒小杯即可，另配一份主食。火柿等时令点心问当天供应再买。"
+      }
     },
     {
       "id": "gongchen-bridge",
@@ -691,7 +816,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Gongchen_Bridge_01_2013-07.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "先从东岸运河广场看桥侧，再过桥进桥西街巷。",
+        "route": [
+          {
+            "heading": "从东岸先看三孔",
+            "text": "从运河广场一侧到东岸，先沿河向南走几步，看中孔与两侧矮拱的比例。再循桥面石阶上桥，留意石栏柱顶的莲瓣和脚下桥面的坡度。",
+            "source": "https://zh.wikipedia.org/wiki/拱宸桥"
+          },
+          {
+            "heading": "过桥辨认旧厂房",
+            "text": "下桥从西堍入桥弄街，再拐进小河路。沿中国扇博物馆一带看纱厂旧屋，继续找原土特产仓库改建的中国伞博物馆，对照厂房和仓库的外观。",
+            "source": "https://zh.wikipedia.org/wiki/桥西历史文化街区"
+          },
+          {
+            "heading": "在岸下找石拱的跨水关系",
+            "text": "过桥后沿开放水岸回望桥墩、旧码头与厂房，桥顶看的是水路方向，低处才看得清拱形。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看桥或加一处展馆",
+            "text": "短停看三孔与桥西一条巷。想读工业遗存再查附近一处展馆开放。"
+          }
+        ],
+        "practical": [
+          "桥坡与临水路高差较明显，雨天走岸边平路仍能看全桥。"
+        ],
+        "foodPlan": "吃主食可选一碗片儿川，先尝汤和雪菜。晚些到胜利河再分吃小菜。"
+      }
     },
     {
       "id": "hefang-street",
@@ -837,7 +992,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E4%BA%95%E5%B7%B7_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从四拐角定向，认河坊街主线和大井巷入口。",
+        "route": [
+          {
+            "heading": "先到四拐角认店屋",
+            "text": "从吴山广场一侧沿河坊街向东，走到中山中路交叉口，再抬头看上层的砖墙、拱形门窗和山花。万隆与孔凤春的旧址分占两个街角。",
+            "source": "https://zh.wikipedia.org/wiki/四拐角近代建筑"
+          },
+          {
+            "heading": "从主街折入大井巷",
+            "text": "沿街认胡庆余堂的大字墙，再进大井巷找药号门楼与钱塘第一井。想继续看老城街巷，可回到中山中路向南走到鼓楼。",
+            "source": "https://zh.wikipedia.org/wiki/胡慶餘堂"
+          },
+          {
+            "heading": "在大井巷找老药号与旧井",
+            "text": "从大铺面回到窄巷，观察门墙和井边位置，别把整条街当作同一时期建成。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "看药号或小吃快走",
+            "text": "喜欢旧铺的可在大井巷多停。只逛吃就从四拐角择一端走。"
+          }
+        ],
+        "practical": [
+          "节日部分石板巷拥挤，等现做小吃站到不挡巷口的一侧。"
+        ],
+        "foodPlan": "葱包烩先尝酱，再按口味加辣。想带走甜口买小份定胜糕。"
+      }
     },
     {
       "id": "tea-museum",
@@ -971,7 +1156,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%9B%BD%E8%8C%B6%E5%8F%B6%E5%8D%9A%E7%89%A9%E9%A6%86%E5%8F%8C%E5%B3%B0%E9%A6%86%E5%8C%BA,_2022-05-01_01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "导航到龙井路88号双峰馆区，认清馆区区别再开始。",
+        "route": [
+          {
+            "heading": "先确认双峰馆区，再看西湖龙井展",
+            "text": "导航选龙井路88号。先进“南方嘉木”中华茶文化展，比较器具和饮法的变化，再到“注春啜香”西湖龙井茶专题展，留意鲜叶与干茶的形状差别。",
+            "source": "https://www.teamuseum.cn/message/memorabilia.htm"
+          },
+          {
+            "heading": "出展厅看茶树，按兴趣选第二馆",
+            "text": "沿双峰馆区的园路看成行茶树和溪水。想看不同国家怎样喝茶，再另去翁家山268号的龙井馆区，把时间留给世界茶文化展。",
+            "source": "https://www.teamuseum.cn/mobile/basicIntroduction.htm"
+          },
+          {
+            "heading": "把茶展里的叶形带到园中",
+            "text": "选一组茶具与制茶说明，再沿茶园辨新叶、成株和栽种行距。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "茶史或动线再接茶园",
+            "text": "时间少只看一展厅加一小段茶树。愿意多走才加第二馆。"
+          }
+        ],
+        "practical": [
+          "茶园游走受天气影响，雨后留在开放展厅，有山路时避开湿泥。"
+        ],
+        "foodPlan": "尝龙井时先饮清茶辨香，附近坐餐可选龙井虾仁与清淡蔬菜搭配。"
+      }
     },
     {
       "id": "liuhe-pagoda",
@@ -1097,7 +1312,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Liuhe_Pagoda_(The_interior).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "在月轮山塔脚先找看檐口的开阔处，再定位临江方向。",
+        "route": [
+          {
+            "heading": "在塔脚数檐",
+            "text": "沿月轮山坡上行，接近塔身后先在开阔处停一下，从八角轮廓数外檐。能登塔时，再对照塔内七层的层数，注意回廊怎样绕过砖砌塔壁。",
+            "source": "https://en.wikipedia.org/wiki/Liuhe_Pagoda"
+          },
+          {
+            "heading": "转向江面看钱塘江大桥",
+            "text": "绕到临江一面，先找东侧钱塘江大桥的钢桁架，再顺着江面看两岸堤线。想同时看江和塔，走远一些回望月轮山的树冠与塔檐。",
+            "source": "https://hznews.hangzhou.com.cn/chengshi/content/2022-09/04/content_8345267.htm"
+          },
+          {
+            "heading": "从檐下转去江桥",
+            "text": "数过层檐后在开放一侧换角度看塔的立面，再看钱塘江大桥和江道。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看塔外或进塔",
+            "text": "楼梯不便就在塔脚与临江处切换。想看内部构造再核对登塔开放。"
+          }
+        ],
+        "practical": [
+          "江风与塔内台阶会影响路线，塔内外逛完后按原山路回。"
+        ],
+        "foodPlan": "到江洋畈附近用餐可分小份东坡肉，配应季油焖笋或绿叶菜。"
+      }
     }
   ]
 }

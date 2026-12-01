@@ -9,13 +9,13 @@
   <link rel="icon" href="./media/seal.svg" type="image/svg+xml">
   <link rel="stylesheet" href="./beijing.css">
   <script type="module" src="./beijing.js"></script>
-  <script type="module" src="./city-links.js"></script>
+  <script type="module" src="./city-links.js?v=relocated"></script>
 </head>
 <body>
   <header class="site-header">
     <div class="wrap header-inner">
       <a href="../" class="brand"><span class="mark" data-icon="palace"></span><span>山野中国<small>SHANYE ATLAS</small></span></a>
-      <nav aria-label="主导航"><a href="../#explore">全国地图</a><a href="#places" aria-current="page">北京地图</a><a href="#city-atlases">城市旅行地图</a></nav>
+      <nav aria-label="主导航"><a href="../#explore">全国地图</a><a href="#places" aria-current="page">北京地图</a><a href="../#city-atlases">城市旅行地图</a></nav>
       <button class="button header-tool" id="map-tools" type="button"><span data-icon="layers"></span> 地图工具</button>
     </div>
   </header>
@@ -25,7 +25,7 @@
       <div class="hero-inner">
         <h1 id="title" aria-label="北京旅行地图"><span class="hero-city">北京</span><span class="hero-title-part">旅行地图</span></h1>
         <p class="hero-subtitle">从明清宫城、老城水系到现代建筑。沿地图阅读北京的 14 处地点。</p>
-        <div class="hero-actions"><a href="#places" class="hero-button"><span data-icon="map"></span> 探索北京</a><a href="#city-atlases" class="hero-button hero-cities">探索其他城市</a></div>
+        <div class="hero-actions"><a href="#places" class="hero-button"><span data-icon="map"></span> 探索北京</a><a href="../#city-atlases" class="hero-button hero-cities">探索其他城市</a></div>
       </div>
       <figure class="hero-image">
         <img src="./media/hero.webp" alt="北京故宫午门" class="hero-photo" fetchpriority="high">
@@ -104,12 +104,6 @@
       <div class="photo-spots-grid" id="photo-spots-grid"></div>
     </section>
 
-    <section class="wrap city-atlases" id="city-atlases" aria-labelledby="city-atlases-title">
-      <div class="section-head"><div><h2 id="city-atlases-title">城市旅行地图</h2><p>用景点分布图选下一站，再读名片、路线和笔记。</p></div></div>
-      <div id="city-atlas-links" class="city-atlas-links"></div>
-      <details id="city-selection"><summary>城市怎么选</summary><p>城市地图参考节假日出游数据与各地旅行特色选编，涵盖海滨、古城、山地、泉水、陶瓷和黄河风光。北京另有独立深度地图。</p><ul></ul></details>
-    </section>
-
     <section class="wrap references-section" id="beijing-reading" aria-labelledby="reading-title">
       <div class="section-head">
         <div><h2 id="reading-title">维基百科延伸阅读</h2><p>景点名片与游览正文译写自对应词条。</p></div>
@@ -125,7 +119,7 @@
   <footer class="site-foot">
     <div class="wrap footer-inner">
       <a href="../" class="brand"><span class="mark" data-icon="palace"></span><span>山野中国<small>SHANYE ATLAS</small></span></a>
-      <div><button class="link-button" type="button" id="credits">地图与照片来源</button><a href="../#explore">返回全国地图</a></div>
+      <div><button class="link-button" type="button" id="credits">地图与照片来源</button><a href="../#explore">返回全国地图</a><a href="../#city-atlases" id="city-atlases">探索城市旅行地图</a></div>
     </div>
   </footer>
 

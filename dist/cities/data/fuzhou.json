@@ -110,7 +110,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Wenlufang_in_Fuzhou_in_March_21%2C2015.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "2–3 小时",
+        "start": "从南后街进片区，以文儒坊和郎官巷为两个支线选择。",
+        "route": [
+          {
+            "heading": "从南后街拐进一条坊和一条巷",
+            "text": "先用南后街认南北，再在文儒坊看高墙转折、在郎官巷找旧宅入口。进宅院之前看门神、门罩和门槛，再比较院内采光。",
+            "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+          },
+          {
+            "heading": "查一处故居的入馆要求",
+            "text": "林觉民与冰心故居或严复故居可按兴趣选择。不同院落开放和票务独立核对，临近闭门时也可只走公共街巷。",
+            "source": "https://zh.wikipedia.org/wiki/三坊七巷"
+          },
+          {
+            "heading": "比较一条坊与一条巷的入门尺度",
+            "text": "看门墙与石铺宽度，从主街拐进文儒坊、郎官巷各停一次。进一处开放故居，把院内进深与街面联系起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "主街加一巷或做两条支线",
+            "text": "时间紧用主街和一条巷看尺度。想读人物史再预约或查访一间开放故居，避免赶太多院落。"
+          }
+        ],
+        "practical": [
+          "同一街区的各故居入馆安排可能不同，居民院门从公共巷道观察。"
+        ],
+        "foodPlan": "在南后街先吃肉燕汤，把闽式糕点留给以后的茶歇，适合多挑小份。"
+      }
     },
     {
       "id": "shangxiahang",
@@ -211,7 +241,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:20181004_%E7%A6%8F%E5%B7%9E%E4%B8%8A%E4%B8%8B%E6%9D%AD_02.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从三捷河边找桥与两岸步道，以河线定往返方向。",
+        "route": [
+          {
+            "heading": "从三捷河读水陆关系",
+            "text": "在小桥上认水边民居、街道和巷口，再去下杭路看茶号或会馆。清晨光线适合拍河面，傍晚适合把街灯与旧楼放在一幅画里。",
+            "source": "https://zh.wikipedia.org/wiki/上下杭"
+          },
+          {
+            "heading": "停一停看旧商号门面",
+            "text": "别只沿主路走，留意标出旧商号的门牌，站在街上对比开间和门洞。想与烟台山串游，可查台江一侧通往闽江南岸的步行路线。",
+            "source": "https://zh.wikipedia.org/wiki/上下杭"
+          },
+          {
+            "heading": "从河桥转入商埠沿街面",
+            "text": "在桥边找装卸与街巷相接的关系，再到旧商号或会馆外读墙面、招牌和门宽，回河边时换一侧看。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "三捷河短线或加会馆外观",
+            "text": "想看老商埠走一段河岸并过桥。时间够再转入街巷看一两个会馆的门面。"
+          }
+        ],
+        "practical": [
+          "部分会馆或商号门面限外观，夜间靠河只走光线充足的公共步道。"
+        ],
+        "foodPlan": "上午先喝锅边糊配小菜，晚一点转台江可点肉燕和鱼丸，一人各一碗或搭配着分。"
+      }
     },
     {
       "id": "yantai-hill",
@@ -317,7 +377,37 @@
           "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E7%85%99%E8%87%BA%E5%B1%B1%E5%85%AC%E5%9C%92%E5%8F%A4%E7%85%99%E8%87%BA.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从仓前路附近上坡，出发前确保公园与回程出入口在步行范围。",
+        "route": [
+          {
+            "heading": "先看上坡再找旧建筑",
+            "text": "从仓前路沿可步行的小街入山，留意不同高度的挡墙、屋顶和窗框。驻足看门牌时给台阶留出通道，有围栏的建筑从外侧看。",
+            "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+          },
+          {
+            "heading": "到公园月宫门收束路线",
+            "text": "坡顶公园适合歇脚。若还想看江面，把海关建筑、石墙和闽江放在一条由高到低的步行线上。",
+            "source": "https://zh.wikipedia.org/wiki/烟台山_(福州)"
+          },
+          {
+            "heading": "在坡上对照门廊和街面高差",
+            "text": "路过旧建筑时找一处仍可看平台、台阶或围墙的角度，到月宫门后回望沿坡排列的街廓。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "上坡看外观或多走公园",
+            "text": "时间紧用一段主坡和一栋旧建筑外观。时间足再进开放公园，把月宫门作折返点。"
+          }
+        ],
+        "practical": [
+          "坡路石阶和转角多，建议从下坡侧返回仓前路，雨后尤其注意地面。"
+        ],
+        "foodPlan": "仓前路先来一碗粉干，想吃芋泥可少量点一份，两人分享免得下午吃得太重。"
+      }
     },
     {
       "id": "gushan-yongquan",
@@ -413,7 +503,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Fuzhou_Yongquan_Si_2019.03.12_14-13-38.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "3–4.5 小时，依上下山方式",
+        "start": "鼓山脚下先按体力和当天安排决定接驳或步行，再把涌泉寺设为主停点。",
+        "route": [
+          {
+            "heading": "选好上山方式",
+            "text": "先确认鼓山登山道、景区接驳或缆车当日运营情况。体力充足再选绕行，主要看寺院则给山门前陶塔、大殿和放生池留时间。",
+            "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+          },
+          {
+            "heading": "读摩崖石刻时留意分岔",
+            "text": "寺院及山路的进出是两套动线，离开主院前认好返程路标。遇到湿滑陡阶就减少支路，不在落差边缘找机位。",
+            "source": "https://zh.wikipedia.org/wiki/涌泉寺_(福州)"
+          },
+          {
+            "heading": "从陶塔进院再辨石刻方向",
+            "text": "山门前比较两座陶塔的形态，按开放顺着殿堂慢慢走。加石刻时先辨分岔位置和回寺方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "半山寺院短线或加石刻支路",
+            "text": "只看涌泉寺按较省力方式上下山。想走石刻，把返程时间单列，天气差时缩回主路线。"
+          }
+        ],
+        "practical": [
+          "鼓山台阶遇湿易滑，摩崖遗迹不触摸，交通与步道以当日安排为准。"
+        ],
+        "foodPlan": "山脚先吃锅边配小菜，把热食安排在登山前。回市区要补一餐可点鱼丸汤和主食。"
+      }
     },
     {
       "id": "xichan-temple",
@@ -514,7 +634,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:Sa-sieng-se.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从寺前步行入口到天王殿，先按公开通道看中轴。",
+        "route": [
+          {
+            "heading": "从天王殿向里找中轴",
+            "text": "走过山门后留意院落之间的高差与两侧配殿。看到寺内宝塔时可退至广场边观察塔的层级。",
+            "source": "https://zh.wikipedia.org/wiki/西禅寺"
+          },
+          {
+            "heading": "把湖边和古井放进一段环线",
+            "text": "沿开放步道绕放生池，观察荔枝树、旧碑和水景。礼佛活动时给香客留出路线。",
+            "source": "https://zh.wikipedia.org/wiki/西禅寺"
+          },
+          {
+            "heading": "在水边找一处能看到园林和殿堂的位置",
+            "text": "经过古井、荔枝与水面时比较周围植被和殿宇高低，绕回主路再找塔或高大屋檐的方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "中轴短线或加古井、湖边",
+            "text": "时间紧只走一进一进的正面殿堂。愿意慢看就在水边和古井串一个可通行的小环。"
+          }
+        ],
+        "practical": [
+          "院内有宗教活动，进殿与取景按提示。临水路面可能潮湿。"
+        ],
+        "foodPlan": "近处先点福州拌面，配一碗汤。正餐想吃甜酸口，可点荔枝肉并加一份青菜。"
+      }
     },
     {
       "id": "fuzhou-west-lake",
@@ -609,7 +759,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:%E7%A6%8F%E5%B7%9E%E8%A5%BF%E6%B9%96%E5%85%AC%E5%9B%AD_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时，博物院另计",
+        "start": "从靠柳堤的入口先进园，看亭桥和小岛后再确定折返方向。",
+        "route": [
+          {
+            "heading": "沿柳堤先走一小段",
+            "text": "从湖边选步道通向开化屿，别急着走整圈。赏水可换多个角度，停在能同时看见近树、中桥、远山的位置。",
+            "source": "https://zh.wikipedia.org/wiki/福州西湖"
+          },
+          {
+            "heading": "想看文物另给博物院时间",
+            "text": "西湖和福建博物院邻近，日光好时先保留湖岸，坏天气也可查博物院当天展览和预约。两边入口可分开确认。",
+            "source": "https://zh.wikipedia.org/wiki/福建博物院"
+          },
+          {
+            "heading": "过堤后从岛边回看柳岸",
+            "text": "比较堤上遮阴、岛边水面与近处建筑，在一处榕荫下停一停，看看桥是否把两段岸线连起来。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "柳堤短线或留一段给福建博物院",
+            "text": "短走只绕柳堤和邻近亭桥。想看文物则另排可入馆时段，公园只走连接的一段。"
+          }
+        ],
+        "practical": [
+          "湖边大树多，暴雨或风大时避开临水狭窄路。博物院和公园依各自安排开放。"
+        ],
+        "foodPlan": "走完就地喝鱼丸汤，饿些到湖滨路找一碗热线面，汤头与主食可以分着点。"
+      }
     },
     {
       "id": "lin-zexu-memorial",
@@ -704,7 +884,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
           "credit": "https://commons.wikimedia.org/wiki/File:East_Gate_of_Lin_Zexu_Memorial_Hall_20230825.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从澳门路入林文忠公祠，先看屏门和院落转折。",
+        "route": [
+          {
+            "heading": "进馆前先读屏门和轴线",
+            "text": "在澳门路找到场馆入口，先观察院落怎样布置，再看展览如何利用空间叙述人物。入馆条件和展厅开放以场馆公告为准。",
+            "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+          },
+          {
+            "heading": "挑主线看文献",
+            "text": "想完整理解人物，可顺仕宦、禁烟、谪戍几个阶段对照展签。出门北上衔接三坊七巷，比较纪念建筑和日常居住的布局。",
+            "source": "https://zh.wikipedia.org/wiki/林则徐纪念馆"
+          },
+          {
+            "heading": "选时间线上一份材料读透",
+            "text": "对照展签和地图，挑一件与任职、禁烟或晚年行迹有关的材料，离开展厅后再回看祠堂如何承担纪念功能。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "祠堂短线或跟人物线走全馆",
+            "text": "时间紧走院落和一个文献展段。想完整理解生涯，给人物线留一小时以上，再回南后街。"
+          }
+        ],
+        "practical": [
+          "不同陈列可能分散在数个院落，出入口按馆方指引，小房间里给参观者留动线。"
+        ],
+        "foodPlan": "澳门路一带可吃肉燕汤，时间允许就在南街找一杯福州茉莉花茶慢慢喝。"
+      }
     },
     {
       "id": "zhenhai-tower",
@@ -804,7 +1014,37 @@
           "licenseUrl": "",
           "credit": "https://commons.wikimedia.org/wiki/File:Zhenhai_seven-star_jars.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从屏山公园入口先选往镇海楼的主步行道。",
+        "route": [
+          {
+            "heading": "从屏山公园步行上楼",
+            "text": "沿开放路径上坡，比从城里远望更容易看清楼体和台基，抵达后可沿广场外围找旧城方向。景观能见度受天气影响。",
+            "source": "https://zh.wikipedia.org/wiki/镇海楼_(福州)"
+          },
+          {
+            "heading": "绕到侧面辨认七星缸",
+            "text": "从不同角度看缸口和星形排布。若把步行路线延伸到华林寺，可对照当代复建的楼和保存较早的木构大殿。",
+            "source": "https://zh.wikipedia.org/wiki/华林寺大殿"
+          },
+          {
+            "heading": "从侧面与朝城一侧读用意",
+            "text": "辨完七星缸后，在可开放观景平台看屏山与城面，再回到楼侧找层叠的城楼轮廓。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "屏山短线或查开放后登楼",
+            "text": "只想散步从公园到楼前可完成眺望和建筑观察。楼内开放且体力合适，再加一段上下台阶。"
+          }
+        ],
+        "practical": [
+          "上坡和观景点的可达性受天气及开放安排影响，雨后用较宽主路回城。"
+        ],
+        "foodPlan": "从鼓屏路下山可喝一碗热锅边，下午慢一点则配福州茉莉花茶和少量糕点。"
+      }
     }
   ]
 }

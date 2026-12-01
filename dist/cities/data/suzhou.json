@@ -140,7 +140,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Humble_garden_distant_fragrance_hall.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "进园后先找中部池面，选一个能看到远香堂的岸边站位。",
+        "route": [
+          {
+            "heading": "先把中部池面看完整",
+            "text": "从入园口进园后留时间给远香堂附近的开阔水面，再从小飞虹一带回望。贴着水面低看和站在廊中远看，荷叶、石岸和屋檐的比例会不同。"
+          },
+          {
+            "heading": "到西部找窄景与窗景",
+            "text": "转进西部廊院，留意水道变窄之后，墙窗和走廊怎样裁景。若还要看苏州博物馆本馆，分别确认两个景点的入场时间，把步行缓冲留在东北街。"
+          },
+          {
+            "heading": "用三个位置追一座廊桥",
+            "text": "在开阔岸边、转廊和一扇窗前分别看同座桥，比较它如何从全景变成框景。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "中部精看或再加西部",
+            "text": "短时只围中央池面。想看狭长空间再加西部窗景。"
+          }
+        ],
+        "practical": [
+          "窄桥、假山和廊下容易排人，停留时不要占住拐弯处。"
+        ],
+        "foodPlan": "外面先吃一碗苏式汤面，浇头和汤分开尝。合桌再点松鼠鳜鱼，甜酸酱可以少淋。"
+      }
     },
     {
       "id": "suzhou-museum",
@@ -262,7 +290,41 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Garden_Rocks_at_the_Central_Water_Court.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "确认预约苏博本馆，入内从水院和白墙定方向。",
+        "route": [
+          {
+            "heading": "先确认预约的是本馆",
+            "text": "搜索东北街的苏州博物馆本馆，和位于苏州高新区的西馆分开规划。想参观当期专题，先对馆方预约页面核清馆区和入场方式。"
+          },
+          {
+            "heading": "先看水院和采光，再挑展柜",
+            "text": "进入新馆可先去中央水院看白墙、石山和倒影，再挑书画、瓷器或文人案头器物的一类慢看。建筑动线允许时，接着去忠王府，比较屋架、门扇和彩绘。"
+          },
+          {
+            "heading": "用两处天光对照古今",
+            "text": "现代馆内先看片石与光线方向，再去忠王府开放院落找窗、柱和屋檐。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "先读建筑或先看器物",
+            "text": "喜欢建筑以水院和旧府为主。专题展有目标就选两个展柜细读。"
+          }
+        ],
+        "practical": [
+          "本馆与西馆相隔远，现场预约和忠王府动线先看馆方安排。"
+        ],
+        "foodPlan": "门口点心店可以买一小块苏式糕团。若要用餐，枫镇大面的肉和汤分着尝。",
+        "refs": [
+          {
+            "label": "苏州博物馆本馆信息",
+            "url": "https://visitsz.wglj.suzhou.com.cn/venue-detail.aspx?Id=37"
+          }
+        ]
+      }
     },
     {
       "id": "lingering-garden",
@@ -389,7 +451,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Lingering_garden_zigzag_hallway.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2 小时",
+        "start": "进门按短廊走，在第一处开敞水院辨出转向。",
+        "route": [
+          {
+            "heading": "从入口窄廊走到开阔水院",
+            "text": "不要匆匆穿过入园廊，让视线先适应墙、窗与拐角。进入中部后，抬头辨认亭台和石岸，再回头找刚才连通水院的门洞。"
+          },
+          {
+            "heading": "给冠云峰留三个站位",
+            "text": "在冠云峰前先退到能看到整块石形的位置，再靠近看孔洞和褶皱，最后从侧廊观察石与墙面怎样互为背景。五峰仙馆与庭院相邻，可顺势看厅堂构造。"
+          },
+          {
+            "heading": "从墙边到冠云峰下看透空",
+            "text": "先从廊下用漏窗看峰，再从开敞侧看峰石孔洞和背后的厅堂。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "水院短线或加冠云峰",
+            "text": "只留一小时可走入口与池边。喜爱太湖石再给冠云峰、五峰仙馆留时间。"
+          }
+        ],
+        "practical": [
+          "庭院和游廊连得紧，人多就绕开最窄处或等转角放空再拍。"
+        ],
+        "foodPlan": "出园到西园寺一带选素浇面，浇头先少拌。蟹壳黄适合分一只趁酥吃。"
+      }
     },
     {
       "id": "tiger-hill",
@@ -516,7 +606,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Sword_pond_tiger_hill_suzhou_2004_07_25.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "先过山脚入口找到千人石和上山的石阶方向。",
+        "route": [
+          {
+            "heading": "从千人石走近剑池",
+            "text": "沿主路到千人石找上行台阶，再进入剑池一带观察窄水、陡石壁和石刻。停在安全的观景位置，就能看出空间从开阔石坪向狭窄裂谷收拢。"
+          },
+          {
+            "heading": "在塔下换角度看砖檐",
+            "text": "绕到视线开阔处再看一轮塔身，留意每层砖檐和上部倾斜的方向。若想把山丘与水路连起来，可以去山塘街看通向虎丘的河道。"
+          },
+          {
+            "heading": "用台阶读三种地形",
+            "text": "千人石看开敞石面，剑池看窄水面和峭壁，到云岩寺塔旁再观察砖檐倾斜。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "剑池折返或登上塔坡",
+            "text": "腿脚不便只走到剑池近处。能登高才加塔周步行。"
+          }
+        ],
+        "practical": [
+          "雨后石阶积水，剑池附近只走开放行道。"
+        ],
+        "foodPlan": "要正餐可点红汤面，先尝汤再拌配料。酒酿饼适合下山后分一个。"
+      }
     },
     {
       "id": "hanshan-temple",
@@ -639,7 +757,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Pagoda_of_Hanshan_Temple.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "先从枫桥一带沿水判断寺院位置，再从开放入口进。",
+        "route": [
+          {
+            "heading": "先从枫桥看水路",
+            "text": "走到枫桥桥面，辨认城外旧水路如何穿过桥拱，再转回山门。若桥面人多，靠边短停，移到岸边还可以把桥、流水与船一起收进画面。"
+          },
+          {
+            "heading": "进寺把钟与碑分开看",
+            "text": "在殿前看院落如何由开到合，再依现场导向看看钟、题诗碑以及塔的不同位置。寺院礼佛动线与游客参观交错，依提示通行和拍照。"
+          },
+          {
+            "heading": "用碑和钟回读桥边夜泊",
+            "text": "先看诗碑落在哪个院，再沿导览找钟和殿。出寺回到桥上体会水道的视线。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只读枫桥，或再看寺里",
+            "text": "外面短停可看桥与水。要读诗文本身再进寺选诗碑和钟相关展。"
+          }
+        ],
+        "practical": [
+          "古桥坡道窄，过桥和停拍错开，礼拜处遵从提示。"
+        ],
+        "foodPlan": "素面宜先辨浇头，再拌一点酱。想加甜口可找一碗苏州糖粥。"
+      }
     },
     {
       "id": "pingjiang-road",
@@ -766,7 +912,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:The_stone_steps_and_houses_along_the_riverside_of_Pingjiang_Road_(6650476957).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从干将东路向北进平江河岸，顺着短桥标记转折。",
+        "route": [
+          {
+            "heading": "从干将东路向北走一段河岸",
+            "text": "从南口进，先看石板路与平江河处在怎样的高差，再沿河比较石拱桥、窄巷和临水门。拍屋檐倒影时可退到桥侧，给行人留空。"
+          },
+          {
+            "heading": "在桥口拐进支巷再决定是否上船",
+            "text": "想看安静的街景，可从河边转往大儒巷或钮家巷一带，留意宅门尺度和桥端石阶。若当天有合适船班，乘船可以补看墙脚和水门。"
+          },
+          {
+            "heading": "在支巷找水门和临河台阶",
+            "text": "从主街换到住家一侧，观察水边石阶与巷口距离，回到桥头再看主路。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "短岸线或船行",
+            "text": "走不了太远就择一段河岸和一条小巷。想上船先查看往返方向。"
+          }
+        ],
+        "practical": [
+          "居民小巷不宜大声围拍，节日桥头与船口留余量。"
+        ],
+        "foodPlan": "桂花鸡头米可先分小碗。三虾面看当季供应，浇头不妨先尝一口原味。"
+      }
     },
     {
       "id": "shantang-street",
@@ -883,7 +1057,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E5%B1%B1%E5%A1%98%E6%A1%A5.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从阊门侧到山塘桥，先辨街、河和两岸廊棚。",
+        "route": [
+          {
+            "heading": "从山塘桥看街与河的剖面",
+            "text": "以靠阊门的山塘桥附近为起点，先看桥如何把两岸的铺面与河道连起来，再走至通贵桥一带回望。河岸小台阶和不同檐口高度比店招更能解释街巷。"
+          },
+          {
+            "heading": "想避拥堵便沿河往西多走",
+            "text": "常见灯笼夜景集中在入口一带。经过桥头后沿河往西挑一段更宽或更安静的步道慢走，想接虎丘可根据体力、天色和桥梁通行情况决定。"
+          },
+          {
+            "heading": "靠桥头看商铺立面如何面水",
+            "text": "走一段堤岸后回看桥和建筑开口，水边和主街角度会看到不同入口。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "热门近段或再向西",
+            "text": "只看夜景到桥边即可。想安静走一程就往西，记好回程入口。"
+          }
+        ],
+        "practical": [
+          "傍晚桥口人流集中，别在跨桥中间停久。"
+        ],
+        "foodPlan": "想吃饭选苏式汤面配爆鱼。海棠糕和梅花糕挑一种趁热，吃完再走水边。"
+      }
     },
     {
       "id": "jinji-lake",
@@ -1014,7 +1216,35 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Jinji_Lake_Suzhou_November_2017_002.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–3 小时",
+        "start": "先决定湖西东方之门或李公堤开走，从相应一岸下车。",
+        "route": [
+          {
+            "heading": "湖西看东方之门与干净水面",
+            "text": "在东方之门附近走湖滨步道，以拱门轮廓和明暗交界定方向，再走到水边寻找能同时保留近岸和远岸的视角。若想看建筑正面，先确保站在行人空间。"
+          },
+          {
+            "heading": "选李公堤或湖东做第二段",
+            "text": "想看较有老堤意境的岸段，去李公堤沿桥堤慢走。更偏爱演出或现代城市空间，就选湖东文化艺术中心一带。湖面大，无须执着于徒步绕完整圈。"
+          },
+          {
+            "heading": "在岸线和旧堤各找一处",
+            "text": "先看湖面与楼群尺度，到了李公堤再比较堤的脊面、桥下水和岸边。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "湖西短线或加李公堤",
+            "text": "只来看新城天际线就在湖西绕一段。想读旧堤再到李公堤，不强行环湖。"
+          }
+        ],
+        "practical": [
+          "湖区跨岸距离大，风大时走近停车站或轨道出口的路线。"
+        ],
+        "foodPlan": "湖西一碗面方便接步行。去李公堤坐餐再分一荤一素的苏帮菜。"
+      }
     }
   ]
 }

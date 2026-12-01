@@ -134,7 +134,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Square_Street,_Old_Town_of_Lijiang_1.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从较开阔的西侧进广场，先认向大石桥的东向街。",
+        "route": [
+          {
+            "heading": "从西侧看五花石广场",
+            "text": "先站在广场西侧找西河，再往场心走，看看铺地石色与几条主街的岔口。过去这里借河道高差放水洗街，沿边走一圈比匆匆穿过更容易看清地势。",
+            "source": "https://www.neac.gov.cn/seac/ztzl/nxz/fsxg.shtml"
+          },
+          {
+            "heading": "向东走到大石桥",
+            "text": "从广场沿五一街向东走约百米，在密士巷口找大石桥。先从河边看双拱，再上桥看五花石铺面和两岸贴水而建的屋子。",
+            "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%A4%A7%E7%9F%B3%E6%A1%A5"
+          },
+          {
+            "heading": "沿水巷看广场与桥怎么相接",
+            "text": "站到大石桥附近看临水民居、石桥与石板街，把回程选在另一条可通行支巷，最后回认广场方向。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "四方街短线或延走一段水巷",
+            "text": "时间紧在广场和大石桥之间往返。想看路网就选一个临水支巷小环，走完再找小吃。"
+          }
+        ],
+        "practical": [
+          "古城容易在相似巷口走重复，离开广场先记一个桥或水道地标，湿石板慢走。"
+        ],
+        "foodPlan": "在广场附近点一碟鸡豆凉粉分吃，蜜饯少量选两种，适合作饭后甜口。"
+      }
     },
     {
       "id": "mu-mansion",
@@ -255,7 +285,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E_%E6%9C%A8%E5%BA%9C_2026-04-01_01.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从忠义坊进场，把议事厅与万卷楼作两个中轴停点。",
+        "route": [
+          {
+            "heading": "沿中轴辨认各院用途",
+            "text": "从光义街官院巷到忠义坊，过仪门先看宽阔的议事厅，再往万卷楼与护法殿走，对照展板分辨议政、藏书与处理家事的空间。",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%BB%BA%E7%AD%91"
+          },
+          {
+            "heading": "从光碧楼向山坡走",
+            "text": "经过后花园门楼光碧楼再去玉音楼，体力充足可继续上台阶到三清殿一带。回身看中轴怎样顺着狮子山坡抬升，雨天可以在较低的院落折返。",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9C%A8%E5%BA%9C#%E5%BB%BA%E7%AD%91"
+          },
+          {
+            "heading": "从靠山院落回望衙署纵深",
+            "text": "走过中轴后，在开放的较高院落回望屋面排列。下行找一处侧面，比较地上轴线与沿坡抬升的变化。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "中轴短线或加上坡院落",
+            "text": "只看核心走到万卷楼，返程细看一处厅堂。体力足再上靠山院落，留出上下台阶的余量。"
+          }
+        ],
+        "practical": [
+          "上层台阶多，出入口和坡道可通行范围看现场，雨天慢走。"
+        ],
+        "foodPlan": "木府后到忠义市场吃小锅米线省时间。晚饭两三人可分一锅腊排骨，配青菜调和咸鲜。"
+      }
     },
     {
       "id": "black-dragon-pool",
@@ -386,7 +446,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Lijiang-Parc_de_l%27%C3%A9tang_du_dragon_noir.JPG"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "从文明坊一侧进潭区，先顺水源线走再去北端市博物院。",
+        "route": [
+          {
+            "heading": "从文明坊辨认出水口",
+            "text": "从古城一侧到文明坊，先认锁翠桥下流向大研的水道，再在潭南岸沿岸找五孔桥与得月楼的同框位置。雪峰露出时抬高视线，风静时留意水里的倒影。",
+            "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E9%BB%91%E9%BE%99%E6%BD%AD"
+          },
+          {
+            "heading": "到北端读一页东巴经书",
+            "text": "从潭边往北走到丽江市博物院。可先看古籍文献和象形文字的说明，再对照展厅里的礼仪场景，留意经书里的人物、动物和器物怎样被画成符号。",
+            "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%B8%82%E5%8D%9A%E7%89%A9%E9%99%A2"
+          },
+          {
+            "heading": "把水源线和博物院的文字对照",
+            "text": "潭边先看出水方向与得月楼倒影。读完一页东巴经书展示后，从馆外再回望象山和潭面。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只看水景或加东巴文化展",
+            "text": "时间紧在潭边取一处倒影、看一次出水方向。想认识纳西文字与仪式，留一段室内时间。"
+          }
+        ],
+        "practical": [
+          "雪山和倒影视线受天气影响。博物院展览和潭边通行分别看安排。"
+        ],
+        "foodPlan": "去象山市场方向吃腊排骨火锅时搭青菜。想多尝一种纳西风味，可少量点米灌肠。"
+      }
     },
     {
       "id": "shuhe-ancient-town",
@@ -511,7 +601,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Shuhe_Street,_Lijiang,_Yunnan,_China.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–2 小时",
+        "start": "从老四方街起步，过青龙桥后沿水渠找九鼎龙潭。",
+        "route": [
+          {
+            "heading": "从老四方街到青龙桥",
+            "text": "导航时写清“束河老四方街”。从市场广场往西到青龙桥，先在桥头看桥面与街巷的接法，再从岸边看石拱如何跨过青龙河。",
+            "source": "https://ynmz.yn.gov.cn/index.php/cms/dimingfengcai/10076.html"
+          },
+          {
+            "heading": "沿水渠向上游走",
+            "text": "从青龙桥沿渠往聚宝山脚走到九鼎龙潭，先从岸边找泉水入渠的方向，再看三圣宫临水一侧的楼基和回廊。晴天无风时可以留意潭中的倒影。",
+            "source": "https://zh.wikipedia.org/wiki/%E6%9D%9F%E6%B2%B3%E5%8F%A4%E9%95%87"
+          },
+          {
+            "heading": "在桥上和泉边各看一次水流",
+            "text": "在青龙桥看石岸怎样把各条巷子连到水边，再到上游辨泉与分渠，回程选另一条可走的巷道。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "街桥短线或加龙潭",
+            "text": "时间紧在老四方街与青龙桥之间停留。想看镇子的水从哪来再上行九鼎龙潭。"
+          }
+        ],
+        "practical": [
+          "古镇石道遇雨易滑，泉边停留时给往来行人留路。"
+        ],
+        "foodPlan": "鸡豆凉粉适合下午垫一点。到饭点去北门一带找一碗罐罐米线，先让汤稍凉再吃。"
+      }
     },
     {
       "id": "baisha-murals",
@@ -645,7 +765,42 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Former_Residence_of_Joseph_Francis_Charles_Rock_in_Lijiang_06_2017-09.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从白沙古街到壁画院落，先查当日可见展区。",
+        "route": [
+          {
+            "heading": "先抬头看两座殿的出檐",
+            "text": "到院内先辨认琉璃殿与大宝积宫，站在殿外比较屋檐下的斗拱。大宝积宫是重檐，从侧面看层层相交的斜拱，容易读出两座建筑的差别。",
+            "source": "https://m.ynghy.cn/nd.jsp?id=961"
+          },
+          {
+            "heading": "进殿先看整铺，再找人物",
+            "text": "原作展厅如开放，在大宝积宫先找《如来海会图》的说明，退开看主尊与周围人像的层次，再近看小像的衣饰和手势。照明和拍摄按现场标识。",
+            "source": "https://llw.yunnan.cn/html/2018-04/11/content_5159746.htm"
+          },
+          {
+            "heading": "再沿白沙古街看民居",
+            "text": "出院后顺白沙古街走到开阔处，回望店屋之间的街轴和雪山方向。街巷保留的民居格局可以与壁画所在的宗教院落对照着看。",
+            "source": "https://whc.unesco.org/en/list/811/"
+          },
+          {
+            "heading": "挑同一壁面的一组人物比较",
+            "text": "看过整铺后从服饰、手势或位置选一个角度，结合解说比较两组人物，出门再看承载壁画的殿宇。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "壁画短线或加古街散步",
+            "text": "视线和照明条件有限时专看两处开放重点。时间够从殿宇出来继续沿古街观察民居。"
+          }
+        ],
+        "practical": [
+          "壁画的明暗、摄影与开放受保护要求约束，按院内指引，避免闪光和触碰。"
+        ],
+        "foodPlan": "想坐下吃可点小份牦牛肉锅与菜，短走之后也可把丽江粑粑与酥油茶搭配。"
+      }
     },
     {
       "id": "jade-dragon-snow-mountain",
@@ -766,7 +921,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
           "credit": "https://commons.wikimedia.org/wiki/File:1_yulong_xueshan_2012.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "4–6 小时，依接驳与开放",
+        "start": "先到甘海子辨认雪山，各索道与进山线路依据当日提示选择。",
+        "route": [
+          {
+            "heading": "到甘海子先认雪岭",
+            "text": "在东麓约2900米的草甸选开阔处，朝西看并列的峰脊和谷地。峰顶入云时，可以沿开放的游道看草甸和山麓林带的交界。",
+            "source": "https://zh.wikipedia.org/wiki/%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1#%E7%94%98%E6%B5%B7%E5%AD%90"
+          },
+          {
+            "heading": "在冰川公园选观景高度",
+            "text": "若冰川公园索道及步道当天开放，先在4506米平台停一停，辨认白水一号冰川与裸露岩壁的边界。状态舒适且上段开放时，再沿栈道分段走向4680米观景台。",
+            "source": "https://en.wikipedia.org/wiki/Jade_Dragon_Snow_Mountain#Tourism"
+          },
+          {
+            "heading": "用近处和远处理解高差",
+            "text": "在草甸取一个扇子陡远景，之后若走冰川公园可在开放台阶停一停，观察植被消失后岩面和冰雪的位置。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "甘海子短线或开放时走冰川公园",
+            "text": "体力或天气不适合高处，就把时间留给较低区域。选冰川公园先算上下行与慢步时间。"
+          }
+        ],
+        "practical": [
+          "高海拔放慢脚步，有头痛、气促等不适时停止攀升，按现场指引休息或下撤。"
+        ],
+        "foodPlan": "进山前吃丽江粑粑配热饮。想吃纳西铜火锅留给下山后的白沙一带，饭后少走陡坡。"
+      }
     },
     {
       "id": "blue-moon-valley",
@@ -878,7 +1063,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
           "credit": "https://commons.wikimedia.org/wiki/File:%E7%8E%89%E9%BE%99%E9%9B%AA%E5%B1%B1%E7%9A%84%E6%B9%96%E6%B3%8A_-_panoramio.jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1.5–2.5 小时",
+        "start": "按当天接驳到能近看玉液湖或白水台的步行起点。",
+        "route": [
+          {
+            "heading": "先看玉液湖和白水台",
+            "text": "按当天指示到蓝月谷下车，先走玉液湖和白水台瀑布一侧的开放步道。从浅色阶瀑转向开阔湖面，能看出水深与光线变化时的不同色调。",
+            "source": "https://mapcarta.com/W1000077392"
+          },
+          {
+            "heading": "沿湖找雪山倒影",
+            "text": "有时间就沿开放游道继续看镜潭湖、蓝月湖和听涛湖。无风时在开阔岸边等水面平静，把林线和远处山峰一起收入倒影，返程按当日站牌找接驳。",
+            "source": "https://lijiang.yunnan.cn/system/2022/03/23/031986203.shtml"
+          },
+          {
+            "heading": "在湖和阶瀑间换角度",
+            "text": "先让水面把远山带入视野，再到阶瀑附近看浅色岩缘和水色差别。雾天可以把重点移到近岸纹理。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "一湖一瀑短线或加一段湖岸",
+            "text": "只留一小时先选玉液湖和近处阶瀑。时间够沿开放岸线多走一段，找相对平静的倒影。"
+          }
+        ],
+        "practical": [
+          "蓝绿色和倒影受天气、光线与水况影响，上下坡慢走，留意回程接驳。"
+        ],
+        "foodPlan": "附近短休可吃份鸡豆凉粉，返丽江有时间就一起点腊排骨锅和米饭。"
+      }
     },
     {
       "id": "wangu-pavilion",
@@ -1009,7 +1224,37 @@
           "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
           "credit": "https://commons.wikimedia.org/wiki/File:Wangu_Pagoda_(48369105057).jpg"
         }
-      ]
+      ],
+      "experience": {
+        "pace": "1–1.5 小时",
+        "start": "从新华街方向上狮子山，先确定下行的返程街巷。",
+        "route": [
+          {
+            "heading": "从新华街一侧走上狮子山",
+            "text": "由四方街转新华街黄山上段，顺坡认狮子山和万古楼的指示。山腰可留意文昌宫所在的院落，走到山顶再用石阶、石狮和五重屋檐辨认万古楼。",
+            "source": "https://zh.wikipedia.org/wiki/%E4%B8%BD%E6%B1%9F%E5%8F%A4%E5%9F%8E%E6%96%87%E6%98%8C%E5%AE%AB"
+          },
+          {
+            "heading": "先看木柱，再找雪峰",
+            "text": "如遇楼层开放，沿内梯走时留意高木柱如何贯穿各层。向东俯看成片的纳西民居和折入巷间的屋脊，北面云开时再找玉龙雪山。",
+            "source": "https://en.wikipedia.org/wiki/Wangu_Pavilion"
+          },
+          {
+            "heading": "在两层可达观景处对照古城屋面",
+            "text": "一层先辨四方街和古城灰瓦的近景，再换一层找雪山方向或对比屋顶密度。落地后回望木楼柱列。"
+          }
+        ],
+        "options": [
+          {
+            "heading": "只上山看屋顶或多留一层",
+            "text": "台阶不便就选狮子山沿路可达视点。天气稳、体力够再进楼看尺度和北面远山。"
+          }
+        ],
+        "practical": [
+          "狮子山坡阶多，视线不好时把时间留给木楼本身，注意雨后脚下。"
+        ],
+        "foodPlan": "下坡吃丽江粑粑配一碗酥油茶。要安排一顿正餐，可以与同行分一锅纳西铜锅鱼。"
+      }
     }
   ]
 }
